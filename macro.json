@@ -1,0 +1,914 @@
+{
+ "generated_at": "2026-12-03T15:18:06.413698Z",
+ "eco": {
+  "prints": [
+   {
+    "k": "CPI inflation (US, y/y)",
+    "v": 3.72,
+    "prev": null,
+    "fmt": "%",
+    "ts": "2026-09-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED CPIAUCSL",
+    "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+   },
+   {
+    "k": "Core CPI inflation (US, y/y)",
+    "v": 2.57,
+    "prev": null,
+    "fmt": "%",
+    "ts": "2026-09-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED CPILFESL",
+    "url": "https://fred.stlouisfed.org/series/CPILFESL"
+   },
+   {
+    "k": "Core PCE (US, y/y) — Fed target",
+    "v": 3.26,
+    "prev": 3.14,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED PCEPILFE",
+    "url": "https://fred.stlouisfed.org/series/PCEPILFE"
+   },
+   {
+    "k": "Nonfarm payrolls (US, K)",
+    "v": 165.0,
+    "prev": 60.0,
+    "fmt": "k",
+    "ts": "2026-10-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED PAYEMS",
+    "url": "https://fred.stlouisfed.org/series/PAYEMS"
+   },
+   {
+    "k": "Unemployment rate (US)",
+    "v": 4.1,
+    "prev": 4.2,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED UNRATE",
+    "url": "https://fred.stlouisfed.org/series/UNRATE"
+   },
+   {
+    "k": "Weekly jobless claims (US)",
+    "v": 181000.0,
+    "prev": 191000.0,
+    "fmt": "n",
+    "ts": "2026-11-28",
+    "pub": "2026-12-03",
+    "freq": "W",
+    "src": "FRED ICSA",
+    "url": "https://fred.stlouisfed.org/series/ICSA"
+   },
+   {
+    "k": "Real GDP (US, q/q annualised)",
+    "v": 4.3,
+    "prev": 2.2,
+    "fmt": "%",
+    "ts": "2026-07-01",
+    "pub": "2026-12-03",
+    "freq": "Q",
+    "src": "FRED A191RL1Q225SBEA",
+    "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
+   },
+   {
+    "k": "Retail sales (US, m/m)",
+    "v": 0.21,
+    "prev": 0.83,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED RSAFS",
+    "url": "https://fred.stlouisfed.org/series/RSAFS"
+   },
+   {
+    "k": "U. Michigan consumer sentiment",
+    "v": 48.0,
+    "prev": 48.1,
+    "fmt": "n",
+    "ts": "2026-10-01",
+    "pub": "2026-12-03",
+    "freq": "M",
+    "src": "FRED UMCSENT",
+    "url": "https://fred.stlouisfed.org/series/UMCSENT"
+   },
+   {
+    "k": "HICP inflation (euro area, y/y)",
+    "v": 3.7,
+    "prev": 4.0,
+    "fmt": "%",
+    "ts": "2026-11-01",
+    "freq": "M",
+    "src": "Eurostat prc_hicp_minr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
+   }
+  ],
+  "calendar": [
+   {
+    "d": "2026-12-01",
+    "ev": "JOLTS job openings",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-02",
+    "ev": "GDP",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-03",
+    "ev": "Weekly jobless claims",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-04",
+    "ev": "US jobs report (NFP, unemployment)",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-09",
+    "ev": "Fed decision (FOMC)",
+    "ctry": "US",
+    "src": "Federal Reserve",
+    "imp": 3
+   },
+   {
+    "d": "2026-12-10",
+    "ev": "CPI inflation",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-10",
+    "ev": "Weekly jobless claims",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-15",
+    "ev": "PPI producer prices",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-16",
+    "ev": "Retail sales",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-17",
+    "ev": "Housing starts",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-17",
+    "ev": "Weekly jobless claims",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-18",
+    "ev": "U. Michigan sentiment",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-23",
+    "ev": "GDP",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-23",
+    "ev": "Housing starts",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-23",
+    "ev": "Personal income and outlays (PCE)",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-24",
+    "ev": "Weekly jobless claims",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2026-12-31",
+    "ev": "Weekly jobless claims",
+    "ctry": "US",
+    "src": "FRED"
+   },
+   {
+    "d": "2027-01-27",
+    "ev": "Fed decision (FOMC)",
+    "ctry": "US",
+    "src": "Federal Reserve",
+    "imp": 3
+   }
+  ],
+  "consensus": {
+   "rows": [
+    {
+     "ts": "2026-11-29T11:15:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "Spanish Parliamentary Election",
+     "ev_en": "Spanish Parliamentary Election",
+     "imp": 2,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-11-30T01:05:00Z",
+     "ctry": "Japan",
+     "cur": "JPY",
+     "ev": "BOJ Gov Ueda Speaks",
+     "ev_en": "BOJ Gov Ueda Speaks",
+     "imp": 3,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-11-30T07:29:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "German Prelim CPI m/m",
+     "ev_en": "German Prelim CPI m/m",
+     "imp": 2,
+     "cons": "-0.3%",
+     "prev": "-0.2%",
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-11-30T14:30:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "ECB President Lagarde Speaks",
+     "ev_en": "ECB President Lagarde Speaks",
+     "imp": 2,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-11-30T16:30:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "ECB President Lagarde Speaks",
+     "ev_en": "ECB President Lagarde Speaks",
+     "imp": 2,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-01T10:00:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "Core CPI Flash Estimate y/y",
+     "ev_en": "Core CPI Flash Estimate y/y",
+     "imp": 2,
+     "cons": "2.6%",
+     "prev": "2.5%",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-01T10:00:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "CPI Flash Estimate y/y",
+     "ev_en": "CPI Flash Estimate y/y",
+     "imp": 2,
+     "cons": "3.8%",
+     "prev": "4.0%",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-01T15:00:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "ISM Manufacturing PMI",
+     "ev_en": "ISM Manufacturing PMI",
+     "imp": 2,
+     "cons": "55.0",
+     "prev": "55.5",
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-01T15:00:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "JOLTS Job Openings",
+     "ev_en": "JOLTS Job Openings",
+     "imp": 2,
+     "cons": "7.44M",
+     "prev": "7.52M",
+     "act": "7.74M",
+     "cov": true,
+     "surp": 0.3
+    },
+    {
+     "ts": "2026-12-02T07:30:00Z",
+     "ctry": "Switzerland",
+     "cur": "CHF",
+     "ev": "CPI m/m",
+     "ev_en": "CPI m/m",
+     "imp": 3,
+     "cons": "-0.2%",
+     "prev": "0.2%",
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-02T08:40:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "ECB President Lagarde Speaks",
+     "ev_en": "ECB President Lagarde Speaks",
+     "imp": 2,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-03T09:00:00Z",
+     "ctry": "Euro area",
+     "cur": "EUR",
+     "ev": "ECB President Lagarde Speaks",
+     "ev_en": "ECB President Lagarde Speaks",
+     "imp": 2,
+     "cons": null,
+     "prev": null,
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-03T15:00:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "ISM Services PMI",
+     "ev_en": "ISM Services PMI",
+     "imp": 2,
+     "cons": "54.6",
+     "prev": "54.5",
+     "act": null,
+     "cov": false,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-04T13:30:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "Average Hourly Earnings m/m",
+     "ev_en": "Average Hourly Earnings m/m",
+     "imp": 3,
+     "cons": "0.3%",
+     "prev": "0.4%",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-04T13:30:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "Non-Farm Employment Change",
+     "ev_en": "Non-Farm Employment Change",
+     "imp": 3,
+     "cons": "92K",
+     "prev": "165K",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-04T13:30:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "Unemployment Rate",
+     "ev_en": "Unemployment Rate",
+     "imp": 3,
+     "cons": "4.1%",
+     "prev": "4.1%",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-04T15:00:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "Prelim UoM Consumer Sentiment",
+     "ev_en": "Prelim UoM Consumer Sentiment",
+     "imp": 2,
+     "cons": "53.4",
+     "prev": "51.0",
+     "act": null,
+     "cov": true,
+     "surp": null
+    },
+    {
+     "ts": "2026-12-04T15:00:00Z",
+     "ctry": "US",
+     "cur": "USD",
+     "ev": "Prelim UoM Inflation Expectations",
+     "ev_en": "Prelim UoM Inflation Expectations",
+     "imp": 2,
+     "cons": null,
+     "prev": "4.3%",
+     "act": null,
+     "cov": false,
+     "surp": null
+    }
+   ],
+   "feeds": {
+    "semaine en cours": "ok (json, 106 événements)",
+    "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
+   },
+   "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
+  }
+ },
+ "wirp": {
+  "effr": 3.89,
+  "effr_ts": "2026-12-02",
+  "range": [
+   3.75,
+   4.0
+  ],
+  "meetings": [
+   {
+    "d": "2026-12-09",
+    "pre": 3.89,
+    "post": 4.151,
+    "move_bp": 26.1,
+    "p_cut": 0,
+    "p_hike": 100
+   },
+   {
+    "d": "2027-01-27",
+    "pre": 4.151,
+    "post": 4.335,
+    "move_bp": 18.4,
+    "p_cut": 0,
+    "p_hike": 74
+   },
+   {
+    "d": "2027-03-17",
+    "pre": 4.335,
+    "post": 4.523,
+    "move_bp": 18.8,
+    "p_cut": 0,
+    "p_hike": 75
+   },
+   {
+    "d": "2027-04-28",
+    "pre": 4.523,
+    "post": 4.6,
+    "move_bp": 7.7,
+    "p_cut": 0,
+    "p_hike": 31
+   },
+   {
+    "d": "2027-06-09",
+    "pre": 4.6,
+    "post": 4.707,
+    "move_bp": 10.7,
+    "p_cut": 0,
+    "p_hike": 43
+   },
+   {
+    "d": "2027-07-28",
+    "pre": 4.707,
+    "post": 4.73,
+    "move_bp": 2.3,
+    "p_cut": 0,
+    "p_hike": 9
+   },
+   {
+    "d": "2027-09-15",
+    "pre": 4.73,
+    "post": 4.74,
+    "move_bp": 1.0,
+    "p_cut": 0,
+    "p_hike": 4
+   },
+   {
+    "d": "2027-10-27",
+    "pre": 4.74,
+    "post": 4.73,
+    "move_bp": -1.0,
+    "p_cut": 4,
+    "p_hike": 0
+   },
+   {
+    "d": "2027-11-17",
+    "pre": 4.73,
+    "post": 4.73,
+    "move_bp": 0.0,
+    "p_cut": 0,
+    "p_hike": 0
+   }
+  ],
+  "src": "CBOT 30-day fed funds futures (Yahoo) + EFFR (FRED) — simplified FedWatch method"
+ },
+ "gc": {
+  "us": {
+   "pts": [
+    {
+     "t": "1M",
+     "y": 4.184,
+     "y1m": 4.03,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "3M",
+     "y": 4.319,
+     "y1m": 4.21,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "6M",
+     "y": 4.53,
+     "y1m": 4.26,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "1A",
+     "y": 4.697,
+     "y1m": 4.4,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "2A",
+     "y": 4.846,
+     "y1m": 4.61,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "3A",
+     "y": 4.87,
+     "y1m": 4.68,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "5A",
+     "y": 4.898,
+     "y1m": 4.74,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "7A",
+     "y": 4.97,
+     "y1m": 4.83,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "10A",
+     "y": 5.064,
+     "y1m": 4.95,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "20A",
+     "y": 5.463,
+     "y1m": 5.35,
+     "ts": "2026-12-03",
+     "live": true
+    },
+    {
+     "t": "30A",
+     "y": 5.416,
+     "y1m": 5.32,
+     "ts": "2026-12-03",
+     "live": true
+    }
+   ],
+   "src": "CNBC (US Treasury quotes, ~15 min delay) · 1-month change: FRED"
+  },
+  "eu": {
+   "pts": [
+    {
+     "t": "3M",
+     "y": 2.7,
+     "y1m": 2.573,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "6M",
+     "y": 2.848,
+     "y1m": 2.711,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "1A",
+     "y": 3.011,
+     "y1m": 2.881,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "2A",
+     "y": 3.089,
+     "y1m": 3.008,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "3A",
+     "y": 3.08,
+     "y1m": 3.044,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "4A",
+     "y": 3.079,
+     "y1m": 3.073,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "5A",
+     "y": 3.1,
+     "y1m": 3.111,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "6A",
+     "y": 3.138,
+     "y1m": 3.159,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "7A",
+     "y": 3.187,
+     "y1m": 3.212,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "8A",
+     "y": 3.24,
+     "y1m": 3.268,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "9A",
+     "y": 3.295,
+     "y1m": 3.322,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "10A",
+     "y": 3.348,
+     "y1m": 3.373,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "15A",
+     "y": 3.558,
+     "y1m": 3.566,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "20A",
+     "y": 3.667,
+     "y1m": 3.65,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "25A",
+     "y": 3.694,
+     "y1m": 3.656,
+     "ts": "2026-12-02"
+    },
+    {
+     "t": "30A",
+     "y": 3.666,
+     "y1m": 3.611,
+     "ts": "2026-12-02"
+    }
+   ],
+   "src": "ECB — euro area AAA government bond curve (zero-coupon yields)"
+  }
+ },
+ "btmm": [
+  {
+   "k": "Fed funds — upper bound",
+   "v": 4.0,
+   "prev": 4.0,
+   "fmt": "%",
+   "ts": "2026-12-03",
+   "src": "FRED DFEDTARU"
+  },
+  {
+   "k": "Fed funds — lower bound",
+   "v": 3.75,
+   "prev": 3.75,
+   "fmt": "%",
+   "ts": "2026-12-03",
+   "src": "FRED DFEDTARL"
+  },
+  {
+   "k": "Effective fed funds rate (EFFR)",
+   "v": 3.89,
+   "prev": 3.89,
+   "fmt": "%",
+   "ts": "2026-12-02",
+   "src": "FRED EFFR"
+  },
+  {
+   "k": "SOFR",
+   "v": 3.99,
+   "prev": 4.02,
+   "fmt": "%",
+   "ts": "2026-12-02",
+   "src": "FRED SOFR"
+  },
+  {
+   "k": "Interest on reserves (IORB)",
+   "v": 3.9,
+   "prev": 3.9,
+   "fmt": "%",
+   "ts": "2026-12-03",
+   "src": "FRED IORB"
+  },
+  {
+   "k": "3-month T-bill",
+   "v": 4.22,
+   "prev": 4.21,
+   "fmt": "%",
+   "ts": "2026-12-01",
+   "src": "FRED DTB3"
+  },
+  {
+   "k": "6-month T-bill",
+   "v": 4.37,
+   "prev": 4.36,
+   "fmt": "%",
+   "ts": "2026-12-01",
+   "src": "FRED DTB6"
+  },
+  {
+   "k": "2-year Treasury",
+   "v": 4.84,
+   "prev": 4.74,
+   "fmt": "%",
+   "ts": "2026-12-01",
+   "src": "FRED DGS2"
+  },
+  {
+   "k": "10-year Treasury",
+   "v": 5.06,
+   "prev": 4.93,
+   "fmt": "%",
+   "ts": "2026-12-01",
+   "src": "FRED DGS10"
+  },
+  {
+   "k": "2s10s slope",
+   "v": 21.0,
+   "prev": 22.0,
+   "fmt": "pb",
+   "ts": "2026-12-02",
+   "src": "FRED T10Y2Y"
+  },
+  {
+   "k": "3m10y slope",
+   "v": 74.0,
+   "prev": 74.0,
+   "fmt": "pb",
+   "ts": "2026-12-02",
+   "src": "FRED T10Y3M"
+  },
+  {
+   "k": "Fed reverse repo ($bn)",
+   "v": 0.876,
+   "prev": 0.57,
+   "fmt": "Md",
+   "ts": "2026-12-02",
+   "src": "FRED RRPONTSYD"
+  },
+  {
+   "k": "Fed balance sheet ($bn)",
+   "v": 6732.044,
+   "prev": 6741.452,
+   "fmt": "Md",
+   "ts": "2026-11-25",
+   "src": "FRED WALCL"
+  }
+ ],
+ "fomc": [
+  "2021-01-27",
+  "2021-03-17",
+  "2021-04-28",
+  "2021-06-16",
+  "2021-07-28",
+  "2021-09-22",
+  "2021-11-03",
+  "2021-12-15",
+  "2022-01-26",
+  "2022-03-16",
+  "2022-05-04",
+  "2022-06-15",
+  "2022-07-27",
+  "2022-09-21",
+  "2022-11-02",
+  "2022-12-14",
+  "2023-02-01",
+  "2023-03-22",
+  "2023-05-03",
+  "2023-06-14",
+  "2023-07-26",
+  "2023-09-20",
+  "2023-11-01",
+  "2023-12-13",
+  "2024-01-31",
+  "2024-03-20",
+  "2024-05-01",
+  "2024-06-12",
+  "2024-07-31",
+  "2024-09-18",
+  "2024-11-07",
+  "2024-12-18",
+  "2025-01-29",
+  "2025-03-19",
+  "2025-05-07",
+  "2025-06-18",
+  "2025-07-30",
+  "2025-08-22",
+  "2025-09-17",
+  "2025-10-29",
+  "2025-12-10",
+  "2026-01-28",
+  "2026-03-18",
+  "2026-04-29",
+  "2026-06-17",
+  "2026-07-29",
+  "2026-09-16",
+  "2026-10-28",
+  "2026-12-09",
+  "2027-01-27",
+  "2027-03-17",
+  "2027-04-28",
+  "2027-06-09",
+  "2027-07-28",
+  "2027-09-15",
+  "2027-10-27",
+  "2027-11-17"
+ ]
+}
