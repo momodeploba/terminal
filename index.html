@@ -339,6 +339,7 @@ body.embed #secbar{top:-6px;margin:-6px -6px 6px}
 <h1 id="brand">MAURICE TERMINAL<span class="sr-only"> — market terminal, student project</span></h1>
 <nav id="mainnav" aria-label="Main navigation" style="display:flex;height:100%">
 <button class="navbtn on" data-v="mkt" aria-current="page">Markets <kbd aria-hidden="true">M</kbd><span class="sr-only">(shortcut M)</span></button>
+<button class="navbtn" data-v="em">Millennium <kbd aria-hidden="true">B</kbd><span class="sr-only">(shortcut B)</span></button>
 <button class="navbtn" data-v="wl">Watchlist <kbd aria-hidden="true">W</kbd><span class="sr-only">(shortcut W)</span></button>
 <button class="navbtn" data-v="pf">Portfolio <kbd aria-hidden="true">P</kbd><span class="sr-only">(shortcut P)</span></button>
 <button class="navbtn" data-v="macro">Macro <kbd aria-hidden="true">E</kbd><span class="sr-only">(shortcut E)</span></button>
@@ -374,6 +375,7 @@ body.embed #secbar{top:-6px;margin:-6px -6px 6px}
 <div class="view" id="v-news" role="tabpanel" aria-label="News"></div>
 <div class="view" id="v-lp" role="tabpanel" aria-label="Launchpad"></div>
 <div class="view" id="v-diag" role="tabpanel" aria-label="Diagnostics"></div>
+<div class="view" id="v-em" role="tabpanel" aria-label="Millennium EM Desk"></div>
 </main>
 
 <div id="bot">
@@ -4203,16 +4205,231 @@ return `<div class="pnl" id="g-res"><h3>RES — Public research<span class="rt">
 :`<div class="note">${R.length?'No publications for this theme.':'Feed not captured yet: it appears after the next robot run ("Map" step).'}</div>`}</div>
 <div class="note">Public publications from central banks, institutions and think tanks (Fed, New York Fed, ECB, Bank of England, BIS, VoxEU, EIA). Notes reserved for bank clients are not included: the site is public.</div></div>`; }
 /*═══════════════════════════════════════════════════════════════════════
+13b. MILLENNIUM — EM DESK
+Outil pensé pour l'équipe Business Management EM Macro : anticiper les problèmes,
+garder la trace des échanges avec les PMs et orienter vers la bonne banque.
+Données du desk fictives (data/em_desk.json) ; marché réel (Yahoo, différé).
+L'analyse des notes est faite par règles (scripts/build_em.py), sans IA externe.
+═══════════════════════════════════════════════════════════════════════*/
+let EMD=null, EM_SUB='today', EM_CCY='ZAR', EM_CAT='', EM_Q='', EM_PM='';
+const EM_NOTES_KEY='terminal.em.notes.v1', EM_ACT_KEY='terminal.em.actions.v1';
+const emGet=(k,d)=>{ try{ return JSON.parse(localStorage.getItem(k))||d; }catch(e){ return d; } };
+const emSet=(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} };
+async function loadEM(){ if(EMD) return true; try{ const r=await fetch('em.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw new Error('HTTP '+r.status); EMD=await r.json(); return true; }catch(e){ console.info('em.json unavailable ('+e.message+')'); return false; } }
+
+/* ---- Analyse des notes (même règles que scripts/build_em.py, pour les notes ajoutées dans le navigateur) ---- */
+function emAnalyse(n){ const R=EMD.desk.rules, ccys=Object.keys(EMD.currencies), banks=EMD.desk.banks, issues=[]; let action=null;
+for(const s of n.text.split(/(?<=[.!?])\s+/).map(x=>x.trim()).filter(Boolean)){
+  if(/^ACTION:/i.test(s)){ action=s.split(':').slice(1).join(':').trim(); continue; }
+  const low=s.toLowerCase(), cats=Object.entries(R.categories).filter(([,k])=>k.some(w=>low.includes(w))).map(([c])=>c);
+  if(!cats.length) continue;
+  issues.push({text:s,cats,ccys:ccys.filter(c=>new RegExp('\\b(USD)?'+c+'\\b').test(s)),banks:banks.filter(b=>s.includes(b))}); }
+return {...n,issues,action}; }
+function emScoreMap(){ const m={}; (EMD.desk.scores||[]).forEach(x=>m[x.bank+'|'+x.ccy]=x.score); return m; }
+function emSuggest(it){ const D=EMD.desk, sc=emScoreMap(), {cat,ccy,bank}=it;
+let proc=D.procedures.find(p=>p.cats.includes(cat)); if(cat==='Onboarding'&&bank) proc=D.procedures.find(p=>p.id==='p-onb-bank')||proc;
+let text='', alt=[];
+if(['Liquidity & pricing','Credit lines','Product access'].includes(cat)&&ccy){
+  alt=Object.entries(sc).map(([k,s])=>[k.split('|'),s]).filter(([[b,c],s])=>c===ccy&&b!==bank&&s>0).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([[b],s])=>[b,s]);
+  const names=alt.map(([b,s])=>`${b} (${s})`).join(', ');
+  text=cat==='Liquidity & pricing'?`Route ${ccy} flow to the best scored banks: ${names}.`+(bank?` Review ${bank}'s ${ccy} performance with its relationship manager.`:'')
+      :cat==='Credit lines'?`Ask for a line increase${bank?' with '+bank:''}; meanwhile use ${names}.`:`Banks already covering ${ccy}: ${names}.`;
+} else if(cat==='Financing & balance sheet'){ text='Banks with the most repo capacity: '+Object.entries(D.repo_capacity).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([b,v])=>`${b} (${v}/5)`).join(', ')+'.'; }
+else if(proc) text=`Follow the procedure: ${proc.title}.`;
+return {text,procedure:proc?proc.id:null,alternatives:alt.map(([b])=>b)}; }
+function emRecurring(notes){ const rec=EMD.desk.rules.recurring, last=notes.reduce((m,n)=>n.date>m?n.date:m,'');
+const start=new Date(new Date(last).getTime()-rec.window_days*864e5).toISOString().slice(0,10), G={};
+notes.filter(n=>n.date>=start).forEach(n=>n.issues.forEach(it=>it.cats.forEach(cat=>{ const keys=new Set();
+  (it.ccys.length?it.ccys:[null]).forEach(c=>(it.banks.length?it.banks:[null]).forEach(b=>{ [[c,b],[c,null],[null,b]].forEach(([x,y])=>{ if(x||y) keys.add(JSON.stringify([cat,x,y])); }); }));
+  keys.forEach(k=>{ const g=G[k]||(G[k]={m:0,pms:new Set(),notes:[],last:''}); g.m++; g.pms.add(n.pm); if(!g.notes.includes(n.id)) g.notes.push(n.id); if(n.date>g.last) g.last=n.date; }); })));
+let out=Object.entries(G).map(([k,g])=>{ const [cat,ccy,bank]=JSON.parse(k); const r=g.m>=rec.min_mentions||(g.pms.size>=rec.min_pms&&g.m>=2);
+  return {cat,ccy,bank,mentions:g.m,pms:[...g.pms],notes:g.notes,last:g.last,level:r?'recurring':'emerging',ok:r||g.m>=2}; }).filter(x=>x.ok);
+out.sort((a,b)=>((b.ccy!=null)+(b.bank!=null))-((a.ccy!=null)+(a.bank!=null))||b.mentions-a.mentions);
+const kept=[]; out.forEach(x=>{ if(!kept.some(k=>k.cat===x.cat&&k.mentions>=x.mentions&&(x.ccy==null||x.ccy===k.ccy)&&(x.bank==null||x.bank===k.bank))) kept.push(x); });
+kept.sort((a,b)=>(a.level!=='recurring')-(b.level!=='recurring')||b.mentions-a.mentions||b.pms.length-a.pms.length);
+kept.forEach(x=>x.suggestion=emSuggest(x)); return kept; }
+function emNotes(){ const mine=emGet(EM_NOTES_KEY,[]).map(emAnalyse); return {all:[...EMD.desk.notes,...mine].sort((a,b)=>b.date.localeCompare(a.date)), mine}; }
+function emState(){ const {all,mine}=emNotes(); const recurring=mine.length?emRecurring(all):EMD.desk.recurring;
+const st=emGet(EM_ACT_KEY,{}); const actions=all.filter(n=>n.action).map(n=>({note:n.id,date:n.date,pm:n.pm,text:n.action,status:st[n.id]||n.action_status||'open'}));
+return {notes:all,recurring,actions,mine:mine.length}; }
+
+/* ---- Petits éléments visuels ---- */
+const EM_LV={high:['High','var(--neg)'],watch:['Watch','var(--hot)'],normal:['Normal','var(--pos)']};
+const emDot=l=>{ const [t,c]=EM_LV[l]||['—','var(--txt3)']; return `<span style="display:inline-flex;align-items:center;gap:5px"><span style="width:7px;height:7px;border-radius:50%;background:${c}"></span>${t}</span>`; };
+const EM_CATC={'Onboarding':'#5b9cff','Product access':'#a98bff','Liquidity & pricing':'#ff8a4c','Credit lines':'#f3c969','Financing & balance sheet':'#3ecfb4','Data & tech':'#8fa3bb','Ops & settlement':'#ff6b8b'};
+const emCat=c=>`<span class="tag" style="cursor:default;border-color:${EM_CATC[c]||'var(--line)'};color:${EM_CATC[c]||'var(--txt2)'}">${esc(c)}</span>`;
+const emScoreCol=s=>s>=75?'rgba(53,201,138,.30)':s>=55?'rgba(53,201,138,.14)':s>=35?'rgba(243,201,105,.16)':s>0?'rgba(255,107,107,.20)':'transparent';
+function emSpark(a){ if(!a||a.length<2) return ''; const w=70,h=18,mn=Math.min(...a),mx=Math.max(...a),r=(mx-mn)||1;
+const p=a.map((v,i)=>`${(i/(a.length-1)*w).toFixed(1)},${(h-(v-mn)/r*h).toFixed(1)}`).join(' ');
+return `<svg width="${w}" height="${h}" aria-hidden="true"><polyline points="${p}" fill="none" stroke="${a[a.length-1]>a[0]?'var(--neg)':'var(--pos)'}" stroke-width="1.2"/></svg>`; }
+const emFmtD=d=>new Date(d+'T12:00:00Z').toLocaleDateString(LOC(),{weekday:'short',day:'2-digit',month:'short'});
+const emFx=c=>((EMD.market&&EMD.market.fx)||[]).find(r=>r.ccy===c);
+
+/* ---- Vue principale ---- */
+async function viewEM(){
+const el=document.getElementById('v-em');
+if(!(await loadEM())){ el.innerHTML='<div class="pnl"><div class="note">The EM Desk data (em.json) is not published yet: it appears after the next robot run.</div></div>'; return; }
+const S2=emState(), hol=EMD.holidays||[], fx=(EMD.market&&EMD.market.fx)||[];
+const top=S2.recurring.find(r=>r.level==='recurring');
+const openA=S2.actions.filter(a=>a.status!=='done').length, stress=fx.filter(r=>r.level!=='normal').length;
+const wk=new Date(Date.now()+7*864e5).toISOString().slice(0,10), hol7=hol.filter(h=>h.date<=wk).length;
+const tabs=[['today','Today',''],['meet','PM meetings',S2.recurring.filter(r=>r.level==='recurring').length||''],['cpty','Counterparties',''],['proc','Procedures',EMD.desk.procedures.length]];
+let story='';
+if(top){ const m=top.ccy&&emFx(top.ccy);
+story=`<div class="warn" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:9px">
+<b>Needs attention</b><span>${esc(top.cat)}${top.ccy?' on '+top.ccy:''}${top.bank?' at '+top.bank:''}: ${top.mentions} mentions by ${top.pms.length} PM${top.pms.length>1?'s':''} this month${m?` · ${top.ccy} market: ${EM_LV[m.level][0].toLowerCase()} stress`:''}.</span>
+<span class="mut">${esc(top.suggestion.text)}</span>
+<span style="margin-left:auto;display:flex;gap:6px"><button class="btn" data-emgo="meet">See the notes</button>${top.ccy?`<button class="btn go" data-emgo="cpty" data-emccy="${top.ccy}">Compare banks on ${top.ccy}</button>`:''}</span></div>`; }
+el.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>MILLENNIUM — EM DESK<span class="rt">EM Macro · Business Management toolkit</span></h3>
+<div class="note" data-keep="1" style="padding-bottom:4px">Anticipate the issues before a PM raises them, keep track of every PM conversation, and route each problem to the right bank or procedure.</div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;padding:6px 9px 9px">${tabs.map(([k,l,n])=>`<button type="button" class="chip ${EM_SUB===k?'on':''}" data-emsub="${k}" style="font-size:11px;padding:4px 12px">${l}${n!==''?` <b style="color:var(--hot)">${n}</b>`:''}</button>`).join('')}</div>
+<div class="statrow">
+<div class="stat"><span class="l">EM CCYS UNDER STRESS</span><span class="n ${stress?'neg':''}">${fx.length?stress:'—'}</span><span class="s">of ${fx.length||14} monitored</span></div>
+<div class="stat"><span class="l">RECURRING ISSUES</span><span class="n ${top?'neg':''}">${S2.recurring.filter(r=>r.level==='recurring').length}</span><span class="s">${S2.recurring.filter(r=>r.level==='emerging').length} emerging</span></div>
+<div class="stat"><span class="l">OPEN ACTIONS</span><span class="n">${openA}</span><span class="s">from PM meetings</span></div>
+<div class="stat"><span class="l">HOLIDAYS · 7 DAYS</span><span class="n">${hol7}</span><span class="s">fixings / value dates</span></div>
+</div></div>
+${story}
+<div id="emsub"></div>
+<div class="note" data-keep="1" style="opacity:.75">${esc(EMD.disclaimer)} Notes you add stay in this browser; the analysis is rule-based and runs locally, no note is sent to an external AI.</div>`;
+el.querySelectorAll('[data-emsub]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emsub; viewEM(); });
+el.querySelectorAll('[data-emgo]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emgo; if(b.dataset.emccy) EM_CCY=b.dataset.emccy; viewEM(); });
+const box=document.getElementById('emsub');
+({today:emToday,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
+}
+
+/* ---- Today : moniteur EM FX, observations, jours fériés ---- */
+function emToday(box,S2){
+const fx=(EMD.market&&EMD.market.fx)||[], ins=(EMD.market&&EMD.market.insights)||[], hol=EMD.holidays||[];
+const ord={high:0,watch:1,normal:2}; const rows=[...fx].sort((a,b)=>ord[a.level]-ord[b.level]||Math.abs(b.z)-Math.abs(a.z));
+const issuesBy=c=>S2.recurring.filter(r=>r.ccy===c).length;
+box.innerHTML=`<div class="g g23">
+<div class="pnl"><h3>EM FX MONITOR<span class="rt">USD vs EM · ${fx.length?'as of '+esc(fx[0].date):'waiting for the robot'} · click a row for the chart</span></h3>
+<div class="pbody flush">${fx.length?`<table><thead><tr><th scope="col" style="text-align:left">Pair</th><th scope="col">Last</th><th scope="col">1D %</th><th scope="col" title="Today's move in standard deviations of the past year">Move (σ)</th><th scope="col">1M %</th><th scope="col">Vol 1M</th><th scope="col" title="Where today's 1-month volatility sits in the past year">Vol rank</th><th scope="col">3M</th><th scope="col" style="text-align:left">Alert</th><th scope="col" style="text-align:left">Delivery</th></tr></thead><tbody>
+${rows.map(r=>{ const c=EMD.currencies[r.ccy], n=issuesBy(r.ccy); return `<tr data-sym="${esc(c.yahoo)}" tabindex="0"><th scope="row" class="sym" style="text-align:left">${r.pair}${n?` <span class="tag" style="cursor:default;color:var(--hot);border-color:var(--hot)" title="Recurring PM issues on this currency">${n} issue${n>1?'s':''}</span>`:''}<div class="mut" style="font-size:9px;font-weight:400">${esc(c.name)} · ${esc(c.region)}</div></th>
+<td>${r.last.toLocaleString(LOC(),{maximumFractionDigits:r.last>100?2:4})}</td><td class="${r.chg1d>0?'neg':r.chg1d<0?'pos':''}" title="USD up = EM currency weaker">${r.chg1d>0?'+':''}${r.chg1d.toFixed(2)}</td>
+<td style="${Math.abs(r.z)>=2?'color:var(--neg);font-weight:600':''}">${r.z>0?'+':''}${r.z.toFixed(1)}</td><td>${r.chg1m>0?'+':''}${r.chg1m.toFixed(1)}</td><td>${r.vol1m.toFixed(1)}%</td>
+<td><div style="display:flex;align-items:center;gap:6px;justify-content:flex-end"><div style="width:46px;height:5px;background:var(--raised)"><div style="width:${r.vol_pct}%;height:5px;background:${r.vol_pct>=90?'var(--neg)':r.vol_pct>=75?'var(--hot)':'var(--pos)'}"></div></div>${r.vol_pct}</div></td>
+<td>${emSpark(r.spark)}</td><td style="text-align:left">${emDot(r.level)}</td><td class="mut" style="text-align:left;font-size:10px">${esc(c.delivery)}${c.fixing!=='—'?' · '+esc(c.fixing):''}</td></tr>`; }).join('')}
+</tbody></table>`:'<div class="note">Market data appears after the next robot run (step "Millennium — EM desk").</div>'}</div>
+<div class="note">Alert: <b>High</b> = today's move is 2σ or more, or 1-month volatility is in the top 10% of the year. <b>Watch</b> = 1.5σ or top 25%. A stressed currency usually means wider spreads and thinner liquidity: the moment PMs start to complain. Source: Yahoo Finance, delayed.</div></div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<div class="pnl"><h3>MARKET INSIGHTS<span class="rt">auto-generated</span></h3><div class="pbody">${ins.length?`<ul style="margin:0;padding-left:16px;line-height:1.6;font-size:11px">${ins.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'<div class="note" style="padding:0">Waiting for market data.</div>'}
+<div class="note" data-keep="1" style="padding:6px 0 0">Observations from trends and history, not trade recommendations.</div></div></div>
+<div class="pnl"><h3>HOLIDAYS &amp; FIXINGS<span class="rt">next 3 weeks · weekdays</span></h3><div class="pbody flush">${hol.length?`<table><tbody>${hol.map(h=>`<tr><th scope="row" style="text-align:left;font-weight:400;white-space:nowrap">${emFmtD(h.date)}</th><td style="text-align:left"><b>${h.ccy}</b> <span class="mut">${esc(h.name)}</span><div class="mut" style="font-size:9px">${esc(h.impact)}</div></td></tr>`).join('')}</tbody></table>`:'<div class="note">No local holiday on a weekday in the next 3 weeks.</div>'}</div>
+<div class="note">Source: python-holidays (official public holidays). Always double-check against the bank's calendar for NDF fixings.</div></div>
+</div></div>`;
+wireSymbolClicks(box);
+}
+
+/* ---- PM meetings : problèmes récurrents, journal des notes, actions ---- */
+function emMeet(box,S2){
+const cats=Object.keys(EMD.desk.rules.categories), pms=[...new Set(S2.notes.map(n=>n.pm))];
+let notes=S2.notes; if(EM_CAT) notes=notes.filter(n=>n.issues.some(i=>i.cats.includes(EM_CAT))); if(EM_PM) notes=notes.filter(n=>n.pm===EM_PM);
+const hl=n=>{ let t=esc(n.text); n.issues.forEach(i=>{ const s=esc(i.text); t=t.replace(s,`<mark style="background:${(EM_CATC[i.cats[0]]||'#888')}22;color:inherit;border-bottom:1px solid ${EM_CATC[i.cats[0]]||'#888'}">${s}</mark>`); }); return t.replace(/ACTION:/,'<b>ACTION:</b>'); };
+const sel=(v,o)=>o.map(([k,l])=>`<option value="${esc(k)}" ${k===v?'selected':''}>${esc(l)}</option>`).join('');
+box.innerHTML=`<div class="g g23">
+<div style="display:flex;flex-direction:column;gap:9px">
+<div class="pnl"><h3>RECURRING ISSUES<span class="rt">last 30 days · same currency or bank, several mentions</span></h3><div class="pbody flush">
+${S2.recurring.length?S2.recurring.map(r=>`<div style="padding:9px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px 12px">
+<div><span class="tag" style="cursor:default;${r.level==='recurring'?'color:var(--neg);border-color:var(--neg)':'color:var(--hot);border-color:var(--hot)'}">${r.level==='recurring'?'RECURRING':'EMERGING'}</span> ${emCat(r.cat)} <b>${[r.ccy,r.bank].filter(Boolean).join(' · ')}</b></div>
+<div class="mut" style="font-size:10px;text-align:right">${r.mentions} mentions · ${r.pms.length} PM${r.pms.length>1?'s':''} · last ${emFmtD(r.last)}</div>
+<div style="grid-column:1/-1;font-size:11px">→ ${esc(r.suggestion.text)}</div>
+<div style="grid-column:1/-1;display:flex;gap:6px">${r.ccy?`<button class="btn" data-emgo="cpty" data-emccy="${r.ccy}">Banks on ${r.ccy}</button>`:''}${r.suggestion.procedure?`<button class="btn" data-emproc="${r.suggestion.procedure}">Open procedure</button>`:''}<span class="mut" style="font-size:9px;align-self:center">${r.pms.map(esc).join(', ')}</span></div></div>`).join(''):'<div class="note">No recurring issue this month.</div>'}
+</div></div>
+<div class="pnl"><h3>MEETING LOG<span class="rt">${notes.length} notes · highlighted = detected issue</span></h3>
+<div style="display:flex;gap:6px;flex-wrap:wrap;padding:7px 9px;border-bottom:1px solid var(--line)"><button type="button" class="chip ${!EM_CAT?'on':''}" data-emcat="">All</button>${cats.map(c=>`<button type="button" class="chip ${EM_CAT===c?'on':''}" data-emcat="${esc(c)}">${esc(c)}</button>`).join('')}
+<select id="em_pmf" style="margin-left:auto" aria-label="Filter by PM"><option value="">All PMs</option>${sel(EM_PM,pms.map(p=>[p,p]))}</select></div>
+<div class="pbody flush" style="max-height:520px;overflow:auto">${notes.map(n=>`<div class="nw"><div style="display:flex;gap:8px;align-items:baseline;margin-bottom:3px"><b style="font-size:11px">${esc(n.pm)}</b><span class="mut" style="font-size:10px">${emFmtD(n.date)}</span>${String(n.id).startsWith('u')?'<span class="tag" style="cursor:default">your note</span>':''}<span style="margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end">${[...new Set(n.issues.flatMap(i=>i.cats))].map(emCat).join('')}</span></div>
+<div style="font-size:11px;line-height:1.55">${hl(n)}</div>${String(n.id).startsWith('u')?`<button class="btn" data-emdel="${n.id}" style="margin-top:4px">Delete</button>`:''}</div>`).join('')||'<div class="note">No note for this filter.</div>'}</div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<form class="pnl" id="emform" novalidate><h3>LOG A PM CONVERSATION</h3><div class="pbody" style="display:flex;flex-direction:column;gap:6px">
+<div style="display:flex;gap:6px"><input id="em_date" type="date" value="${new Date().toISOString().slice(0,10)}" aria-label="Date" style="flex:none"><input id="em_pm" list="em_pms" placeholder="PM / team" aria-label="PM" style="flex:1"><datalist id="em_pms">${pms.map(p=>`<option value="${esc(p)}">`).join('')}</datalist></div>
+<textarea id="em_txt" rows="5" placeholder="What did the PM say? e.g. ZAR spreads wide again with Bank C, missed a fill. ACTION: ask Bank A for ZAR axes." aria-label="Note" style="resize:vertical;font:inherit;font-size:11px;padding:6px;background:var(--raised);color:var(--txt);border:1px solid var(--line)"></textarea>
+<div id="em_prev" class="mut" style="font-size:10px;min-height:14px"></div>
+<button class="btn go" type="submit">Add the note</button>
+<div class="note" data-keep="1" style="padding:0">Tip: name the currency (ZAR, BRL…) and the bank (Bank A…H), and start the follow-up with "ACTION:". The issues and the action are detected instantly.</div></div></form>
+<div class="pnl"><h3>ACTION ITEMS<span class="rt">${S2.actions.filter(a=>a.status!=='done').length} open</span></h3><div class="pbody flush" style="max-height:420px;overflow:auto"><table><tbody>
+${S2.actions.sort((a,b)=>(a.status==='done')-(b.status==='done')||b.date.localeCompare(a.date)).map(a=>`<tr><td style="text-align:left;${a.status==='done'?'opacity:.5;text-decoration:line-through':''}"><div style="font-size:11px">${esc(a.text)}</div><div class="mut" style="font-size:9px">${esc(a.pm)} · ${emFmtD(a.date)}</div></td>
+<td><select data-emact="${a.note}" aria-label="Status">${sel(a.status,[['open','Open'],['in progress','In progress'],['done','Done']])}</select></td></tr>`).join('')}
+</tbody></table></div></div>
+<div class="pnl"><h3>ISSUES BY CATEGORY</h3><div class="pbody">${(()=>{ const cnt={}; S2.notes.forEach(n=>n.issues.forEach(i=>i.cats.forEach(c=>cnt[c]=(cnt[c]||0)+1))); const mx=Math.max(1,...Object.values(cnt));
+return Object.entries(cnt).sort((a,b)=>b[1]-a[1]).map(([c,v])=>`<div style="display:grid;grid-template-columns:150px 1fr 24px;gap:8px;align-items:center;font-size:10px;margin:3px 0"><span>${esc(c)}</span><div style="height:6px;background:var(--raised)"><div style="width:${v/mx*100}%;height:6px;background:${EM_CATC[c]}"></div></div><span style="text-align:right">${v}</span></div>`).join(''); })()}</div></div>
+</div></div>`;
+box.querySelectorAll('[data-emcat]').forEach(b=>b.onclick=()=>{ EM_CAT=b.dataset.emcat; viewEM(); });
+document.getElementById('em_pmf').onchange=e=>{ EM_PM=e.target.value; viewEM(); };
+box.querySelectorAll('[data-emgo]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emgo; if(b.dataset.emccy) EM_CCY=b.dataset.emccy; viewEM(); });
+box.querySelectorAll('[data-emproc]').forEach(b=>b.onclick=()=>{ EM_SUB='proc'; EM_Q=''; window.__emOpen=b.dataset.emproc; viewEM(); });
+box.querySelectorAll('[data-emact]').forEach(s=>s.onchange=()=>{ const st=emGet(EM_ACT_KEY,{}); st[s.dataset.emact]=s.value; emSet(EM_ACT_KEY,st); viewEM(); });
+box.querySelectorAll('[data-emdel]').forEach(b=>b.onclick=()=>{ emSet(EM_NOTES_KEY,emGet(EM_NOTES_KEY,[]).filter(n=>n.id!==b.dataset.emdel)); viewEM(); });
+const txt=document.getElementById('em_txt'), prev=document.getElementById('em_prev');
+txt.oninput=()=>{ if(!txt.value.trim()){ prev.textContent=''; return; } const a=emAnalyse({id:'x',date:'',pm:'',text:txt.value});
+const cs=[...new Set(a.issues.flatMap(i=>i.cats))], cc=[...new Set(a.issues.flatMap(i=>i.ccys))], bb=[...new Set(a.issues.flatMap(i=>i.banks))];
+prev.innerHTML=cs.length?`Detected: ${cs.map(emCat).join(' ')}${cc.length?' · '+cc.join(', '):''}${bb.length?' · '+bb.join(', '):''}${a.action?' · action ✓':''}`:'No issue detected yet.'; };
+document.getElementById('emform').onsubmit=ev=>{ ev.preventDefault(); const t=txt.value.trim(); if(!t) return;
+const mine=emGet(EM_NOTES_KEY,[]); mine.push({id:'u'+Date.now(),date:document.getElementById('em_date').value||new Date().toISOString().slice(0,10),pm:document.getElementById('em_pm').value.trim()||'PM',text:t,action_status:'open'});
+emSet(EM_NOTES_KEY,mine); viewEM(); };
+}
+
+/* ---- Counterparties : scorecard banques × devises EM ---- */
+function emCpty(box,S2){
+const D=EMD.desk, ccys=Object.keys(EMD.currencies), sc=emScoreMap(), card={}; D.scorecard.forEach(r=>card[r.bank+'|'+r.ccy]=r);
+const c=EMD.currencies[EM_CCY]||EMD.currencies[ccys[0]];
+const rank=D.banks.map(b=>({b,s:sc[b+'|'+EM_CCY],r:card[b+'|'+EM_CCY]})).filter(x=>x.r).sort((a,b)=>b.s-a.s);
+const m=emFx(EM_CCY), iss=S2.recurring.filter(r=>r.ccy===EM_CCY), hol=(EMD.holidays||[]).filter(h=>h.ccy===EM_CCY);
+const stars=n=>'●'.repeat(n)+'<span style="opacity:.25">'+'●'.repeat(5-n)+'</span>';
+box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>BANK SCORECARD BY EM CURRENCY<span class="rt">score 0–100 · pricing 40%, depth 30%, spread 30% · click a column</span></h3>
+<div class="pbody flush" style="overflow:auto"><table><thead><tr><th scope="col" style="text-align:left">Bank</th>${ccys.map(x=>`<th scope="col" style="text-align:center;cursor:pointer;${x===EM_CCY?'color:var(--txt);border-bottom:2px solid var(--hot)':''}" data-emccy="${x}">${x}</th>`).join('')}</tr></thead><tbody>
+${D.banks.map(b=>`<tr><th scope="row" style="text-align:left;font-weight:500">${b}</th>${ccys.map(x=>{ const s=sc[b+'|'+x], r=card[b+'|'+x];
+return `<td style="text-align:center;background:${r?emScoreCol(s):'transparent'};cursor:pointer;${x===EM_CCY?'outline:1px solid var(--line)':''}" data-emccy="${x}" title="${r?`${b} on ${x}: ${s}/100 · spread ${r.spread_bps} bps · ${r.products.join(', ')||'not live yet'}`:`${b} does not cover ${x}`}">${r?(r.products.length?s:'<span class="mut" title="onboarding">soon</span>'):'<span class="mut">—</span>'}</td>`; }).join('')}</tr>`).join('')}
+</tbody></table></div><div class="note">Fictional banks and scores, for illustration. In real life the scorecard would be fed by execution data (fill rates, spreads paid, response times) and by PM feedback from the meeting log.</div></div>
+<div class="g g2">
+<div class="pnl"><h3>BEST BANKS ON ${EM_CCY}<span class="rt">${esc(c.name)} · ${esc(c.delivery)}${c.fixing!=='—'?' · fixing '+esc(c.fixing):''}</span></h3>
+<div style="display:flex;gap:4px;flex-wrap:wrap;padding:7px 9px;border-bottom:1px solid var(--line)">${ccys.map(x=>`<button type="button" class="chip ${x===EM_CCY?'on':''}" data-emccy="${x}">${x}</button>`).join('')}</div>
+<div class="pbody flush"><table><thead><tr><th scope="col" style="text-align:left">#</th><th scope="col" style="text-align:left">Bank</th><th scope="col">Score</th><th scope="col">Pricing</th><th scope="col">Depth</th><th scope="col">Spread</th><th scope="col" style="text-align:left">Products</th></tr></thead><tbody>
+${rank.map((x,i)=>`<tr><td style="text-align:left" class="mut">${i+1}</td><th scope="row" style="text-align:left;font-weight:500">${x.b}${iss.some(r=>r.bank===x.b)?' <span class="tag" style="cursor:default;color:var(--neg);border-color:var(--neg)">PM issue</span>':''}</th>
+<td><div style="display:flex;align-items:center;gap:6px;justify-content:flex-end"><div style="width:60px;height:6px;background:var(--raised)"><div style="width:${x.s}%;height:6px;background:${x.s>=55?'var(--pos)':x.s>=35?'var(--hot)':'var(--neg)'}"></div></div><b>${x.s}</b></div></td>
+<td style="letter-spacing:1px;font-size:8px">${stars(x.r.pricing)}</td><td style="letter-spacing:1px;font-size:8px">${stars(x.r.depth)}</td><td>${x.r.spread_bps} bps</td>
+<td style="text-align:left">${x.r.products.length?x.r.products.map(p=>`<span class="tag" style="cursor:default">${p}</span>`).join(' '):'<span class="mut">onboarding</span>'}</td></tr>`).join('')}
+</tbody></table></div></div>
+<div style="display:flex;flex-direction:column;gap:9px">
+<div class="pnl"><h3>${EM_CCY} AT A GLANCE</h3><div class="pbody" style="font-size:11px;line-height:1.7">
+<div><span class="mut">Market today:</span> ${m?`${emDot(m.level)} · ${m.chg1d>0?'+':''}${m.chg1d.toFixed(2)}% (${m.z.toFixed(1)}σ) · vol 1M ${m.vol1m.toFixed(1)}%`:'<span class="mut">waiting for data</span>'}</div>
+<div><span class="mut">PM issues this month:</span> ${iss.length?iss.map(r=>`${emCat(r.cat)} ${r.bank?esc(r.bank)+' ':''}(${r.mentions}×)`).join(' '):'none'}</div>
+<div><span class="mut">Next holidays:</span> ${hol.length?hol.map(h=>`${emFmtD(h.date)} — ${esc(h.name)}`).join(' · '):'none in the next 3 weeks'}</div>
+<div><span class="mut">Settlement:</span> ${esc(c.delivery)}${c.fixing!=='—'?`, fixing on ${esc(c.fixing)}`:''}</div></div></div>
+<div class="pnl"><h3>YEAR-END REPO CAPACITY<span class="rt">balance sheet appetite, 1–5</span></h3><div class="pbody flush"><table><tbody>
+${Object.entries(D.repo_capacity).sort((a,b)=>b[1]-a[1]).map(([b,v])=>`<tr><th scope="row" style="text-align:left;font-weight:400">${b}</th><td style="letter-spacing:1px;font-size:8px">${stars(v)}</td></tr>`).join('')}</tbody></table></div></div>
+</div></div>`;
+box.querySelectorAll('[data-emccy]').forEach(e=>e.onclick=()=>{ EM_CCY=e.dataset.emccy; viewEM(); });
+}
+
+/* ---- Procedures : base de connaissances du desk ---- */
+function emProc(box,S2){
+const P=EMD.desk.procedures, q=EM_Q.trim().toLowerCase();
+const match=p=>!q||(p.title+' '+p.summary+' '+p.steps.join(' ')+' '+p.cats.join(' ')).toLowerCase().includes(q)||(typeof _sim==='function'&&_sim(q,p.title)>=0.7);
+const list=P.filter(match), openId=window.__emOpen; window.__emOpen=null;
+box.innerHTML=`<div class="pnl"><h3>DESK PROCEDURES<span class="rt">${list.length} of ${P.length} · step by step</span></h3>
+<div style="padding:7px 9px;border-bottom:1px solid var(--line)"><input id="em_q" type="search" value="${esc(EM_Q)}" placeholder="Search a procedure: onboarding, NDF fixing, repo, holiday…" aria-label="Search procedures" style="width:100%;max-width:460px"></div>
+<div class="pbody flush">${list.map(p=>{ const open=S2.recurring.filter(r=>r.suggestion.procedure===p.id).length;
+return `<details class="nw" ${p.id===openId||(q&&list.length<=2)?'open':''} id="emp-${p.id}"><summary style="cursor:pointer;display:flex;gap:8px;align-items:center;list-style:none"><b style="font-size:12px">${esc(p.title)}</b>${p.cats.map(emCat).join('')}${open?`<span class="tag" style="cursor:default;color:var(--hot);border-color:var(--hot)">${open} live issue${open>1?'s':''}</span>`:''}<span class="mut" style="margin-left:auto;font-size:10px">${esc(p.owner)}</span></summary>
+<div class="mut" style="font-size:11px;margin:4px 0 6px">${esc(p.summary)}</div>
+<ol style="margin:0;padding-left:18px;font-size:11px;line-height:1.7">${p.steps.map(s=>`<li><label style="cursor:pointer"><input type="checkbox" style="margin-right:6px">${esc(s)}</label></li>`).join('')}</ol></details>`; }).join('')||'<div class="note">No procedure matches. Try "onboarding", "fixing", "repo"…</div>'}</div></div>`;
+const qi=document.getElementById('em_q'); qi.oninput=()=>{ EM_Q=qi.value; const pos=qi.selectionStart; emProc(box,S2); const n=document.getElementById('em_q'); n.focus(); n.setSelectionRange(pos,pos); };
+if(openId){ const d=document.getElementById('emp-'+openId); if(d) d.scrollIntoView({block:'center'}); }
+}
+/*═══════════════════════════════════════════════════════════════════════
 14. NAVIGATION
 ═══════════════════════════════════════════════════════════════════════*/
 const RENDER={mkt:viewMarkets, wl:viewWatchlist, pf:viewPortfolio, macro:viewMacro, srch:viewSearch,
-sec:viewSecurity, comp:viewComp, eqs:viewEqs, lp:viewLp, news:viewNews, diag:viewDiag, map:viewMap};
+sec:viewSecurity, comp:viewComp, eqs:viewEqs, lp:viewLp, news:viewNews, diag:viewDiag, map:viewMap, em:viewEM};
 
 const VIEW_LABEL={mkt:'Markets', wl:'Watchlist', pf:'Portfolio', macro:'Macro', srch:'Search',
-sec:'Security', comp:'Compare', eqs:'Screener', lp:'Launchpad', news:'News', diag:'Diagnostics', map:'Map'};
+sec:'Security', comp:'Compare', eqs:'Screener', lp:'Launchpad', news:'News', diag:'Diagnostics', map:'Map', em:'Millennium'};
 
 // Thème Bloomberg : barre de fonction rouge et lignes numérotées (numéro + Entrée ouvre le titre)
-const FCODE={mkt:['WEI','World markets'],wl:['W','Watchlists'],pf:['PORT','Portfolio'],macro:['ECO','Macroeconomics, rates and calendars'],map:['MAP','World map'],srch:['SECF','Security search'],sec:['GP','Security'],comp:['COMP','Comparison'],eqs:['EQS','Equity screener'],news:['TOP','News'],lp:['BLP','Launchpad'],diag:['DIAG','Source status']};
+const FCODE={mkt:['WEI','World markets'],wl:['W','Watchlists'],pf:['PORT','Portfolio'],macro:['ECO','Macroeconomics, rates and calendars'],map:['MAP','World map'],srch:['SECF','Security search'],sec:['GP','Security'],comp:['COMP','Comparison'],eqs:['EQS','Equity screener'],news:['TOP','News'],lp:['BLP','Launchpad'],diag:['DIAG','Source status'],em:['EMD','Millennium — EM desk']};
 let ROWNUM=[], NUMBUF='';
 function numberRows(v){ const f=FCODE[v]||['',''], c=document.getElementById('fbcode'), t=document.getElementById('fbtitle');
 const eco=v==='sec'&&S.focus&&typeof ecoGet==='function'&&ecoGet(S.focus);
@@ -4306,7 +4523,7 @@ if(/^[0-9]$/.test(e.key)&&NUMBUF.length<3){ e.preventDefault(); NUMBUF+=e.key; i
 if(NUMBUF&&(e.key==='Enter'||e.key==='Escape'||e.key==='Backspace')){ e.preventDefault();
 if(e.key==='Backspace'){ NUMBUF=NUMBUF.slice(0,-1); } else { const tr=e.key==='Enter'&&ROWNUM[+NUMBUF]; NUMBUF=''; if(tr) tr.click(); }
 if(buf){ buf.textContent=NUMBUF+' <GO>'; buf.style.display=NUMBUF?'inline':'none'; } return; } }
-const map={m:'mkt', w:'wl', p:'pf', e:'macro', r:'srch', s:'sec', c:'comp', f:'eqs', l:'lp', n:'news', d:'diag', g:'map'};
+const map={b:'em', m:'mkt', w:'wl', p:'pf', e:'macro', r:'srch', s:'sec', c:'comp', f:'eqs', l:'lp', n:'news', d:'diag', g:'map'};
 if(e.key==='/'){ e.preventDefault(); openPal(); return; }
 if(e.key==='?'){ e.preventDefault(); openHelp(); return; }
 const t=map[e.key.toLowerCase()];

@@ -50,3 +50,14 @@ Cloudflare Worker (worker.js)
 - `yfinance` est une bibliothèque non officielle ; en production on utiliserait un flux licencié (Bloomberg, Refinitiv).
 - Les crons GitHub peuvent être décalés de quelques minutes.
 - Les news RSS ne contiennent que titres, chapôs et liens, conformément aux droits des éditeurs.
+
+## Onglet Millennium — EM Desk
+
+Boîte à outils pour une équipe Business Management EM Macro (raccourci **B**) :
+
+- **Today** : moniteur des devises EM (mouvement du jour en écarts-types, volatilité, niveau d'alerte), observations générées automatiquement, jours fériés qui décalent les fixings NDF et les dates de valeur.
+- **PM meetings** : journal des échanges avec les PMs. Chaque phrase est classée (onboarding, liquidité, crédit, ops…), les problèmes qui reviennent sont signalés avec une solution proposée, et les actions sont suivies.
+- **Counterparties** : scorecard banques × devises EM, qui alimente les suggestions.
+- **Procedures** : procédures du desk pas à pas.
+
+Le moteur est `scripts/build_em.py` (Python, par règles, sans IA externe). Les données du desk (`data/em_desk.json` : notes, banques A–H, scores, procédures) sont **fictives** ; les données de marché sont réelles mais différées. Projet personnel, sans lien avec Millennium.

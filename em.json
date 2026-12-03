@@ -1,0 +1,2513 @@
+{
+ "generated_at": "2026-12-03T16:04:56+00:00",
+ "disclaimer": "Personal project, not affiliated with Millennium. Desk data (notes, banks, scores, procedures) is fictional. Market data is real but delayed.",
+ "currencies": {
+  "BRL": {
+   "name": "Brazilian real",
+   "country": "BR",
+   "region": "LatAm",
+   "delivery": "NDF",
+   "fixing": "PTAX (BCB)",
+   "yahoo": "BRL=X"
+  },
+  "MXN": {
+   "name": "Mexican peso",
+   "country": "MX",
+   "region": "LatAm",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "MXN=X"
+  },
+  "COP": {
+   "name": "Colombian peso",
+   "country": "CO",
+   "region": "LatAm",
+   "delivery": "NDF",
+   "fixing": "TRM",
+   "yahoo": "COP=X"
+  },
+  "CLP": {
+   "name": "Chilean peso",
+   "country": "CL",
+   "region": "LatAm",
+   "delivery": "NDF",
+   "fixing": "Dólar observado",
+   "yahoo": "CLP=X"
+  },
+  "ZAR": {
+   "name": "South African rand",
+   "country": "ZA",
+   "region": "CEEMEA",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "ZAR=X"
+  },
+  "TRY": {
+   "name": "Turkish lira",
+   "country": "TR",
+   "region": "CEEMEA",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "TRY=X"
+  },
+  "PLN": {
+   "name": "Polish zloty",
+   "country": "PL",
+   "region": "CEEMEA",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "PLN=X"
+  },
+  "HUF": {
+   "name": "Hungarian forint",
+   "country": "HU",
+   "region": "CEEMEA",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "HUF=X"
+  },
+  "ILS": {
+   "name": "Israeli shekel",
+   "country": "IL",
+   "region": "CEEMEA",
+   "delivery": "Deliverable",
+   "fixing": "—",
+   "yahoo": "ILS=X"
+  },
+  "INR": {
+   "name": "Indian rupee",
+   "country": "IN",
+   "region": "Asia",
+   "delivery": "NDF",
+   "fixing": "FBIL reference rate",
+   "yahoo": "INR=X"
+  },
+  "KRW": {
+   "name": "Korean won",
+   "country": "KR",
+   "region": "Asia",
+   "delivery": "NDF",
+   "fixing": "KFTC (MAR)",
+   "yahoo": "KRW=X"
+  },
+  "IDR": {
+   "name": "Indonesian rupiah",
+   "country": "ID",
+   "region": "Asia",
+   "delivery": "NDF",
+   "fixing": "JISDOR",
+   "yahoo": "IDR=X"
+  },
+  "TWD": {
+   "name": "Taiwan dollar",
+   "country": "TW",
+   "region": "Asia",
+   "delivery": "NDF",
+   "fixing": "Taipei Forex (TAIFX1)",
+   "yahoo": "TWD=X"
+  },
+  "CNH": {
+   "name": "Offshore yuan",
+   "country": "CN",
+   "region": "Asia",
+   "delivery": "Deliverable (offshore)",
+   "fixing": "—",
+   "yahoo": "CNH=X"
+  }
+ },
+ "desk": {
+  "notes": [
+   {
+    "id": "n01",
+    "date": "2026-11-09",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "BRL NDF fixing mismatch on two trades with Bank C. Need access to COP NDF, onboarding with Bank E still waiting on the ISDA. ACTION: chase Bank E legal on the ISDA and CSA.",
+    "action_status": "done",
+    "issues": [
+     {
+      "text": "BRL NDF fixing mismatch on two trades with Bank C.",
+      "cats": [
+       "Ops & settlement"
+      ],
+      "ccys": [
+       "BRL"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     },
+     {
+      "text": "Need access to COP NDF, onboarding with Bank E still waiting on the ISDA.",
+      "cats": [
+       "Onboarding",
+       "Product access"
+      ],
+      "ccys": [
+       "COP"
+      ],
+      "banks": [
+       "Bank E"
+      ]
+     }
+    ],
+    "action": "chase Bank E legal on the ISDA and CSA."
+   },
+   {
+    "id": "n02",
+    "date": "2026-11-12",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "ZAR liquidity thin in the London afternoon, Bank C widened spreads to 25 bps on 50m. Asked whether other banks can show tighter prices. ACTION: get ZAR axes from two alternative banks.",
+    "action_status": "in progress",
+    "issues": [
+     {
+      "text": "ZAR liquidity thin in the London afternoon, Bank C widened spreads to 25 bps on 50m.",
+      "cats": [
+       "Liquidity & pricing"
+      ],
+      "ccys": [
+       "ZAR"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     },
+     {
+      "text": "Asked whether other banks can show tighter prices.",
+      "cats": [
+       "Liquidity & pricing"
+      ],
+      "ccys": [],
+      "banks": []
+     }
+    ],
+    "action": "get ZAR axes from two alternative banks."
+   },
+   {
+    "id": "n03",
+    "date": "2026-11-16",
+    "pm": "PM 3 — Asia FX",
+    "text": "KRW NDF pricing from Bank B was off during the Seoul holiday. INR NDF limit hit with Bank D, we need more line. ACTION: request an INR line increase from Bank D credit.",
+    "action_status": "done",
+    "issues": [
+     {
+      "text": "KRW NDF pricing from Bank B was off during the Seoul holiday.",
+      "cats": [
+       "Liquidity & pricing",
+       "Ops & settlement"
+      ],
+      "ccys": [
+       "KRW"
+      ],
+      "banks": [
+       "Bank B"
+      ]
+     },
+     {
+      "text": "INR NDF limit hit with Bank D, we need more line.",
+      "cats": [
+       "Credit lines"
+      ],
+      "ccys": [
+       "INR"
+      ],
+      "banks": [
+       "Bank D"
+      ]
+     }
+    ],
+    "action": "request an INR line increase from Bank D credit."
+   },
+   {
+    "id": "n04",
+    "date": "2026-11-18",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "Again ZAR: Bank C slow to quote, missed a fill on USDZAR. ZAR forward points stale on our market data screen. ACTION: raise the stale forward points with the market data team.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "Again ZAR: Bank C slow to quote, missed a fill on USDZAR.",
+      "cats": [
+       "Liquidity & pricing"
+      ],
+      "ccys": [
+       "ZAR"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     },
+     {
+      "text": "ZAR forward points stale on our market data screen.",
+      "cats": [
+       "Data & tech"
+      ],
+      "ccys": [
+       "ZAR"
+      ],
+      "banks": []
+     }
+    ],
+    "action": "raise the stale forward points with the market data team."
+   },
+   {
+    "id": "n05",
+    "date": "2026-11-20",
+    "pm": "PM 4 — EM Macro Discretionary",
+    "text": "Want to trade TRY options, we are not set up for TRY options with any bank yet. Financing cost on EM bond repo is going up. ACTION: scope TRY options access with Bank A and Bank F.",
+    "action_status": "in progress",
+    "issues": [
+     {
+      "text": "Want to trade TRY options, we are not set up for TRY options with any bank yet.",
+      "cats": [
+       "Onboarding",
+       "Product access"
+      ],
+      "ccys": [
+       "TRY"
+      ],
+      "banks": []
+     },
+     {
+      "text": "Financing cost on EM bond repo is going up.",
+      "cats": [
+       "Financing & balance sheet"
+      ],
+      "ccys": [],
+      "banks": []
+     }
+    ],
+    "action": "scope TRY options access with Bank A and Bank F."
+   },
+   {
+    "id": "n06",
+    "date": "2026-11-23",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "COP NDF still not live with Bank E. Settlement break on a BRL trade because a Brazilian holiday was missing from our calendar. ACTION: add the LatAm holiday calendar to the ops checks.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "COP NDF still not live with Bank E.",
+      "cats": [
+       "Onboarding"
+      ],
+      "ccys": [
+       "COP"
+      ],
+      "banks": [
+       "Bank E"
+      ]
+     },
+     {
+      "text": "Settlement break on a BRL trade because a Brazilian holiday was missing from our calendar.",
+      "cats": [
+       "Ops & settlement"
+      ],
+      "ccys": [
+       "BRL"
+      ],
+      "banks": []
+     }
+    ],
+    "action": "add the LatAm holiday calendar to the ops checks."
+   },
+   {
+    "id": "n07",
+    "date": "2026-11-25",
+    "pm": "PM 5 — CEEMEA Rates",
+    "text": "ZAR bond liquidity is fine but USDZAR cash with Bank C was wide again ahead of the SARB. PLN and HUF fine.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "ZAR bond liquidity is fine but USDZAR cash with Bank C was wide again ahead of the SARB.",
+      "cats": [
+       "Liquidity & pricing"
+      ],
+      "ccys": [
+       "ZAR"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     }
+    ],
+    "action": null
+   },
+   {
+    "id": "n08",
+    "date": "2026-11-27",
+    "pm": "PM 3 — Asia FX",
+    "text": "Confusion on the IDR NDF fixing (JISDOR) on a trade with Bank B. We need a clear procedure for NDF fixing disputes. ACTION: write the NDF fixing dispute procedure.",
+    "action_status": "in progress",
+    "issues": [
+     {
+      "text": "Confusion on the IDR NDF fixing (JISDOR) on a trade with Bank B.",
+      "cats": [
+       "Ops & settlement"
+      ],
+      "ccys": [
+       "IDR"
+      ],
+      "banks": [
+       "Bank B"
+      ]
+     },
+     {
+      "text": "We need a clear procedure for NDF fixing disputes.",
+      "cats": [
+       "Ops & settlement"
+      ],
+      "ccys": [],
+      "banks": []
+     }
+    ],
+    "action": "write the NDF fixing dispute procedure."
+   },
+   {
+    "id": "n09",
+    "date": "2026-12-01",
+    "pm": "PM 6 — New team (Jan start)",
+    "text": "New PM team starting in January needs EM FX cash and NDF access across four banks, plus market data entitlements. ACTION: run the onboarding checklist for the new team.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "New PM team starting in January needs EM FX cash and NDF access across four banks, plus market data entitlements.",
+      "cats": [
+       "Onboarding",
+       "Data & tech"
+      ],
+      "ccys": [],
+      "banks": []
+     }
+    ],
+    "action": "run the onboarding checklist for the new team."
+   },
+   {
+    "id": "n10",
+    "date": "2026-12-02",
+    "pm": "PM 4 — EM Macro Discretionary",
+    "text": "Bank F reduced repo capacity for EM sovereigns into year-end, balance sheet is tight. ACTION: ask Bank A and Bank G for year-end repo capacity.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "Bank F reduced repo capacity for EM sovereigns into year-end, balance sheet is tight.",
+      "cats": [
+       "Financing & balance sheet"
+      ],
+      "ccys": [],
+      "banks": [
+       "Bank F"
+      ]
+     }
+    ],
+    "action": "ask Bank A and Bank G for year-end repo capacity."
+   },
+   {
+    "id": "n11",
+    "date": "2026-12-03",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "USDZAR: Bank C pulled pricing during Asia hours, third time this month. ACTION: escalate Bank C ZAR performance to the relationship manager.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "USDZAR: Bank C pulled pricing during Asia hours, third time this month.",
+      "cats": [
+       "Liquidity & pricing"
+      ],
+      "ccys": [
+       "ZAR"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     }
+    ],
+    "action": "escalate Bank C ZAR performance to the relationship manager."
+   },
+   {
+    "id": "n12",
+    "date": "2026-12-03",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "MXN fine. BRL NDF limit with Bank C almost full. ACTION: monitor the Bank C BRL limit.",
+    "action_status": "open",
+    "issues": [
+     {
+      "text": "BRL NDF limit with Bank C almost full.",
+      "cats": [
+       "Credit lines"
+      ],
+      "ccys": [
+       "BRL"
+      ],
+      "banks": [
+       "Bank C"
+      ]
+     }
+    ],
+    "action": "monitor the Bank C BRL limit."
+   }
+  ],
+  "recurring": [
+   {
+    "cat": "Liquidity & pricing",
+    "ccy": "ZAR",
+    "bank": "Bank C",
+    "mentions": 4,
+    "level": "recurring",
+    "pms": [
+     "PM 2 — CEEMEA FX",
+     "PM 5 — CEEMEA Rates"
+    ],
+    "notes": [
+     "n02",
+     "n04",
+     "n07",
+     "n11"
+    ],
+    "last": "2026-12-03",
+    "suggestion": {
+     "text": "Route ZAR flow to the best scored banks: Bank A (100), Bank F (78), Bank H (58). Review Bank C's ZAR performance with its relationship manager.",
+     "procedure": "p-liq",
+     "alternatives": [
+      "Bank A",
+      "Bank F",
+      "Bank H"
+     ]
+    }
+   },
+   {
+    "cat": "Onboarding",
+    "ccy": "COP",
+    "bank": "Bank E",
+    "mentions": 2,
+    "level": "emerging",
+    "pms": [
+     "PM 1 — LatAm Rates"
+    ],
+    "notes": [
+     "n01",
+     "n06"
+    ],
+    "last": "2026-11-23",
+    "suggestion": {
+     "text": "Follow the procedure: Onboard a new counterparty (ISDA / CSA / KYC).",
+     "procedure": "p-onb-bank",
+     "alternatives": []
+    }
+   },
+   {
+    "cat": "Ops & settlement",
+    "ccy": "BRL",
+    "bank": null,
+    "mentions": 2,
+    "level": "emerging",
+    "pms": [
+     "PM 1 — LatAm Rates"
+    ],
+    "notes": [
+     "n01",
+     "n06"
+    ],
+    "last": "2026-11-23",
+    "suggestion": {
+     "text": "Follow the procedure: Handle an NDF fixing dispute.",
+     "procedure": "p-ndf-fix",
+     "alternatives": []
+    }
+   },
+   {
+    "cat": "Ops & settlement",
+    "ccy": null,
+    "bank": "Bank B",
+    "mentions": 2,
+    "level": "emerging",
+    "pms": [
+     "PM 3 — Asia FX"
+    ],
+    "notes": [
+     "n03",
+     "n08"
+    ],
+    "last": "2026-11-27",
+    "suggestion": {
+     "text": "Follow the procedure: Handle an NDF fixing dispute.",
+     "procedure": "p-ndf-fix",
+     "alternatives": []
+    }
+   }
+  ],
+  "actions": [
+   {
+    "note": "n01",
+    "date": "2026-11-09",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "chase Bank E legal on the ISDA and CSA.",
+    "status": "done"
+   },
+   {
+    "note": "n02",
+    "date": "2026-11-12",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "get ZAR axes from two alternative banks.",
+    "status": "in progress"
+   },
+   {
+    "note": "n03",
+    "date": "2026-11-16",
+    "pm": "PM 3 — Asia FX",
+    "text": "request an INR line increase from Bank D credit.",
+    "status": "done"
+   },
+   {
+    "note": "n04",
+    "date": "2026-11-18",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "raise the stale forward points with the market data team.",
+    "status": "open"
+   },
+   {
+    "note": "n05",
+    "date": "2026-11-20",
+    "pm": "PM 4 — EM Macro Discretionary",
+    "text": "scope TRY options access with Bank A and Bank F.",
+    "status": "in progress"
+   },
+   {
+    "note": "n06",
+    "date": "2026-11-23",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "add the LatAm holiday calendar to the ops checks.",
+    "status": "open"
+   },
+   {
+    "note": "n08",
+    "date": "2026-11-27",
+    "pm": "PM 3 — Asia FX",
+    "text": "write the NDF fixing dispute procedure.",
+    "status": "in progress"
+   },
+   {
+    "note": "n09",
+    "date": "2026-12-01",
+    "pm": "PM 6 — New team (Jan start)",
+    "text": "run the onboarding checklist for the new team.",
+    "status": "open"
+   },
+   {
+    "note": "n10",
+    "date": "2026-12-02",
+    "pm": "PM 4 — EM Macro Discretionary",
+    "text": "ask Bank A and Bank G for year-end repo capacity.",
+    "status": "open"
+   },
+   {
+    "note": "n11",
+    "date": "2026-12-03",
+    "pm": "PM 2 — CEEMEA FX",
+    "text": "escalate Bank C ZAR performance to the relationship manager.",
+    "status": "open"
+   },
+   {
+    "note": "n12",
+    "date": "2026-12-03",
+    "pm": "PM 1 — LatAm Rates",
+    "text": "monitor the Bank C BRL limit.",
+    "status": "open"
+   }
+  ],
+  "by_category": {
+   "Liquidity & pricing": 6,
+   "Ops & settlement": 5,
+   "Onboarding": 4,
+   "Product access": 2,
+   "Credit lines": 2,
+   "Data & tech": 2,
+   "Financing & balance sheet": 2
+  },
+  "scores": [
+   {
+    "bank": "Bank A",
+    "ccy": "BRL",
+    "score": 47
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "BRL",
+    "score": 31
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "BRL",
+    "score": 36
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "BRL",
+    "score": 10
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "BRL",
+    "score": 100
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "BRL",
+    "score": 41
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "BRL",
+    "score": 47
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "MXN",
+    "score": 55
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "MXN",
+    "score": 19
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "MXN",
+    "score": 57
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "MXN",
+    "score": 2
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "MXN",
+    "score": 90
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "MXN",
+    "score": 48
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "MXN",
+    "score": 34
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "MXN",
+    "score": 10
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "COP",
+    "score": 54
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "COP",
+    "score": 30
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "COP",
+    "score": 75
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "COP",
+    "score": 0
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "COP",
+    "score": 0
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "COP",
+    "score": 60
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "COP",
+    "score": 40
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "COP",
+    "score": 54
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "CLP",
+    "score": 48
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "CLP",
+    "score": 54
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "CLP",
+    "score": 100
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "CLP",
+    "score": 25
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "CLP",
+    "score": 42
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "CLP",
+    "score": 39
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "ZAR",
+    "score": 100
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "ZAR",
+    "score": 37
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "ZAR",
+    "score": 0
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "ZAR",
+    "score": 50
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "ZAR",
+    "score": 17
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "ZAR",
+    "score": 78
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "ZAR",
+    "score": 57
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "ZAR",
+    "score": 58
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "TRY",
+    "score": 96
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "TRY",
+    "score": 41
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "TRY",
+    "score": 18
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "TRY",
+    "score": 100
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "TRY",
+    "score": 48
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "TRY",
+    "score": 41
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "PLN",
+    "score": 100
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "PLN",
+    "score": 19
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "PLN",
+    "score": 11
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "PLN",
+    "score": 56
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "PLN",
+    "score": 18
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "PLN",
+    "score": 64
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "PLN",
+    "score": 33
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "PLN",
+    "score": 50
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "HUF",
+    "score": 87
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "HUF",
+    "score": 19
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "HUF",
+    "score": 35
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "HUF",
+    "score": 26
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "HUF",
+    "score": 100
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "HUF",
+    "score": 43
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "HUF",
+    "score": 18
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "ILS",
+    "score": 82
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "ILS",
+    "score": 25
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "ILS",
+    "score": 26
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "ILS",
+    "score": 0
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "ILS",
+    "score": 87
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "ILS",
+    "score": 74
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "ILS",
+    "score": 14
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "INR",
+    "score": 47
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "INR",
+    "score": 100
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "INR",
+    "score": 18
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "INR",
+    "score": 59
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "INR",
+    "score": 18
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "INR",
+    "score": 48
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "INR",
+    "score": 46
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "KRW",
+    "score": 48
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "KRW",
+    "score": 92
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "KRW",
+    "score": 44
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "KRW",
+    "score": 78
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "KRW",
+    "score": 18
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "KRW",
+    "score": 51
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "KRW",
+    "score": 49
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "KRW",
+    "score": 25
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "IDR",
+    "score": 10
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "IDR",
+    "score": 100
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "IDR",
+    "score": 21
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "IDR",
+    "score": 49
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "IDR",
+    "score": 47
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "IDR",
+    "score": 70
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "IDR",
+    "score": 24
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "TWD",
+    "score": 43
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "TWD",
+    "score": 73
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "TWD",
+    "score": 36
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "TWD",
+    "score": 100
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "TWD",
+    "score": 25
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "TWD",
+    "score": 44
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "TWD",
+    "score": 60
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "TWD",
+    "score": 39
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "CNH",
+    "score": 52
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "CNH",
+    "score": 82
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "CNH",
+    "score": 30
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "CNH",
+    "score": 76
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "CNH",
+    "score": 11
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "CNH",
+    "score": 75
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "CNH",
+    "score": 81
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "CNH",
+    "score": 10
+   }
+  ],
+  "scorecard": [
+   {
+    "bank": "Bank A",
+    "ccy": "BRL",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 7.5,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "MXN",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 3.9,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "COP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 15.6,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "CLP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 11.3,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "ZAR",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 5.5,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "TRY",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 21.0,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "PLN",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 3.8,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "HUF",
+    "pricing": 4,
+    "depth": 5,
+    "spread_bps": 6.1,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "ILS",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 4.9,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "INR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 6.2,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "KRW",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 5.2,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "IDR",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 13.7,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "TWD",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 7.5,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank A",
+    "ccy": "CNH",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 3.8,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "BRL",
+    "pricing": 2,
+    "depth": 3,
+    "spread_bps": 8.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "MXN",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 5.0,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "COP",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 18.2,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "ZAR",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 11.7,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "PLN",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 7.7,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "ILS",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 9.2,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "INR",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 3.3,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "KRW",
+    "pricing": 5,
+    "depth": 4,
+    "spread_bps": 3.2,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "IDR",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 7.0,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "TWD",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 5.6,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank B",
+    "ccy": "CNH",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 2.7,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "BRL",
+    "pricing": 3,
+    "depth": 2,
+    "spread_bps": 8.1,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "MXN",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 3.8,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "COP",
+    "pricing": 4,
+    "depth": 3,
+    "spread_bps": 11.7,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "CLP",
+    "pricing": 3,
+    "depth": 4,
+    "spread_bps": 11.5,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "ZAR",
+    "pricing": 1,
+    "depth": 1,
+    "spread_bps": 24,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "TRY",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 32.2,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "PLN",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 7.8,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "HUF",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 10.1,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "INR",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 8.1,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "KRW",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 5.7,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "IDR",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 12.9,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "TWD",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 8.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank C",
+    "ccy": "CNH",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 4.2,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "BRL",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 9.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "MXN",
+    "pricing": 1,
+    "depth": 1,
+    "spread_bps": 5.0,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "COP",
+    "pricing": 1,
+    "depth": 1,
+    "spread_bps": 22.8,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "ZAR",
+    "pricing": 3,
+    "depth": 2,
+    "spread_bps": 10.2,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "TRY",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 35.3,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "PLN",
+    "pricing": 3,
+    "depth": 4,
+    "spread_bps": 6.0,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "HUF",
+    "pricing": 3,
+    "depth": 2,
+    "spread_bps": 9.2,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "ILS",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 8.9,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "INR",
+    "pricing": 4,
+    "depth": 3,
+    "spread_bps": 5.8,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "KRW",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 3.7,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "IDR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 10.6,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "TWD",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 4.3,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank D",
+    "ccy": "CNH",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 3.2,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "BRL",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 4.6,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "MXN",
+    "pricing": 4,
+    "depth": 5,
+    "spread_bps": 3.3,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "COP",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 12.0,
+    "products": []
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "CLP",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 7.1,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "ZAR",
+    "pricing": 1,
+    "depth": 1,
+    "spread_bps": 13.8,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "PLN",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 7.9,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "HUF",
+    "pricing": 2,
+    "depth": 3,
+    "spread_bps": 10.2,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "ILS",
+    "pricing": 1,
+    "depth": 1,
+    "spread_bps": 10.6,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "INR",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 8.0,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "KRW",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 6.7,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "TWD",
+    "pricing": 2,
+    "depth": 3,
+    "spread_bps": 8.6,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank E",
+    "ccy": "CNH",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 5.1,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "BRL",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 8.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "MXN",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 4.3,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "COP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 13.4,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "CLP",
+    "pricing": 2,
+    "depth": 3,
+    "spread_bps": 14.3,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "ZAR",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 8.2,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "TRY",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 18.6,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "PLN",
+    "pricing": 4,
+    "depth": 3,
+    "spread_bps": 5.3,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "HUF",
+    "pricing": 5,
+    "depth": 5,
+    "spread_bps": 5.6,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "ILS",
+    "pricing": 4,
+    "depth": 5,
+    "spread_bps": 5.4,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "INR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 6.1,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "KRW",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 4.8,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "IDR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 11.0,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "TWD",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 7.3,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank F",
+    "ccy": "CNH",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 3.3,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "BRL",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 7.5,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "MXN",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 4.1,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "COP",
+    "pricing": 2,
+    "depth": 3,
+    "spread_bps": 17.3,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "CLP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 12.7,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "ZAR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 10.7,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "TRY",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 28.2,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "PLN",
+    "pricing": 3,
+    "depth": 2,
+    "spread_bps": 7.1,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "HUF",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 9.0,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "ILS",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 6.5,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "INR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 6.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "KRW",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 5.1,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "IDR",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 9.9,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "TWD",
+    "pricing": 4,
+    "depth": 3,
+    "spread_bps": 6.4,
+    "products": [
+     "NDF",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank G",
+    "ccy": "CNH",
+    "pricing": 4,
+    "depth": 4,
+    "spread_bps": 2.8,
+    "products": [
+     "Cash",
+     "Forwards",
+     "Options"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "MXN",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 5.1,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "COP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 15.8,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "CLP",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 13.4,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "ZAR",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 10.1,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "TRY",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 31.8,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "PLN",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 5.9,
+    "products": [
+     "Cash",
+     "Forwards"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "HUF",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 10.3,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "ILS",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 9.8,
+    "products": [
+     "Cash"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "KRW",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 5.8,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "IDR",
+    "pricing": 2,
+    "depth": 2,
+    "spread_bps": 12.3,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "TWD",
+    "pricing": 3,
+    "depth": 3,
+    "spread_bps": 8.0,
+    "products": [
+     "NDF"
+    ]
+   },
+   {
+    "bank": "Bank H",
+    "ccy": "CNH",
+    "pricing": 2,
+    "depth": 1,
+    "spread_bps": 5.2,
+    "products": [
+     "Cash"
+    ]
+   }
+  ],
+  "repo_capacity": {
+   "Bank A": 4,
+   "Bank B": 3,
+   "Bank C": 3,
+   "Bank D": 2,
+   "Bank E": 3,
+   "Bank F": 2,
+   "Bank G": 4,
+   "Bank H": 2
+  },
+  "procedures": [
+   {
+    "id": "p-onb-team",
+    "title": "Onboard a new PM team (EM FX)",
+    "cats": [
+     "Onboarding"
+    ],
+    "owner": "Business Management",
+    "summary": "Get a new team trading EM FX from day one.",
+    "steps": [
+     "Confirm the products and currencies the team will trade (cash, NDF, options).",
+     "List the banks already live for each currency (see Counterparties).",
+     "Request trading access and limits with each bank (front office and credit).",
+     "Set up market data entitlements (screens, NDF fixing pages).",
+     "Check ops: settlement instructions, NDF fixing sources and local holiday calendars.",
+     "Run a test trade with each bank before the go-live date."
+    ]
+   },
+   {
+    "id": "p-onb-bank",
+    "title": "Onboard a new counterparty (ISDA / CSA / KYC)",
+    "cats": [
+     "Onboarding"
+    ],
+    "owner": "Business Management + Legal",
+    "summary": "Add a bank for a product or currency.",
+    "steps": [
+     "Send KYC documents and get the bank's onboarding pack.",
+     "Negotiate the ISDA and the CSA with Legal (margin terms, thresholds).",
+     "Agree credit limits per product and tenor.",
+     "Exchange settlement instructions (SSIs) and set up confirmations.",
+     "Do a small test trade, then open the line to the PMs."
+    ]
+   },
+   {
+    "id": "p-new-prod",
+    "title": "Open access to a new EM product",
+    "cats": [
+     "Product access"
+    ],
+    "owner": "Business Management",
+    "summary": "E.g. TRY options or COP NDF for a PM.",
+    "steps": [
+     "Clarify the need with the PM: product, size, tenor, currencies.",
+     "Check which banks already offer it (Counterparties: product coverage).",
+     "Check legal docs: is the product covered by the existing ISDA?",
+     "Ask risk and compliance for approval if it is a new product type.",
+     "Set up booking, pricing and market data, then confirm with the PM."
+    ]
+   },
+   {
+    "id": "p-ndf-fix",
+    "title": "Handle an NDF fixing dispute",
+    "cats": [
+     "Ops & settlement"
+    ],
+    "owner": "Ops + Business Management",
+    "summary": "When our NDF settlement amount does not match the bank's.",
+    "steps": [
+     "Get the official fixing for the date (e.g. PTAX, JISDOR, FBIL, KFTC).",
+     "Check the fixing date: local holidays move the fixing and the value date.",
+     "Compare with the bank's confirmation and find the difference.",
+     "Agree the correct amount with the bank's ops team, then escalate to the RM if needed.",
+     "Log the case in the meeting tracker so recurring issues show up."
+    ]
+   },
+   {
+    "id": "p-holiday",
+    "title": "Local holiday and settlement check",
+    "cats": [
+     "Ops & settlement"
+    ],
+    "owner": "Ops",
+    "summary": "Avoid settlement breaks around EM holidays.",
+    "steps": [
+     "Check the holiday calendar in the Today view every morning.",
+     "For NDFs, a local holiday can move the fixing date; for deliverables, it moves the value date.",
+     "Warn the PMs trading the currency the day before.",
+     "Make sure the holiday is in the booking system calendar."
+    ]
+   },
+   {
+    "id": "p-liq",
+    "title": "Liquidity deteriorates on an EM currency",
+    "cats": [
+     "Liquidity & pricing"
+    ],
+    "owner": "Business Management",
+    "summary": "A PM complains about wide spreads or missing prices.",
+    "steps": [
+     "Check the Today view: is the currency in stress (big move, high volatility)?",
+     "Open Counterparties, select the currency: route to the best scored banks.",
+     "Ask two alternative banks for axes and indicative spreads.",
+     "If one bank keeps underperforming, escalate to its relationship manager.",
+     "Log the follow-up as an action in the meeting tracker."
+    ]
+   },
+   {
+    "id": "p-credit",
+    "title": "Request a credit line increase",
+    "cats": [
+     "Credit lines"
+    ],
+    "owner": "Business Management + Credit",
+    "summary": "A PM is close to the limit with a bank.",
+    "steps": [
+     "Check current usage and the expected need (size, tenor, currency).",
+     "Send the request to the bank's credit team with the justification.",
+     "In the meantime, route new trades to banks with free capacity.",
+     "Confirm the new limit to the PM and update the trackers."
+    ]
+   },
+   {
+    "id": "p-mktdata",
+    "title": "Escalate a market data issue",
+    "cats": [
+     "Data & tech"
+    ],
+    "owner": "Market Data team",
+    "summary": "Stale or wrong prices on screens.",
+    "steps": [
+     "Note the instrument, the screen and the time of the issue.",
+     "Compare with a second source to confirm.",
+     "Open a ticket with the market data team and tell the PM how long it should take.",
+     "Follow up until it is fixed and close the action in the tracker."
+    ]
+   },
+   {
+    "id": "p-repo",
+    "title": "Year-end balance sheet and repo capacity",
+    "cats": [
+     "Financing & balance sheet"
+    ],
+    "owner": "Business Management + Treasury",
+    "summary": "Banks cut balance sheet around year-end.",
+    "steps": [
+     "List the positions that need financing over year-end.",
+     "Ask banks for their year-end repo capacity early (November).",
+     "Compare costs and split across several banks.",
+     "Tell the PMs about any cost increase or capacity limit."
+    ]
+   }
+  ],
+  "rules": {
+   "categories": {
+    "Onboarding": [
+     "onboard",
+     "isda",
+     "csa",
+     "kyc",
+     "new team",
+     "new pm",
+     "set up",
+     "not live",
+     "entitlement"
+    ],
+    "Product access": [
+     "options",
+     "access to",
+     "access with",
+     "new product",
+     "scope"
+    ],
+    "Liquidity & pricing": [
+     "liquidity",
+     "thin",
+     "wide",
+     "widened",
+     "spread",
+     "pulled pricing",
+     "slow to quote",
+     "missed a fill",
+     "axes",
+     "pricing from",
+     "tighter"
+    ],
+    "Credit lines": [
+     "limit",
+     "line increase",
+     "more line",
+     "credit"
+    ],
+    "Financing & balance sheet": [
+     "repo",
+     "financing",
+     "balance sheet",
+     "funding",
+     "capacity"
+    ],
+    "Data & tech": [
+     "market data",
+     "stale",
+     "screen",
+     "feed",
+     "system"
+    ],
+    "Ops & settlement": [
+     "settlement",
+     "break",
+     "fixing",
+     "holiday",
+     "calendar",
+     "confirm"
+    ]
+   },
+   "recurring": {
+    "window_days": 30,
+    "min_mentions": 3,
+    "min_pms": 2
+   }
+  },
+  "banks": [
+   "Bank A",
+   "Bank B",
+   "Bank C",
+   "Bank D",
+   "Bank E",
+   "Bank F",
+   "Bank G",
+   "Bank H"
+  ]
+ },
+ "market": {},
+ "holidays": [
+  {
+   "date": "2026-12-08",
+   "ccy": "CLP",
+   "country": "CL",
+   "name": "La Inmaculada Concepción",
+   "impact": "Moves the NDF fixing and the value date"
+  },
+  {
+   "date": "2026-12-08",
+   "ccy": "COP",
+   "country": "CO",
+   "name": "La Inmaculada Concepción",
+   "impact": "Moves the NDF fixing and the value date"
+  },
+  {
+   "date": "2026-12-16",
+   "ccy": "ZAR",
+   "country": "ZA",
+   "name": "Day of Reconciliation",
+   "impact": "Local market closed: value date moves"
+  },
+  {
+   "date": "2026-12-24",
+   "ccy": "HUF",
+   "country": "HU",
+   "name": "Szenteste",
+   "impact": "Local market closed: value date moves"
+  },
+  {
+   "date": "2026-12-24",
+   "ccy": "PLN",
+   "country": "PL",
+   "name": "Wigilia Bożego Narodzenia",
+   "impact": "Local market closed: value date moves"
+  }
+ ]
+}
