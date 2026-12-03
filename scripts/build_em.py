@@ -178,7 +178,17 @@ def build_market(currencies: dict, previous: dict) -> dict:
     rows = []
     for ccy, m in currencies.items():
         try:
-            px = data[m["yahoo"]]["Close"].dropna()
+            try:
+                px = data[m["yahoo"]]["Close"].dropna()
+            except Exception:
+                px = []
+            for alt in m.get("yahoo_alt", []) if len(px) < 60 else []:   # ticker de secours (ex. CNH)
+                try:
+                    px = yf.download(alt, period="1y", interval="1d", progress=False)["Close"].squeeze().dropna()
+                except Exception:
+                    continue
+                if len(px) >= 60:
+                    break
             if len(px) < 60:
                 raise ValueError("too little history")
             rets = px.pct_change().dropna()
