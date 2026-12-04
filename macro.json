@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:46:55.362351Z",
+ "generated_at": "2026-12-04T13:59:59.481702Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-04",
+    "pub": "2026-12-03",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-04",
+    "pub": "2026-12-03",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,43 +30,21 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-04",
+    "pub": "2026-12-03",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
    },
    {
-    "k": "Nonfarm payrolls (US, K)",
-    "v": 165.0,
-    "prev": 60.0,
-    "fmt": "k",
-    "ts": "2026-10-01",
-    "pub": "2026-12-04",
-    "freq": "M",
-    "src": "FRED PAYEMS",
-    "url": "https://fred.stlouisfed.org/series/PAYEMS"
-   },
-   {
     "k": "Unemployment rate (US)",
-    "v": 4.1,
-    "prev": 4.2,
+    "v": 4.0,
+    "prev": 4.1,
     "fmt": "%",
-    "ts": "2026-10-01",
+    "ts": "2026-11-01",
     "pub": "2026-12-04",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
-   },
-   {
-    "k": "Weekly jobless claims (US)",
-    "v": 181000.0,
-    "prev": 191000.0,
-    "fmt": "n",
-    "ts": "2026-11-28",
-    "pub": "2026-12-04",
-    "freq": "W",
-    "src": "FRED ICSA",
-    "url": "https://fred.stlouisfed.org/series/ICSA"
    },
    {
     "k": "Real GDP (US, q/q annualised)",
@@ -74,7 +52,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-04",
+    "pub": "2026-12-03",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,21 +63,10 @@
     "prev": 0.83,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-04",
+    "pub": "2026-12-03",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
-   },
-   {
-    "k": "U. Michigan consumer sentiment",
-    "v": 48.0,
-    "prev": 48.1,
-    "fmt": "n",
-    "ts": "2026-10-01",
-    "pub": "2026-12-04",
-    "freq": "M",
-    "src": "FRED UMCSENT",
-    "url": "https://fred.stlouisfed.org/series/UMCSENT"
    },
    {
     "k": "HICP inflation (euro area, y/y)",
@@ -110,6 +77,16 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -404,9 +381,9 @@
      "imp": 3,
      "cons": "0.3%",
      "prev": "0.4%",
-     "act": null,
+     "act": "0.2%",
      "cov": true,
-     "surp": null
+     "surp": -0.1
     },
     {
      "ts": "2026-12-04T13:30:00Z",
@@ -417,9 +394,9 @@
      "imp": 3,
      "cons": "92K",
      "prev": "165K",
-     "act": null,
+     "act": "-6K",
      "cov": true,
-     "surp": null
+     "surp": -98.0
     },
     {
      "ts": "2026-12-04T13:30:00Z",
@@ -430,9 +407,9 @@
      "imp": 3,
      "cons": "4.1%",
      "prev": "4.1%",
-     "act": null,
+     "act": "4.0%",
      "cov": true,
-     "surp": null
+     "surp": -0.1
     },
     {
      "ts": "2026-12-04T15:00:00Z",
@@ -479,72 +456,72 @@
    {
     "d": "2026-12-09",
     "pre": 3.89,
-    "post": 4.165,
-    "move_bp": 27.5,
+    "post": 4.147,
+    "move_bp": 25.7,
     "p_cut": 0,
     "p_hike": 100
    },
    {
     "d": "2027-01-27",
-    "pre": 4.165,
-    "post": 4.345,
-    "move_bp": 18.0,
+    "pre": 4.147,
+    "post": 4.32,
+    "move_bp": 17.3,
     "p_cut": 0,
-    "p_hike": 72
+    "p_hike": 69
    },
    {
     "d": "2027-03-17",
-    "pre": 4.345,
-    "post": 4.544,
-    "move_bp": 19.9,
+    "pre": 4.32,
+    "post": 4.497,
+    "move_bp": 17.7,
     "p_cut": 0,
-    "p_hike": 80
+    "p_hike": 71
    },
    {
     "d": "2027-04-28",
-    "pre": 4.544,
-    "post": 4.625,
-    "move_bp": 8.1,
+    "pre": 4.497,
+    "post": 4.58,
+    "move_bp": 8.3,
     "p_cut": 0,
-    "p_hike": 32
+    "p_hike": 33
    },
    {
     "d": "2027-06-09",
-    "pre": 4.625,
-    "post": 4.732,
-    "move_bp": 10.7,
+    "pre": 4.58,
+    "post": 4.68,
+    "move_bp": 10.0,
     "p_cut": 0,
-    "p_hike": 43
+    "p_hike": 40
    },
    {
     "d": "2027-07-28",
-    "pre": 4.732,
-    "post": 4.755,
-    "move_bp": 2.3,
-    "p_cut": 0,
-    "p_hike": 9
-   },
-   {
-    "d": "2027-09-15",
-    "pre": 4.755,
-    "post": 4.785,
+    "pre": 4.68,
+    "post": 4.71,
     "move_bp": 3.0,
     "p_cut": 0,
     "p_hike": 12
    },
    {
+    "d": "2027-09-15",
+    "pre": 4.71,
+    "post": 4.73,
+    "move_bp": 2.0,
+    "p_cut": 0,
+    "p_hike": 8
+   },
+   {
     "d": "2027-10-27",
-    "pre": 4.785,
-    "post": 4.76,
+    "pre": 4.73,
+    "post": 4.705,
     "move_bp": -2.5,
     "p_cut": 10,
     "p_hike": 0
    },
    {
     "d": "2027-11-17",
-    "pre": 4.76,
-    "post": 4.76,
-    "move_bp": -0.0,
+    "pre": 4.705,
+    "post": 4.705,
+    "move_bp": 0.0,
     "p_cut": 0,
     "p_hike": 0
    }
@@ -556,77 +533,77 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.175,
+     "y": 4.17,
      "y1m": 4.01,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "3M",
-     "y": 4.338,
+     "y": 4.325,
      "y1m": 4.21,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "6M",
-     "y": 4.539,
+     "y": 4.531,
      "y1m": 4.25,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.725,
+     "y": 4.671,
      "y1m": 4.39,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.876,
+     "y": 4.813,
      "y1m": 4.58,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.902,
+     "y": 4.84,
      "y1m": 4.64,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.925,
+     "y": 4.873,
      "y1m": 4.69,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.99,
+     "y": 4.944,
      "y1m": 4.77,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "10A",
-     "y": 5.076,
+     "y": 5.036,
      "y1m": 4.9,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "20A",
-     "y": 5.469,
+     "y": 5.439,
      "y1m": 5.3,
      "ts": "2026-12-04",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.415,
+     "y": 5.392,
      "y1m": 5.28,
      "ts": "2026-12-04",
      "live": true
@@ -742,7 +719,7 @@
    "v": 4.0,
    "prev": 4.0,
    "fmt": "%",
-   "ts": "2026-12-03",
+   "ts": "2026-12-04",
    "src": "FRED DFEDTARU"
   },
   {
@@ -750,7 +727,7 @@
    "v": 3.75,
    "prev": 3.75,
    "fmt": "%",
-   "ts": "2026-12-03",
+   "ts": "2026-12-04",
    "src": "FRED DFEDTARL"
   },
   {
@@ -763,10 +740,10 @@
   },
   {
    "k": "SOFR",
-   "v": 3.99,
-   "prev": 4.02,
+   "v": 3.93,
+   "prev": 3.99,
    "fmt": "%",
-   "ts": "2026-12-02",
+   "ts": "2026-12-03",
    "src": "FRED SOFR"
   },
   {
