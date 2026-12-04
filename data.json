@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-04T22:09:06.554501Z",
+ "generated_at": "2026-12-04T22:59:59.342099Z",
  "quotes": {
   "NVDA": {
-   "p": 138.63,
+   "p": 138.81,
    "prev": 150.57,
-   "chg": -11.94,
-   "pct": -7.93,
-   "st": "DELAYED_15M",
+   "chg": -11.76,
+   "pct": -7.81,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (NVDA)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 140.05,
@@ -38,15 +38,15 @@
    ]
   },
   "ASTS": {
-   "p": 27.935,
+   "p": 27.94,
    "prev": 30.39,
-   "chg": -2.455,
-   "pct": -8.08,
-   "st": "DELAYED_15M",
+   "chg": -2.45,
+   "pct": -8.06,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 29.17,
-   "lo": 27.18,
+   "lo": 27.17,
    "hi": 29.99,
    "vol": 13677379,
    "h": [
@@ -78,7 +78,7 @@
    "prev": 7405.98,
    "chg": -108.9102,
    "pct": -1.47,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GSPC)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 7351.6899,
@@ -110,17 +110,17 @@
    ]
   },
   "NDX": {
-   "p": 26895.9238,
+   "p": 26895.3867,
    "prev": 27610.9902,
-   "chg": -715.0664,
+   "chg": -715.6035,
    "pct": -2.59,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 27119.582,
    "lo": 26791.5352,
    "hi": 27274.0918,
-   "vol": 1636893000,
+   "vol": 1654324000,
    "h": [
     26629.81,
     26989.99,
@@ -146,11 +146,11 @@
    ]
   },
   "DJI": {
-   "p": 50766.1719,
+   "p": 50760.7891,
    "prev": 51156.8711,
-   "chg": -390.6992,
-   "pct": -0.76,
-   "st": "DELAYED_15M",
+   "chg": -396.082,
+   "pct": -0.77,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 51143.4297,
@@ -182,11 +182,11 @@
    ]
   },
   "RUT": {
-   "p": 2772.24,
+   "p": 2772.9048,
    "prev": 2778.7,
-   "chg": -6.46,
-   "pct": -0.23,
-   "st": "DELAYED_15M",
+   "chg": -5.7952,
+   "pct": -0.21,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-04T21:00:00Z",
    "open": 2780.6323,
@@ -217,11 +217,11 @@
    ]
   },
   "VIX": {
-   "p": 21.65,
+   "p": 21.67,
    "prev": 18.46,
-   "chg": 3.19,
-   "pct": 17.28,
-   "st": "DELAYED_15M",
+   "chg": 3.21,
+   "pct": 17.39,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-04T21:15:00Z",
    "open": 21.49,
@@ -432,10 +432,10 @@
    ]
   },
   "DAX": {
-   "p": 25917.0508,
+   "p": 25907.8496,
    "prev": 25812.6797,
-   "chg": 104.3711,
-   "pct": 0.4,
+   "chg": 95.1699,
+   "pct": 0.37,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-04T16:30:00Z",
@@ -443,6 +443,7 @@
    "lo": 25683.2891,
    "hi": 25996.25,
    "h": [
+    26437.67,
     26325.01,
     25820.36,
     26267.19,
@@ -463,8 +464,7 @@
     25373.68,
     25558.8,
     25801.24,
-    25812.68,
-    25917.05
+    25812.68
    ]
   },
   "CAC": {
@@ -546,7 +546,7 @@
    "pct": -0.13,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-04T22:09:06.554501Z",
+   "ts": "2026-12-04T22:30:00Z",
    "open": 1.082,
    "lo": 1.0796,
    "hi": 1.0859,
@@ -618,7 +618,7 @@
    "pct": -0.22,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-04T22:09:06.554501Z",
+   "ts": "2026-12-04T22:30:00Z",
    "open": 1.2973,
    "lo": 1.2919,
    "hi": 1.3011,
@@ -684,17 +684,17 @@
    ]
   },
   "XAU": {
-   "p": 3820.7,
+   "p": 3820.1001,
    "prev": 3770.8999,
-   "chg": 49.8,
-   "pct": 1.32,
+   "chg": 49.2002,
+   "pct": 1.3,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 3759.1001,
    "lo": 3653.6001,
    "hi": 3821.8,
-   "vol": 191404,
+   "vol": 191479,
    "h": [
     4073.0,
     4113.5,
@@ -717,21 +717,21 @@
     3627.7,
     3679.5,
     3770.9,
-    3819.9
+    3820.1
    ]
   },
   "CL": {
-   "p": 83.08,
+   "p": 83.07,
    "prev": 84.36,
-   "chg": -1.28,
-   "pct": -1.52,
+   "chg": -1.29,
+   "pct": -1.53,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 84.39,
-   "lo": 81.7,
+   "lo": 81.65,
    "hi": 84.58,
-   "vol": 192102,
+   "vol": 192158,
    "h": [
     88.12,
     90.52,
@@ -754,21 +754,21 @@
     86.41,
     86.99,
     84.36,
-    83.08
+    83.07
    ]
   },
   "BRENT": {
-   "p": 91.49,
+   "p": 91.44,
    "prev": 92.94,
-   "chg": -1.45,
-   "pct": -1.56,
+   "chg": -1.5,
+   "pct": -1.61,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 90.15,
    "lo": 87.38,
    "hi": 90.45,
-   "vol": 20981,
+   "vol": 21005,
    "h": [
     94.62,
     98.29,
@@ -791,21 +791,21 @@
     94.79,
     95.33,
     92.94,
-    91.49
+    91.44
    ]
   },
   "BTC": {
-   "p": 48569.4297,
+   "p": 45960.5508,
    "prev": 52760.8906,
-   "chg": -4191.4609,
-   "pct": -7.94,
+   "chg": -6800.3398,
+   "pct": -12.89,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-04T22:09:06.554501Z",
+   "ts": "2026-12-04T22:59:59.342099Z",
    "open": 52761.3203,
-   "lo": 47721.8984,
+   "lo": 45789.6562,
    "hi": 53490.8828,
-   "vol": 79650725888,
+   "vol": 83538608128,
    "h": [
     68249.27,
     64128.05,
@@ -828,7 +828,7 @@
     59621.58,
     58867.99,
     52760.89,
-    48569.43
+    45937.75
    ]
   }
  },
@@ -929,9 +929,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5922,
+   "fpe": 18.5737,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -972,10 +972,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.8024,
-   "fpe": 18.5232,
-   "eps": 19.28,
-   "feps": 15.4072,
+   "pe": 14.9029,
+   "fpe": 18.6561,
+   "eps": 19.15,
+   "feps": 15.2974,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1098,9 +1098,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 48.1379,
-   "eps": 0.23,
-   "feps": 2.7423,
+   "fpe": 45.2951,
+   "eps": 0.24,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1124,7 +1124,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 573.9565
+   "pe_ns": 550.0416
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1176,10 +1176,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 21.3477,
-   "fpe": 17.5388,
-   "eps": 29.31,
-   "feps": 35.6752,
+   "pe": 20.6434,
+   "fpe": 17.5966,
+   "eps": 30.31,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1220,9 +1220,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 189.7836,
+   "fpe": 190.1844,
    "eps": 0.91,
-   "feps": 2.1638,
+   "feps": 2.1592,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1259,10 +1259,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 40.5083,
-   "fpe": 16.4066,
-   "eps": 7.83,
-   "feps": 19.3325,
+   "pe": 38.4461,
+   "fpe": 16.429,
+   "eps": 8.25,
+   "feps": 19.3061,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1507,10 +1507,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 48.0152,
-   "fpe": 39.285,
-   "eps": 2.64,
-   "feps": 3.2267,
+   "pe": 45.9275,
+   "fpe": 39.2652,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1542,7 +1542,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1593,9 +1593,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.6228,
+   "fpe": 25.5774,
    "eps": 4.68,
-   "feps": 17.607,
+   "feps": 17.6382,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1633,9 +1633,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.155,
+   "fpe": 25.1435,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1764,10 +1764,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 38.4496,
-   "fpe": 21.8839,
-   "eps": 32.12,
-   "feps": 56.4342,
+   "pe": 35.3059,
+   "fpe": 21.6737,
+   "eps": 34.98,
+   "feps": 56.9816,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1807,10 +1807,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 35.0872,
-   "fpe": 28.8088,
-   "eps": 19.04,
-   "feps": 23.1895,
+   "pe": 34.9587,
+   "fpe": 28.8442,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1893,10 +1893,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.4745,
-   "fpe": 12.8816,
-   "eps": 13.72,
-   "feps": 16.4817,
+   "pe": 15.8322,
+   "fpe": 12.8223,
+   "eps": 13.41,
+   "feps": 16.5578,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1937,9 +1937,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 52.6962,
+   "pe": 53.3578,
    "fpe": 44.0958,
-   "eps": 20.97,
+   "eps": 20.71,
    "feps": 25.06,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
@@ -1980,10 +1980,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 117.0526,
-   "fpe": 69.3334,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 119.4094,
+   "fpe": 69.9124,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2020,9 +2020,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0945,
+   "fpe": 18.0721,
    "eps": 3.76,
-   "feps": 6.0493,
+   "feps": 6.0568,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2106,8 +2106,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.19,
-   "feps": -1.6142,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2134,7 +2134,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -17.3092
+   "fpe_ns": -20.4813
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2149,13 +2149,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.9133,
-   "shares": 572600000,
-   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2207,14 +2202,142 @@
  ],
  "news": [
   {
-   "h": "Nvidia says quarterly earnings filing will be delayed",
+   "h": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "w": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-04T22:49:55Z",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+  },
+  {
+   "h": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
    "w": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
    "syms": [
     "NVDA"
    ],
    "src": "CNBC — Markets",
-   "ts": "2026-12-04T22:08:40Z",
+   "ts": "2026-12-04T22:48:54Z",
    "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+  },
+  {
+   "h": "Fitch confirme la note ’BB’ de la Côte d’Ivoire avec une perspective stable",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:38:54Z",
+   "url": "https://fr.investing.com/news/world-news/fitch-confirme-la-note-bb-de-la-cote-divoire-avec-une-perspective-stable-3724448"
+  },
+  {
+   "h": "Innventure va être retirée du NASDAQ après une déclaration de faillite",
+   "w": "",
+   "syms": [
+    "NDX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:37:58Z",
+   "url": "https://fr.investing.com/news/sec-filings/innventure-va-etre-retiree-du-nasdaq-apres-une-declaration-de-faillite-93CH-3724446"
+  },
+  {
+   "h": "Fitch confirme la note ’BBB-’ de l’Azerbaïdjan avec une perspective stable",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:36:24Z",
+   "url": "https://fr.investing.com/news/world-news/fitch-confirme-la-note-bbb-de-lazerbaidjan-avec-une-perspective-stable-3724445"
+  },
+  {
+   "h": "Fitch confirme la note ’AA’ de l’Autriche avec une perspective stable",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:33:02Z",
+   "url": "https://fr.investing.com/news/world-news/fitch-confirme-la-note-aa-de-lautriche-avec-une-perspective-stable-3724443"
+  },
+  {
+   "h": "Un dirigeant de Restaurant Brands cède des actions pour 5,86 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:32:13Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-restaurant-brands-cede-des-actions-pour-586-m-93CH-3724440"
+  },
+  {
+   "h": "IGC Pharma lève 749.500$ via des billets à ordre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:31:57Z",
+   "url": "https://fr.investing.com/news/sec-filings/igc-pharma-leve-749500-via-des-billets-a-ordre-93CH-3724439"
+  },
+  {
+   "h": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "w": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-04T22:30:00Z",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Atmos Energy nomme un vétéran de Goldman Sachs à son conseil",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:29:10Z",
+   "url": "https://fr.investing.com/news/company-news/atmos-energy-nomme-un-veteran-de-goldman-sachs-a-son-conseil-93CH-3724438"
+  },
+  {
+   "h": "Nvidia finds ‘material weakness’ in controls over financial reporting",
+   "w": "Chip group says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-04T22:28:41Z",
+   "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Kustom Entertainment conclut un accord avec Aegis Capital sur les droits de financement",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:28:06Z",
+   "url": "https://fr.investing.com/news/sec-filings/kustom-entertainment-conclut-un-accord-avec-aegis-capital-sur-les-droits-de-financement-93CH-3724435"
+  },
+  {
+   "h": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+   "w": "The company says senior leaders “failed to set an appropriate tone.”",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-12-04T22:28:00Z",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Fitch confirme la note ’BB-’ de l’Arménie avec perspective positive",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:27:52Z",
+   "url": "https://fr.investing.com/news/world-news/fitch-confirme-la-note-bb-de-larmenie-avec-perspective-positive-3724437"
+  },
+  {
+   "h": "Compte rendu d’appel de résultats : Arrow Exploration affiche de solides résultats au T3 2026",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-04T22:24:51Z",
+   "url": "https://fr.investing.com/news/transcripts/compte-rendu-dappel-de-resultats--arrow-exploration-affiche-de-solides-resultats-au-t3-2026-93CH-3724434"
+  },
+  {
+   "h": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "w": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-04T22:15:00Z",
+   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
   },
   {
    "h": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -2233,46 +2356,12 @@
    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
   },
   {
-   "h": "Nvidia finds ‘material weakness’ in controls over financial reporting",
-   "w": "Chip group says it is ‘unable to file’ its 10-Q report for the three-month period ended October 25",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-04T21:59:59Z",
-   "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Les actionnaires de Benitec Biopharma approuvent les candidats au conseil",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:55:31Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-benitec-biopharma-approuvent-les-candidats-au-conseil-93CH-3724410"
-  },
-  {
-   "h": "S&P révise la perspective de Terex à positive après la vente de sa division aérienne pour 1,4 milliard $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:54:11Z",
-   "url": "https://fr.investing.com/news/stock-market-news/sp-revise-la-perspective-de-terex-a-positive-apres-la-vente-de-sa-division-aerienne-pour-14-milliard--3724409"
-  },
-  {
    "h": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
    "w": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-04T21:53:10Z",
    "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
-  },
-  {
-   "h": "GlobalTech Corp modifie les conditions de ses actions privilégiées de série A",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:51:43Z",
-   "url": "https://fr.investing.com/news/sec-filings/globaltech-corp-modifie-les-conditions-de-ses-actions-privilegiees-de-serie-a-93CH-3724406"
   },
   {
    "h": "Nvidia stock tumbles as new AI concerns spook investors",
@@ -2285,78 +2374,12 @@
    "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1"
   },
   {
-   "h": "Le directeur des ventes de JFrog cède des actions pour 2,17M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:50:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-ventes-de-jfrog-cede-des-actions-pour-217m-93CH-3724405"
-  },
-  {
-   "h": "Un dirigeant d’Oscar Health cède des actions ordinaires pour 271.767$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:50:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-doscar-health-cede-des-actions-ordinaires-pour-271767-93CH-3724404"
-  },
-  {
-   "h": "L3Harris nomme Dave Zack président de Space & Mission Systems",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:48:53Z",
-   "url": "https://fr.investing.com/news/company-news/l3harris-nomme-dave-zack-president-de-space--mission-systems-93CH-3724403"
-  },
-  {
-   "h": "Virtu Financial nomme Roselyn Bar au conseil d’administration",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:48:14Z",
-   "url": "https://fr.investing.com/news/sec-filings/virtu-financial-nomme-roselyn-bar-au-conseil-dadministration-93CH-3724402"
-  },
-  {
-   "h": "La directrice de Rubrik, Yvonne Wassenaar, cède 76.680$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:46:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-de-rubrik-yvonne-wassenaar-cede-76680-dactions-93CH-3724400"
-  },
-  {
-   "h": "Le PDG de JFrog, Shlomi Ben Haim, cède des actions pour 4,2M$ afin de couvrir ses impôts",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:46:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-jfrog-shlomi-ben-haim-cede-des-actions-pour-42m-afin-de-couvrir-ses-impots-93CH-3724398"
-  },
-  {
-   "h": "La vice-présidente de Gartner Yvonne Genovese cède des actions pour 142.949$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-04T21:46:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-vicepresidente-de-gartner-yvonne-genovese-cede-des-actions-pour-142949-93CH-3724399"
-  },
-  {
    "h": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
    "w": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-04T21:45:00Z",
    "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-   "w": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-04T21:44:00Z",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
   },
   {
    "h": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
@@ -2562,22 +2585,6 @@
    "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1"
   },
   {
-   "h": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-   "w": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-04T20:16:00Z",
-   "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-   "w": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-04T20:15:00Z",
-   "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
-  },
-  {
    "h": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
    "w": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
    "syms": [],
@@ -2602,14 +2609,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-04T19:22:10Z",
    "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "w": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T19:08:18Z",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
   },
   {
    "h": "John Bolton sentenced to six months in prison for mishandling classified documents",
@@ -2668,6 +2667,40 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-04T17:42:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html"
+  },
+  {
+   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-04T16:59:59.342099Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
+  },
+  {
+   "h": "Osaka Expo failed to save records on building cost hikes: audit",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-04T16:59:59.342099Z",
+   "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit"
+  },
+  {
+   "h": "Sharp's once-famed LCD plant to fetch unexpectedly high price from Renesas",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-04T16:59:59.342099Z",
+   "url": "https://asia.nikkei.com/business/business-deals/sharp-s-once-famed-lcd-plant-to-fetch-unexpectedly-high-price-from-renesas"
+  },
+  {
+   "h": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-04T16:59:59.342099Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall"
   },
   {
    "h": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
@@ -2758,30 +2791,6 @@
    "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
   },
   {
-   "h": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T14:19:35.892775Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity"
-  },
-  {
-   "h": "Tokyo Stock Exchange sees fewest IPOs in 13 years on tougher listing rules",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T14:19:35.892775Z",
-   "url": "https://asia.nikkei.com/business/markets/ipo/tokyo-stock-exchange-sees-fewest-ipos-in-13-years-on-tougher-listing-rules"
-  },
-  {
-   "h": "Vietnamese banks borrow $6bn abroad to fund lending at home",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T14:19:35.892775Z",
-   "url": "https://asia.nikkei.com/business/finance/vietnamese-banks-borrow-6bn-abroad-to-fund-lending-at-home"
-  },
-  {
    "h": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
    "w": "La confidentialité des données bancaires est menacée par les progrès fulgurants de l’intelligence artificielle. Partout dans le monde, les régulateurs exhortent les établissements financiers à renforcer leurs défenses. En Europe, la quasi-totalité des banques supervisées par la Banque centrale européenne présente un niveau de risque informatique « moyen ou élevé ».",
    "syms": [],
@@ -2807,14 +2816,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-04T13:26:00Z",
    "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "TSMC to accelerate US factory expansion at $265bn Arizona site",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T13:12:11.758979Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-factory-expansion-at-265bn-arizona-site"
   },
   {
    "h": "La Suède confrontée à une nouvelle envolée des prix de l’électricité",
