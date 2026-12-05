@@ -2038,9 +2038,10 @@ ${K('Cash / debt',B(F.cash)+' / '+B(F.debt))}${K('Free cash flow',B(F.fcf))}
 <div class="pnl"><h3>Sources</h3><div class="pbody"><div class="note" style="padding:0">
 Prices: ${q?esc(q.src||''):loc?'Yahoo Finance catalogue':'Yahoo Finance relay'}.<br>
 Fundamentals: ${Object.keys(F).length>3?'Yahoo Finance via yfinance, refreshed by the robot':'<b>not read yet</b> for this security: the robot covers the whole catalogue on a rolling basis, in about 4 hours. For a security outside the catalogue, add it to <code>FUND_TICKERS</code> in scripts/update_data.py'}.<br>
-Chart: ${SEC.range==='5A'?'weekly':'daily'} Yahoo Finance closes, delayed prices.</div></div></div>
+Chart: ${SEC.range==='Max'?'monthly':SEC.range==='5A'?'weekly':'daily'} Yahoo Finance closes, delayed prices. Scroll or pinch on the chart to zoom, from today's session to the full history.</div></div></div>
 </div>`;
 el.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{ SEC.range=b.dataset.r; SEC.from=SEC.to=null; viewSecurity(); });
+wireZoom(document.getElementById('seccv'));
 wireGP(el, sym); secExt(sym);
 el.querySelectorAll('[data-cs]').forEach(b=>b.onclick=()=>{ SEC.style=b.dataset.cs; viewSecurity(); });
 el.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{ SEC[b.dataset.t]=!SEC[b.dataset.t]; viewSecurity(); });
@@ -2049,7 +2050,18 @@ rvRender(sym,F); faRender(sym); dvdRender(sym); cnRender(sym,nws); omonRender(sy
 if(WORKER_URL) loadCandles(sym, F, px);
 }
 
-const RANGE_CFG={'1J':{f:'1d',n:9999},'1M':{f:'1y',n:22},'3M':{f:'1y',n:66},'6M':{f:'2y',n:128},'1A':{f:'2y',n:252},'2A':{f:'2y',n:520},'5A':{f:'5y',n:9999}};
+const RANGE_CFG={'1J':{f:'1d',n:9999},'1M':{f:'1y',n:22},'3M':{f:'1y',n:66},'6M':{f:'2y',n:128},'1A':{f:'2y',n:252},'2A':{f:'2y',n:520},'5A':{f:'5y',n:9999},'Max':{f:'max',n:9999}};
+/* Zoom façon Bloomberg : molette, pincement du trackpad ou deux doigts sur le graphique.
+   On avance d'un cran dans l'échelle des périodes : zoom max = la séance du jour, dézoom max = tout l'historique. */
+const ZOOM_ORDER=Object.keys(RANGE_CFG);
+function secZoom(dir){ const i=SEC.from?ZOOM_ORDER.indexOf('1A'):ZOOM_ORDER.indexOf(SEC.range); const j=Math.max(0,Math.min(ZOOM_ORDER.length-1,(i<0?3:i)+dir));
+if(!SEC.from&&ZOOM_ORDER.at(j)===SEC.range) return; SEC.range=ZOOM_ORDER.at(j); SEC.from=SEC.to=null; viewSecurity(); }
+function wireZoom(cv){ if(!cv||cv.__zoom) return; cv.__zoom=1; let last=0, acc=0, p0=null;
+cv.addEventListener('wheel',e=>{ e.preventDefault(); acc+=e.deltaY; const now=Date.now(); if(now-last<450||Math.abs(acc)<30) return; last=now; const d=acc>0?1:-1; acc=0; secZoom(d); },{passive:false});
+const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+cv.addEventListener('touchstart',e=>{ if(e.touches.length===2) p0=dist(e.touches); },{passive:true});
+cv.addEventListener('touchmove',e=>{ if(e.touches.length!==2||!p0) return; e.preventDefault(); const r=dist(e.touches)/p0; if(r>1.3){ p0=null; secZoom(-1); } else if(r<0.77){ p0=null; secZoom(1); } },{passive:false});
+cv.addEventListener('touchend',()=>{ p0=null; }); }
 const SEC={range:'6M', ma:true, vol:true, bars:null, sym:null, cache:new Map(), style:null,
   from:null, to:null, per:'D', ccy:'local', ma1:50, ma2:200, vma:15, fx:null, hide:false,
   ...(()=>{ try{ return JSON.parse(localStorage.getItem('terminal.studies.v1')||'null')||{rsi:true,macd:true}; }catch(e){ return {rsi:true,macd:true}; } })()};   // études RSI(14) et MACD(12,26,9)   // paramètres GP (Range, Period, Currency, Mov. Avgs…)   // style : null = selon le thème (Bloomberg → ligne)
@@ -2220,7 +2232,7 @@ const C50=LINE?'#ffd200':'#e8a33d', C200=LINE?'#ff433d':'#bb98e6';
 if(SEC.ma&&SEC.range!=='1J'){ if(SEC.ma1) line(m50,C50); if(SEC.ma2) line(m200,C200); }
 const lastMA=a=>{ for(let k=a.length-1;k>=0;k--) if(a[k]!=null) return a[k]; return null; };
 const out=(v)=>v!=null&&(v<lo||v>hi)?` ${v>hi?'↑':'↓'} ${dd(v)} off scale`:'';
-const unit=SEC.per==='M'?'months':SEC.per==='W'||(!SEC.from&&SEC.range==='5A')||(SEC.from&&secFetchCfg().f!=='2y')?'weeks':'sessions';
+const unit=SEC.per==='M'||(!SEC.from&&SEC.range==='Max')?'months':SEC.per==='W'||(!SEC.from&&SEC.range==='5A')||(SEC.from&&secFetchCfg().f!=='2y')?'weeks':'sessions';
 if(SEC.ma&&SEC.range!=='1J'){ const l200=SEC.ma2?'— SMA '+SEC.ma2+' ('+unit+')'+out(lastMA(m200)):'', l50=SEC.ma1?'— SMA '+SEC.ma1+out(lastMA(m50)):'';
 x.textAlign='right'; x.fillStyle=C200; x.fillText(l200,W-pr-4,pt-6);
 x.fillStyle=C50; x.fillText(l50,W-pr-4-x.measureText(l200).width-12,pt-6); }
