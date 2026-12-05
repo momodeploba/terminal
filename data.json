@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:34:10.211365Z",
+ "generated_at": "2026-12-05T21:25:28.006619Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -629,11 +629,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-04T22:30:00Z",
-   "open": 1.2965,
-   "lo": 1.292,
-   "hi": 1.3008,
+   "open": 1.2988,
+   "lo": 1.2988,
+   "hi": 1.2988,
    "h": [
-    1.347709,
     1.345605,
     1.336041,
     1.344176,
@@ -654,7 +653,8 @@
     1.304121,
     1.301524,
     1.301727,
-    1.29658
+    1.29658,
+    1.298769
    ]
   },
   "DXY": {
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 43140.3789,
+   "p": 43541.9805,
    "prev": 45358.2891,
-   "chg": -2217.9102,
-   "pct": -4.89,
+   "chg": -1816.3086,
+   "pct": -4.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T20:34:10.211365Z",
+   "ts": "2026-12-05T21:25:28.006619Z",
    "open": 45419.4102,
    "lo": 41185.4102,
    "hi": 45419.4102,
-   "vol": 108206841856,
+   "vol": 103545249792,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    43140.38
+    43605.41
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5737,
+   "fpe": 18.5922,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -978,10 +978,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.9029,
-   "fpe": 18.6561,
-   "eps": 19.15,
-   "feps": 15.2974,
+   "pe": 14.8024,
+   "fpe": 18.5232,
+   "eps": 19.28,
+   "feps": 15.4072,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1104,9 +1104,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 45.2951,
-   "eps": 0.24,
-   "feps": 2.9144,
+   "fpe": 48.1379,
+   "eps": 0.23,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1130,7 +1130,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 550.0416
+   "pe_ns": 573.9565
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1182,10 +1182,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 20.6434,
-   "fpe": 17.5966,
-   "eps": 30.31,
-   "feps": 35.558,
+   "pe": 21.3477,
+   "fpe": 17.5388,
+   "eps": 29.31,
+   "feps": 35.6752,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1226,9 +1226,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 190.1844,
+   "fpe": 189.7836,
    "eps": 0.91,
-   "feps": 2.1592,
+   "feps": 2.1638,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1265,10 +1265,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 38.4461,
-   "fpe": 16.429,
-   "eps": 8.25,
-   "feps": 19.3061,
+   "pe": 40.5083,
+   "fpe": 16.4066,
+   "eps": 7.83,
+   "feps": 19.3325,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1513,10 +1513,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 45.9275,
-   "fpe": 39.2652,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 48.0152,
+   "fpe": 39.285,
+   "eps": 2.64,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1548,7 +1548,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1599,9 +1599,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.5774,
+   "fpe": 25.6228,
    "eps": 4.68,
-   "feps": 17.6382,
+   "feps": 17.607,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1639,9 +1639,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.1435,
+   "fpe": 25.155,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1770,10 +1770,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 35.3059,
-   "fpe": 21.6737,
-   "eps": 34.98,
-   "feps": 56.9816,
+   "pe": 38.4496,
+   "fpe": 21.8839,
+   "eps": 32.12,
+   "feps": 56.4342,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1813,10 +1813,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 34.9587,
-   "fpe": 28.8442,
-   "eps": 19.11,
-   "feps": 23.1609,
+   "pe": 35.0872,
+   "fpe": 28.8088,
+   "eps": 19.04,
+   "feps": 23.1895,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1858,9 +1858,9 @@
    "ccy": "USD",
    "mcap": 511813255168,
    "pe": 49.7509,
-   "fpe": 17.8539,
+   "fpe": 17.8474,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1899,10 +1899,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.8322,
-   "fpe": 12.8223,
-   "eps": 13.41,
-   "feps": 16.5578,
+   "pe": 15.4745,
+   "fpe": 12.8816,
+   "eps": 13.72,
+   "feps": 16.4817,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1943,10 +1943,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 53.2293,
-   "fpe": 44.1,
-   "eps": 20.76,
-   "feps": 25.0576,
+   "pe": 52.6962,
+   "fpe": 44.0958,
+   "eps": 20.97,
+   "feps": 25.06,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443129349,
@@ -1986,10 +1986,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 119.4094,
-   "fpe": 69.9124,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 117.0526,
+   "fpe": 69.3334,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2026,9 +2026,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0721,
+   "fpe": 18.0945,
    "eps": 3.76,
-   "feps": 6.0568,
+   "feps": 6.0493,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2112,8 +2112,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.12,
-   "feps": -1.3642,
+   "eps": -2.19,
+   "feps": -1.6142,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2140,7 +2140,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -20.4813
+   "fpe_ns": -17.3092
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2155,8 +2155,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.9133,
+   "shares": 572600000,
+   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2208,44 +2213,102 @@
  ],
  "news": [
   {
+   "h": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "w": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T21:18:36Z",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+  },
+  {
+   "h": "US military executes Fort Hood murderer by firing squad",
+   "w": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-05T21:07:45Z",
+   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Barclays identifie 10 imprévus politiques américains pour 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T21:02:32Z",
+   "url": "https://fr.investing.com/news/economy-news/barclays-identifie-10-imprevus-politiques-americains-pour-2027-3724754"
+  },
+  {
+   "h": "Le directeur technique de Sprout Social Aaron Rankin cède 7.641$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T21:02:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-sprout-social-aaron-rankin-cede-7641-dactions-93CH-3724752"
+  },
+  {
+   "h": "Un dirigeant de SharkNinja cède des actions pour 4,7M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T21:01:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sharkninja-cede-des-actions-pour-47m-93CH-3724751"
+  },
+  {
+   "h": "Le PDG d’Arhaus John P. Reed cède 1,37 M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:46:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-darhaus-john-p-reed-cede-137-m-dactions-93CH-3724750"
+  },
+  {
+   "h": "Le PDG d’Amazon Stores cède 254.520$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:46:45Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damazon-stores-cede-254520-dactions-de-la-societe-93CH-3724749"
+  },
+  {
+   "h": "Un directeur de MongoDB cède des actions pour 5,26 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:32:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-mongodb-cede-des-actions-pour-526-millions--93CH-3724748"
+  },
+  {
+   "h": "Un directeur de Perella Weinberg Partners cède des actions pour 977.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:32:20Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-perella-weinberg-partners-cede-des-actions-pour-977000-93CH-3724747"
+  },
+  {
+   "h": "Un actionnaire majeur d’Arhaus vend pour 1,19 million $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:32:19Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-darhaus-vend-pour-119-million--dactions-93CH-3724746"
+  },
+  {
+   "h": "Un dirigeant de Beta Bionics cède des actions pour 5.949$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T20:31:42Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-5949-93CH-3724745"
+  },
+  {
    "h": "Un administrateur de Ligand Pharmaceuticals cède des actions pour 77.056$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-05T20:17:06Z",
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-ligand-pharmaceuticals-cede-des-actions-pour-77056-93CH-3724744"
-  },
-  {
-   "h": "Le directeur juridique d’Ibotta cède des actions pour 544.410$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T20:16:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-dibotta-cede-des-actions-pour-544410-93CH-3724743"
-  },
-  {
-   "h": "Un dirigeant de Motorola Solutions cède des actions pour 561.296$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T20:02:33Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-motorola-solutions-cede-des-actions-pour-561296-93CH-3724742"
-  },
-  {
-   "h": "Un dirigeant d’Enpro cède des actions pour 196.939$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T20:01:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-denpro-cede-des-actions-pour-196939-93CH-3724741"
-  },
-  {
-   "h": "Un administrateur de PCB Bancorp cède des actions pour 855.376$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T20:01:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-pcb-bancorp-cede-des-actions-pour-855376-93CH-3724740"
   },
   {
    "h": "Mercedes workers agree longer hours to avoid closure of German plants",
@@ -2272,30 +2335,6 @@
    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
   },
   {
-   "h": "Le PDG de Thermo Fisher Scientific vend des actions pour 7,2 M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T19:47:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-thermo-fisher-scientific-vend-des-actions-pour-72-m-93CH-3724739"
-  },
-  {
-   "h": "Un dirigeant de TTEC Holdings cède plus de 107.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T19:46:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-ttec-holdings-cede-plus-de-107000-dactions-93CH-3724738"
-  },
-  {
-   "h": "Le PDG d’Amkor Technology vend des actions pour 36.570$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T19:46:36Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damkor-technology-vend-des-actions-pour-36570-93CH-3724737"
-  },
-  {
    "h": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
    "w": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
    "syms": [
@@ -2304,22 +2343,6 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T19:33:59Z",
    "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Le directeur juridique d’Equinix cède des actions pour 79.276$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T19:32:16Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-dequinix-cede-des-actions-pour-79276-93CH-3724736"
-  },
-  {
-   "h": "Un dirigeant d’Expedia, Lance Soliday, cède des actions pour 376.753$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T19:17:13Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dexpedia-lance-soliday-cede-des-actions-pour-376753-93CH-3724735"
   },
   {
    "h": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -2416,6 +2439,30 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T15:37:42Z",
    "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T15:25:28.006619Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
+  },
+  {
+   "h": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T15:25:28.006619Z",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end"
+  },
+  {
+   "h": "China AI companies scramble for domestic chips as US clamps down",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T15:25:28.006619Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
   },
   {
    "h": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -2594,24 +2641,6 @@
    "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
   },
   {
-   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T12:40:51.589183Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
-  },
-  {
-   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T12:40:51.589183Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
-  },
-  {
    "h": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
    "w": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
    "syms": [],
@@ -2634,24 +2663,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T12:00:03Z",
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html"
-  },
-  {
-   "h": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-   "w": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-  },
-  {
-   "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T11:53:04.703492Z",
-   "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
   },
   {
    "h": "US pilot rescued after F-16 fighter jet downed near Iran",
@@ -2708,14 +2719,6 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T09:00:08Z",
    "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1"
-  },
-  {
-   "h": "How long can investors continue to buy the dip?",
-   "w": "There are still a lot of worries overhanging stocks",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-05T05:01:15Z",
-   "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1"
   },
   {
    "h": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
