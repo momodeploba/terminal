@@ -4278,7 +4278,7 @@ const tabs=[['today','Today',''],['meet','PM meetings',S2.recurring.filter(r=>r.
 let story='';
 if(top){ const m=top.ccy&&emFx(top.ccy);
 story=`<div class="warn" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:9px">
-<b>Needs attention</b><span>${esc(top.cat)}${top.ccy?' on '+top.ccy:''}${top.bank?' at '+top.bank:''}: ${top.mentions} mentions by ${top.pms.length} PM${top.pms.length>1?'s':''} this month${m?` · ${top.ccy} market: ${EM_LV[m.level][0].toLowerCase()} stress`:''}.</span>
+<b>Needs attention</b><span>${esc(top.cat)}${top.ccy?' on '+top.ccy:''}${top.bank?' at '+top.bank:''}: ${top.mentions} mentions by ${top.pms.length} PM${top.pms.length>1?'s':''} this month${m?` · ${top.ccy} market today: ${m.level==='high'?'high stress':m.level==='watch'?'under watch':'calm'}`:''}.</span>
 <span class="mut">${esc(top.suggestion.text)}</span>
 <span style="margin-left:auto;display:flex;gap:6px"><button class="btn" data-emgo="meet">See the notes</button>${top.ccy?`<button class="btn go" data-emgo="cpty" data-emccy="${top.ccy}">Compare banks on ${top.ccy}</button>`:''}</span></div>`; }
 el.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>MILLENNIUM — EM DESK<span class="rt">EM Macro · Business Management toolkit</span></h3>
@@ -4306,10 +4306,10 @@ const ord={high:0,watch:1,normal:2}; const rows=[...fx].sort((a,b)=>ord[a.level]
 const issuesBy=c=>S2.recurring.filter(r=>r.ccy===c).length;
 box.innerHTML=`<div class="g g23">
 <div class="pnl"><h3>EM FX MONITOR<span class="rt">USD vs EM · ${fx.length?'as of '+esc(fx[0].date):'waiting for the robot'} · click a row for the chart</span></h3>
-<div class="pbody flush">${fx.length?`<table><thead><tr><th scope="col" style="text-align:left">Pair</th><th scope="col">Last</th><th scope="col">1D %</th><th scope="col" title="Today's move in standard deviations of the past year">Move (σ)</th><th scope="col">1M %</th><th scope="col">Vol 1M</th><th scope="col" title="Where today's 1-month volatility sits in the past year">Vol rank</th><th scope="col">3M</th><th scope="col" style="text-align:left">Alert</th><th scope="col" style="text-align:left">Delivery</th></tr></thead><tbody>
+<div class="pbody flush" style="overflow-x:auto">${fx.length?`<table><thead><tr><th scope="col" style="text-align:left">Pair</th><th scope="col">Last</th><th scope="col">1D %</th><th scope="col" title="Today's move in standard deviations of the past year">Move (σ)</th><th scope="col">1M %</th><th scope="col">Vol 1M</th><th scope="col" title="Where today's 1-month volatility sits in the past year">Vol rank</th><th scope="col">3M</th><th scope="col" style="text-align:left">Alert</th><th scope="col" style="text-align:left">Delivery</th></tr></thead><tbody>
 ${rows.map(r=>{ const c=EMD.currencies[r.ccy], n=issuesBy(r.ccy); return `<tr data-sym="${esc(c.yahoo)}" tabindex="0"><th scope="row" class="sym" style="text-align:left">${r.pair}${n?` <span class="tag" style="cursor:default;color:var(--hot);border-color:var(--hot)" title="Recurring PM issues on this currency">${n} issue${n>1?'s':''}</span>`:''}<div class="mut" style="font-size:9px;font-weight:400">${esc(c.name)} · ${esc(c.region)}</div></th>
 <td>${r.last.toLocaleString(LOC(),{maximumFractionDigits:r.last>100?2:4})}</td><td class="${r.chg1d>0?'neg':r.chg1d<0?'pos':''}" title="USD up = EM currency weaker">${r.chg1d>0?'+':''}${r.chg1d.toFixed(2)}</td>
-<td style="${Math.abs(r.z)>=2?'color:var(--neg);font-weight:600':''}">${r.z>0?'+':''}${r.z.toFixed(1)}</td><td>${r.chg1m>0?'+':''}${r.chg1m.toFixed(1)}</td><td>${r.vol1m.toFixed(1)}%</td>
+<td style="${Math.abs(r.z)>=2?'color:var(--neg);font-weight:600':''}">${r.z>0?'+':''}${r.z.toFixed(1)}${r.unconfirmed?' <span class="tag" style="cursor:help;color:var(--hot);border-color:var(--hot)" title="Big move not confirmed by a second Yahoo source: possible data error, check on Bloomberg/Reuters before using it">to check</span>':''}</td><td>${r.chg1m>0?'+':''}${r.chg1m.toFixed(1)}</td><td>${r.vol1m.toFixed(1)}%</td>
 <td><div style="display:flex;align-items:center;gap:6px;justify-content:flex-end"><div style="width:46px;height:5px;background:var(--raised)"><div style="width:${r.vol_pct}%;height:5px;background:${r.vol_pct>=90?'var(--neg)':r.vol_pct>=75?'var(--hot)':'var(--pos)'}"></div></div>${r.vol_pct}</div></td>
 <td>${emSpark(r.spark)}</td><td style="text-align:left">${emDot(r.level)}</td><td class="mut" style="text-align:left;font-size:10px">${esc(c.delivery)}${c.fixing!=='—'?' · '+esc(c.fixing):''}</td></tr>`; }).join('')}
 </tbody></table>`:'<div class="note">Market data appears after the next robot run (step "Millennium — EM desk").</div>'}</div>
@@ -4582,7 +4582,7 @@ if(EMBED.get('embed')){ document.body.classList.add('embed'); const c=EMBED.get(
 S.view='mkt'; (async()=>{ // catalogue chargé d'abord : « TTE » doit devenir TTE.PA, pas le certificat américain
 await Promise.all([loadUniverse(),loadLive(),loadFund(),loadMacro(),loadEcon(),loadCurves(),loadPeers(),loadGeo(),loadWB(),loadFigi(),loadWorld()].map(p=>p.catch(()=>{}))); harmonize();
 if(!/^(BLP)$/i.test(c.trim())) runAny(c); else go('mkt'); })(); }
-else go('mkt');
+else { const h=location.hash.slice(1).toLowerCase(), hv=h==='millennium'?'em':h; go(RENDER[hv]?hv:'mkt'); } // lien direct : …/terminal/#millennium
 /* Cours directs : le navigateur interroge Yahoo via le relais Cloudflare toutes les 60 s,
    sans attendre le robot GitHub (dont le cron « 30 min » part souvent avec 20 à 60 min de retard). */
 let RT_TS=null, RT_BUSY=false;

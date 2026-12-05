@@ -209,6 +209,19 @@ def build_market(currencies: dict, previous: dict) -> dict:
                          "spark": [round(float(v), 4) for v in px.iloc[-60:].tolist()]})
         except Exception as e:
             print("market:", ccy, e)
+    # Contrôle qualité : un gros mouvement doit être confirmé par un 2e ticker Yahoo (ex. USDIDR=X),
+    # sinon on le marque « à vérifier » (Yahoo a parfois des points aberrants sur les devises NDF).
+    for r in rows:
+        if abs(r["z"]) < 2:
+            continue
+        r["unconfirmed"] = None
+        try:
+            alt = yf.download(f"USD{r['ccy']}=X", period="1mo", interval="1d", progress=False)["Close"].squeeze().dropna()
+            if len(alt) >= 2:
+                alt_ret = float(alt.iloc[-1] / alt.iloc[-2] - 1) * 100
+                r["unconfirmed"] = abs(alt_ret - r["chg1d"]) > max(0.5, abs(r["chg1d"]) / 2)
+        except Exception as e:
+            print("check:", r["ccy"], e)
     if not rows:
         return previous.get("market", {})
     return {"generated_at": NOW.isoformat(timespec="seconds"), "source": "Yahoo Finance (delayed)", "fx": rows,
@@ -218,12 +231,15 @@ def build_market(currencies: dict, previous: dict) -> dict:
 def insights(rows: list[dict]) -> list[str]:
     """Observations factuelles, rédigées automatiquement (pas de recommandation de trade)."""
     out = []
-    big = sorted(rows, key=lambda r: -abs(r["z"]))[:2]
+    big = sorted((r for r in rows if not r.get("unconfirmed")), key=lambda r: -abs(r["z"]))[:2]
     for r in big:
         if abs(r["z"]) >= 1.5:
             way = "weakened" if r["chg1d"] > 0 else "strengthened"
             out.append(f"{r['ccy']} {way} {abs(r['chg1d']):.2f}% vs USD today, a {abs(r['z']):.1f}-sigma move vs its 1-year history.")
     hv = [r for r in rows if r["vol_pct"] >= 85]
+    flagged = [r["ccy"] for r in rows if r.get("unconfirmed")]
+    if flagged:
+        out.append("Large move not confirmed by a second source for " + ", ".join(flagged) + ": possible data error, check before using.")
     if hv:
         out.append("1-month volatility in the top 15% of the past year for: " + ", ".join(r["ccy"] for r in hv) + ". Expect wider spreads.")
     trend = sorted(rows, key=lambda r: -abs(r["chg1m"]))[0]
