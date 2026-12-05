@@ -47,7 +47,7 @@ display:flex;align-items:center;gap:6px}
 padding:2px 8px;border-radius:3px}
 #searchbtn:hover{color:var(--txt);border-color:#3a424c}
 
-#main{flex:1;overflow:auto;padding:10px}
+#main{flex:1;min-height:0;overflow:auto;padding:10px}
 .view{display:none}
 .view.on{display:block}
 
@@ -4452,8 +4452,12 @@ const root=document.getElementById('v-'+v); ROWNUM=[]; if(!root) return;
 root.querySelectorAll('.bn').forEach(e=>e.remove());
 let n=10; root.querySelectorAll('tr[data-sym]').forEach(tr=>{ const cell=tr.querySelector('th,td'); if(!cell) return;
 const b=document.createElement('span'); b.className='bn'; b.textContent=n+')'; (cell.querySelector('div>div')||cell).prepend(b); ROWNUM[n]=tr; n++; }); }
+/* Safari peut faire glisser toute la page (body) quand un bloc reçoit le focus : la barre du haut disparaît
+   et on ne peut plus remonter. La page entière ne doit jamais défiler, seule la zone #main défile. */
+const pinPage=()=>{ if(window.scrollY||document.documentElement.scrollTop||document.body.scrollTop){ window.scrollTo(0,0); document.documentElement.scrollTop=0; document.body.scrollTop=0; } };
+window.addEventListener('scroll',pinPage,{passive:true}); document.body.addEventListener('scroll',pinPage,{passive:true});
 async function go(v){
-S.view=v;
+S.view=v; pinPage();
 document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on', e.id==='v-'+v));
 document.querySelectorAll('.navbtn').forEach(b=>{
 const active=b.dataset.v===v;
