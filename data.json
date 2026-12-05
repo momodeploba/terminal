@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:53:04.703492Z",
+ "generated_at": "2026-12-05T18:40:51.589183Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -332,8 +332,8 @@
    "prev": 3664.021,
    "chg": -45.332,
    "pct": -1.24,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (000001.SS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
    "ts": "2026-12-04T07:00:00Z",
    "open": 3685.6221,
    "lo": 3607.6201,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 44415.4609,
+   "p": 43450.8711,
    "prev": 45358.2891,
-   "chg": -942.8281,
-   "pct": -2.08,
+   "chg": -1907.418,
+   "pct": -4.21,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T17:53:04.703492Z",
+   "ts": "2026-12-05T18:40:51.589183Z",
    "open": 45419.4102,
    "lo": 41185.4102,
    "hi": 45419.4102,
-   "vol": 117161394176,
+   "vol": 113383669760,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    44415.46
+    43450.87
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5922,
+   "fpe": 18.5737,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -978,10 +978,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.8024,
-   "fpe": 18.5232,
-   "eps": 19.28,
-   "feps": 15.4072,
+   "pe": 14.9029,
+   "fpe": 18.6561,
+   "eps": 19.15,
+   "feps": 15.2974,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1104,9 +1104,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 48.1379,
-   "eps": 0.23,
-   "feps": 2.7423,
+   "fpe": 45.2951,
+   "eps": 0.24,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1130,7 +1130,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 573.9565
+   "pe_ns": 550.0416
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1182,10 +1182,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 21.3477,
-   "fpe": 17.5388,
-   "eps": 29.31,
-   "feps": 35.6752,
+   "pe": 20.6434,
+   "fpe": 17.5966,
+   "eps": 30.31,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1226,9 +1226,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 189.7836,
+   "fpe": 190.1844,
    "eps": 0.91,
-   "feps": 2.1638,
+   "feps": 2.1592,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1265,10 +1265,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 40.5083,
-   "fpe": 16.4066,
-   "eps": 7.83,
-   "feps": 19.3325,
+   "pe": 38.4461,
+   "fpe": 16.429,
+   "eps": 8.25,
+   "feps": 19.3061,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1513,10 +1513,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 48.0152,
-   "fpe": 39.285,
-   "eps": 2.64,
-   "feps": 3.2267,
+   "pe": 45.9275,
+   "fpe": 39.2652,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1548,7 +1548,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1599,9 +1599,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.6228,
+   "fpe": 25.5774,
    "eps": 4.68,
-   "feps": 17.607,
+   "feps": 17.6382,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1639,9 +1639,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.155,
+   "fpe": 25.1435,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1770,10 +1770,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 38.4496,
-   "fpe": 21.8839,
-   "eps": 32.12,
-   "feps": 56.4342,
+   "pe": 35.3059,
+   "fpe": 21.6737,
+   "eps": 34.98,
+   "feps": 56.9816,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1813,10 +1813,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 35.0872,
-   "fpe": 28.8088,
-   "eps": 19.04,
-   "feps": 23.1895,
+   "pe": 34.9587,
+   "fpe": 28.8442,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1899,10 +1899,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.4745,
-   "fpe": 12.8816,
-   "eps": 13.72,
-   "feps": 16.4817,
+   "pe": 15.8322,
+   "fpe": 12.8223,
+   "eps": 13.41,
+   "feps": 16.5578,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1943,10 +1943,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 52.6962,
-   "fpe": 44.0958,
-   "eps": 20.97,
-   "feps": 25.06,
+   "pe": 53.2293,
+   "fpe": 44.1,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443129349,
@@ -1986,10 +1986,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 117.0526,
-   "fpe": 69.3334,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 119.4094,
+   "fpe": 69.9124,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2026,9 +2026,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0945,
+   "fpe": 18.0721,
    "eps": 3.76,
-   "feps": 6.0493,
+   "feps": 6.0568,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2112,8 +2112,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.19,
-   "feps": -1.6142,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2140,7 +2140,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -17.3092
+   "fpe_ns": -20.4813
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2155,13 +2155,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.9133,
-   "shares": 572600000,
-   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2213,12 +2208,86 @@
  ],
  "news": [
   {
+   "h": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+   "w": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-05T18:30:10Z",
+   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html"
+  },
+  {
+   "h": "Anthropic et OpenAI affirment que leurs modèles d’IA ont détecté des failles cryptographiques",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T18:17:44Z",
+   "url": "https://fr.investing.com/news/stock-market-news/anthropic-et-openai-affirment-que-leurs-modeles-dia-ont-detecte-des-failles-cryptographiques-3724730"
+  },
+  {
+   "h": "Le chef du MI6 avertit que l’IA risque de dépasser le contrôle humain",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T18:09:03Z",
+   "url": "https://fr.investing.com/news/economy-news/le-chef-du-mi6-avertit-que-lia-risque-de-depasser-le-controle-humain-3724728"
+  },
+  {
+   "h": "Un actionnaire majeur de Talos Energy cède pour 53,19M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T18:02:15Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-de-talos-energy-cede-pour-5319m-dactions-93CH-3724727"
+  },
+  {
+   "h": "Un cadre de Walmart cède des actions pour 416.458$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T18:02:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-cadre-de-walmart-cede-des-actions-pour-416458-93CH-3724726"
+  },
+  {
+   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T18:01:00Z",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Avec « Monsieur et les siens », la journaliste Emilie Lanez plonge dans les secrets de la famille Arnault",
+   "w": "Dans un livre-enquête saisissant, la grande reporter à « L’Express » met au jour la guerre larvée à laquelle se livrent les cinq enfants de Bernard Arnault pour prendre sa succession à la tête du géant du luxe LVMH.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-05T18:00:11Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html"
+  },
+  {
+   "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "w": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-05T18:00:00Z",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
    "h": "Warren Buffett buried in 'small ceremony,' according to the AP",
    "w": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-05T17:47:58Z",
    "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+  },
+  {
+   "h": "Une dirigeante d’An2 Therapeutics cède des actions pour 1.454$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T17:46:26Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-dan2-therapeutics-cede-des-actions-pour-1454-93CH-3724724"
   },
   {
    "h": "Mercedes-Benz scelle un accord d’investissement de 7 milliards € en Allemagne",
@@ -2261,54 +2330,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-par-interim-de-pedevco-achete-des-actions-pour-18900-93CH-3724718"
   },
   {
-   "h": "Royal Gold à la conférence virtuelle sur les royalties aurifères : croissance, liquidités et envergure",
-   "w": "",
-   "syms": [
-    "XAU"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:23:23Z",
-   "url": "https://fr.investing.com/news/transcripts/royal-gold-a-la-conference-virtuelle-sur-les-royalties-auriferes--croissance-liquidites-et-envergure-93CH-3724717"
-  },
-  {
-   "h": "Un dirigeant de DarkHorse Technologies cède des actions pour 6.545$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-darkhorse-technologies-cede-des-actions-pour-6545-93CH-3724716"
-  },
-  {
-   "h": "Un dirigeant de PC Connection vend des actions pour 320.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:25Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-pc-connection-vend-des-actions-pour-320000-93CH-3724715"
-  },
-  {
-   "h": "Le PDG de Quest Diagnostics cède des actions pour 2,65 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:16:22Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-quest-diagnostics-cede-des-actions-pour-265-millions--93CH-3724714"
-  },
-  {
    "h": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
    "w": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T17:10:42Z",
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html"
-  },
-  {
-   "h": "Un actionnaire majeur d’Ibotta vend près de 20 millions $ d’actions de classe A",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T17:01:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-dibotta-vend-pres-de-20-millions--dactions-de-classe-a-93CH-3724713"
   },
   {
    "h": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -2455,22 +2482,6 @@
    "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories"
   },
   {
-   "h": "How to invest your retirement account like Warren Buffett",
-   "w": "These three principles don’t have much to do with stock picking or market timing.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:14:00Z",
-   "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Why has the stock market’s most famous predictor failed?",
-   "w": "The market might not be as overvalued as we thought, but it’s not all good news",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:14:00Z",
-   "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories"
-  },
-  {
    "h": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
    "w": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
    "syms": [],
@@ -2493,6 +2504,32 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T12:42:45Z",
    "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T12:40:51.589183Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+  },
+  {
+   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T12:40:51.589183Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
+  },
+  {
+   "h": "Osaka Expo failed to save records on building cost hikes: audit",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T12:40:51.589183Z",
+   "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit"
   },
   {
    "h": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
@@ -2643,30 +2680,6 @@
    "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
   },
   {
-   "h": "South Korea's public-private push brings 'resting' youth back to work",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T09:20:26.183425Z",
-   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
-  },
-  {
-   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T09:20:26.183425Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
-  },
-  {
-   "h": "Japan plans homegrown atomic-clock network for economic security",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T09:20:26.183425Z",
-   "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
-  },
-  {
    "h": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
    "w": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa chronique au « Monde ».",
    "syms": [],
@@ -2809,24 +2822,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-04T18:00:13Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html"
-  },
-  {
-   "h": "Tensions entre LFI et les préfets après les menaces d’un député de « faire le ménage dans le corps préfectoral »",
-   "w": "Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère. En cause : l’interdiction d’une conférence de son collègue à l’Assemblée nationale et militant antifasciste Raphaël Arnault.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:00:03Z",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html"
-  },
-  {
-   "h": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
-   "w": "L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire.",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T17:42:04Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html"
   },
   {
    "h": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
