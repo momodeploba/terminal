@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:31:30.635543Z",
+ "generated_at": "2026-12-05T15:20:26.183425Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -697,8 +697,8 @@
    "prev": 3770.8999,
    "chg": 12.4001,
    "pct": 0.33,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 3759.1001,
    "lo": 3653.6001,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 43308.3711,
+   "p": 42718.6797,
    "prev": 45358.2891,
-   "chg": -2049.918,
-   "pct": -4.52,
+   "chg": -2639.6094,
+   "pct": -5.82,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T14:31:30.635543Z",
+   "ts": "2026-12-05T15:20:26.183425Z",
    "open": 45419.4102,
    "lo": 41185.4102,
    "hi": 45419.4102,
-   "vol": 114279964672,
+   "vol": 114018320384,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    43308.37
+    42718.68
    ]
   }
  },
@@ -2213,6 +2213,46 @@
  ],
  "news": [
   {
+   "h": "Trump names Michael Waltz as White House press secretary",
+   "w": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T15:01:02Z",
+   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+  },
+  {
+   "h": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+   "w": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T15:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html"
+  },
+  {
+   "h": "Le directeur technique de Ceribell vend des actions pour 332.339$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:32:00Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-ceribell-vend-des-actions-pour-332339-93CH-3724698"
+  },
+  {
+   "h": "Le directeur des opérations de Sinclair vend des actions pour 659.744$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:31:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-sinclair-vend-des-actions-pour-659744-93CH-3724697"
+  },
+  {
+   "h": "How new student loan limits could upend a growing healthcare profession",
+   "w": "A provision in the One Big Beautiful Bill Act limits graduate student borrowing, a policy some say will deter students from pursuing careers in healthcare.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T14:30:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html"
+  },
+  {
    "h": "Le directeur financier de Ceribell vend des actions pour 258.716$",
    "w": "",
    "syms": [],
@@ -2235,14 +2275,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-05T14:07:45Z",
    "url": "https://fr.investing.com/news/stock-market-news/le-signal-haussier-de-morgan-stanley--les-actions-europeennes-pretes-a-rebondir--3724693"
-  },
-  {
-   "h": "Trump names Michael Waltz as White House press secretary",
-   "w": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T14:05:32Z",
-   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
   },
   {
    "h": "Un administrateur de Teledyne vend des actions pour 2,02 millions $",
@@ -2443,22 +2475,6 @@
    "url": "https://fr.investing.com/news/economy-news/la-chine-et-la-france-sengagent-a-renforcer-leurs-liens-economiques-3724684"
   },
   {
-   "h": "Un administrateur de Galaxy Gaming achète pour 24.527$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:17:18Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-galaxy-gaming-achete-pour-24527-dactions-93CH-3724683"
-  },
-  {
-   "h": "Un administrateur de Henry Schein achète pour 833.130$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:16:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-henry-schein-achete-pour-833130-dactions-93CH-3724682"
-  },
-  {
    "h": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
    "w": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
    "syms": [],
@@ -2531,6 +2547,30 @@
    "src": "Financial Times — World",
    "ts": "2026-12-05T09:50:43Z",
    "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
+  },
+  {
+   "h": "South Korea's public-private push brings 'resting' youth back to work",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T09:20:26.183425Z",
+   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
+  },
+  {
+   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T09:20:26.183425Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
+  },
+  {
+   "h": "Japan plans homegrown atomic-clock network for economic security",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T09:20:26.183425Z",
+   "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
   },
   {
    "h": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
@@ -2625,30 +2665,6 @@
    "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
   },
   {
-   "h": "Fujitsu spearheads Japan-Taiwan initiative to comply with EU carbon tax",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T06:32:06.271122Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax"
-  },
-  {
-   "h": "Flower power: How to see Chiang Mai in full bloom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T05:31:28.227535Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom"
-  },
-  {
-   "h": "Ask the chatbot: How AI is taking over China's education",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T05:31:28.227535Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education"
-  },
-  {
    "h": "How long can investors continue to buy the dip?",
    "w": "There are still a lot of worries overhanging stocks",
    "syms": [],
@@ -2725,24 +2741,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T00:42:11Z",
    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
-  },
-  {
-   "h": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-   "w": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T22:49:55Z",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
-  },
-  {
-   "h": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "w": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T22:03:36Z",
-   "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   },
   {
    "h": "Federal Reserve Board announces approval of application by First Bancorp",
