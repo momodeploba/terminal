@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:30:44.096822Z",
+ "generated_at": "2026-12-05T07:52:41.022346Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -480,8 +480,8 @@
    "prev": 8365.5898,
    "chg": -18.1895,
    "pct": -0.22,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^FCHI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
    "ts": "2026-12-04T16:30:00Z",
    "open": 8376.5195,
    "lo": 8344.6104,
@@ -801,19 +801,18 @@
    ]
   },
   "BTC": {
-   "p": 44729.6211,
-   "prev": 52760.8906,
-   "chg": -8031.2695,
-   "pct": -15.22,
+   "p": 44770.8086,
+   "prev": 45358.2891,
+   "chg": -587.4805,
+   "pct": -1.3,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T06:30:44.096822Z",
+   "ts": "2026-12-05T07:52:41.022346Z",
    "open": 45419.4102,
    "lo": 43277.9883,
    "hi": 45419.4102,
-   "vol": 106707017728,
+   "vol": 104335212544,
    "h": [
-    68249.27,
     64128.05,
     65305.06,
     64855.84,
@@ -834,7 +833,8 @@
     59621.58,
     58867.99,
     52760.89,
-    44729.62
+    45358.29,
+    44770.81
    ]
   }
  },
@@ -890,9 +890,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 3351845011456,
-   "pe": 16.1783,
+   "pe": 14.9098,
    "fpe": 8.3594,
-   "eps": 8.58,
+   "eps": 9.31,
    "feps": 16.6053,
    "revTTM": 361808003072,
    "netIncome": 226256994304,
@@ -1392,9 +1392,9 @@
    "industry": "Insurance - Diversified",
    "ccy": "USD",
    "mcap": 1236364034048,
-   "pe": 16.076,
+   "pe": 16.2874,
    "fpe": 25.5055,
-   "eps": 36.2,
+   "eps": 35.73,
    "feps": 22.8166,
    "revTTM": 395362009088,
    "netIncome": 77084000256,
@@ -1469,9 +1469,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 825188024320,
-   "pe": 10.2391,
+   "pe": 9.7818,
    "fpe": 3.5661,
-   "eps": 71.01,
+   "eps": 74.33,
    "feps": 203.8869,
    "revTTM": 133188001792,
    "netIncome": 84968996864,
@@ -2208,68 +2208,112 @@
  ],
  "news": [
   {
-   "h": "Le Japon envisage un programme d’aide aux ménages de 18,8 milliards $",
+   "h": "La directrice de Merck, Risa J. Lavizzo-Mourey, prend sa retraite du conseil",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T06:10:38Z",
-   "url": "https://fr.investing.com/news/economy-news/le-japon-envisage-un-programme-daide-aux-menages-de-188-milliards--3724593"
+   "ts": "2026-12-05T07:32:54Z",
+   "url": "https://fr.investing.com/news/sec-filings/la-directrice-de-merck-risa-j-lavizzomourey-prend-sa-retraite-du-conseil-93CH-3724608"
   },
   {
-   "h": "Le PDG de PTC Therapeutics cède des actions pour 191.695$ à des fins fiscales",
+   "h": "Forward Industries nomme Ryan Navi PDG, Michael Pruitt va quitter ses fonctions",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:31:45Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-ptc-therapeutics-cede-des-actions-pour-191695-a-des-fins-fiscales-93CH-3724589"
+   "ts": "2026-12-05T07:29:07Z",
+   "url": "https://fr.investing.com/news/sec-filings/forward-industries-nomme-ryan-navi-pdg-michael-pruitt-va-quitter-ses-fonctions-93CH-3724605"
   },
   {
-   "h": "Trump nomme l’ambassadeur de l’ONU Mike Waltz comme porte-parole de la Maison Blanche",
+   "h": "La guerre en Iran menace les livraisons de pétrole dans le Golfe",
    "w": "",
-   "syms": [],
+   "syms": [
+    "BRENT"
+   ],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:30:48Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-nomme-lambassadeur-de-lonu-mike-waltz-comme-porteparole-de-la-maison-blanche-3724590"
+   "ts": "2026-12-05T07:27:08Z",
+   "url": "https://fr.investing.com/news/economy-news/la-guerre-en-iran-menace-les-livraisons-de-petrole-dans-le-golfe-3724606"
   },
   {
-   "h": "Le co-fondateur de Chime, Ryan King, cède des actions pour 12,5M$",
+   "h": "United Airlines Holdings prolonge son plan de préservation des avantages fiscaux",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:17:31Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-cofondateur-de-chime-ryan-king-cede-des-actions-pour-125m-93CH-3724588"
+   "ts": "2026-12-05T07:23:43Z",
+   "url": "https://fr.investing.com/news/sec-filings/united-airlines-holdings-prolonge-son-plan-de-preservation-des-avantages-fiscaux-93CH-3724603"
   },
   {
-   "h": "Docler Holding acquiert pour 1,6 million $ d’actions Playboy",
+   "h": "La FDA approuve les biosimilaires dénosumab Sybdensi et Fidoncy de Dr. Reddy’s",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:17:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/docler-holding-acquiert-pour-16-million--dactions-playboy-93CH-3724587"
+   "ts": "2026-12-05T07:21:13Z",
+   "url": "https://fr.investing.com/news/company-news/la-fda-approuve-les-biosimilaires-denosumab-sybdensi-et-fidoncy-de-dr-reddys-93CH-3724602"
   },
   {
-   "h": "Un dirigeant de Fair Isaac cède près de 6 millions $ d’actions",
+   "h": "Le directeur des investissements de Chiron Real Estate achète des actions de la société pour 33.530$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:02:08Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-fair-isaac-cede-pres-de-6-millions--dactions-93CH-3724585"
+   "ts": "2026-12-05T07:17:06Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-investissements-de-chiron-real-estate-achete-des-actions-de-la-societe-pour-33530-93CH-3724601"
   },
   {
-   "h": "Un dirigeant de WEX cède des actions pour 453.600$",
+   "h": "Le directeur juridique d’Expedia vend des actions pour 894.030$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:02:00Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-wex-cede-des-actions-pour-453600-93CH-3724584"
+   "ts": "2026-12-05T07:02:26Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-dexpedia-vend-des-actions-pour-894030-93CH-3724600"
   },
   {
-   "h": "Un administrateur d’Axon Enterprise vend des actions pour 75.672$",
+   "h": "Le PDG de Star Equity Holdings cède 57.060$ d’actions privilégiées",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T05:01:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-daxon-enterprise-vend-des-actions-pour-75672-93CH-3724583"
+   "ts": "2026-12-05T07:02:14Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-star-equity-holdings-cede-57060-dactions-privilegiees-93CH-3724599"
+  },
+  {
+   "h": "Le Bitcoin stagne sous les 45.000$ face aux craintes de sécurité",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T06:47:35Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-stagne-sous-les-45000-face-aux-craintes-de-securite-3724597"
+  },
+  {
+   "h": "Le directeur technique de Fastly, Artur Bergman, cède des actions pour 138.355$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T06:31:55Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-fastly-artur-bergman-cede-des-actions-pour-138355-93CH-3724596"
+  },
+  {
+   "h": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "w": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T06:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+  },
+  {
+   "h": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+   "w": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T06:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
+  },
+  {
+   "h": "How long can investors continue to buy the dip?",
+   "w": "There are still a lot of worries overhanging stocks",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-05T05:01:15Z",
+   "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1"
   },
   {
    "h": "Britain regularly exceeded electricity trading limits with European neighbours",
@@ -2286,6 +2330,14 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T05:01:15Z",
    "url": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The rise of the populist right is not a mystery",
+   "w": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-05T05:01:15Z",
+   "url": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1"
   },
   {
    "h": "Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds",
@@ -2354,22 +2406,6 @@
    "url": "https://www.ft.com/content/d3159b4a-d465-4d28-ab80-c86b94dcf40f?syn-25a6b1a6=1"
   },
   {
-   "h": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
-   "w": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T05:01:06Z",
-   "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Investing after Buffett",
-   "w": "Value still matters in an era of frothy technology stocks and social media hype",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-05T05:00:56Z",
-   "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac"
-  },
-  {
    "h": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
    "w": "Le beurre à la truffe, à l’ail des ours ou au yuzu s’écoule à toute vitesse dans les épiceries, forcées d’agrandir leurs rayons. Les acheteurs viennent y trouver un souvenir « made in France » ou un petit plaisir nostalgique, bien loin des plaquettes industrielles traditionnelles.",
    "syms": [],
@@ -2384,24 +2420,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T05:00:25Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html"
-  },
-  {
-   "h": "Nvidia retarde son rapport trimestriel après des failles de contrôle interne",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T04:59:11Z",
-   "url": "https://fr.investing.com/news/company-news/nvidia-retarde-son-rapport-trimestriel-apres-des-failles-de-controle-interne-3724582"
-  },
-  {
-   "h": "Ces nouveaux outils boursiers sont à -55% ce weekend : Le plan Max en détails",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T04:48:07Z",
-   "url": "https://fr.investing.com/news/stock-market-news/nouveau--investingpro-max--decouvrez-les-avantages-et-obtenezle-a-60-aujourdhui-3714184"
   },
   {
    "h": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
@@ -2442,6 +2460,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T02:02:00Z",
    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T01:52:41.022346Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
+  },
+  {
+   "h": "China AI companies scramble for domestic chips as US clamps down",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T01:52:41.022346Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+  },
+  {
+   "h": "Fujitsu spearheads Japan-Taiwan initiative to comply with EU carbon tax",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T01:52:41.022346Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax"
   },
   {
    "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -2616,32 +2658,6 @@
    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
   },
   {
-   "h": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T21:37:47.952588Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end"
-  },
-  {
-   "h": "Sharp's once-famed LCD plant to fetch unexpectedly high price from Renesas",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T21:37:47.952588Z",
-   "url": "https://asia.nikkei.com/business/business-deals/sharp-s-once-famed-lcd-plant-to-fetch-unexpectedly-high-price-from-renesas"
-  },
-  {
-   "h": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-04T21:37:47.952588Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall"
-  },
-  {
    "h": "Federal Reserve Board announces approval of application by First Bancorp",
    "w": "Federal Reserve Board announces approval of application by First Bancorp",
    "syms": [],
@@ -2672,7 +2688,7 @@
    "w": "Le tribunal judiciaire de Bobigny a relaxé le commissionnaire de transports et son ancien dirigeant, qui étaient poursuivis pour travail dissimulé et blessures involontaires à la suite d’un accident dont a été victime un salarié d’une entreprise de sous-traitance, lors d’une livraison en 2022.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-04T21:21:32Z",
+   "ts": "2026-12-04T21:21:30Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html"
   },
   {
@@ -2692,14 +2708,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-04T21:11:46Z",
    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-  },
-  {
-   "h": "CFTC finalizes rules for reviewing prediction-market event contracts",
-   "w": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T21:05:59Z",
-   "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html"
   },
   {
    "h": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
@@ -2762,19 +2770,11 @@
    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "w": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T19:08:18Z",
-   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
-  },
-  {
    "h": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
    "w": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:30:17Z",
+   "ts": "2026-12-04T18:30:06Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html"
   },
   {
