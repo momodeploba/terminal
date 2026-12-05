@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:45:48.236894Z",
+ "generated_at": "2026-12-05T14:31:30.635543Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -697,8 +697,8 @@
    "prev": 3770.8999,
    "chg": 12.4001,
    "pct": 0.33,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GC=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
    "ts": "2026-12-04T22:00:00Z",
    "open": 3759.1001,
    "lo": 3653.6001,
@@ -733,8 +733,8 @@
    "prev": 84.36,
    "chg": -1.21,
    "pct": -1.43,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (CL=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 84.39,
    "lo": 81.65,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 42250.3789,
+   "p": 43308.3711,
    "prev": 45358.2891,
-   "chg": -3107.9102,
-   "pct": -6.85,
+   "chg": -2049.918,
+   "pct": -4.52,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T13:45:48.236894Z",
+   "ts": "2026-12-05T14:31:30.635543Z",
    "open": 45419.4102,
    "lo": 41185.4102,
    "hi": 45419.4102,
-   "vol": 111954632704,
+   "vol": 114279964672,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    42250.38
+    43308.37
    ]
   }
  },
@@ -2213,6 +2213,98 @@
  ],
  "news": [
   {
+   "h": "Le directeur financier de Ceribell vend des actions pour 258.716$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:17:00Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-ceribell-vend-des-actions-pour-258716-93CH-3724696"
+  },
+  {
+   "h": "Le PDG de Ceribell vend plus de 522.000$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:16:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-ceribell-vend-plus-de-522000-dactions-de-la-societe-93CH-3724695"
+  },
+  {
+   "h": "Le signal haussier de Morgan Stanley : les actions européennes prêtes à rebondir ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:07:45Z",
+   "url": "https://fr.investing.com/news/stock-market-news/le-signal-haussier-de-morgan-stanley--les-actions-europeennes-pretes-a-rebondir--3724693"
+  },
+  {
+   "h": "Trump names Michael Waltz as White House press secretary",
+   "w": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T14:05:32Z",
+   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+  },
+  {
+   "h": "Un administrateur de Teledyne vend des actions pour 2,02 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T14:02:13Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-teledyne-vend-des-actions-pour-202-millions--93CH-3724692"
+  },
+  {
+   "h": "AI notetakers are spreading at work. The legal risks are growing",
+   "w": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T14:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+  },
+  {
+   "h": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "w": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:54:33Z",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+  },
+  {
+   "h": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "w": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:52:30Z",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+  },
+  {
+   "h": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+   "w": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-05T13:51:56Z",
+   "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "w": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:40:53Z",
+   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
+  },
+  {
+   "h": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
+   "w": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:35:01Z",
+   "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html"
+  },
+  {
    "h": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
    "w": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
    "syms": [],
@@ -2303,6 +2395,14 @@
    "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories"
   },
   {
+   "h": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+   "w": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:06:29Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html"
+  },
+  {
    "h": "AI is changing the labor market — even if it’s not killing jobs",
    "w": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
    "syms": [],
@@ -2367,46 +2467,6 @@
    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
   },
   {
-   "h": "Quand l’IA brisera-t-elle le chiffrement actuel ? Un analyste livre ses prévisions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:14:46Z",
-   "url": "https://fr.investing.com/news/stock-market-news/quand-lia-briseratelle-le-chiffrement-actuel--un-analyste-livre-ses-previsions-3724681"
-  },
-  {
-   "h": "Le vice-président exécutif de Miami International Holdings vend des actions pour 1,84 million $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:06:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-vicepresident-executif-de-miami-international-holdings-vend-des-actions-pour-184-million--93CH-3724679"
-  },
-  {
-   "h": "Un directeur de DoorDash cède des actions pour 4,05 M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:02:29Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-doordash-cede-des-actions-pour-405-m-93CH-3724678"
-  },
-  {
-   "h": "Un dirigeant de Paylocity cède des actions pour 12.613$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T12:02:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-paylocity-cede-des-actions-pour-12613-93CH-3724677"
-  },
-  {
-   "h": "Trump names Michael Waltz as White House press secretary",
-   "w": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T12:01:15Z",
-   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
-  },
-  {
    "h": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
    "w": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
    "syms": [],
@@ -2415,11 +2475,11 @@
    "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1"
   },
   {
-   "h": "Dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses data centers",
+   "h": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
    "w": "« Black-out : la face cachée des data centers » (5/5). A Marcoussis, l’opérateur Data4 a versé plus de 2 millions d’euros depuis 2020 pour financer équipements publics, projets municipaux et festival. Un soutien précieux pour la commune, mais insuffisant pour tarir les critiques des riverains confrontés aux nuisances sonores du campus.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-05T12:00:05Z",
+   "ts": "2026-12-05T12:00:03Z",
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html"
   },
   {
@@ -2477,7 +2537,7 @@
    "w": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa chronique au « Monde ».",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-05T09:15:06Z",
+   "ts": "2026-12-05T09:15:04Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html"
   },
   {
@@ -2487,6 +2547,32 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-05T09:00:08Z",
    "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T08:31:30.635543Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+  },
+  {
+   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T08:31:30.635543Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
+  },
+  {
+   "h": "Osaka Expo failed to save records on building cost hikes: audit",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T08:31:30.635543Z",
+   "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit"
   },
   {
    "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
@@ -2547,22 +2633,6 @@
    "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax"
   },
   {
-   "h": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-   "w": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T06:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
-  },
-  {
-   "h": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-   "w": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T06:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
-  },
-  {
    "h": "Flower power: How to see Chiang Mai in full bloom",
    "w": "",
    "syms": [],
@@ -2611,14 +2681,6 @@
    "url": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1"
   },
   {
-   "h": "Re-industrialising Britain means quantum not ‘nostalgia’, says Reynolds",
-   "w": "Business secretary wants to double down on fields that provide well-paid jobs, but is wary of EU rules tying up thriving sectors",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-05T05:01:07Z",
-   "url": "https://www.ft.com/content/a7e56085-8e78-461b-89e6-eade8a3d022c?syn-25a6b1a6=1"
-  },
-  {
    "h": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
    "w": "Le beurre à la truffe, à l’ail des ours ou au yuzu s’écoule à toute vitesse dans les épiceries, forcées d’agrandir leurs rayons. Les acheteurs viennent y trouver un souvenir « made in France » ou un petit plaisir nostalgique, bien loin des plaquettes industrielles traditionnelles.",
    "syms": [],
@@ -2633,30 +2695,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T05:00:25Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html"
-  },
-  {
-   "h": "South Korea's public-private push brings 'resting' youth back to work",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T04:37:10.706620Z",
-   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
-  },
-  {
-   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T04:37:10.706620Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
-  },
-  {
-   "h": "Japan plans homegrown atomic-clock network for economic security",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T04:37:10.706620Z",
-   "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
   },
   {
    "h": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
@@ -2689,6 +2727,16 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
   },
   {
+   "h": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "w": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-04T22:49:55Z",
+   "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+  },
+  {
    "h": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
    "w": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
    "syms": [],
@@ -2703,24 +2751,6 @@
    "src": "Federal Reserve — press releases",
    "ts": "2026-12-04T21:30:00Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-  },
-  {
-   "h": "Bitcoin faces a race against time to prepare for quantum threat",
-   "w": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
-   "syms": [
-    "BTC"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T21:28:07Z",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
-  },
-  {
-   "h": "Business leaders warn AI boom could be leaving Black Americans behind",
-   "w": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T21:24:04Z",
-   "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html"
   },
   {
    "h": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
@@ -2741,36 +2771,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "10-year Treasury yield slides after unexpected November decline in jobs",
-   "w": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T21:11:46Z",
-   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-  },
-  {
-   "h": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "w": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T20:51:32Z",
-   "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
-  },
-  {
    "h": "Chancellor confirms £1.2bn miners' pension cash move",
    "w": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-04T20:51:29Z",
    "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "w": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-04T20:44:17Z",
-   "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
   },
   {
    "h": "State pension and child maintenance sites back online after cyber-attack",
