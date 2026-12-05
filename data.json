@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:37:10.706620Z",
+ "generated_at": "2026-12-05T11:31:28.227535Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -693,10 +693,10 @@
    ]
   },
   "XAU": {
-   "p": 3820.1001,
+   "p": 3783.3,
    "prev": 3770.8999,
-   "chg": 49.2002,
-   "pct": 1.3,
+   "chg": 12.4001,
+   "pct": 0.33,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-04T22:00:00Z",
@@ -729,10 +729,10 @@
    ]
   },
   "CL": {
-   "p": 83.07,
+   "p": 83.15,
    "prev": 84.36,
-   "chg": -1.29,
-   "pct": -1.53,
+   "chg": -1.21,
+   "pct": -1.43,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-04T22:00:00Z",
@@ -765,10 +765,10 @@
    ]
   },
   "BRENT": {
-   "p": 91.44,
+   "p": 91.63,
    "prev": 92.94,
-   "chg": -1.5,
-   "pct": -1.61,
+   "chg": -1.31,
+   "pct": -1.41,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-04T22:00:00Z",
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 44714.4805,
+   "p": 43944.5508,
    "prev": 45358.2891,
-   "chg": -643.8086,
-   "pct": -1.42,
+   "chg": -1413.7383,
+   "pct": -3.12,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-05T10:37:10.706620Z",
+   "ts": "2026-12-05T11:31:28.227535Z",
    "open": 45419.4102,
-   "lo": 43277.9883,
+   "lo": 42604.6094,
    "hi": 45419.4102,
-   "vol": 94810570752,
+   "vol": 106585169920,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    44714.48
+    43944.55
    ]
   }
  },
@@ -2208,36 +2208,102 @@
  ],
  "news": [
   {
-   "h": "Le PDG de Motorola Solutions cède des actions pour 16,91 millions $",
+   "h": "Binance déplace ses actifs en cold wallet et investit 10 millions $ dans la sécurité quantique",
    "w": "",
-   "syms": [],
+   "syms": [
+    "BTC"
+   ],
    "src": "Investing.com France",
-   "ts": "2026-12-05T10:17:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-motorola-solutions-cede-des-actions-pour-1691-millions--93CH-3724647"
+   "ts": "2026-12-05T11:18:16Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/binance-deplace-ses-actifs-en-cold-wallet-et-investit-10-millions--dans-la-securite-quantique-3724671"
   },
   {
-   "h": "Steven A. Shaw achète pour 13.353$ d’actions Mastech Digital",
+   "h": "Le PDG de Phio Pharmaceuticals achète des actions pour 3.848$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T10:17:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/steven-a-shaw-achete-pour-13353-dactions-mastech-digital-93CH-3724646"
+   "ts": "2026-12-05T11:17:14Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-phio-pharmaceuticals-achete-des-actions-pour-3848-93CH-3724670"
   },
   {
-   "h": "Un dirigeant d’Ameren cède des actions pour 229.920$",
+   "h": "Un dirigeant de Concentra cède des actions pour 390.762$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T10:17:17Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dameren-cede-des-actions-pour-229920-93CH-3724645"
+   "ts": "2026-12-05T11:17:09Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-concentra-cede-des-actions-pour-390762-93CH-3724669"
   },
   {
-   "h": "Le directeur juridique de GlobalFoundries cède des actions pour 13.497$",
+   "h": "Un dirigeant de Solid Biosciences cède des actions pour 22.808$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-05T10:16:42Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-globalfoundries-cede-des-actions-pour-13497-93CH-3724644"
+   "ts": "2026-12-05T11:16:58Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-solid-biosciences-cede-des-actions-pour-22808-93CH-3724668"
+  },
+  {
+   "h": "La dirigeante de N-able Kathleen Pai cède des actions pour 35.291$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:16:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-dirigeante-de-nable-kathleen-pai-cede-des-actions-pour-35291-93CH-3724667"
+  },
+  {
+   "h": "La Juste Valeur d’InvestingPro avait anticipé le gain de 63% de Civista en 2024",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:12:00Z",
+   "url": "https://fr.investing.com/news/investment-ideas/la-juste-valeur-dinvestingpro-avait-anticipe-le-gain-de-63-de-civista-en-2024-93CH-3724666"
+  },
+  {
+   "h": "Le PDG de PennantPark, Arthur Penn, achète 208.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:06:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-pennantpark-arthur-penn-achete-208000-dactions-93CH-3724665"
+  },
+  {
+   "h": "Le PDG de PennantPark Floating Rate achète des actions pour 195.741$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:06:20Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-pennantpark-floating-rate-achete-des-actions-pour-195741-93CH-3724664"
+  },
+  {
+   "h": "Le directeur technique de Datadog vend des actions pour 3,83 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:06:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-datadog-vend-des-actions-pour-383-millions--93CH-3724663"
+  },
+  {
+   "h": "L’action FormFactor a chuté de 47 % après le signal de surévaluation d’InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-05T11:04:06Z",
+   "url": "https://fr.investing.com/news/investment-ideas/laction-formfactor-a-chute-de-47--apres-le-signal-de-surevaluation-dinvestingpro-93CH-3724662"
+  },
+  {
+   "h": "US gun sales surge after Democratic sweep of midterm elections",
+   "w": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-05T11:00:08Z",
+   "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f"
+  },
+  {
+   "h": "How Buffett’s outperformance peaked and faded",
+   "w": "Even history’s greatest investor had lean years",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-05T10:30:08Z",
+   "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1"
   },
   {
    "h": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
@@ -2248,52 +2314,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html"
   },
   {
-   "h": "EOS abandonne 14% dans un marché pessimiste",
-   "w": "",
+   "h": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+   "w": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T10:03:00Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/eos-abandonne-14-dans-un-marche-pessimiste-3724642"
-  },
-  {
-   "h": "Des entités TPG cèdent une participation de 589 millions $ dans LifeStance Health",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T10:02:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-tpg-cedent-une-participation-de-589-millions--dans-lifestance-health-93CH-3724641"
-  },
-  {
-   "h": "Un dirigeant de Balchem cède des actions pour 7.732$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T10:02:36Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-balchem-cede-des-actions-pour-7732-93CH-3724640"
-  },
-  {
-   "h": "Le directeur financier de Take-Two Interactive vend des actions pour 322.988$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T10:02:11Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-taketwo-interactive-vend-des-actions-pour-322988-93CH-3724638"
-  },
-  {
-   "h": "Un dirigeant de Take-Two Interactive cède des actions pour 396.406$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T10:02:07Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-taketwo-interactive-cede-des-actions-pour-396406-93CH-3724637"
-  },
-  {
-   "h": "Les principaux actionnaires de Stellantis réaffirment leur soutien au PDG Filosa",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-05T09:59:35Z",
-   "url": "https://fr.investing.com/news/company-news/les-principaux-actionnaires-de-stellantis-reaffirment-leur-soutien-au-pdg-filosa-3724639"
+   "src": "Financial Times — World",
+   "ts": "2026-12-05T09:50:43Z",
+   "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1"
   },
   {
    "h": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
@@ -2334,6 +2360,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-05T06:00:01Z",
    "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html"
+  },
+  {
+   "h": "Flower power: How to see Chiang Mai in full bloom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T05:31:28.227535Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom"
+  },
+  {
+   "h": "Ask the chatbot: How AI is taking over China's education",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T05:31:28.227535Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education"
+  },
+  {
+   "h": "Mitsubishi Motors to turn Philippines into hybrid export hub",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T05:31:28.227535Z",
+   "url": "https://asia.nikkei.com/business/automobiles/mitsubishi-motors-to-turn-philippines-into-hybrid-export-hub"
   },
   {
    "h": "How long can investors continue to buy the dip?",
@@ -2400,30 +2450,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-05T05:01:06Z",
    "url": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Global pension plans shift away from US assets",
-   "w": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-05T05:01:06Z",
-   "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1"
-  },
-  {
-   "h": "‘Stab in the back’: Renault clashes with Paris over EU car parts rules",
-   "w": "Carmaker warns some of its EVs will fall foul of ‘Made in Europe’ content rules unless implementation from 2028 is delayed",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T05:01:06Z",
-   "url": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1"
-  },
-  {
-   "h": "How the UK government’s favourite housebuilder was pushed to the brink",
-   "w": "Vistry’s financial woes underscore industry challenges and threaten to further undermine Labour’s housebuilding promises",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T05:01:06Z",
-   "url": "https://www.ft.com/content/bf2fa932-a292-4104-991a-f292009eeab6?syn-25a6b1a6=1"
   },
   {
    "h": "« Butter tourism » : comment le beurre français est devenu le plaisir gourmet que les touristes s’arrachent",
@@ -2556,30 +2582,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T02:02:00Z",
    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T01:52:41.022346Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
-  },
-  {
-   "h": "China AI companies scramble for domestic chips as US clamps down",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T01:52:41.022346Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
-  },
-  {
-   "h": "Fujitsu spearheads Japan-Taiwan initiative to comply with EU carbon tax",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T01:52:41.022346Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/climate-change/fujitsu-spearheads-japan-taiwan-initiative-to-comply-with-eu-carbon-tax"
   },
   {
    "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
