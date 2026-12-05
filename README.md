@@ -61,3 +61,7 @@ Boîte à outils pour une équipe Business Management EM Macro (raccourci **B**)
 - **Procedures** : procédures du desk pas à pas.
 
 Le moteur est `scripts/build_em.py` (Python, par règles, sans IA externe). Les données du desk (`data/em_desk.json` : notes, banques A–H, scores, procédures) sont **fictives** ; les données de marché sont réelles mais différées. Projet personnel, sans lien avec Millennium.
+
+## Licence
+
+© 2026 Maurice Guillemot. Tous droits réservés. Voir [LICENSE](LICENSE) : consultation autorisée, toute copie, réutilisation ou redistribution interdite sans accord écrit.
