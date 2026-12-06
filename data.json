@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:02:50.220544Z",
+ "generated_at": "2026-12-06T16:52:47.604393Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -114,8 +114,8 @@
    "prev": 27610.9902,
    "chg": -715.5996,
    "pct": -2.59,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^NDX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
    "ts": "2026-12-04T21:00:00Z",
    "open": 27119.5801,
    "lo": 26791.5391,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46434.2188,
+   "p": 46632.4609,
    "prev": 43018.3359,
-   "chg": 3415.8828,
-   "pct": 7.94,
+   "chg": 3614.125,
+   "pct": 8.4,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T16:02:50.220544Z",
+   "ts": "2026-12-06T16:52:47.604393Z",
    "open": 43019.6719,
    "lo": 42935.332,
    "hi": 47126.2266,
-   "vol": 46484422656,
+   "vol": 45207171072,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    46434.22
+    46632.46
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5737,
+   "fpe": 18.5922,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -974,10 +974,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.9029,
-   "fpe": 18.6561,
-   "eps": 19.15,
-   "feps": 15.2974,
+   "pe": 14.8024,
+   "fpe": 18.5232,
+   "eps": 19.28,
+   "feps": 15.4072,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 45.2951,
-   "eps": 0.24,
-   "feps": 2.9144,
+   "fpe": 48.1379,
+   "eps": 0.23,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1126,7 +1126,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 550.0416
+   "pe_ns": 573.9565
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1162,7 +1162,7 @@
    "fcf": 343484628992,
    "w52lo": 23.29,
    "w52hi": 27.96,
-   "evEbitda": 7.641,
+   "evEbitda": 7.62,
    "earnTs": 1793707200,
    "earnStart": 1804845600,
    "earnEnd": 1804845600,
@@ -1178,10 +1178,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 20.6434,
-   "fpe": 17.5966,
-   "eps": 30.31,
-   "feps": 35.558,
+   "pe": 21.3477,
+   "fpe": 17.5388,
+   "eps": 29.31,
+   "feps": 35.6752,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1222,9 +1222,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 190.1844,
+   "fpe": 189.7836,
    "eps": 0.91,
-   "feps": 2.1592,
+   "feps": 2.1638,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1261,10 +1261,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 38.4461,
-   "fpe": 16.429,
-   "eps": 8.25,
-   "feps": 19.3061,
+   "pe": 40.5083,
+   "fpe": 16.4066,
+   "eps": 7.83,
+   "feps": 19.3325,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 45.9275,
-   "fpe": 39.2652,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 48.0152,
+   "fpe": 39.285,
+   "eps": 2.64,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.624,
+   "fpe": 25.6228,
    "eps": 4.68,
-   "feps": 17.6061,
+   "feps": 17.607,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.1435,
+   "fpe": 25.155,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1766,10 +1766,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 35.3059,
-   "fpe": 21.6737,
-   "eps": 34.98,
-   "feps": 56.9816,
+   "pe": 38.4496,
+   "fpe": 21.8839,
+   "eps": 32.12,
+   "feps": 56.4342,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1809,10 +1809,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 34.9587,
-   "fpe": 28.8442,
-   "eps": 19.11,
-   "feps": 23.1609,
+   "pe": 35.0872,
+   "fpe": 28.8088,
+   "eps": 19.04,
+   "feps": 23.1895,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 511813255168,
    "pe": 49.7509,
-   "fpe": 17.8539,
+   "fpe": 17.8474,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,10 +1895,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.8322,
-   "fpe": 12.8223,
-   "eps": 13.41,
-   "feps": 16.5578,
+   "pe": 15.4745,
+   "fpe": 12.8816,
+   "eps": 13.72,
+   "feps": 16.4817,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1939,10 +1939,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 53.2293,
-   "fpe": 44.1,
-   "eps": 20.76,
-   "feps": 25.0576,
+   "pe": 52.6962,
+   "fpe": 44.0958,
+   "eps": 20.97,
+   "feps": 25.06,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443129349,
@@ -1982,10 +1982,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 119.4094,
-   "fpe": 69.9124,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 117.0526,
+   "fpe": 69.3334,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2022,9 +2022,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0721,
+   "fpe": 18.0945,
    "eps": 3.76,
-   "feps": 6.0568,
+   "feps": 6.0493,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2108,8 +2108,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.12,
-   "feps": -1.3642,
+   "eps": -2.19,
+   "feps": -1.6142,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2136,7 +2136,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -20.4813
+   "fpe_ns": -17.3092
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2151,8 +2151,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.9133,
+   "shares": 572600000,
+   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2204,6 +2209,46 @@
  ],
  "news": [
   {
+   "h": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "w": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T16:45:00Z",
+   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Un dirigeant de Provident Financial Services cède des actions pour 104.761$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T16:31:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-provident-financial-services-cede-des-actions-pour-104761-93CH-3724864"
+  },
+  {
+   "h": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "w": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T16:30:00Z",
+   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Man City leaders castigated in full misconduct ruling",
+   "w": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-06T16:14:33Z",
+   "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Un administrateur de Community West Bancshares achète pour 155.675$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T16:01:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-community-west-bancshares-achete-pour-155675-dactions-93CH-3724863"
+  },
+  {
    "h": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
    "w": "Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare. Mais le nouvel accord sanitaire conclu entre Londres et Bruxelles supprime ces obstacles.",
    "syms": [],
@@ -2228,6 +2273,22 @@
    "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
   },
   {
+   "h": "Un dirigeant de Synaptics cède des actions pour 298.186$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T15:46:44Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-synaptics-cede-des-actions-pour-298186-93CH-3724862"
+  },
+  {
+   "h": "StanChart suffers digital outage while upgrading security systems",
+   "w": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-06T15:39:40Z",
+   "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1"
+  },
+  {
    "h": "XRP 10% dans une tendance positive",
    "w": "",
    "syms": [],
@@ -2236,7 +2297,7 @@
    "url": "https://fr.investing.com/news/cryptocurrency-news/xrp--10-dans-une-tendance-positive-3724860"
   },
   {
-   "h": "Trump exige une baisse \"massive\" des taux de la Fed, accusée de paralyser l’immobilier",
+   "h": "Trump réclame une baisse \"massive\" des taux de la Fed, accuse la banque centrale",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
@@ -2408,32 +2469,6 @@
    "url": "https://fr.investing.com/news/cryptocurrency-news/cardano--10-face-a-la-confiance-des-investisseurs-3724850"
   },
   {
-   "h": "Ethereum 11% face à la domination des acheteurs",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T12:33:06Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/ethereum--11-face-a-la-domination-des-acheteurs-3724848"
-  },
-  {
-   "h": "Authentic Brands Group prépare une introduction en bourse à New York valorisée entre 25 et 30 milliards de dollars",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T12:32:49Z",
-   "url": "https://fr.investing.com/news/stock-market-news/authentic-brands-group-prepare-une-introduction-en-bourse-a-new-york-valorisee-entre-25-et-30-milliards-de-dollars-3724849"
-  },
-  {
-   "h": "Bitcoin 10% dans un marché optimiste",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T12:31:08Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/bitcoin--10-dans-un-marche-optimiste-3724847"
-  },
-  {
    "h": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
    "w": "Les héritiers ont six mois pour déclarer la succession et régler les droits. De l’ouverture du testament à l’évaluation du patrimoine du défunt, le notaire joue un rôle-clé.",
    "syms": [],
@@ -2526,6 +2561,30 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-06T11:00:07Z",
    "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T10:52:47.604393Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover"
+  },
+  {
+   "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T10:52:47.604393Z",
+   "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
+  },
+  {
+   "h": "South Korea's public-private push brings 'resting' youth back to work",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T10:52:47.604393Z",
+   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
   },
   {
    "h": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
@@ -2636,38 +2695,6 @@
    "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders"
   },
   {
-   "h": "Japan's Watami bets on Subway expansion in pivot away from pubs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T08:25:30.984041Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs"
-  },
-  {
-   "h": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
-   "w": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-06T08:03:46Z",
-   "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Japan's funding squeeze has researchers worried about future",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T07:31:51.988086Z",
-   "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-funding-squeeze-has-researchers-worried-about-future"
-  },
-  {
-   "h": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T07:31:51.988086Z",
-   "url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
-  },
-  {
    "h": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "w": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
    "syms": [],
@@ -2682,14 +2709,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-06T06:00:01Z",
    "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
-  },
-  {
-   "h": "Could Buffett have thrived in a post-American world?",
-   "w": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-06T05:01:47Z",
-   "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1"
   },
   {
    "h": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
@@ -2770,22 +2789,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T16:30:00Z",
    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-   "w": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T16:16:00Z",
-   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories"
-  },
-  {
-   "h": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-   "w": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T16:01:00Z",
-   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
   },
   {
    "h": "How new student loan limits could upend a growing healthcare profession",
