@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T04:48:47.930166Z",
+ "generated_at": "2026-12-06T05:44:23.532069Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -669,7 +669,6 @@
    "lo": 104.65,
    "hi": 105.31,
    "h": [
-    101.55,
     102.3,
     101.65,
     102.23,
@@ -703,9 +702,8 @@
    "open": 3759.1001,
    "lo": 3653.6001,
    "hi": 3821.8,
-   "vol": 217253,
+   "vol": 191479,
    "h": [
-    4113.5,
     4074.9,
     4114.5,
     4030.2,
@@ -739,9 +737,8 @@
    "open": 84.39,
    "lo": 81.65,
    "hi": 84.58,
-   "vol": 185252,
+   "vol": 192161,
    "h": [
-    90.52,
     90.83,
     86.85,
     86.04,
@@ -775,9 +772,8 @@
    "open": 92.88,
    "lo": 90.0,
    "hi": 93.13,
-   "vol": 17064,
+   "vol": 21005,
    "h": [
-    98.29,
     98.32,
     92.57,
     91.49,
@@ -801,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 44156.3086,
+   "p": 44010.2891,
    "prev": 45358.2891,
-   "chg": -1201.9805,
-   "pct": -2.65,
+   "chg": -1348.0,
+   "pct": -2.97,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T04:48:47.930166Z",
+   "ts": "2026-12-06T05:44:23.532069Z",
    "open": 43019.6719,
    "lo": 42935.332,
    "hi": 44387.2852,
-   "vol": 69363294208,
+   "vol": 68522532864,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +830,7 @@
     58867.99,
     52760.89,
     45358.29,
-    44156.31
+    44010.29
    ]
   }
  },
@@ -1214,7 +1210,7 @@
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
    "earnEst": true,
-   "exDiv": 1789948800,
+   "exDiv": 1797206400,
    "divDate": 1790553600,
    "lastDiv": 0.525,
    "trailDiv": 2.1
@@ -2213,20 +2209,153 @@
  ],
  "news": [
   {
+   "h": "Poutine peu susceptible d’envisager un accord de paix avant le printemps",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T05:08:41Z",
+   "url": "https://fr.investing.com/news/economy-news/poutine-peu-susceptible-denvisager-un-accord-de-paix-avant-le-printemps-3724805"
+  },
+  {
+   "h": "Le PDG d’Estée Lauder cède des actions pour 702.960$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T05:01:58Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-destee-lauder-cede-des-actions-pour-702960-93CH-3724804"
+  },
+  {
+   "h": "Could Buffett have thrived in a post-American world?",
+   "w": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:01:47Z",
+   "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Assurance-vie : les questions à se poser avant de déléguer la gestion de son contrat",
+   "w": "Plébiscitées par un nombre croissant d’épargnants, les offres de gestion déléguée proposées dans le cadre de l’assurance-vie se déclinent sous de multiples formes, dont la pertinence reste souvent à prouver.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T05:00:29Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/06/assurance-vie-les-questions-a-se-poser-avant-de-deleguer-la-gestion-de-son-contrat_6818777_3234.html"
+  },
+  {
+   "h": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+   "w": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:15Z",
+   "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Le Pen to meet Meloni in surprise rapprochement",
+   "w": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:15Z",
+   "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Wall Street prepares to pull an all-nighter on stock trading",
+   "w": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+   "syms": [
+    "SPX",
+    "NDX"
+   ],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:15Z",
+   "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1"
+  },
+  {
+   "h": "China’s EV triumph hammers Germany’s once-mighty unions",
+   "w": "Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:15Z",
+   "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The global truth behind the ‘Sister’ TV sketch",
+   "w": "Worldwide reaction to US comedy show skit on elderly care suggests there are many other problems to uncover",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:14Z",
+   "url": "https://www.ft.com/content/c103e2cf-18ed-4bd8-b67b-1a7c26e82248?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
+   "w": "Un collectif, créé en septembre, dénonce la précarité subie par de jeunes chercheurs dans l’enseignement supérieur. La rémunération des vacataires, versée avec des mois de retard, peut être inférieure au smic horaire, alors qu’ils assurent en moyenne 20 % du nombre d’heures de cours délivrées.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T05:00:13Z",
+   "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html"
+  },
+  {
+   "h": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+   "w": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-06T05:00:07Z",
+   "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The struggle for the City of London’s soul",
+   "w": "It is Britain’s oldest, and arguably strangest, council. Many of its officials believe it now needs to decide what it stands for",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:07Z",
+   "url": "https://www.ft.com/content/20c107b1-5ea3-412a-bb24-0504aab2c93a?syn-25a6b1a6=1"
+  },
+  {
+   "h": "BCG ties promotions to Saudi relocation for Dubai staff",
+   "w": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:07Z",
+   "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Lessons on Neets from around the world",
+   "w": "International approaches to young people out of work and education provide lessons — and warning signs — for the UK",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:07Z",
+   "url": "https://www.ft.com/content/eedc8656-4ea7-4cca-984b-5801e7b16751"
+  },
+  {
+   "h": "Labour MPs in Leave-voting seats shown private polls that support Burnham’s EU push",
+   "w": "Prime minister seeks to calm nerves over plans to rebuild relations with EU",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:07Z",
+   "url": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Chipmakers seek to reduce dependence on Nvidia",
+   "w": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T05:00:06Z",
+   "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Un directeur d’Amneal Pharmaceuticals cède des actions pour 2,08 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T04:49:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-damneal-pharmaceuticals-cede-des-actions-pour-208-m-93CH-3724803"
+  },
+  {
    "h": "Hegseth presse le Japon d’augmenter ses dépenses de défense",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-06T04:20:41Z",
    "url": "https://fr.investing.com/news/economy-news/hegseth-presse-le-japon-daugmenter-ses-depenses-de-defense-3724801"
-  },
-  {
-   "h": "Singapore on the hunt for energy security deals",
-   "w": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-06T03:55:19Z",
-   "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1"
   },
   {
    "h": "Le blocus américain pourrait éliminer les revenus pétroliers de l’Iran d’ici fin 2026",
@@ -2277,36 +2406,28 @@
    "url": "https://fr.investing.com/news/economy-news/le-pentagone-reclame-45-milliards--pour-reconstituer-ses-stocks-de-munitions-3724788"
   },
   {
-   "h": "Le directeur financier d’Exodus Movement cède des actions ordinaires pour 19.345$",
+   "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T01:02:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dexodus-movement-cede-des-actions-ordinaires-pour-19345-93CH-3724787"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T23:44:23.532069Z",
+   "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
   },
   {
-   "h": "Un dirigeant d’Exodus Movement cède 1.465$ d’actions pour couvrir ses impôts",
+   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T01:01:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dexodus-movement-cede-1465-dactions-pour-couvrir-ses-impots-93CH-3724786"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T23:44:23.532069Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
   },
   {
-   "h": "Un dirigeant de Matthews International cède des actions pour 266.892$",
+   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T01:01:42Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-matthews-international-cede-des-actions-pour-266892-93CH-3724785"
-  },
-  {
-   "h": "Venezuelan opposition leader Machado targeted by violent protesters",
-   "w": "Government supporters pelt motorcade with stones and throw projectiles in church as formerly exiled leader pushes for elections",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T00:49:53Z",
-   "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T23:44:23.532069Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
   },
   {
    "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
@@ -2381,22 +2502,6 @@
    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
   },
   {
-   "h": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-   "w": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-05T21:31:08Z",
-   "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1"
-  },
-  {
-   "h": "US military executes Fort Hood murderer by firing squad",
-   "w": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-05T21:07:45Z",
-   "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
-  },
-  {
    "h": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
    "w": "",
    "syms": [],
@@ -2413,56 +2518,12 @@
    "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
   },
   {
-   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T20:41:47.298681Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
-  },
-  {
-   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T20:41:47.298681Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
-  },
-  {
-   "h": "Mercedes workers agree longer hours to avoid closure of German plants",
-   "w": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T20:00:16Z",
-   "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1"
-  },
-  {
    "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "w": "“I’ve read that this strategy is not always as successful as it sounds.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-05T20:00:00Z",
    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Bean-to-bar chocolate booms in New Zealand",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T19:50:11.739350Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand"
-  },
-  {
-   "h": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-   "w": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T19:33:59Z",
-   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
   },
   {
    "h": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
@@ -2545,14 +2606,6 @@
    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
   },
   {
-   "h": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-   "w": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T15:37:42Z",
-   "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1"
-  },
-  {
    "h": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
    "w": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
    "syms": [
@@ -2585,16 +2638,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-05T14:00:01Z",
    "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
-  },
-  {
-   "h": "Bitcoin plunges below $42,000 on fears AI could crack its security",
-   "w": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-05T13:51:56Z",
-   "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
   },
   {
    "h": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
@@ -2647,28 +2690,12 @@
    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html"
   },
   {
-   "h": "At least 5 killed in separatist attack on Pakistan copper mine",
-   "w": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T12:42:45Z",
-   "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
-  },
-  {
    "h": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
    "w": "The Energy Minister, who is also CEO of QatarEnergy, said key expansions are being delayed because equipment cannot be shipped through the Strait of Hormuz.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-05T12:15:49Z",
    "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
-  },
-  {
-   "h": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-   "w": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T12:00:09Z",
-   "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1"
   },
   {
    "h": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
@@ -2687,22 +2714,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-05T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-  },
-  {
-   "h": "US pilot rescued after F-16 fighter jet downed near Iran",
-   "w": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-05T11:40:06Z",
-   "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1"
-  },
-  {
-   "h": "US gun sales surge after Democratic sweep of midterm elections",
-   "w": "Firearms industry benefits from fears of tighter gun laws as Trump administration eases decades-old restrictions",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-05T11:00:08Z",
-   "url": "https://www.ft.com/content/6544b52b-e122-4bd0-b7b2-bbe972438e4f"
   },
   {
    "h": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
@@ -2767,6 +2778,14 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
   },
   {
+   "h": "Federal Reserve Board announces approval of application by First Bancorp",
+   "w": "Federal Reserve Board announces approval of application by First Bancorp",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-04T21:30:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+  },
+  {
    "h": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
    "w": "Le tribunal judiciaire de Bobigny a relaxé le commissionnaire de transports et son ancien dirigeant, qui étaient poursuivis pour travail dissimulé et blessures involontaires à la suite d’un accident dont a été victime un salarié d’une entreprise de sous-traitance, lors d’une livraison en 2022.",
    "syms": [],
@@ -2799,22 +2818,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-04T19:29:18Z",
    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Aux Etats-Unis, le solde migratoire négatif contribue à la baisse du chômage",
-   "w": "En novembre, le chômage a baissé outre-Atlantique pour s’établir à 4 %, malgré la destruction de 6 000 emplois, selon le bureau des statistiques du travail.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:30:06Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/aux-etats-unis-le-solde-migratoire-negatif-contribue-a-la-baisse-du-chomage_6818296_3234.html"
-  },
-  {
-   "h": "Mettre à bas le « clientélisme » français et augmenter les salaires de 10 % : le big bang de l’économiste David Spector dans « Le Choc libéral-égalitaire »",
-   "w": "Dans son nouvel essai, le professeur d’économie avance un plan explosif, qui entend tout autant simplifier le cadre administratif que redistribuer la richesse. Il propose notamment de taxer le sol pour apporter de nouvelles recettes à l’Etat.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T18:00:13Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/04/mettre-a-bas-le-clientelisme-francais-et-augmenter-les-salaires-de-10-le-big-bang-de-l-economiste-david-spector-dans-le-choc-liberal-egalitaire_6818291_3232.html"
   },
   {
    "h": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -2978,6 +2981,14 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
   },
   {
+   "h": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "w": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-01T21:00:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+  },
+  {
    "h": "China’s communists have too much faith in the stock market",
    "w": "They see share prices as a test of their “performance legitimacy”",
    "syms": [],
@@ -3034,24 +3045,6 @@
    "src": "ECB — press releases",
    "ts": "2026-11-28T08:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
-  },
-  {
-   "h": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "w": "",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "ECB — press releases",
-   "ts": "2026-11-27T14:00:00Z",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
-  },
-  {
-   "h": "History’s warning lesson for Anthropic",
-   "w": "As tech stocks plunge, recall the fate of the East India Company",
-   "syms": [],
-   "src": "The Economist — Finance",
-   "ts": "2026-11-26T09:49:07Z",
-   "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic"
   }
  ],
  "summary": {
