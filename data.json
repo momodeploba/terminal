@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:37:38.190826Z",
+ "generated_at": "2026-12-06T18:24:27.117780Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -42,8 +42,8 @@
    "prev": 30.39,
    "chg": -2.45,
    "pct": -8.06,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (ASTS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
    "ts": "2026-12-04T21:00:00Z",
    "open": 29.17,
    "lo": 27.17,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46511.2617,
+   "p": 45960.1211,
    "prev": 43018.3359,
-   "chg": 3492.9258,
-   "pct": 8.12,
+   "chg": 2941.7852,
+   "pct": 6.84,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T17:37:38.190826Z",
+   "ts": "2026-12-06T18:24:27.117780Z",
    "open": 43019.6719,
    "lo": 42935.332,
    "hi": 47126.2266,
-   "vol": 43284303872,
+   "vol": 42082177024,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    46511.26
+    45973.91
    ]
   }
  },
@@ -963,7 +963,7 @@
    "earnEnd": 1801083600,
    "earnEst": false,
    "exDiv": 1802908800,
-   "divDate": 1796860800,
+   "divDate": 1804723200,
    "lastDiv": 0.98,
    "trailDiv": 3.71
   },
@@ -1211,7 +1211,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "exDiv": 1797206400,
-   "divDate": 1790553600,
+   "divDate": 1797897600,
    "lastDiv": 0.525,
    "trailDiv": 2.1
   },
@@ -1842,7 +1842,7 @@
    "earnEnd": 1801143000,
    "earnEst": false,
    "exDiv": 1799366400,
-   "divDate": 1794182400,
+   "divDate": 1802131200,
    "lastDiv": 0.87,
    "trailDiv": 3.48
   },
@@ -2204,6 +2204,38 @@
  ],
  "news": [
   {
+   "h": "The stock market has become impossible to value",
+   "w": "Soaring earnings are confounding the usual gauges",
+   "syms": [],
+   "src": "The Economist — Finance",
+   "ts": "2026-12-06T18:19:02Z",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
+  },
+  {
+   "h": "Un dirigeant de Progressive vend des actions pour 645.589$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T18:16:57Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-progressive-vend-des-actions-pour-645589-93CH-3724870"
+  },
+  {
+   "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "w": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T18:00:00Z",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Un administrateur de Chemung Financial vend des actions pour 369.737$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T17:46:49Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-chemung-financial-vend-des-actions-pour-369737-93CH-3724869"
+  },
+  {
    "h": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
    "w": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
    "syms": [],
@@ -2380,14 +2412,6 @@
    "url": "https://fr.investing.com/news/most-popular-news/trump-reclame-une-baisse-massive-des-taux-de-la-fed-quil-accuse-de-paralyser-limmobilier-3724859"
   },
   {
-   "h": "L’Ukraine et le FMI concluent un accord pour débloquer 1,6 milliard $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T15:23:21Z",
-   "url": "https://fr.investing.com/news/economy-news/lukraine-et-le-fmi-concluent-un-accord-pour-debloquer-16-milliard--3724858"
-  },
-  {
    "h": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
    "w": "CIA d’un côté, sécurité d’Etat de l’autre… Les deux premières puissances mondiales s’observent de près. Avec des priorités divergentes : l’une entend percer les mystères du Parti communiste, l’autre rattraper son retard sur le plan technologique.",
    "syms": [
@@ -2420,14 +2444,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-06T14:55:04Z",
    "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html"
-  },
-  {
-   "h": "Un directeur de Gladstone Commercial vend des actions pour 100.364$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T14:46:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-gladstone-commercial-vend-des-actions-pour-100364-93CH-3724855"
   },
   {
    "h": "Business secretary warns against laws to slow AI development",
@@ -2464,14 +2480,6 @@
    "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
   },
   {
-   "h": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
-   "w": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-06T13:50:35Z",
-   "url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html"
-  },
-  {
    "h": "UK business secretary rejects calls to regulate frontier AI models",
    "w": "Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release",
    "syms": [],
@@ -2486,6 +2494,14 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-06T13:30:06Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html"
+  },
+  {
+   "h": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+   "w": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-06T13:15:01Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html"
   },
   {
    "h": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
@@ -2510,6 +2526,30 @@
    "src": "BBC — Business",
    "ts": "2026-12-06T12:58:27Z",
    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T12:24:27.117780Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us"
+  },
+  {
+   "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T12:24:27.117780Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior"
+  },
+  {
+   "h": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T12:24:27.117780Z",
+   "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders"
   },
   {
    "h": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
@@ -2688,30 +2728,6 @@
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html"
   },
   {
-   "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T09:14:56.857548Z",
-   "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
-  },
-  {
-   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T09:14:56.857548Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
-  },
-  {
-   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T09:14:56.857548Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
-  },
-  {
    "h": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "w": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
    "syms": [],
@@ -2774,14 +2790,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T20:00:00Z",
    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "w": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T19:00:00Z",
-   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories"
   },
   {
    "h": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
@@ -3022,14 +3030,6 @@
    "src": "ECB — press releases",
    "ts": "2026-11-30T10:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
-  },
-  {
-   "h": "Boris Vujčić: Interview with Kurier",
-   "w": "",
-   "syms": [],
-   "src": "ECB — press releases",
-   "ts": "2026-11-28T08:00:00Z",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
   }
  ],
  "summary": {
