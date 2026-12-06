@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:11:38.604517Z",
+ "generated_at": "2026-12-06T22:04:19.069998Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -559,7 +559,7 @@
    "ts": "2026-12-04T22:30:00Z",
    "open": 1.0817,
    "lo": 1.0817,
-   "hi": 1.0824,
+   "hi": 1.0827,
    "h": [
     1.122826,
     1.114728,
@@ -582,7 +582,7 @@
     1.085847,
     1.08441,
     1.081315,
-    1.082368
+    1.082251
    ]
   },
   "USDJPY": {
@@ -593,11 +593,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-04T22:00:00Z",
-   "open": 160.925,
-   "lo": 160.471,
-   "hi": 161.149,
+   "open": 160.666,
+   "lo": 160.649,
+   "hi": 160.666,
    "h": [
-    158.36,
     157.5,
     158.29,
     157.98,
@@ -618,7 +617,8 @@
     159.61,
     160.71,
     160.58,
-    160.93
+    160.93,
+    160.65
    ]
   },
   "GBPUSD": {
@@ -654,7 +654,7 @@
     1.301524,
     1.301727,
     1.29658,
-    1.298381
+    1.298617
    ]
   },
   "DXY": {
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46572.7617,
+   "p": 46355.4805,
    "prev": 43018.3359,
-   "chg": 3554.4258,
-   "pct": 8.26,
+   "chg": 3337.1445,
+   "pct": 7.76,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T21:11:38.604517Z",
+   "ts": "2026-12-06T22:04:19.069998Z",
    "open": 43019.6719,
    "lo": 42935.332,
    "hi": 47126.2266,
-   "vol": 40803467264,
+   "vol": 39170981888,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    46572.76
+    46355.48
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5922,
+   "fpe": 18.5737,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -974,10 +974,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.8024,
-   "fpe": 18.5232,
-   "eps": 19.28,
-   "feps": 15.4072,
+   "pe": 14.9029,
+   "fpe": 18.6561,
+   "eps": 19.15,
+   "feps": 15.2974,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 48.1379,
-   "eps": 0.23,
-   "feps": 2.7423,
+   "fpe": 45.2951,
+   "eps": 0.24,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1126,7 +1126,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 573.9565
+   "pe_ns": 550.0416
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1178,10 +1178,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 21.3477,
-   "fpe": 17.5388,
-   "eps": 29.31,
-   "feps": 35.6752,
+   "pe": 20.6434,
+   "fpe": 17.5966,
+   "eps": 30.31,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1222,9 +1222,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 189.7836,
+   "fpe": 190.1844,
    "eps": 0.91,
-   "feps": 2.1638,
+   "feps": 2.1592,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1261,10 +1261,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 40.5083,
-   "fpe": 16.4066,
-   "eps": 7.83,
-   "feps": 19.3325,
+   "pe": 38.4461,
+   "fpe": 16.429,
+   "eps": 8.25,
+   "feps": 19.3061,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 48.0152,
-   "fpe": 39.285,
-   "eps": 2.64,
-   "feps": 3.2267,
+   "pe": 45.9275,
+   "fpe": 39.2652,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.6228,
+   "fpe": 25.624,
    "eps": 4.68,
-   "feps": 17.607,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.155,
+   "fpe": 25.1435,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1766,10 +1766,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 38.4496,
-   "fpe": 21.8839,
-   "eps": 32.12,
-   "feps": 56.4342,
+   "pe": 35.3059,
+   "fpe": 21.6737,
+   "eps": 34.98,
+   "feps": 56.9816,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1809,10 +1809,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 35.0872,
-   "fpe": 28.8088,
-   "eps": 19.04,
-   "feps": 23.1895,
+   "pe": 34.9587,
+   "fpe": 28.8442,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 511813255168,
    "pe": 49.7509,
-   "fpe": 17.8474,
+   "fpe": 17.8539,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,10 +1895,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.4745,
-   "fpe": 12.8816,
-   "eps": 13.72,
-   "feps": 16.4817,
+   "pe": 15.8322,
+   "fpe": 12.8223,
+   "eps": 13.41,
+   "feps": 16.5578,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1939,10 +1939,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 52.6962,
-   "fpe": 44.0958,
-   "eps": 20.97,
-   "feps": 25.06,
+   "pe": 53.2293,
+   "fpe": 44.1,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443129349,
@@ -1982,10 +1982,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 117.0526,
-   "fpe": 69.3334,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 119.4094,
+   "fpe": 69.9124,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2022,9 +2022,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0945,
+   "fpe": 18.0721,
    "eps": 3.76,
-   "feps": 6.0493,
+   "feps": 6.0568,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2108,8 +2108,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.19,
-   "feps": -1.6142,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2136,7 +2136,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -17.3092
+   "fpe_ns": -20.4813
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2151,13 +2151,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.9133,
-   "shares": 572600000,
-   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2209,6 +2204,72 @@
  ],
  "news": [
   {
+   "h": "Le PDG de Yum Brands, Christopher Turner, cède des actions pour 39.712$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T21:47:00Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-yum-brands-christopher-turner-cede-des-actions-pour-39712-93CH-3724891"
+  },
+  {
+   "h": "Un administrateur d’Aura Minerals déclare une vente d’actions de 2 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T21:32:22Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-daura-minerals-declare-une-vente-dactions-de-2-millions--93CH-3724890"
+  },
+  {
+   "h": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
+   "w": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T21:30:14Z",
+   "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
+  },
+  {
+   "h": "US F-16 downed near Iran was involved in friendly fire incident",
+   "w": "Military says pilot is in good condition after aircraft mistakenly targeted by another American plane over Strait of Hormuz",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T21:28:58Z",
+   "url": "https://www.ft.com/content/f5070568-0569-49c6-b226-f4d19dd751e6?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Le PDG d’une division de Yum Brands cède des actions pour 46.276$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T21:17:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dune-division-de-yum-brands-cede-des-actions-pour-46276-93CH-3724888"
+  },
+  {
+   "h": "Brazil’s Supreme Court clears path for possible cut to Bolsonaro’s sentence",
+   "w": "Justices affirm coup-related law that could shave years off prison terms of former president and his supporters",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T21:13:47Z",
+   "url": "https://www.ft.com/content/84ff22a1-6ee0-4362-b1ac-3bd3fcdb6f5e?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les milliardaires mondiaux s’enrichissent plus vite que leur nombre ne croît",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T21:09:52Z",
+   "url": "https://fr.investing.com/news/economy-news/les-milliardaires-mondiaux-senrichissent-plus-vite-que-leur-nombre-ne-croit-3724887"
+  },
+  {
+   "h": "La NSA américaine envisage des restrictions sur la recherche en cryptographie basée sur l’IA",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T21:09:01Z",
+   "url": "https://fr.investing.com/news/economy-news/la-nsa-americaine-envisage-des-restrictions-sur-la-recherche-en-cryptographie-basee-sur-lia-3724886"
+  },
+  {
    "h": "Un dirigeant de Wabtec cède des actions pour 775.417$",
    "w": "",
    "syms": [],
@@ -2225,14 +2286,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-06T20:36:32Z",
    "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
-  },
-  {
-   "h": "Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu",
-   "w": "Former military chief’s plan to be put to a Knesset vote in move that could herald end of current prime minister’s long tenure as leader",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T20:23:17Z",
-   "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
   },
   {
    "h": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
@@ -2327,14 +2380,6 @@
    "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value"
   },
   {
-   "h": "Un dirigeant de Progressive vend des actions pour 645.589$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T18:16:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-progressive-vend-des-actions-pour-645589-93CH-3724870"
-  },
-  {
    "h": "Washington the focus with Fed rate decision and shutdown threat",
    "w": "US government shutdown threat, Nobel Prizes awarded, GDP updates",
    "syms": [],
@@ -2357,14 +2402,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-06T17:57:45Z",
    "url": "https://www.ft.com/content/9fdd9880-79af-4188-8a1c-52a2c353ea73?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Un administrateur de Chemung Financial vend des actions pour 369.737$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T17:46:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-chemung-financial-vend-des-actions-pour-369737-93CH-3724869"
   },
   {
    "h": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
@@ -2407,36 +2444,12 @@
    "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
   },
   {
-   "h": "Standard Chartered suspend ses services bancaires numériques en Asie",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T17:13:53Z",
-   "url": "https://fr.investing.com/news/stock-market-news/standard-chartered-suspend-ses-services-bancaires-numeriques-en-asie-3724868"
-  },
-  {
    "h": "Senate Democratic leader Schumer to step down in 2028",
    "w": "New York politician has served 45 years in Congress and will lead party during Donald Trump’s last two years as president",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-06T17:10:06Z",
    "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Gregory M. Shepard cède des actions Atlas Energy Solutions pour 51.449$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T17:01:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/gregory-m-shepard-cede-des-actions-atlas-energy-solutions-pour-51449-93CH-3724866"
-  },
-  {
-   "h": "Un administrateur de Green Plains achète pour 105.840$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T17:01:41Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-green-plains-achete-pour-105840-dactions-ordinaires-93CH-3724865"
   },
   {
    "h": "Burnham prepares to defend bill that aligns some British laws with the EU",
@@ -2461,6 +2474,38 @@
    "src": "MarketWatch",
    "ts": "2026-12-06T16:30:00Z",
    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Nikon's new chipmaking tools to feature patterning tech from US company",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:04:19.069998Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company"
+  },
+  {
+   "h": "Japan's funding squeeze has researchers worried about future",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:04:19.069998Z",
+   "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-funding-squeeze-has-researchers-worried-about-future"
+  },
+  {
+   "h": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:04:19.069998Z",
+   "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders"
+  },
+  {
+   "h": "Japan's Watami bets on Subway expansion in pivot away from pubs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:04:19.069998Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs"
   },
   {
    "h": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
@@ -2517,14 +2562,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-06T15:11:38.604517Z",
    "url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
-  },
-  {
-   "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T15:11:38.604517Z",
-   "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
   },
   {
    "h": "Derrière l’affaire Nvidia, la bataille de l’espionnage s’accentue entre les Etats-Unis et la Chine",
@@ -2643,14 +2680,6 @@
    "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
   },
   {
-   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T13:26:18.465641Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
-  },
-  {
    "h": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
    "w": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
    "syms": [],
@@ -2675,44 +2704,12 @@
    "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T12:24:27.117780Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us"
-  },
-  {
-   "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T12:24:27.117780Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior"
-  },
-  {
    "h": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
    "w": "Les héritiers ont six mois pour déclarer la succession et régler les droits. De l’ouverture du testament à l’évaluation du patrimoine du défunt, le notaire joue un rôle-clé.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-06T12:00:13Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html"
-  },
-  {
-   "h": "Will the Fed drop any hints about the path of interest rates in 2027?",
-   "w": "Market Questions is the FT’s guide to the week ahead",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-06T12:00:07Z",
-   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1"
-  },
-  {
-   "h": "How Poland caught up with Japan and Britain",
-   "w": "Economic liberalisation has underpinned the nation’s quiet ascent",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-06T12:00:07Z",
-   "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1"
   },
   {
    "h": "Two British men freed after 18 years in Dubai prison",
