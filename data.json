@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:21:55.058974Z",
+ "generated_at": "2026-12-06T13:31:51.988086Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -517,8 +517,8 @@
    "prev": 6221.0098,
    "chg": -19.4697,
    "pct": -0.31,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^STOXX50E)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^STOXX50E) — last update failed",
    "ts": "2026-12-04T16:30:00Z",
    "open": 6218.3901,
    "lo": 6175.5698,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 45294.7305,
+   "p": 46657.9609,
    "prev": 43018.3359,
-   "chg": 2276.3945,
-   "pct": 5.29,
+   "chg": 3639.625,
+   "pct": 8.46,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T12:21:55.058974Z",
+   "ts": "2026-12-06T13:31:51.988086Z",
    "open": 43019.6719,
    "lo": 42935.332,
-   "hi": 45352.8945,
-   "vol": 54101749760,
+   "hi": 47126.2266,
+   "vol": 51243290624,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    45294.73
+    46659.05
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3341787594752,
    "pe": 23.4864,
-   "fpe": 18.5922,
+   "fpe": 18.5737,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -974,10 +974,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3508584841216,
-   "pe": 14.8024,
-   "fpe": 18.5232,
-   "eps": 19.28,
-   "feps": 15.4072,
+   "pe": 14.9029,
+   "fpe": 18.6561,
+   "eps": 19.15,
+   "feps": 15.2974,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1792836239360,
-   "fpe": 48.1379,
-   "eps": 0.23,
-   "feps": 2.7423,
+   "fpe": 45.2951,
+   "eps": 0.24,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1126,7 +1126,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 573.9565
+   "pe_ns": 550.0416
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1134,9 +1134,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6502470909952,
-   "pe": 14.4516,
-   "fpe": 16.0958,
+   "mcap": 6507309039616,
+   "pe": 14.4624,
+   "fpe": 16.1078,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1144,7 +1144,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.06,
+   "divYield": 5.056,
    "target": 30.0944,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -1178,10 +1178,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1599440158720,
-   "pe": 21.3477,
-   "fpe": 17.5388,
-   "eps": 29.31,
-   "feps": 35.6752,
+   "pe": 20.6434,
+   "fpe": 17.5966,
+   "eps": 30.31,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1222,9 +1222,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1623200104448,
-   "fpe": 189.7836,
+   "fpe": 190.1844,
    "eps": 0.91,
-   "feps": 2.1638,
+   "feps": 2.1592,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1261,10 +1261,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1514099965952,
-   "pe": 40.5083,
-   "fpe": 16.4066,
-   "eps": 7.83,
-   "feps": 19.3325,
+   "pe": 38.4461,
+   "fpe": 16.429,
+   "eps": 8.25,
+   "feps": 19.3061,
    "revTTM": 89103998976,
    "netIncome": 38264999936,
    "shares": 4773629865,
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 1003745312768,
-   "pe": 48.0152,
-   "fpe": 39.285,
-   "eps": 2.64,
-   "feps": 3.2267,
+   "pe": 45.9275,
+   "fpe": 39.2652,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 746666328064,
    "pe": 96.3974,
-   "fpe": 25.6228,
+   "fpe": 25.624,
    "eps": 4.68,
-   "feps": 17.607,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 804103847936,
    "pe": 34.9813,
-   "fpe": 25.155,
+   "fpe": 25.1435,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1724473215,
@@ -1766,10 +1766,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 475990884352,
-   "pe": 38.4496,
-   "fpe": 21.8839,
-   "eps": 32.12,
-   "feps": 56.4342,
+   "pe": 35.3059,
+   "fpe": 21.6737,
+   "eps": 34.98,
+   "feps": 56.9816,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1809,10 +1809,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 581997953024,
-   "pe": 35.0872,
-   "fpe": 28.8088,
-   "eps": 19.04,
-   "feps": 23.1895,
+   "pe": 34.9587,
+   "fpe": 28.8442,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 511813255168,
    "pe": 49.7509,
-   "fpe": 17.8474,
+   "fpe": 17.8539,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,10 +1895,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 414270652416,
-   "pe": 15.4745,
-   "fpe": 12.8816,
-   "eps": 13.72,
-   "feps": 16.4817,
+   "pe": 15.8322,
+   "fpe": 12.8223,
+   "eps": 13.41,
+   "feps": 16.5578,
    "revTTM": 226256994304,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1939,10 +1939,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 489675653120,
-   "pe": 52.6962,
-   "fpe": 44.0958,
-   "eps": 20.97,
-   "feps": 25.06,
+   "pe": 53.2293,
+   "fpe": 44.1,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443129349,
@@ -1982,10 +1982,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 428697812992,
-   "pe": 117.0526,
-   "fpe": 69.3334,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 119.4094,
+   "fpe": 69.9124,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2022,9 +2022,9 @@
    "ccy": "USD",
    "mcap": 431540371456,
    "pe": 29.1117,
-   "fpe": 18.0945,
+   "fpe": 18.0721,
    "eps": 3.76,
-   "feps": 6.0493,
+   "feps": 6.0568,
    "revTTM": 66958999552,
    "netIncome": 14958999552,
    "shares": 3942448184,
@@ -2108,8 +2108,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11196340224,
-   "eps": -2.19,
-   "feps": -1.6142,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2136,7 +2136,7 @@
    "earnEnd": 1803934800,
    "earnEst": false,
    "trailDiv": 0.0,
-   "fpe_ns": -17.3092
+   "fpe_ns": -20.4813
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2151,13 +2151,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.9133,
-   "shares": 572600000,
-   "divYield": 2.595,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2209,12 +2204,102 @@
  ],
  "news": [
   {
+   "h": "La biscuiterie La Mère Poulard se met aux sablés apéritifs",
+   "w": "Reprise il y a un an par l’ancien patron des bonbons Têtes Brulées, la célèbre biscuiterie La Mère Poulard se diversifie dans les sablés apéritifs.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T13:30:06Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html"
+  },
+  {
+   "h": "« Plutôt que de pourchasser les oligarques, nous devons nous demander comment ces fortunes colossales se constituent, puis modifier les règles qui les permettent »",
+   "w": "La fiscalité sur les milliardaires n’est pas suffisante pour corriger les inégalités extrêmes, affirme l’économiste Mariana Mazzucato, dans une tribune au « Monde ». Elle appelle à une « pré-distribution » afin que, en amont l’Etat, les travailleurs et la société partagent équitablement la richesse qu’ils contribuent à créer.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T13:00:04Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent-puis-modifier-les-regles-qui-les-permettent_6818814_3232.html"
+  },
+  {
+   "h": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+   "w": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T13:00:00Z",
+   "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Cardano 10% face à la confiance des investisseurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T12:34:08Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/cardano--10-face-a-la-confiance-des-investisseurs-3724850"
+  },
+  {
+   "h": "Ethereum 11% face à la domination des acheteurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T12:33:06Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/ethereum--11-face-a-la-domination-des-acheteurs-3724848"
+  },
+  {
+   "h": "Authentic Brands Group prépare une introduction en bourse à New York valorisée entre 25 et 30 milliards de dollars",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T12:32:49Z",
+   "url": "https://fr.investing.com/news/stock-market-news/authentic-brands-group-prepare-une-introduction-en-bourse-a-new-york-valorisee-entre-25-et-30-milliards-de-dollars-3724849"
+  },
+  {
+   "h": "Bitcoin 10% dans un marché optimiste",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T12:31:08Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/bitcoin--10-dans-un-marche-optimiste-3724847"
+  },
+  {
+   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T12:30:00Z",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+  },
+  {
    "h": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
    "w": "Les héritiers ont six mois pour déclarer la succession et régler les droits. De l’ouverture du testament à l’évaluation du patrimoine du défunt, le notaire joue un rôle-clé.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-06T12:00:13Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html"
+  },
+  {
+   "h": "Will the Fed drop any hints about the path of interest rates in 2027?",
+   "w": "Market Questions is the FT’s guide to the week ahead",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-06T12:00:07Z",
+   "url": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1"
+  },
+  {
+   "h": "How Poland caught up with Japan and Britain",
+   "w": "Economic liberalisation has underpinned the nation’s quiet ascent",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-06T12:00:07Z",
+   "url": "https://www.ft.com/content/246093b5-dd81-4a2b-ad96-4284ddbbb29e?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The US Fed should hold its nerve on inflation",
+   "w": "But rate-setters need to be increasingly wary of aggravating market ructions",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-06T12:00:07Z",
+   "url": "https://www.ft.com/content/cb30452c-ea09-4462-aa6d-b025c1bbe3e8?syn-25a6b1a6=1"
   },
   {
    "h": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
@@ -2241,6 +2326,14 @@
    "src": "Investing.com France",
    "ts": "2026-12-06T11:17:15Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-president-executif-de-dte-energy-cede-des-actions-pour-138-m-93CH-3724844"
+  },
+  {
+   "h": "Trump is running out of time in Iran as Democrats vow to defund his war",
+   "w": "Lawmakers in new Congress could force a US withdrawal by blocking funds",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T11:12:24Z",
+   "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1"
   },
   {
    "h": "Rimini Street bondit de 63% après le signal de Juste Valeur d’InvestingPro",
@@ -2339,22 +2432,6 @@
    "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
   },
   {
-   "h": "Des drones ukrainiens frappent une usine russe lors d’une escalade des attaques",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T10:20:44Z",
-   "url": "https://fr.investing.com/news/economy-news/des-drones-ukrainiens-frappent-une-usine-russe-lors-dune-escalade-des-attaques-3724836"
-  },
-  {
-   "h": "Stephen Case achète pour 56.000$ d’actions Maui Land & Pineapple",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T10:16:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/stephen-case-achete-pour-56000-dactions-maui-land--pineapple-93CH-3724835"
-  },
-  {
    "h": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
    "w": "Pour corriger les failles originelles de la zone euro, il faut développer des fonds d’investissement communs et créer une véritable union des marchés de capitaux, plaide l’économiste Jean-Paul Pollin, dans une tribune au « Monde ».",
    "syms": [
@@ -2373,14 +2450,6 @@
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html"
   },
   {
-   "h": "La Chine détecte des problèmes de conformité IA dans plus de 60% des entreprises inspectées",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T09:42:12Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-detecte-des-problemes-de-conformite-ia-dans-plus-de-60-des-entreprises-inspectees-3724833"
-  },
-  {
    "h": "Dubai releases British businessman detained for 18 years",
    "w": "High-profile detention had posed possible obstacle to support for UAE diplomat to lead UN",
    "syms": [],
@@ -2389,20 +2458,36 @@
    "url": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251?syn-25a6b1a6=1"
   },
   {
-   "h": "La Banque du Japon informe le gouvernement de son intention de relever les taux à 1,5%",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T09:05:02Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-banque-du-japon-informe-le-gouvernement-de-son-intention-de-relever-les-taux-a-15-3724831"
-  },
-  {
    "h": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
    "w": "Australian and two South Africans among the fatalities at the project part-owned by Canada’s Barrick",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-06T08:03:46Z",
    "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Japan's funding squeeze has researchers worried about future",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T07:31:51.988086Z",
+   "url": "https://asia.nikkei.com/spotlight/datawatch/japan-s-funding-squeeze-has-researchers-worried-about-future"
+  },
+  {
+   "h": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T07:31:51.988086Z",
+   "url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
+  },
+  {
+   "h": "South Korea's public-private push brings 'resting' youth back to work",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T07:31:51.988086Z",
+   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
   },
   {
    "h": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
@@ -2498,44 +2583,12 @@
    "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
   },
   {
-   "h": "China’s EV triumph hammers Germany’s once-mighty unions",
-   "w": "Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-06T05:00:15Z",
-   "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Le Pen to meet Meloni in surprise rapprochement",
-   "w": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T05:00:15Z",
-   "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The global truth behind the ‘Sister’ TV sketch",
-   "w": "Worldwide reaction to US comedy show skit on elderly care suggests there are many other problems to uncover",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T05:00:14Z",
-   "url": "https://www.ft.com/content/c103e2cf-18ed-4bd8-b67b-1a7c26e82248?syn-25a6b1a6=1"
-  },
-  {
    "h": "Les enseignants « Kleenex bac + 8 », vacataires à l’université : « On finit par penser qu’il est normal d’être sous le seuil de pauvreté »",
    "w": "Un collectif, créé en septembre, dénonce la précarité subie par de jeunes chercheurs dans l’enseignement supérieur. La rémunération des vacataires, versée avec des mois de retard, peut être inférieure au smic horaire, alors qu’ils assurent en moyenne 20 % du nombre d’heures de cours délivrées.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-06T05:00:13Z",
    "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html"
-  },
-  {
-   "h": "The mighty dollar is back",
-   "w": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-06T05:00:07Z",
-   "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
   },
   {
    "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
@@ -2562,30 +2615,6 @@
    "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
   },
   {
-   "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T03:39:45.155595Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior"
-  },
-  {
-   "h": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T03:39:45.155595Z",
-   "url": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders"
-  },
-  {
-   "h": "Japan's Watami bets on Subway expansion in pivot away from pubs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T03:39:45.155595Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japan-s-watami-bets-on-subway-expansion-in-pivot-away-from-pubs"
-  },
-  {
    "h": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "w": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
    "syms": [],
@@ -2600,14 +2629,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-06T00:57:49Z",
    "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T22:00:00Z",
-   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
   },
   {
    "h": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
@@ -2768,14 +2789,6 @@
    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories"
   },
   {
-   "h": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "w": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-05T13:30:00Z",
-   "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories"
-  },
-  {
    "h": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
    "w": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
    "syms": [],
@@ -2798,22 +2811,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-05T10:59:40Z",
    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Le tour du monde en avion privé, un tourisme très polluant pour voyageurs très riches",
-   "w": "Ces périples proposés par plusieurs compagnies se portent bien en dépit de leur impact sur le réchauffement climatique. Durant vingt et un jours, ils emmènent leurs clients de l’Ile de Pâques aux temples d’Angkor.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-05T10:15:06Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/05/le-tour-du-monde-en-avion-prive-un-tourisme-tres-polluant-pour-voyageurs-tres-riches_6818546_3234.html"
-  },
-  {
-   "h": "Patrick Artus : « C’est une double crise financière qu’il faut aujourd’hui redouter dans les pays de l’OCDE »",
-   "w": "L’emballement des investissements dans l’IA menace de déclencher une crise financière sur le marché action et sur les dettes publiques qui se nourriraient mutuellement, constate l’économiste dans sa chronique au « Monde ».",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-05T09:15:04Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/05/patrick-artus-c-est-une-double-crise-financiere-qu-il-faut-aujourd-hui-redouter-dans-les-pays-de-l-ocde_6818537_3232.html"
   },
   {
    "h": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
