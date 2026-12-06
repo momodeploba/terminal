@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:50:11.739350Z",
+ "generated_at": "2026-12-06T02:41:47.298681Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 43352.75,
+   "p": 43759.5898,
    "prev": 45358.2891,
-   "chg": -2005.5391,
-   "pct": -4.42,
+   "chg": -1598.6992,
+   "pct": -3.52,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T01:50:11.739350Z",
+   "ts": "2026-12-06T02:41:47.298681Z",
    "open": 43019.6719,
    "lo": 42935.332,
-   "hi": 43564.4219,
-   "vol": 76963733504,
+   "hi": 43703.9648,
+   "vol": 73396740096,
    "h": [
     64128.05,
     65305.06,
@@ -834,7 +834,7 @@
     58867.99,
     52760.89,
     45358.29,
-    43352.75
+    43768.84
    ]
   }
  },
@@ -2208,6 +2208,30 @@
  ],
  "news": [
   {
+   "h": "Le PDG de Ciena, Gary Smith, cède des actions pour 859.935$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T02:31:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-ciena-gary-smith-cede-des-actions-pour-859935-93CH-3724795"
+  },
+  {
+   "h": "Le BPA de Imperial Petroleum a dépassé les attentes de 0,57$, le CA a surpassé les prévisions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T02:11:31Z",
+   "url": "https://fr.investing.com/news/earnings/le-bpa-de-imperial-petroleum-a-depasse-les-attentes-de-057-le-ca--a-surpasse-les-previsions-3724792"
+  },
+  {
+   "h": "Les grands gestionnaires de fonds chinois diversifient leurs portefeuilles après la chute des valeurs tech",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T01:43:35Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-grands-gestionnaires-de-fonds-chinois-diversifient-leurs-portefeuilles-apres-la-chute-des-valeurs-tech-3724790"
+  },
+  {
    "h": "Le Pentagone réclame 45 milliards $ pour reconstituer ses stocks de munitions",
    "w": "",
    "syms": [],
@@ -2272,30 +2296,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/bank-of-america-cede-40003-de-parts-de-nuveen-municipal-credit-93CH-3724781"
   },
   {
-   "h": "Un vice-président de RGC Resources achète des actions ordinaires pour 299$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T00:16:29Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-vicepresident-de-rgc-resources-achete-des-actions-ordinaires-pour-299-93CH-3724780"
-  },
-  {
-   "h": "Un vice-président de RGC Resources achète des actions pour 149$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T00:16:27Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-vicepresident-de-rgc-resources-achete-des-actions-pour-149-93CH-3724779"
-  },
-  {
-   "h": "Le PDG de RB Global cède des actions pour 489.295$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T00:01:41Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-rb-global-cede-des-actions-pour-489295-93CH-3724777"
-  },
-  {
    "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
    "syms": [],
@@ -2326,6 +2326,40 @@
    "src": "Financial Times — World",
    "ts": "2026-12-05T21:07:45Z",
    "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T20:41:47.298681Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover"
+  },
+  {
+   "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T20:41:47.298681Z",
+   "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
+  },
+  {
+   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T20:41:47.298681Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
+  },
+  {
+   "h": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-05T20:41:47.298681Z",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
   },
   {
    "h": "Mercedes workers agree longer hours to avoid closure of German plants",
@@ -2366,14 +2400,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-05T19:50:11.739350Z",
    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end"
-  },
-  {
-   "h": "China AI companies scramble for domestic chips as US clamps down",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T19:50:11.739350Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
   },
   {
    "h": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
@@ -2466,36 +2492,12 @@
    "url": "https://asia.nikkei.com/business/media-entertainment/mitsubishi-sega-and-tomy-to-launch-us-capsule-toy-business"
   },
   {
-   "h": "Flower power: How to see Chiang Mai in full bloom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T17:41:40.457908Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom"
-  },
-  {
    "h": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
    "w": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T17:10:42Z",
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html"
-  },
-  {
-   "h": "South Korea's public-private push brings 'resting' youth back to work",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T16:59:46.364085Z",
-   "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
-  },
-  {
-   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-05T16:59:46.364085Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
   },
   {
    "h": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
