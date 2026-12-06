@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:36:24.944887Z",
+ "generated_at": "2026-12-06T11:28:56.639497Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -626,8 +626,8 @@
    "prev": 1.3017,
    "chg": -0.0029,
    "pct": -0.22,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
    "ts": "2026-12-04T22:30:00Z",
    "open": 1.2988,
    "lo": 1.2988,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 44754.3984,
+   "p": 45046.6289,
    "prev": 43018.3359,
-   "chg": 1736.0625,
-   "pct": 4.04,
+   "chg": 2028.293,
+   "pct": 4.71,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T10:36:24.944887Z",
+   "ts": "2026-12-06T11:28:56.639497Z",
    "open": 43019.6719,
    "lo": 42935.332,
-   "hi": 44931.457,
-   "vol": 61650210816,
+   "hi": 45202.8359,
+   "vol": 56900612096,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    44754.4
+    45046.63
    ]
   }
  },
@@ -1134,9 +1134,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6512147169280,
-   "pe": 14.4731,
-   "fpe": 16.1198,
+   "mcap": 6497632780288,
+   "pe": 14.4409,
+   "fpe": 16.0838,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1144,7 +1144,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.052,
+   "divYield": 5.063,
    "target": 30.0944,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -2204,6 +2204,100 @@
  ],
  "news": [
   {
+   "h": "Le président exécutif de DTE Energy cède des actions pour 1,38 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T11:17:15Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-president-executif-de-dte-energy-cede-des-actions-pour-138-m-93CH-3724844"
+  },
+  {
+   "h": "Rimini Street bondit de 63% après le signal de Juste Valeur d’InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T11:12:05Z",
+   "url": "https://fr.investing.com/news/investment-ideas/rimini-street-bondit-de-63-apres-le-signal-de-juste-valeur-dinvestingpro-93CH-3724843"
+  },
+  {
+   "h": "Two British men freed after 18 years in Dubai prison",
+   "w": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-06T11:04:08Z",
+   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "La Juste Valeur d’InvestingPro avait identifié CNL comme surévalué avant une chute de 44 %",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T11:03:56Z",
+   "url": "https://fr.investing.com/news/investment-ideas/la-juste-valeur-dinvestingpro-avait-identifie-cnl-comme-surevalue-avant-une-chute-de-44--93CH-3724842"
+  },
+  {
+   "h": "« Au lieu de réfléchir aux défauts de l’euro, on s’en prend aux fonctionnaires, aux pauvres et à la protection sociale »",
+   "w": "La monnaie unique de la zone euro n’est pas neutre, mais parler de ce problème est tabou dans le débat public, accuse l’économiste Michaël Lainé, dans une tribune au « Monde ». Pour lui, l’architecture monétaire européenne asphyxie nos finances publiques et nuit à notre compétitivité.",
+   "syms": [
+    "EURUSD"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T11:00:10Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/au-lieu-de-reflechir-aux-defauts-de-l-euro-on-s-en-prend-aux-fonctionnaires-aux-pauvres-et-a-la-protection-sociale_6818801_3232.html"
+  },
+  {
+   "h": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+   "w": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-06T11:00:07Z",
+   "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1"
+  },
+  {
+   "h": "David Ellison’s prized Warner Bros is having a bad year at the box office",
+   "w": "The studio at the centre of the $111bn Hollywood takeover has produced a series of expensive flops",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-06T11:00:07Z",
+   "url": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1"
+  },
+  {
+   "h": "A Wall Street flame-thrower learns the art of diplomacy",
+   "w": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
+   "syms": [
+    "SPX"
+   ],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-06T11:00:07Z",
+   "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Nvidia face un risque de retraitement comptable lié à Megaspeed",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T10:58:17Z",
+   "url": "https://fr.investing.com/news/company-news/nvidia-face-un-risque-de-retraitement-comptable-lie-a-megaspeed-3724840"
+  },
+  {
+   "h": "Le directeur de L.B. Foster Gregory Lippard cède des actions pour 517.829$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T10:47:22Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-lb-foster-gregory-lippard-cede-des-actions-pour-517829-93CH-3724839"
+  },
+  {
+   "h": "Viva Industries achète pour 120.000$ d’actions Rainmaker Worldwide",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T10:31:35Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/viva-industries-achete-pour-120000-dactions-rainmaker-worldwide-93CH-3724838"
+  },
+  {
    "h": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
    "w": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
    "syms": [
@@ -2256,20 +2350,20 @@
    "url": "https://fr.investing.com/news/economy-news/la-chine-detecte-des-problemes-de-conformite-ia-dans-plus-de-60-des-entreprises-inspectees-3724833"
   },
   {
+   "h": "Dubai releases British businessman detained for 18 years",
+   "w": "High-profile detention had posed possible obstacle to support for UAE diplomat to lead UN",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-06T09:17:02Z",
+   "url": "https://www.ft.com/content/7bd7a57f-2c6a-45a2-a309-85cddc13a251?syn-25a6b1a6=1"
+  },
+  {
    "h": "La Banque du Japon informe le gouvernement de son intention de relever les taux à 1,5%",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-06T09:05:02Z",
    "url": "https://fr.investing.com/news/stock-market-news/la-banque-du-japon-informe-le-gouvernement-de-son-intention-de-relever-les-taux-a-15-3724831"
-  },
-  {
-   "h": "La Corée du Nord salue le renforcement de ses liens avec la Chine après la visite de Kim à Pékin",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T08:19:52Z",
-   "url": "https://fr.investing.com/news/economy-news/la-coree-du-nord-salue-le-renforcement-de-ses-liens-avec-la-chine-apres-la-visite-de-kim-a-pekin-3724828"
   },
   {
    "h": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
@@ -2280,54 +2374,6 @@
    "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
   },
   {
-   "h": "Un administrateur de Ceribell vend des actions pour 736.981$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T08:02:30Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-ceribell-vend-des-actions-pour-736981-93CH-3724827"
-  },
-  {
-   "h": "Un dirigeant de Talen Energy cède des actions pour 5,6 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T08:02:16Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-talen-energy-cede-des-actions-pour-56-millions--93CH-3724826"
-  },
-  {
-   "h": "Le PDG d’Iron Mountain cède des actions pour 4,08 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:47:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-diron-mountain-cede-des-actions-pour-408-millions--93CH-3724824"
-  },
-  {
-   "h": "Un dirigeant de Talen Energy cède des actions pour 5,66 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:47:15Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-talen-energy-cede-des-actions-pour-566-millions--93CH-3724822"
-  },
-  {
-   "h": "Le PDG d’Extreme Networks cède des actions pour 546.753$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:46:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dextreme-networks-cede-des-actions-pour-546753-93CH-3724821"
-  },
-  {
-   "h": "Two British men freed after 18 years in Dubai prison",
-   "w": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-06T07:34:17Z",
-   "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "h": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
    "w": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
    "syms": [],
@@ -2336,12 +2382,30 @@
    "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
   },
   {
-   "h": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-   "w": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+   "h": "Bean-to-bar chocolate booms in New Zealand",
+   "w": "",
    "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-06T06:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T05:28:56.639497Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand"
+  },
+  {
+   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T05:28:56.639497Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
+  },
+  {
+   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T05:28:56.639497Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
   },
   {
    "h": "Could Buffett have thrived in a post-American world?",
@@ -2411,44 +2475,12 @@
    "url": "https://www.lemonde.fr/campus/article/2026/12/06/les-enseignants-kleenex-bac-8-vacataires-a-l-universite-on-finit-par-penser-qu-il-est-normal-d-etre-sous-le-seuil-de-pauvrete_6818774_4401467.html"
   },
   {
-   "h": "How the US dollar’s ‘yield supremacy’ shook off the bears",
-   "w": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+   "h": "The mighty dollar is back",
+   "w": "AI boom and a reversal in US interest rate expectations drive sharp turnaround in the greenback",
    "syms": [],
    "src": "Financial Times — Markets",
    "ts": "2026-12-06T05:00:07Z",
    "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Can France’s biggest private equity firm preserve its independence?",
-   "w": "Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-06T05:00:07Z",
-   "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1"
-  },
-  {
-   "h": "BCG ties promotions to Saudi relocation for Dubai staff",
-   "w": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-06T05:00:07Z",
-   "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Luxury turnarounds borrow from the bog-standard kind",
-   "w": "The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-06T05:00:07Z",
-   "url": "https://www.ft.com/content/7f23751b-fa86-41e1-826e-1092eddcef8d?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The struggle for the City of London’s soul",
-   "w": "It is Britain’s oldest, and arguably strangest, council. Many of its officials believe it now needs to decide what it stands for",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T05:00:07Z",
-   "url": "https://www.ft.com/content/20c107b1-5ea3-412a-bb24-0504aab2c93a?syn-25a6b1a6=1"
   },
   {
    "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
@@ -2523,30 +2555,6 @@
    "url": "https://asia.nikkei.com/business/transportation/south-korea-s-public-private-push-brings-resting-youth-back-to-work"
   },
   {
-   "h": "Flower power: How to see Chiang Mai in full bloom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T02:48:24.757460Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/flower-power-how-to-see-chiang-mai-in-full-bloom"
-  },
-  {
-   "h": "Shanghai-style rice cakes find fans in Japan after Korean makeover",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T01:59:38.160788Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/shanghai-style-rice-cakes-find-fans-in-japan-after-korean-makeover"
-  },
-  {
-   "h": "Mexico's Sheinbaum wins praise in China for economy-class APEC trip",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T01:59:38.160788Z",
-   "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
-  },
-  {
    "h": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "w": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
    "syms": [],
@@ -2577,6 +2585,16 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-05T21:33:46Z",
    "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+  },
+  {
+   "h": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "w": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T21:18:36Z",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
   },
   {
    "h": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -2685,6 +2703,16 @@
    "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html"
   },
   {
+   "h": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+   "w": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-05T13:52:30Z",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+  },
+  {
    "h": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
    "w": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
    "syms": [],
@@ -2743,16 +2771,6 @@
    "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html"
   },
   {
-   "h": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-   "w": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
-  },
-  {
    "h": "Keep AI under human control or risk extinction, Anthropic investor warns",
    "w": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
    "syms": [],
@@ -2783,14 +2801,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-05T05:00:43Z",
    "url": "https://www.lemonde.fr/m-perso/article/2026/12/05/butter-tourism-comment-le-beurre-francais-est-devenu-le-plaisir-gourmet-que-les-touristes-s-arrachent_6818511_4497916.html"
-  },
-  {
-   "h": "Faut-il assurer ses achats de smartphone ou d’électroménager ?",
-   "w": "L’intérêt d’une assurance complémentaire varie selon le bien, son usage ainsi que les protections dont l’acheteur dispose déjà, explique Olivier Moustacakis, cofondateur d’Assurland.com",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-05T05:00:25Z",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/05/faut-il-assurer-ses-achats-de-smartphone-ou-d-electromenager_6818507_1657007.html"
   },
   {
    "h": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
