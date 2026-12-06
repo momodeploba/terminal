@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:04:19.069998Z",
+ "generated_at": "2026-12-06T22:51:22.110165Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -559,7 +559,7 @@
    "ts": "2026-12-04T22:30:00Z",
    "open": 1.0817,
    "lo": 1.0817,
-   "hi": 1.0827,
+   "hi": 1.083,
    "h": [
     1.122826,
     1.114728,
@@ -582,7 +582,7 @@
     1.085847,
     1.08441,
     1.081315,
-    1.082251
+    1.082368
    ]
   },
   "USDJPY": {
@@ -594,8 +594,8 @@
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-04T22:00:00Z",
    "open": 160.666,
-   "lo": 160.649,
-   "hi": 160.666,
+   "lo": 160.625,
+   "hi": 160.68,
    "h": [
     157.5,
     158.29,
@@ -618,7 +618,7 @@
     160.71,
     160.58,
     160.93,
-    160.65
+    160.64
    ]
   },
   "GBPUSD": {
@@ -631,7 +631,7 @@
    "ts": "2026-12-04T22:30:00Z",
    "open": 1.2988,
    "lo": 1.2978,
-   "hi": 1.2988,
+   "hi": 1.299,
    "h": [
     1.345605,
     1.336041,
@@ -654,20 +654,20 @@
     1.301524,
     1.301727,
     1.29658,
-    1.298617
+    1.298533
    ]
   },
   "DXY": {
    "p": 104.945,
-   "prev": 105.04,
-   "chg": -0.095,
-   "pct": -0.09,
-   "st": "EOD",
+   "prev": 104.9,
+   "chg": 0.045,
+   "pct": 0.04,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-04T22:00:00Z",
-   "open": 105.12,
+   "ts": "2026-12-06T22:15:00Z",
+   "open": 104.945,
    "lo": 104.65,
-   "hi": 105.31,
+   "hi": 105.308,
    "h": [
     102.3,
     101.65,
@@ -688,7 +688,8 @@
     104.72,
     104.84,
     105.04,
-    104.9
+    104.9,
+    104.94
    ]
   },
   "XAU": {
@@ -797,17 +798,17 @@
    ]
   },
   "BTC": {
-   "p": 46355.4805,
+   "p": 45630.5195,
    "prev": 43018.3359,
-   "chg": 3337.1445,
-   "pct": 7.76,
+   "chg": 2612.1836,
+   "pct": 6.07,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T22:04:19.069998Z",
+   "ts": "2026-12-06T22:51:22.110165Z",
    "open": 43019.6719,
    "lo": 42935.332,
    "hi": 47126.2266,
-   "vol": 39170981888,
+   "vol": 40654548992,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +831,7 @@
     52760.89,
     45358.29,
     43018.34,
-    46355.48
+    45630.52
    ]
   }
  },
@@ -2204,6 +2205,30 @@
  ],
  "news": [
   {
+   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-06T22:46:00Z",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le PDG de Peapack-Gladstone cède 17$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T22:32:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-peapackgladstone-cede-17-dactions-de-la-societe-93CH-3724893"
+  },
+  {
+   "h": "La présidente d’Essential Utilities vend des actions pour 150.800$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T22:31:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-presidente-dessential-utilities-vend-des-actions-pour-150800-93CH-3724892"
+  },
+  {
    "h": "Le PDG de Yum Brands, Christopher Turner, cède des actions pour 39.712$",
    "w": "",
    "syms": [],
@@ -2228,8 +2253,8 @@
    "url": "https://www.ft.com/content/eac8f57d-7651-45ce-8bb8-2742109e5ed6"
   },
   {
-   "h": "US F-16 downed near Iran was involved in friendly fire incident",
-   "w": "Military says pilot is in good condition after aircraft mistakenly targeted by another American plane over Strait of Hormuz",
+   "h": "Downed US F-16 was mistakenly shot down by American aircraft",
+   "w": "Military says pilot is in good condition after friendly fire incident over Strait of Hormuz",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-06T21:28:58Z",
@@ -2278,6 +2303,14 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-wabtec-cede-des-actions-pour-775417-93CH-3724884"
   },
   {
+   "h": "Six things we learnt from the Man City ruling",
+   "w": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-06T20:41:00Z",
+   "url": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1"
+  },
+  {
    "h": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
    "w": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
    "syms": [
@@ -2316,22 +2349,6 @@
    "url": "https://fr.investing.com/news/economy-news/la-bce--une-hausse-des-taux-en-decembre--probablement-necessaire--3724880"
   },
   {
-   "h": "Une administratrice de Teradyne vend des actions pour 40.313$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T19:31:59Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-administratrice-de-teradyne-vend-des-actions-pour-40313-93CH-3724876"
-  },
-  {
-   "h": "Citi explique ce que les gérants de fonds achètent d’ici fin 2026",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T19:30:10Z",
-   "url": "https://fr.investing.com/news/stock-market-news/citi-explique-ce-que-les-gerants-de-fonds-achetent-dici-fin-2026-3724875"
-  },
-  {
    "h": "Marché du timbre : l’Autriche, la Guyane britannique et la France en vedette en Suisse",
    "w": "David Feldman organise du 7 au 10 décembre, à proximité du lac de Genève, des ventes aux enchères qui verront la dispersion de près de 6 000 lots, dont quelques estimations à six chiffres, la plus élevée revenant à une série de quatre timbres de Saint-Pierre-et-Miquelon.",
    "syms": [],
@@ -2340,12 +2357,12 @@
    "url": "https://www.lemonde.fr/mondephilatelique/article/2026/12/06/marche-du-timbre-l-autriche-la-guyane-britannique-et-la-france-en-vedette-en-suisse_6818860_5470897.html"
   },
   {
-   "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-   "w": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+   "h": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "w": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-06T19:15:00Z",
-   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories"
+   "src": "BBC — Business",
+   "ts": "2026-12-06T18:46:09Z",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
@@ -2458,6 +2475,30 @@
    "src": "Financial Times — World",
    "ts": "2026-12-06T16:59:54Z",
    "url": "https://www.ft.com/content/e45b174a-d65c-48ef-9316-b0dee27bd7ef?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:51:22.110165Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us"
+  },
+  {
+   "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:51:22.110165Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/tokyo-hotel-to-echo-1933-isetan-store-s-art-deco-exterior"
+  },
+  {
+   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T16:51:22.110165Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
   },
   {
    "h": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
@@ -2632,14 +2673,6 @@
    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-to-let-drone-developers-use-defense-training-sites-for-testing"
   },
   {
-   "h": "Bean-to-bar chocolate booms in New Zealand",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T14:18:39.883368Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand"
-  },
-  {
    "h": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
    "w": "AI’s giant role in markets and the economy mean it has big implications on the job market, inflation and interest rates.",
    "syms": [],
@@ -2648,36 +2681,12 @@
    "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
   },
   {
-   "h": "UK business secretary rejects calls to regulate frontier AI models",
-   "w": "Jonathan Reynolds said it would be ‘counter-productive’ to make it a legal requirement for companies to have models independently tested before release",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-06T13:50:04Z",
-   "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116?syn-25a6b1a6=1"
-  },
-  {
    "h": "La biscuiterie La Mère Poulard se met aux sablés apéritifs",
    "w": "Reprise il y a un an par l’ancien patron des bonbons Têtes Brulées, la célèbre biscuiterie La Mère Poulard se diversifie dans les sablés apéritifs.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-06T13:30:06Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html"
-  },
-  {
-   "h": "China's trend inflation turns negative, IMF research shows",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T13:26:18.465641Z",
-   "url": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows"
-  },
-  {
-   "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T13:26:18.465641Z",
-   "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
   },
   {
    "h": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
@@ -2872,14 +2881,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-04T19:29:18Z",
    "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "w": "Economists had expected the economy to add 90,000 in the month.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-04T14:59:42Z",
-   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
