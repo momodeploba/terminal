@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:39:45.155595Z",
+ "generated_at": "2026-12-06T10:36:24.944887Z",
  "quotes": {
   "NVDA": {
    "p": 138.81,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 44201.4102,
+   "p": 44754.3984,
    "prev": 43018.3359,
-   "chg": 1183.0742,
-   "pct": 2.75,
+   "chg": 1736.0625,
+   "pct": 4.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-06T09:39:45.155595Z",
+   "ts": "2026-12-06T10:36:24.944887Z",
    "open": 43019.6719,
    "lo": 42935.332,
-   "hi": 44387.2852,
-   "vol": 63846051840,
+   "hi": 44931.457,
+   "vol": 61650210816,
    "h": [
     65305.06,
     64855.84,
@@ -830,7 +830,7 @@
     52760.89,
     45358.29,
     43018.34,
-    44201.41
+    44754.4
    ]
   }
  },
@@ -1134,9 +1134,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6507309039616,
-   "pe": 14.4624,
-   "fpe": 16.1078,
+   "mcap": 6512147169280,
+   "pe": 14.4731,
+   "fpe": 16.1198,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1144,7 +1144,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.056,
+   "divYield": 5.052,
    "target": 30.0944,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -2204,6 +2204,58 @@
  ],
  "news": [
   {
+   "h": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+   "w": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+   "syms": [
+    "BTC"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-06T10:24:14Z",
+   "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+  },
+  {
+   "h": "Des drones ukrainiens frappent une usine russe lors d’une escalade des attaques",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T10:20:44Z",
+   "url": "https://fr.investing.com/news/economy-news/des-drones-ukrainiens-frappent-une-usine-russe-lors-dune-escalade-des-attaques-3724836"
+  },
+  {
+   "h": "Stephen Case achète pour 56.000$ d’actions Maui Land & Pineapple",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T10:16:58Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/stephen-case-achete-pour-56000-dactions-maui-land--pineapple-93CH-3724835"
+  },
+  {
+   "h": "« Plutôt que de critiquer l’existence de l’euro ou sa gestion, il serait préférable de compléter son architecture »",
+   "w": "Pour corriger les failles originelles de la zone euro, il faut développer des fonds d’investissement communs et créer une véritable union des marchés de capitaux, plaide l’économiste Jean-Paul Pollin, dans une tribune au « Monde ».",
+   "syms": [
+    "EURUSD"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T10:00:06Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-critiquer-l-existence-de-l-euro-ou-sa-gestion-il-serait-preferable-de-completer-son-architecture_6818799_3232.html"
+  },
+  {
+   "h": "Les concept stores canins, une reconversion de niche pour des cadres lassés de leurs « bullshit jobs »",
+   "w": "Une génération d’entrepreneurs, ex-cadres du marketing ou de la finance, investissent les centres-villes de Paris, Bordeaux ou Marseille pour ouvrir des boutiques pour chiens, à mi-chemin entre l’atelier de créateur, le coffee shop branché et le temple du bien-être animal.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-06T10:00:04Z",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/06/les-concept-stores-canins-une-reconversion-de-niche-pour-des-cadres-lasses-de-leurs-bullshit-jobs_6818798_4497916.html"
+  },
+  {
+   "h": "La Chine détecte des problèmes de conformité IA dans plus de 60% des entreprises inspectées",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-06T09:42:12Z",
+   "url": "https://fr.investing.com/news/economy-news/la-chine-detecte-des-problemes-de-conformite-ia-dans-plus-de-60-des-entreprises-inspectees-3724833"
+  },
+  {
    "h": "La Banque du Japon informe le gouvernement de son intention de relever les taux à 1,5%",
    "w": "",
    "syms": [],
@@ -2268,38 +2320,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dextreme-networks-cede-des-actions-pour-546753-93CH-3724821"
   },
   {
-   "h": "Pourquoi Bitcoin pourrait avoir plus de mal qu’Ethereum face aux mises à niveau quantiques ?",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:45:55Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/pourquoi-bitcoin-pourrait-peiner-face-aux-mises-a-niveau-postquantiques--3724823"
-  },
-  {
    "h": "Two British men freed after 18 years in Dubai prison",
    "w": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-06T07:34:17Z",
    "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Le directeur financier de Motorola Solutions cède des actions pour 9,42 M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:31:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-motorola-solutions-cede-des-actions-pour-942-m-93CH-3724820"
-  },
-  {
-   "h": "Le directeur financier de Limoneira vend des actions pour 10.853$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-06T07:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-limoneira-vend-des-actions-pour-10853-93CH-3724819"
   },
   {
    "h": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
@@ -2425,6 +2451,30 @@
    "url": "https://www.ft.com/content/20c107b1-5ea3-412a-bb24-0504aab2c93a?syn-25a6b1a6=1"
   },
   {
+   "h": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T04:36:24.944887Z",
+   "url": "https://asia.nikkei.com/opinion/nintendo-and-other-japanese-game-makers-have-a-way-to-go-to-beat-gta-vi"
+  },
+  {
+   "h": "Japanese sake brewer Dassai targets US heartland with production boost",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T04:36:24.944887Z",
+   "url": "https://asia.nikkei.com/business/food-beverage/japanese-sake-brewer-dassai-targets-us-heartland-with-production-boost"
+  },
+  {
+   "h": "Kobe passes vacancy tax on condos, marking Japan's first such law",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-06T04:36:24.944887Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kobe-passes-vacancy-tax-on-condos-marking-japan-s-first-such-law2"
+  },
+  {
    "h": "Tokyo hotel to echo 1933 Isetan store's Art Deco exterior",
    "w": "",
    "syms": [],
@@ -2497,14 +2547,6 @@
    "url": "https://asia.nikkei.com/politics/mexico-s-sheinbaum-wins-praise-in-china-for-economy-class-apec-trip"
   },
   {
-   "h": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T01:59:38.160788Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/japanese-fervor-for-fresh-fish-sees-sushi-speeding-to-cities-on-shinkansen"
-  },
-  {
    "h": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
    "w": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
    "syms": [],
@@ -2519,24 +2561,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-06T00:57:49Z",
    "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Bean-to-bar chocolate booms in New Zealand",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T00:42:32.458833Z",
-   "url": "https://asia.nikkei.com/business/food-beverage/bean-to-bar-chocolate-booms-in-new-zealand"
-  },
-  {
-   "h": "Nvidia probes Taiwan shipments, delays earnings filing",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-06T00:42:32.458833Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/nvidia-probes-taiwan-shipments-delays-earnings-filing"
   },
   {
    "h": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -2593,14 +2617,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-05T18:00:00Z",
    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Warren Buffett buried in 'small ceremony,' according to the AP",
-   "w": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-05T17:47:58Z",
-   "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html"
   },
   {
    "h": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
@@ -2805,30 +2821,12 @@
    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
-   "w": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des représentants.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-05T00:42:11Z",
-   "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
-  },
-  {
    "h": "Federal Reserve Board announces approval of application by First Bancorp",
    "w": "Federal Reserve Board announces approval of application by First Bancorp",
    "syms": [],
    "src": "Federal Reserve — press releases",
    "ts": "2026-12-04T21:30:00Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-  },
-  {
-   "h": "L’entreprise de livraison Trusk relaxée après l’accident d’un sous-traitant",
-   "w": "Le tribunal judiciaire de Bobigny a relaxé le commissionnaire de transports et son ancien dirigeant, qui étaient poursuivis pour travail dissimulé et blessures involontaires à la suite d’un accident dont a été victime un salarié d’une entreprise de sous-traitance, lors d’une livraison en 2022.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-04T21:21:30Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/04/l-entreprise-de-livraison-trusk-relaxee-apres-l-accident-d-un-sous-traitant_6818304_3234.html"
   },
   {
    "h": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
