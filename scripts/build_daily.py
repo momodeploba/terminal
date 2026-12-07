@@ -68,6 +68,14 @@ DRIVER_WORD = {"Copper": "copper", "Brent": "oil", "Gold": "gold", "S&P 500": "U
                "EM equities (EEM)": "EM equities", "Semis (SOX)": "chip stocks", "EUR/USD": "the euro",
                "DXY": "the dollar index"}
 HIGH_BETA = ["ZAR", "BRL", "MXN", "COP", "CLP", "HUF"]
+CCY_WORD = {"BRL": "real", "MXN": "peso", "COP": "peso", "CLP": "peso", "ZAR": "rand", "TRY": "lira", "PLN": "zloty",
+            "HUF": "forint", "ILS": "shekel", "INR": "rupee", "IDR": "rupiah", "KRW": "won", "TWD": "taiwan dollar",
+            "CNH": "yuan"}
+ADJ = {"BRL": "brazil", "MXN": "mexic", "COP": "colombia", "CLP": "chile", "ZAR": "south africa", "TRY": "turk",
+       "PLN": "poland|polish", "HUF": "hungar", "ILS": "israel", "INR": "india", "IDR": "indonesia", "KRW": "korea",
+       "TWD": "taiwan", "CNH": "china|chinese|pboc"}
+MACRO_WORDS = ("rate", "inflation", "currency", "central bank", "bond", "gdp", "deficit", "budget", "debt", "growth",
+               "tariff", "election", "fiscal", "imf", "rating", "fx", "yield", "economy", "economic", "trade", "export")
 COT_CODES = {"MXN": "095741", "BRL": "102741", "ZAR": "122741"}
 
 
@@ -185,13 +193,15 @@ def load_news(ccys: list[str], limit: int = 6) -> list[dict]:
         except Exception as e:
             log("news", c, e)
             continue
-        for e in feed.entries[:4]:
+        for e in feed.entries[:10]:
             title = e.get("title", "")
             src = e.get("source", {}).get("title", "") if isinstance(e.get("source"), dict) else ""
             if src and title.endswith(" - " + src):
                 title = title[: -len(src) - 3]
             key = title.lower()[:60]
-            if not title or key in seen:
+            low = title.lower()
+            about = any(w in low for w in ADJ[c].split("|")) or CCY_WORD[c] in low
+            if not title or key in seen or not about or not any(w in low for w in MACRO_WORDS + (CCY_WORD[c],)):
                 continue
             seen.add(key)
             out.append({"ccy": c, "title": title, "source": src, "link": e.get("link", "")})
@@ -493,10 +503,15 @@ def doggy_bag(stats: dict, cot: dict) -> list[tuple[str, str]]:
     if cot:
         c2 = max(cot, key=lambda k: abs(cot[k]["rank"] - 50))
         p = cot[c2]
-        crowd = (f"crowded long {c2}" if p["rank"] >= 85 else f"crowded short {c2}" if p["rank"] <= 15 else "not extreme")
+        if p["rank"] >= 85:
+            crowd = f"crowded long {c2}" if p["pct_oi"] > 0 else f"shorts in {c2} at their lightest in three years"
+        elif p["rank"] <= 15:
+            crowd = f"crowded short {c2}" if p["pct_oi"] < 0 else f"longs in {c2} at their lightest in three years"
+        else:
+            crowd = "not extreme"
         out.append(("The positioning", f"Speculators hold a net {sgn(p['pct_oi'], 0)} of open interest in {c2} "
                                        f"futures (CFTC, {p['date']}), the {p['rank']}th percentile over three years: "
-                                       f"{crowd}. Crowded trades unwind fast when the news turns."))
+                                       f"{crowd}." + (" Crowded trades unwind fast when the news turns." if crowd.startswith("crowded") else "")))
     c3, st3 = max(stats.items(), key=lambda kv: kv[1]["vol_pct"])
     out.append(("The vol check", f"The {NAMES[c3]} has its most nervous month of the year: realised vol at "
                                  f"{st3['vol1m']:.1f}%, " + ("the highest reading of the year." if st3["vol_pct"] >= 99 else f"{st3['vol_pct']:.0f}th percentile.")))
@@ -652,7 +667,9 @@ def build_alerts(ideas, reg, stats, cot, flags) -> list[dict]:
             out.append({"id": f"{p['date']}-{c}-cot", "ccy": c, "kind": "positioning", "severity": "medium", "emoji": "🧲",
                         "title": f"{c}: speculative positioning at an extreme",
                         "text": f"Net {sgn(p['pct_oi'], 0)} of open interest, {p['rank']}th percentile over 3 years "
-                                f"(CFTC, {p['date']}). Risk of a sharp unwind if the news turns."})
+                                f"(CFTC, {p['date']}). " + ("Crowded: risk of a sharp unwind if the news turns."
+                                if (p["rank"] >= 90) == (p["pct_oi"] > 0) else
+                                "Positioning is already light, so there is room to add if the story improves.")})
     return out
 
 
