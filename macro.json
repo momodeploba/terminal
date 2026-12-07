@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:13:14.210960Z",
+ "generated_at": "2026-12-07T09:51:23.001723Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -63,7 +63,7 @@
     "prev": 191000.0,
     "fmt": "n",
     "ts": "2026-11-28",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,7 +85,7 @@
     "prev": 0.83,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -96,7 +96,7 @@
     "prev": 48.1,
     "fmt": "n",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
@@ -110,6 +110,16 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -477,47 +487,47 @@
    {
     "d": "2027-04-28",
     "pre": 4.487,
-    "post": 4.56,
-    "move_bp": 7.3,
+    "post": 4.565,
+    "move_bp": 7.8,
     "p_cut": 0,
-    "p_hike": 29
+    "p_hike": 31
    },
    {
     "d": "2027-06-09",
-    "pre": 4.56,
-    "post": 4.66,
+    "pre": 4.565,
+    "post": 4.665,
     "move_bp": 10.0,
     "p_cut": 0,
     "p_hike": 40
    },
    {
     "d": "2027-07-28",
-    "pre": 4.66,
-    "post": 4.685,
+    "pre": 4.665,
+    "post": 4.69,
     "move_bp": 2.5,
     "p_cut": 0,
     "p_hike": 10
    },
    {
     "d": "2027-09-15",
-    "pre": 4.685,
-    "post": 4.705,
+    "pre": 4.69,
+    "post": 4.71,
     "move_bp": 2.0,
     "p_cut": 0,
     "p_hike": 8
    },
    {
     "d": "2027-10-27",
-    "pre": 4.705,
-    "post": 4.68,
+    "pre": 4.71,
+    "post": 4.685,
     "move_bp": -2.5,
     "p_cut": 10,
     "p_hike": 0
    },
    {
     "d": "2027-11-17",
-    "pre": 4.68,
-    "post": 4.68,
+    "pre": 4.685,
+    "post": 4.685,
     "move_bp": 0.0,
     "p_cut": 0,
     "p_hike": 0
@@ -558,28 +568,28 @@
     },
     {
      "t": "2A",
-     "y": 4.807,
+     "y": 4.811,
      "y1m": 4.51,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.827,
+     "y": 4.832,
      "y1m": 4.59,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.86,
+     "y": 4.862,
      "y1m": 4.64,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.932,
+     "y": 4.935,
      "y1m": 4.74,
      "ts": "2026-12-07",
      "live": true
@@ -593,14 +603,14 @@
     },
     {
      "t": "20A",
-     "y": 5.437,
+     "y": 5.435,
      "y1m": 5.29,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.39,
+     "y": 5.386,
      "y1m": 5.26,
      "ts": "2026-12-07",
      "live": true
