@@ -2300,9 +2300,30 @@ return out.length?`<ul style="margin:0 0 0 16px;font-size:11px;line-height:1.6;c
 /*═══════════════════════════════════════════════════════════════════════
 11. VUE — NEWS
 ═══════════════════════════════════════════════════════════════════════*/
-const NEWSF={src:'All', scope:'all', lang:LANG==='fr'?'all':'en'};   // English by default; French feeds remain available with the FR filter
+const NEWSF={src:'All', scope:'all', lang:LANG==='fr'?'all':'en', q:''};   // English by default; French feeds remain available with the FR filter
 const newsProv=n=>String(n.src||'').split(' — ')[0].replace(/\s*\(.*\)\s*$/,'').replace(/^myFT\b.*/,'Financial Times').trim();
 const newsLang=n=>/Le Monde|Investing\.com France|Les Échos|BCE/.test(n.src||'')?'fr':'en';
+/* Recherche et « Top stories » : règles simples, sans IA */
+const newsNorm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const NEWS_STOP=new Set('with from that this have will after over amid into says said than their about more what when they were been year years week could would also most just its your which while under first market markets stocks shares news live update latest dans pour avec plus sont mais leur cette entre apres depuis'.split(' '));
+const NEWS_STRONG=[['biggest','biggest'],['largest','largest'],['record','record'],['cancel','cancelled'],['scrap','scrapped'],['shelv','shelved'],['halt','halted'],['suspend','suspended'],['derail','derailed'],['collaps','collapse'],['crash','crash'],['plunge','plunge'],['tumble','tumble'],['soar','soar'],['surge','surge'],['default','default'],['downgrade','downgrade'],['cyber','cyberattack'],['hack','hack'],['breach','breach'],['ransomware','ransomware'],['intervention','intervention'],['intervene','intervention'],['emergency','emergency'],['bailout','bailout'],['bankrupt','bankruptcy'],['resign','resigns'],['sanction','sanctions'],['tariff','tariffs'],['shock','shock'],['probe','probe'],['ban ','ban'],['capital control','capital controls'],['rate hike','rate hike'],['rate cut','rate cut'],['hikes','rate hike'],['cuts rates','rate cut'],['annul','annulé'],['effondr','effondrement'],['record','record']];
+const NEWS_MAJOR=/Financial Times|Wall Street Journal|Nikkei|Reuters|Bloomberg|Economist|myFT/;
+function newsWords(n){ return new Set(newsNorm(n.h).split(/[^a-z0-9]+/).filter(w=>w.length>=4&&!NEWS_STOP.has(w))); }
+function newsTop(list){
+const now=Date.now(), recent=list.filter(n=>n.ts&&now-Date.parse(n.ts)<24*36e5);
+const W=recent.map(newsWords);
+const scored=recent.map((n,i)=>{ const txt=newsNorm(n.h+' '+(n.w||'')+' '); let sc=0; const why=[];
+NEWS_STRONG.forEach(([k,l])=>{ if(txt.includes(k)&&!why.includes(l)&&why.length<3){ why.push(l); sc+=2; } });
+const others=new Set(); recent.forEach((m,j)=>{ if(j===i||newsProv(m)===newsProv(n)) return; let c=0; W[i].forEach(w=>{ if(W[j].has(w)) c++; });
+if(c>=3||(c>=2&&c/Math.min(W[i].size,W[j].size)>=0.5)) others.add(newsProv(m)); });
+if(others.size){ sc+=3*others.size; why.unshift(`${others.size+1} sources`); }
+if(NEWS_MAJOR.test(n.src||'')) sc+=1;
+sc-= (now-Date.parse(n.ts))/(12*36e5);   // un peu de recul pour les plus anciens
+return {n,sc,why}; }).filter(x=>x.sc>=3).sort((a,b)=>b.sc-a.sc);
+const out=[], seen=[]; for(const x of scored){ const w=newsWords(x.n); if(seen.some(s=>{ let c=0; w.forEach(v=>{ if(s.has(v)) c++; }); return c>=3; })) continue; seen.push(w); out.push(x); if(out.length>=5) break; }
+return out; }
+function newsMark(t,q){ const e=esc(t); if(!q) return e; const terms=newsNorm(q).split(/\s+/).filter(x=>x.length>=2); if(!terms.length) return e;
+return e.replace(new RegExp('('+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi'),'<mark style="background:#5b9cff44;color:inherit">$1</mark>'); }
 function viewNews(){
 const el=document.getElementById('v-news');
 // Filtres : source, langue, et « mon portefeuille » (articles citant une ligne détenue)
@@ -2311,9 +2332,11 @@ const held=S.positions.map(p=>p.sym), heldNames=held.map(s=>{ const f=SNAPSHOT.f
 return String(f.name||u.n||'').split(/[\s,.]/).find(w=>w.length>=4)||s.replace(/[.\-].*$/,''); }).filter(Boolean);
 const reHeld=heldNames.length?new RegExp('\\b('+heldNames.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','i'):null;
 const shown=SNAPSHOT.news.filter(n=>(NEWSF.src==='All'||newsProv(n)===NEWSF.src)&&(NEWSF.lang==='all'||newsLang(n)===NEWSF.lang)
-&&(NEWSF.scope==='all'||(n.syms||[]).some(x=>held.includes(x))||(reHeld&&reHeld.test(n.h+' '+(n.w||'')))));
+&&(NEWSF.scope==='all'||(n.syms||[]).some(x=>held.includes(x))||(reHeld&&reHeld.test(n.h+' '+(n.w||''))))
+&&(!NEWSF.q||newsNorm(NEWSF.q).split(/\s+/).filter(Boolean).every(t=>newsNorm(n.h+' '+(n.w||'')+' '+n.src+' '+(n.syms||[]).join(' ')).includes(t))));
+{ const seenH=new Set(); shown.splice(0,shown.length,...shown.filter(n=>{ const k=newsNorm(n.h).slice(0,70); if(seenH.has(k)) return false; seenH.add(k); return true; })); }
 const items=shown.map(n=>`<div class="nw">
-<h4>${esc(n.h)}</h4><p>${esc(n.w)}</p>
+<h4>${newsMark(n.h,NEWSF.q)}</h4><p>${newsMark(n.w,NEWSF.q)}</p>
 <div class="meta"><span${n.mine?' style="color:#e8a33d"':''}>${esc(n.src)}</span><span>${ago(n.ts)}</span>
 ${(n.syms||[]).map(s=>`<button class="tag" data-sym="${esc(s)}" type="button">${esc(s)}</button>`).join('')}
 ${n.url?`<a href="${safeUrl(n.url)}" target="_blank" rel="noopener">${n.mine?'Read on FT.com':'Open source'}<span class="sr-only"> (new tab)</span></a>`:''}</div></div>`).join('');
@@ -2325,10 +2348,12 @@ ${(n.topics||[]).length?`<ul style="margin:0 0 5px 16px;font-size:11px;color:#a4
 el.innerHTML=`<div class="g g23">
 <div style="display:flex;flex-direction:column;gap:9px;min-width:0">
 ${nl?`<div class="pnl"><h3>My FT newsletters<span class="rt">from Gmail · updated ${fmtDT(FTNL.generated_at)}</span></h3><div class="pbody flush">${nl}</div></div>`:''}
+${(()=>{ const T=newsTop(SNAPSHOT.news.filter(n=>NEWSF.lang==='all'||newsLang(n)===NEWSF.lang)); return T.length?`<div class="pnl"><h3>Top stories<span class="rt">last 24 h · ranked by number of sources and strong words, no AI</span></h3><div class="pbody flush">${T.map(({n,why})=>`<div class="nw"><h4>${esc(n.h)}</h4>${n.w?`<p>${esc(n.w)}</p>`:''}<div class="meta"><span>${esc(n.src)}</span><span>${ago(n.ts)}</span>${why.map(w=>`<span class="tag" style="cursor:default">${esc(w)}</span>`).join('')}${n.url?`<a href="${safeUrl(n.url)}" target="_blank" rel="noopener">Open source<span class="sr-only"> (new tab)</span></a>`:''}</div></div>`).join('')}</div></div>`:''; })()}
 <div class="pnl"><h3>News feed<span class="rt">${shown.length} / ${SNAPSHOT.news.length} articles · click a ticker</span></h3>
 <div class="ctl" style="align-items:center">
 <div class="rng" role="group" aria-label="Scope"><button type="button" data-nsc="all" class="${NEWSF.scope==='all'?'on':''}">All</button><button type="button" data-nsc="pf" class="${NEWSF.scope==='pf'?'on':''}">My portfolio</button></div>
 <div class="rng" role="group" aria-label="Language"><button type="button" data-nlg="all" class="${NEWSF.lang==='all'?'on':''}">All languages</button><button type="button" data-nlg="fr" class="${NEWSF.lang==='fr'?'on':''}">FR</button><button type="button" data-nlg="en" class="${NEWSF.lang==='en'?'on':''}">EN</button></div>
+<input id="nq" type="search" placeholder="Search the news (e.g. IPO Japan)" value="${esc(NEWSF.q)}" aria-label="Search the news" style="flex:1;min-width:160px;background:var(--bg);border:1px solid var(--line);color:var(--txt);font-size:11px;padding:3px 6px">
 <label class="mut" style="font-size:10px">Source <select id="nsrc" style="background:var(--bg);border:1px solid var(--line);color:var(--txt);font-size:11px;padding:1px 3px">${provs.map(p=>`<option${p===NEWSF.src?' selected':''}>${esc(p)}</option>`).join('')}</select></label></div>
 <div class="pbody flush">${items||'<div class="note">No articles for these filters.</div>'}</div></div>
 </div>
@@ -2339,6 +2364,7 @@ wireSymbolClicks(el);
 el.querySelectorAll('[data-nsc]').forEach(b=>b.onclick=()=>{ NEWSF.scope=b.dataset.nsc; viewNews(); });
 el.querySelectorAll('[data-nlg]').forEach(b=>b.onclick=()=>{ NEWSF.lang=b.dataset.nlg; viewNews(); });
 const ns=document.getElementById('nsrc'); if(ns) ns.onchange=()=>{ NEWSF.src=ns.value; viewNews(); };
+const nq=document.getElementById('nq'); if(nq){ let tm; nq.oninput=()=>{ clearTimeout(tm); tm=setTimeout(()=>{ NEWSF.q=nq.value; const pos=nq.selectionStart; viewNews(); const f=document.getElementById('nq'); if(f){ f.focus(); try{ f.setSelectionRange(pos,pos); }catch(e){} } },220); }; }
 }
 
 /*═══════════════════════════════════════════════════════════════════════
