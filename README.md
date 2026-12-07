@@ -62,6 +62,13 @@ Boîte à outils pour une équipe Business Management EM Macro (raccourci **B**)
 
 Le moteur est `scripts/build_em.py` (Python, par règles, sans IA externe). Les données du desk (`data/em_desk.json` : notes, banques A–H, scores, procédures) sont **fictives** ; les données de marché sont réelles mais différées. Projet personnel, sans lien avec Millennium.
 
+### EM Daily et alertes (`scripts/build_daily.py` → `daily.json`)
+
+- **Newsletter** chaque jour ouvré à partir de 06:30 (Londres), dans le style d'Aktionnaire : histoire du jour, marchés des dernières 24 h (14 devises EM + facteurs globaux), trade du jour, autres signaux, agenda de la semaine (banques centrales de `data/em_events.json` + jours fériés), positionnement CFTC et titres du jour (Google News). Lisible dans Millennium → « EM Daily & alerts » et envoyée par e-mail.
+- **Signaux** : divergence devise / facteur habituel (cuivre pour le CLP, pétrole pour le COP, or pour le ZAR, semi-conducteurs pour le KRW et le TWD…) à plus de 2 écarts-types sur 20 séances, cassure du range 3 mois / 1 an, mouvement anormal, régime risk-off (VIX, DXY, UST 10 ans, S&P 500), positionnement extrême (COT MXN, BRL, ZAR).
+- **Idées de trade** : entrée, stop (un mouvement normal sur l'horizon), objectif (1,5 × le risque), score. Un nouveau signal fort part une seule fois par e-mail (4 alertes par jour au maximum).
+- **E-mail (facultatif)** : secrets `GMAIL_USER`, `GMAIL_APP_PASSWORD` (mot de passe d'application Google) et `NEWSLETTER_TO`. Sans ces secrets, tout reste visible sur le site.
+
 ## Licence
 
 © 2026 Maurice Guillemot. Tous droits réservés. Voir [LICENSE](LICENSE) : consultation autorisée, toute copie, réutilisation ou redistribution interdite sans accord écrit.

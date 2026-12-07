@@ -86,6 +86,17 @@ jobs:
         timeout-minutes: 3
         run: python scripts/build_em.py
 
+      - name: EM Daily — newsletter (06:30 Londres) et alertes trade ideas
+        id: daily
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          DAILY_FORCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'true' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          NEWSLETTER_TO: ${{ secrets.NEWSLETTER_TO }}
+        run: python scripts/build_daily.py
+
       - name: Publier les fichiers
         if: always()
         env:
@@ -93,7 +104,7 @@ jobs:
         run: |
           git config user.name  "terminal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          FILES="data.json ft.json universe.json constituents.json macro.json curves.json geo.json world.json em.json"
+          FILES="data.json ft.json universe.json constituents.json macro.json curves.json geo.json world.json em.json daily.json"
           # Seuls les fichiers produits par CE robot sont publiés : l'autre robot ne voit jamais
           # ses fichiers récents écrasés par une copie ancienne.
           mkdir -p "$RUNNER_TEMP/out"

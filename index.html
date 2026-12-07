@@ -4224,7 +4224,7 @@ garder la trace des échanges avec les PMs et orienter vers la bonne banque.
 Données du desk fictives (data/em_desk.json) ; marché réel (Yahoo, différé).
 L'analyse des notes est faite par règles (scripts/build_em.py), sans IA externe.
 ═══════════════════════════════════════════════════════════════════════*/
-let EMD=null, EM_SUB='today', EM_CCY='ZAR', EM_CAT='', EM_Q='', EM_PM='';
+let EMD=null, EMDAILY=null, EM_ISSUE='', EM_SUB='today', EM_CCY='ZAR', EM_CAT='', EM_Q='', EM_PM='';
 const EM_NOTES_KEY='terminal.em.notes.v1', EM_ACT_KEY='terminal.em.actions.v1';
 const emGet=(k,d)=>{ try{ return JSON.parse(localStorage.getItem(k))||d; }catch(e){ return d; } };
 const emSet=(k,v)=>{ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} };
@@ -4281,12 +4281,13 @@ const emFx=c=>((EMD.market&&EMD.market.fx)||[]).find(r=>r.ccy===c);
 /* ---- Vue principale ---- */
 async function viewEM(){
 const el=document.getElementById('v-em');
+if(!EMDAILY){ try{ const r=await fetch('daily.json?t='+Date.now(),{cache:'no-store'}); if(r.ok) EMDAILY=await r.json(); }catch(e){} }
 if(!(await loadEM())){ el.innerHTML='<div class="pnl"><div class="note">The EM Desk data (em.json) is not published yet: it appears after the next robot run.</div></div>'; return; }
 const S2=emState(), hol=EMD.holidays||[], fx=(EMD.market&&EMD.market.fx)||[];
 const top=S2.recurring.find(r=>r.level==='recurring');
 const openA=S2.actions.filter(a=>a.status!=='done').length, stress=fx.filter(r=>r.level!=='normal').length;
 const wk=new Date(Date.now()+7*864e5).toISOString().slice(0,10), hol7=hol.filter(h=>h.date<=wk).length;
-const tabs=[['today','Today',''],['meet','PM meetings',S2.recurring.filter(r=>r.level==='recurring').length||''],['cpty','Counterparties',''],['proc','Procedures',EMD.desk.procedures.length]];
+const tabs=[['today','Today',''],['daily','EM Daily & alerts',(EMDAILY&&EMDAILY.ideas||[]).filter(i=>i.score>=60).length||''],['meet','PM meetings',S2.recurring.filter(r=>r.level==='recurring').length||''],['cpty','Counterparties',''],['proc','Procedures',EMD.desk.procedures.length]];
 let story='';
 if(top){ const m=top.ccy&&emFx(top.ccy);
 story=`<div class="warn" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:9px">
@@ -4308,7 +4309,7 @@ ${story}
 el.querySelectorAll('[data-emsub]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emsub; viewEM(); });
 el.querySelectorAll('[data-emgo]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emgo; if(b.dataset.emccy) EM_CCY=b.dataset.emccy; viewEM(); });
 const box=document.getElementById('emsub');
-({today:emToday,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
+({today:emToday,daily:emDaily,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
 }
 
 /* ---- Today : moniteur EM FX, observations, jours fériés ---- */
@@ -4419,6 +4420,41 @@ box.querySelectorAll('[data-emccy]').forEach(e=>e.onclick=()=>{ EM_CCY=e.dataset
 }
 
 /* ---- Procedures : base de connaissances du desk ---- */
+/* ---- EM Daily : newsletter du jour + idées de trade + alertes ---- */
+function emDaily(box){
+const D=EMDAILY;
+if(!D){ box.innerHTML='<div class="pnl"><div class="note">The EM Daily (daily.json) is not published yet: it appears after the next robot run.</div></div>'; return; }
+const days=Object.keys(D.issues||{}).sort().reverse(); if(!EM_ISSUE||!D.issues[EM_ISSUE]) EM_ISSUE=days[0]||'';
+const reg=D.regime||{}, rc=reg.state==='risk-off'?'neg':reg.state==='risk-on'?'pos':'';
+const sg=v=>v==null?'—':(v>0?'+':'')+(+v).toFixed(Math.abs(v)<10?1:0);
+const ideas=(D.ideas||[]).slice(0,6), al=(D.alerts||[]).slice(0,15);
+const card=i=>{ const t=i.trade||{}, w=Math.max(0,Math.min(100,i.score));
+return `<div style="border:1px solid var(--line);border-left:3px solid ${i.score>=60?'var(--hot)':'var(--line)'};padding:8px 10px;margin:0 9px 8px;border-radius:3px">
+<div style="display:flex;justify-content:space-between;gap:8px"><b>${esc(i.title)}</b><span class="mut" style="white-space:nowrap">${i.kind} · score ${i.score}</span></div>
+<div style="height:3px;background:var(--line);margin:5px 0"><div style="height:3px;width:${w}%;background:${i.score>=60?'var(--hot)':'var(--txt3)'}"></div></div>
+<div class="mut" style="font-size:11px;line-height:1.5">${esc(i.short||i.text)}</div>
+<div style="font-size:11px;margin-top:5px"><b>${i.side==='sell'?'Long '+i.ccy+' (sell '+i.pair+')':'Short '+i.ccy+' (buy '+i.pair+')'}</b> · entry ${esc(t.entry)} · stop <span class="neg">${esc(t.stop)}</span> · target <span class="pos">${esc(t.target)}</span> · ${esc(t.horizon||'')}${i.cb?` · <span class="neg">${esc(i.cb.bank)} on ${esc(i.cb.date)}</span>`:''}</div></div>`; };
+box.innerHTML=`<div class="g g23">
+<div class="pnl"><h3>EM DAILY<span class="rt">written by the robot every weekday at 06:30 London · also sent by e-mail</span></h3>
+<div style="display:flex;gap:6px;flex-wrap:wrap;padding:4px 9px 8px">${days.map(d=>`<button type="button" class="chip ${d===EM_ISSUE?'on':''}" data-emiss="${d}" style="font-size:11px">${d.slice(5)}</button>`).join('')}</div>
+${EM_ISSUE?`<iframe id="emnl" title="EM Daily ${EM_ISSUE}" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox" style="width:100%;height:900px;border:0;background:#f3f3f3;display:block"></iframe>`:'<div class="note">No issue yet.</div>'}</div>
+<div>
+<div class="pnl" style="margin-bottom:9px"><h3>RISK REGIME<span class="rt">${esc((D.generated_at||'').slice(0,16).replace('T',' '))} UTC</span></h3>
+<div class="statrow"><div class="stat"><span class="l">STATE</span><span class="n ${rc}" style="font-size:16px">${esc((reg.state||'—').toUpperCase())}</span><span class="s">${reg.signals||0}/4 risk-off signals</span></div>
+<div class="stat"><span class="l">VIX 1D</span><span class="n">${sg(reg.vix)}%</span><span class="s">level ${reg.vix_lvl?(+reg.vix_lvl).toFixed(1):'—'}</span></div>
+<div class="stat"><span class="l">DXY 1D</span><span class="n">${reg.dxy==null?'—':(reg.dxy>0?'+':'')+(+reg.dxy).toFixed(2)+'%'}</span><span class="s">UST 10Y ${sg(reg.ust_bp)} bp</span></div></div></div>
+<div class="pnl" style="margin-bottom:9px"><h3>TRADE IDEAS<span class="rt">rule-based · score ≥ 60 = alert</span></h3>
+${ideas.length?ideas.map(card).join(''):'<div class="note">No setup today: no range break and no currency far from its usual driver.</div>'}
+<div class="note" style="opacity:.75">Divergence = the currency is more than 2 standard deviations away from where its usual driver (copper, oil, gold, chip stocks…) puts it over 20 sessions. Breakout = a close beyond the 3-month range. Stop = one normal move over the horizon, target = 1.5× the risk.</div></div>
+<div class="pnl"><h3>ALERT LOG<span class="rt">each signal is e-mailed once</span></h3>
+${al.length?`<div style="max-height:320px;overflow:auto">${al.map(a=>`<div style="padding:6px 9px;border-bottom:1px solid var(--line);font-size:11px"><span class="mut">${esc((a.ts||'').slice(5,16).replace('T',' '))}</span> ${a.emoji||''} <b class="${a.severity==='high'?'neg':''}">${esc(a.title)}</b><div class="mut">${esc(a.short||a.text)}</div></div>`).join('')}</div>`:'<div class="note">No alert yet.</div>'}</div>
+</div></div>`;
+box.querySelectorAll('[data-emiss]').forEach(b=>b.onclick=()=>{ EM_ISSUE=b.dataset.emiss; emDaily(box); });
+const f=document.getElementById('emnl');
+if(f){ f.onload=()=>{ try{ f.style.height=(f.contentDocument.documentElement.scrollHeight+10)+'px'; }catch(e){} };
+f.srcdoc=D.issues[EM_ISSUE].html.replace('<head>','<head><base target="_blank">'); }
+}
+
 function emProc(box,S2){
 const P=EMD.desk.procedures, q=EM_Q.trim().toLowerCase();
 const match=p=>!q||(p.title+' '+p.summary+' '+p.steps.join(' ')+' '+p.cats.join(' ')).toLowerCase().includes(q)||(typeof _sim==='function'&&_sim(q,p.title)>=0.7);
