@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:19:32.004935Z",
+ "generated_at": "2026-12-07T22:26:02.407760Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-09-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -63,7 +63,7 @@
     "prev": 191000.0,
     "fmt": "n",
     "ts": "2026-11-28",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,7 +85,7 @@
     "prev": 0.83,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -96,7 +96,7 @@
     "prev": 48.1,
     "fmt": "n",
     "ts": "2026-10-01",
-    "pub": "2026-12-07",
+    "pub": "2026-12-06",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
@@ -463,71 +463,71 @@
    {
     "d": "2026-12-09",
     "pre": 3.89,
-    "post": 4.147,
-    "move_bp": 25.7,
+    "post": 4.14,
+    "move_bp": 25.0,
     "p_cut": 0,
     "p_hike": 100
    },
    {
     "d": "2027-01-27",
-    "pre": 4.147,
-    "post": 4.315,
-    "move_bp": 16.8,
+    "pre": 4.14,
+    "post": 4.31,
+    "move_bp": 17.0,
     "p_cut": 0,
-    "p_hike": 67
+    "p_hike": 68
    },
    {
     "d": "2027-03-17",
-    "pre": 4.315,
-    "post": 4.492,
-    "move_bp": 17.7,
+    "pre": 4.31,
+    "post": 4.498,
+    "move_bp": 18.8,
     "p_cut": 0,
-    "p_hike": 71
+    "p_hike": 75
    },
    {
     "d": "2027-04-28",
-    "pre": 4.492,
-    "post": 4.57,
-    "move_bp": 7.8,
+    "pre": 4.498,
+    "post": 4.565,
+    "move_bp": 6.7,
     "p_cut": 0,
-    "p_hike": 31
+    "p_hike": 27
    },
    {
     "d": "2027-06-09",
-    "pre": 4.57,
-    "post": 4.663,
+    "pre": 4.565,
+    "post": 4.658,
     "move_bp": 9.3,
     "p_cut": 0,
     "p_hike": 37
    },
    {
     "d": "2027-07-28",
-    "pre": 4.663,
-    "post": 4.68,
+    "pre": 4.658,
+    "post": 4.675,
     "move_bp": 1.7,
     "p_cut": 0,
     "p_hike": 7
    },
    {
     "d": "2027-09-15",
-    "pre": 4.68,
-    "post": 4.69,
+    "pre": 4.675,
+    "post": 4.685,
     "move_bp": 1.0,
     "p_cut": 0,
     "p_hike": 4
    },
    {
     "d": "2027-10-27",
-    "pre": 4.69,
-    "post": 4.67,
+    "pre": 4.685,
+    "post": 4.665,
     "move_bp": -2.0,
     "p_cut": 8,
     "p_hike": 0
    },
    {
     "d": "2027-11-17",
-    "pre": 4.67,
-    "post": 4.67,
+    "pre": 4.665,
+    "post": 4.665,
     "move_bp": 0.0,
     "p_cut": 0,
     "p_hike": 0
@@ -540,14 +540,14 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.165,
+     "y": 4.173,
      "y1m": 4.02,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "3M",
-     "y": 4.343,
+     "y": 4.34,
      "y1m": 4.19,
      "ts": "2026-12-07",
      "live": true
@@ -561,56 +561,56 @@
     },
     {
      "t": "1A",
-     "y": 4.679,
+     "y": 4.681,
      "y1m": 4.33,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.8,
+     "y": 4.796,
      "y1m": 4.51,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.814,
+     "y": 4.81,
      "y1m": 4.59,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.839,
+     "y": 4.834,
      "y1m": 4.64,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.908,
+     "y": 4.904,
      "y1m": 4.74,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "10A",
-     "y": 5.004,
+     "y": 5.0,
      "y1m": 4.86,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "20A",
-     "y": 5.41,
+     "y": 5.407,
      "y1m": 5.29,
      "ts": "2026-12-07",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.364,
+     "y": 5.361,
      "y1m": 5.26,
      "ts": "2026-12-07",
      "live": true
@@ -798,15 +798,15 @@
    "v": 22.0,
    "prev": 22.0,
    "fmt": "pb",
-   "ts": "2026-12-04",
+   "ts": "2026-12-07",
    "src": "FRED T10Y2Y"
   },
   {
    "k": "3m10y slope",
-   "v": 67.0,
-   "prev": 74.0,
+   "v": 64.0,
+   "prev": 67.0,
    "fmt": "pb",
-   "ts": "2026-12-04",
+   "ts": "2026-12-07",
    "src": "FRED T10Y3M"
   },
   {
