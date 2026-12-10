@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:23:33.070538Z",
+ "generated_at": "2026-12-10T12:03:00.426388Z",
  "quotes": {
   "NVDA": {
    "p": 132.82,
@@ -218,15 +218,15 @@
    ]
   },
   "VIX": {
-   "p": 21.38,
+   "p": 21.46,
    "prev": 20.73,
-   "chg": 0.65,
-   "pct": 3.14,
+   "chg": 0.73,
+   "pct": 3.52,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 21.7,
-   "lo": 21.33,
+   "lo": 20.97,
    "hi": 22.16,
    "h": [
     17.49,
@@ -250,7 +250,7 @@
     23.26,
     21.83,
     20.73,
-    21.38
+    21.46
    ]
   },
   "N225": {
@@ -363,11 +363,11 @@
    ]
   },
   "STI": {
-   "p": 4906.4102,
+   "p": 4909.1401,
    "prev": 4906.1802,
-   "chg": 0.23,
-   "pct": 0.0,
-   "st": "DELAYED_15M",
+   "chg": 2.96,
+   "pct": 0.06,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-10T09:00:00Z",
    "open": 4920.4199,
@@ -399,15 +399,15 @@
    ]
   },
   "UKX": {
-   "p": 10938.8301,
+   "p": 10943.54,
    "prev": 10978.2002,
-   "chg": -39.3701,
-   "pct": -0.36,
+   "chg": -34.6602,
+   "pct": -0.32,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FTSE)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 10978.75,
-   "lo": 10935.9697,
+   "lo": 10923.4805,
    "hi": 10986.25,
    "h": [
     10835.5,
@@ -431,19 +431,19 @@
     10976.9,
     10951.7,
     10978.2,
-    10938.88
+    10943.48
    ]
   },
   "DAX": {
-   "p": 25843.1797,
+   "p": 25807.4102,
    "prev": 25975.2598,
-   "chg": -132.0801,
-   "pct": -0.51,
+   "chg": -167.8496,
+   "pct": -0.65,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 25913.4395,
-   "lo": 25819.8809,
+   "lo": 25800.9004,
    "hi": 25952.2402,
    "h": [
     26662.77,
@@ -467,7 +467,7 @@
     25799.36,
     25758.99,
     25975.26,
-    25843.18
+    25807.41
    ]
   },
   "CAC": {
@@ -475,8 +475,8 @@
    "prev": 8375.7803,
    "chg": -36.6299,
    "pct": -0.44,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (^FCHI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
    "ts": "2026-12-10T10:15:00Z",
    "open": 8368.9102,
    "lo": 8337.1201,
@@ -507,13 +507,13 @@
    ]
   },
   "SX5E": {
-   "p": 6173.1899,
+   "p": 6173.0601,
    "prev": 6210.2998,
-   "chg": -37.1099,
+   "chg": -37.2397,
    "pct": -0.6,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 6195.9702,
    "lo": 6165.1099,
    "hi": 6195.9702,
@@ -539,17 +539,17 @@
     6188.39,
     6173.87,
     6210.3,
-    6173.19
+    6173.06
    ]
   },
   "EURUSD": {
-   "p": 1.0873,
+   "p": 1.0864,
    "prev": 1.0866,
-   "chg": 0.0007,
-   "pct": 0.07,
+   "chg": -0.0002,
+   "pct": -0.02,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-10T10:23:33.070538Z",
+   "ts": "2026-12-10T12:03:00.426388Z",
    "open": 1.0896,
    "lo": 1.0848,
    "hi": 1.09,
@@ -575,17 +575,17 @@
     1.082157,
     1.087146,
     1.086602,
-    1.087311
+    1.086366
    ]
   },
   "USDJPY": {
-   "p": 161.059,
+   "p": 161.178,
    "prev": 160.734,
-   "chg": 0.325,
-   "pct": 0.2,
+   "chg": 0.444,
+   "pct": 0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-10T10:23:33.070538Z",
+   "ts": "2026-12-10T12:03:00.426388Z",
    "open": 161.011,
    "lo": 160.73,
    "hi": 161.227,
@@ -611,17 +611,17 @@
     160.74,
     160.33,
     160.73,
-    161.07
+    161.18
    ]
   },
   "GBPUSD": {
-   "p": 1.3043,
+   "p": 1.3015,
    "prev": 1.3016,
-   "chg": 0.0027,
-   "pct": 0.2,
+   "chg": -0.0001,
+   "pct": -0.01,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-10T10:23:33.070538Z",
+   "ts": "2026-12-10T12:03:00.426388Z",
    "open": 1.3049,
    "lo": 1.3008,
    "hi": 1.3054,
@@ -647,17 +647,17 @@
     1.298516,
     1.299832,
     1.301643,
-    1.304308
+    1.301541
    ]
   },
   "DXY": {
-   "p": 104.799,
+   "p": 104.826,
    "prev": 104.65,
-   "chg": 0.149,
-   "pct": 0.14,
+   "chg": 0.176,
+   "pct": 0.17,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 104.701,
    "lo": 104.563,
    "hi": 104.958,
@@ -683,21 +683,21 @@
     104.64,
     104.74,
     104.65,
-    104.8
+    104.83
    ]
   },
   "XAU": {
-   "p": 3793.8,
+   "p": 3800.8,
    "prev": 3801.8,
-   "chg": -8.0,
-   "pct": -0.21,
+   "chg": -1.0,
+   "pct": -0.03,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 3857.7,
    "lo": 3777.1001,
    "hi": 3867.1001,
-   "vol": 51804,
+   "vol": 57141,
    "h": [
     4030.2,
     4000.5,
@@ -720,21 +720,21 @@
     3784.8,
     3797.1,
     3801.8,
-    3793.8
+    3800.7
    ]
   },
   "CL": {
-   "p": 82.43,
+   "p": 82.22,
    "prev": 82.01,
-   "chg": 0.42,
-   "pct": 0.51,
+   "chg": 0.21,
+   "pct": 0.26,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 82.36,
    "lo": 81.21,
-   "hi": 82.6,
-   "vol": 29127,
+   "hi": 82.64,
+   "vol": 35753,
    "h": [
     86.04,
     86.53,
@@ -757,21 +757,21 @@
     81.59,
     82.29,
     82.01,
-    82.43
+    82.22
    ]
   },
   "BRENT": {
-   "p": 90.27,
+   "p": 89.95,
    "prev": 89.7,
-   "chg": 0.57,
-   "pct": 0.64,
+   "chg": 0.25,
+   "pct": 0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-10T10:15:00Z",
+   "ts": "2026-12-10T12:00:00Z",
    "open": 88.03,
    "lo": 88.93,
    "hi": 90.48,
-   "vol": 5592,
+   "vol": 6935,
    "h": [
     91.49,
     92.76,
@@ -794,21 +794,21 @@
     89.89,
     90.75,
     89.7,
-    90.27
+    89.95
    ]
   },
   "BTC": {
-   "p": 47811.5312,
+   "p": 48180.6289,
    "prev": 50420.1289,
-   "chg": -2608.5977,
-   "pct": -5.17,
+   "chg": -2239.5,
+   "pct": -4.44,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-10T10:23:33.070538Z",
+   "ts": "2026-12-10T12:03:00.426388Z",
    "open": 50426.25,
    "lo": 47498.3594,
    "hi": 50426.25,
-   "vol": 41347866624,
+   "vol": 40884039680,
    "h": [
     61901.82,
     58798.98,
@@ -831,7 +831,7 @@
     47403.43,
     47297.52,
     50420.13,
-    47814.04
+    48180.63
    ]
   }
  },
@@ -888,9 +888,9 @@
    "ccy": "USD",
    "mcap": 3207204700160,
    "pe": 13.9517,
-   "fpe": 7.9858,
+   "fpe": 7.9757,
    "eps": 9.52,
-   "feps": 16.632,
+   "feps": 16.6531,
    "revTTM": 361808003072,
    "netIncome": 226256994304,
    "shares": 24147000000,
@@ -1290,9 +1290,9 @@
    "w52hi": 495.0,
    "evEbitda": 24.116,
    "earnTs": 1796850000,
-   "earnStart": 1796850000,
-   "earnEnd": 1796850000,
-   "earnEst": false,
+   "earnStart": 1804107600,
+   "earnEnd": 1804107600,
+   "earnEst": true,
    "exDiv": 1789948800,
    "divDate": 1790726400,
    "lastDiv": 0.65,
@@ -1747,7 +1747,7 @@
    "cash": 17227999232,
    "debt": 44650999808,
    "fcf": 18501875712,
-   "w52lo": 200.18,
+   "w52lo": 200.91,
    "w52hi": 290.25,
    "evEbitda": 19.395,
    "earnTs": 1800970200,
@@ -1765,9 +1765,9 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
-   "mcap": 458955456512,
-   "pe": 34.0423,
-   "fpe": 20.898,
+   "mcap": 461653377024,
+   "pe": 34.2424,
+   "fpe": 21.0208,
    "eps": 34.98,
    "feps": 56.9816,
    "revTTM": 39473500160,
@@ -1775,7 +1775,7 @@
    "shares": 385417742,
    "beta": 1.367,
    "div": 7.52,
-   "divYield": 0.632,
+   "divYield": 0.628,
    "target": 2064.121,
    "targetHi": 2507.0,
    "targetLo": 1288.0,
@@ -2206,6 +2206,277 @@
  ],
  "news": [
   {
+   "h": "Putin vows to expand Crimea corridor and fortify Kaliningrad",
+   "w": "Russian president issues veiled nuclear threat to European countries and brings up fake call between Andy Burnham and Emmanuel Macron",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T12:02:39Z",
+   "url": "https://www.ft.com/content/2aa21dbb-b39a-4cd3-bfa7-e2057910fa5c?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "w": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-10T12:02:22Z",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+  },
+  {
+   "h": "Where Trump and Democrats could compromise on US energy policy",
+   "w": "Ernest Moniz, former US energy secretary and Iran nuclear deal architect, discusses the implications of the midterm blue wave",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T12:00:10Z",
+   "url": "https://www.ft.com/content/293169d2-7f91-4d49-b0d6-e1d0df39c964?syn-25a6b1a6=1"
+  },
+  {
+   "h": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+   "w": "Nscale announced that it would be delaying construction of the major data center in West Virginia.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-12-10T11:50:00Z",
+   "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "RPX Gold nomme Sean Harvey comme futur président du conseil d’administration",
+   "w": "",
+   "syms": [
+    "XAU"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:49:29Z",
+   "url": "https://fr.investing.com/news/company-news/rpx-gold-nomme-sean-harvey-comme-futur-president-du-conseil-dadministration-93CH-3731364"
+  },
+  {
+   "h": "O-I Glass nomme le vétéran de l’emballage Sean Fallmann à son conseil",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:49:17Z",
+   "url": "https://fr.investing.com/news/company-news/oi-glass-nomme-le-veteran-de-lemballage-sean-fallmann-a-son-conseil-93CH-3731363"
+  },
+  {
+   "h": "Onity décroche un rôle de gestionnaire dans une titrisation SFR de 275 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:49:08Z",
+   "url": "https://fr.investing.com/news/company-news/onity-decroche-un-role-de-gestionnaire-dans-une-titrisation-sfr-de-275-m-93CH-3731362"
+  },
+  {
+   "h": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "w": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-10T11:48:45Z",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+  },
+  {
+   "h": "Guggenheim réitère sa recommandation d’achat sur Lowe’s après sa conférence stratégique",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:48:24Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/guggenheim-reitere-sa-recommandation-dachat-sur-lowes-apres-sa-conference-strategique-93CH-3731361"
+  },
+  {
+   "h": "Guggenheim maintient son objectif de 400$ sur Oracle avant les résultats",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:48:22Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/guggenheim-maintient-son-objectif-de-400-sur-oracle-avant-les-resultats-93CH-3731360"
+  },
+  {
+   "h": "La note d’Experian abaissée à Conserver par Deutsche Bank",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:48:18Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/la-note-dexperian-abaissee-a-conserver-par-deutsche-bank-93CH-3731359"
+  },
+  {
+   "h": "Compte rendu d’appel aux résultats : Watrana Rentals affiche une solide croissance au S1 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:48:13Z",
+   "url": "https://fr.investing.com/news/transcripts/compte-rendu-dappel-aux-resultats--watrana-rentals-affiche-une-solide-croissance-au-s1-2027-93CH-3731358"
+  },
+  {
+   "h": "UK suspends all Eritrean visitor visas in first blanket ban",
+   "w": "Home secretary Shabana Mahmood warns more countries could face similar action if they refuse to co-operate on returns",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T11:48:06Z",
+   "url": "https://www.ft.com/content/74dee426-cfcc-4953-8bed-0ad87d00bc6b?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Guggenheim réitère sa recommandation d’achat sur Chewy après un T3 solide",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:48:03Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/guggenheim-reitere-sa-recommandation-dachat-sur-chewy-apres-un-t3-solide-93CH-3731357"
+  },
+  {
+   "h": "La banque centrale de Turquie maintient son taux à 36% en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:47:50Z",
+   "url": "https://fr.investing.com/news/economy-news/la-banque-centrale-de-turquie-maintient-son-taux-a-36-en-decembre-93CH-3731355"
+  },
+  {
+   "h": "Guggenheim relève l’objectif de cours d’Academy Sports à 70$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-10T11:47:46Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/guggenheim-releve-lobjectif-de-cours-dacademy-sports-a-70-93CH-3731354"
+  },
+  {
+   "h": "Labour minister’s wife holds £2mn stake in NHS tech contractor",
+   "w": "Stephen Kinnock denies any involvement in the awarding of work to Palo Alto Networks, of which his partner Helle Thorning-Schmidt is a director",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T11:32:55Z",
+   "url": "https://www.ft.com/content/c111aa34-4f44-46bf-baac-3940490e927c?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Israel’s Eisenkot readies for vote to oust Netanyahu",
+   "w": "Former general will put his minority coalition to a vote of confidence in Israel’s parliament on Thursday",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T11:25:41Z",
+   "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1"
+  },
+  {
+   "h": "FirstFT: Trump’s fury at the Fed",
+   "w": "Also in today’s newsletter: Nvidia’s delayed filing and Eisenkot on the cusp of forming a government in Israel",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-10T11:20:36Z",
+   "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
+   "w": "Putin predicted in his annual year-end news conference that Russia would seize all of Ukraine’s eastern Donbas region “imminently.”",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-10T11:15:20Z",
+   "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+  },
+  {
+   "h": "Met forecasts 2027 to be hottest year by far",
+   "w": "Average global temperature rise next year could reach 1.7C above pre-industrial levels",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-10T11:09:57Z",
+   "url": "https://www.ft.com/content/81de9c2d-f018-421b-bef2-82b256e54c60?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+   "w": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-10T11:09:20Z",
+   "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html"
+  },
+  {
+   "h": "US stocks set to fall as forecasts show more rate rises to come",
+   "w": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
+   "syms": [
+    "SPX",
+    "NDX"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-10T11:02:27Z",
+   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Lawsuit claims Kraken aided Belarus in prosecution of dissident",
+   "w": "US crypto exchange allegedly complied with information requests from Minsk that led to conviction in absentia",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-10T11:00:07Z",
+   "url": "https://www.ft.com/content/de98b8f4-fe04-4e30-ba65-c08b11108779?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Cantor Fitzgerald suing US-backed rare earths company in fee dispute",
+   "w": "ReElement Technologies has ties to the Pentagon and US commerce department",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-10T11:00:06Z",
+   "url": "https://www.ft.com/content/6404d506-999e-44b8-a981-35ca023b52f5?syn-25a6b1a6=1"
+  },
+  {
+   "h": "US prosecutors lay out case against soldier who bet on Maduro raid",
+   "w": "Special forces operative’s $400,000 Polymarket windfall puts insider trading rules for prediction markets to the test",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-10T11:00:06Z",
+   "url": "https://www.ft.com/content/5b88d603-b0e9-4c1a-883c-184a337ef622?syn-25a6b1a6=1"
+  },
+  {
+   "h": "A first drive of the ultra-rare Bizzarrini Aperta Lusso",
+   "w": "It’s taken six decades for this sports convertible to make it from drawing board to reality. Is it worth the wait?",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-10T11:00:06Z",
+   "url": "https://www.ft.com/content/89ed4e59-2b35-4db9-b2d1-598b204c00e0"
+  },
+  {
+   "h": "Entreprises dégradées lors des manifestations : l’aide au chômage partiel étendue jusqu’au 11 décembre",
+   "w": "Le gouvernement étend la période d’éligibilité à l’aide permettant à certaines entreprises de recourir au chômage partiel, selon un décret publié jeudi au « Journal officiel ». L’aide est destinée aux entreprises de moins de 250 salariés.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-10T10:53:36Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/entreprises-degradees-lors-des-manifestations-l-aide-au-chomage-partiel-etendue-jusqu-au-11-decembre_6820312_3234.html"
+  },
+  {
+   "h": "Sur la concurrence et le commerce, le virage nécessaire de l’UE",
+   "w": "L’Union européenne disposait déjà d’instruments pour lutter contre le dumping, les subventions abusives ou la coercition. Elle cherche aujourd’hui à mettre ces outils au cœur de sa politique avec l’annonce de mesures visant à prévenir de nouvelles dépendances et à répliquer plus vite aux pressions extérieures.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-10T10:48:22Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/10/sur-la-concurrence-et-le-commerce-le-virage-necessaire-de-l-ue_6820311_3232.html"
+  },
+  {
+   "h": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
+   "w": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+   "syms": [
+    "XAU"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-12-10T10:42:00Z",
+   "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories"
+  },
+  {
+   "h": "L’UE veut mieux contrôler la conformité des « petits colis » importés et propose une nouvelle taxe",
+   "w": "Le vice-président de la Commission européenne chargé de la prospérité et de la stratégie industrielle, Stéphane Séjourné, n’a pas précisé le montant envisagé de cette nouvelle taxe, qui a pour but de financer un renforcement de la surveillance. « Sur un million de produits importés, seuls 65 ont été contrôlés » en 2025, a-t-il souligné.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-10T10:37:43Z",
+   "url": "https://www.lemonde.fr/international/article/2026/12/10/l-ue-veut-mieux-controler-la-conformite-des-petits-colis-importes-et-propose-une-nouvelle-taxe_6820308_3210.html"
+  },
+  {
+   "h": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "w": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-10T10:26:20Z",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "h": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
    "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
    "syms": [],
@@ -2220,14 +2491,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-10T10:15:47Z",
    "url": "https://www.lemonde.fr/pixels/article/2026/12/10/piratages-de-donnees-la-cnil-met-en-demeure-la-direction-generale-des-finances-publiques-pour-manquements-a-son-obligation-de-securite_6820303_4408996.html"
-  },
-  {
-   "h": "Nestlé hit by cyber attack",
-   "w": "Hackers have accessed some employee and customer data, says Swiss food group",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-10T10:14:26Z",
-   "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1"
   },
   {
    "h": "War or no war, Abu Dhabi wants to be the capital of capital",
@@ -2256,78 +2519,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "L’action CNX Resources initiée à Conserver par TD Cowen avec un objectif de 38 $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:25Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/laction-cnx-resources-initiee-a-conserver-par-td-cowen-avec-un-objectif-de-38--93CH-3731094"
-  },
-  {
-   "h": "TD Cowen initie la couverture de Devon Energy avec un objectif de 54$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:13Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-la-couverture-de-devon-energy-avec-un-objectif-de-54-93CH-3731093"
-  },
-  {
-   "h": "Permian Resources initié à l’achat par TD Cowen avec un objectif de 28$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:09Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/permian-resources-initie-a-lachat-par-td-cowen-avec-un-objectif-de-28-93CH-3731092"
-  },
-  {
-   "h": "L’action CRC reçoit une note Achat et un objectif de 53 $ de TD Cowen",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:06Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/laction-crc-recoit-une-note-achat-et-un-objectif-de-53--de-td-cowen-93CH-3731091"
-  },
-  {
-   "h": "TD Cowen initie la couverture de SM Energy avec un avis d’achat",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:05Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-la-couverture-de-sm-energy-avec-un-avis-dachat-93CH-3731090"
-  },
-  {
-   "h": "TD Cowen initie la couverture d’Occidental Petroleum avec une note Neutre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:03Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-la-couverture-doccidental-petroleum-avec-une-note-neutre-93CH-3731089"
-  },
-  {
-   "h": "TD Cowen initie une couverture d’Antero Resources avec un objectif de 47$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:00Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-une-couverture-dantero-resources-avec-un-objectif-de-47-93CH-3731087"
-  },
-  {
-   "h": "TD Cowen initie une couverture de Crescent Energy avec un objectif de 16$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:10:00Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-une-couverture-de-crescent-energy-avec-un-objectif-de-16-93CH-3731088"
-  },
-  {
-   "h": "TD Cowen initie la couverture de Chord Energy avec un objectif de 164$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:09:57Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/td-cowen-initie-la-couverture-de-chord-energy-avec-un-objectif-de-164-93CH-3731086"
-  },
-  {
    "h": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
    "w": "Leading Wall Street economists were divided Thursday in how to react to the press conference from Federal Reserve Chairman Kevin Warsh after the central bank hiked interest rates and pointed toward two more rate increases next year.",
    "syms": [
@@ -2336,14 +2527,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-10T10:09:00Z",
    "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Systemair publie des résultats mitigés au T2 2026, l’action recule",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-10T10:06:00Z",
-   "url": "https://fr.investing.com/news/transcripts/systemair-publie-des-resultats-mitiges-au-t2-2026-laction-recule-93CH-3731074"
   },
   {
    "h": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
@@ -2372,33 +2555,6 @@
    "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html"
   },
   {
-   "h": "US stocks set to fall as forecasts show more rate rises to come",
-   "w": "Futures point to Nasdaq 100 and S&amp;P 500 opening lower following hawkish interest rate projections",
-   "syms": [
-    "SPX",
-    "NDX"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-10T09:51:11Z",
-   "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
-  },
-  {
-   "h": "South Korea impeaches top judge as judiciary fight deepens",
-   "w": "President Lee Jae Myung’s overhaul has drawn warnings from the UN over judicial independence",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-10T09:50:34Z",
-   "url": "https://www.ft.com/content/33020216-f10f-4b04-a079-b7099cd2f5be"
-  },
-  {
-   "h": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "w": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-10T09:49:32Z",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "h": "TF1 relance les grandes manœuvres pour racheter M6 et créer un géant de l’audiovisuel face aux plateformes de streaming",
    "w": "Le groupe Bouygues et sa filiale TF1 ont annoncé mercredi soir l’ouverture de négociations exclusives avec RTL Group pour acquérir la participation de 49,5 % que ce dernier détient dans le Groupe M6, étape nécessaire pour obtenir la totalité du capital. Si elle devait aller à son terme, l’opération aboutirait, en 2028, à la création d’un poids lourd français du secteur.",
    "syms": [],
@@ -2415,16 +2571,8 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/10/la-baisse-de-la-natalite-va-peser-lourdement-sur-les-choix-economiques-des-annees-a-venir_6820297_3232.html"
   },
   {
-   "h": "A declining BBC puts distinctly British drama and comedy under threat",
-   "w": "Domestically focused output cannot survive without a public broadcaster contributing on the scale of the BBC",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-10T09:30:01Z",
-   "url": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1"
-  },
-  {
    "h": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-   "w": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.",
+   "w": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI-chip revenue for the latest quarter.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-10T09:28:00Z",
@@ -2447,16 +2595,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/saint-gobain-cede-des-activites-en-europe-du-nord-valorisees-plus-de-700-millions-d-euros_6820295_3234.html"
   },
   {
-   "h": "Cactus and chips is TSMC’s Arizona special dish",
-   "w": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
-   "syms": [
-    "N225"
-   ],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-10T08:25:01Z",
-   "url": "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1"
-  },
-  {
    "h": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
    "w": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
    "syms": [],
@@ -2473,44 +2611,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-mediateur-national-de-l-energie-alerte-sur-une-transition-a-deux-vitesses-au-detriment-des-menages-les-plus-modestes_6820288_3234.html"
   },
   {
-   "h": "Honda appoints 49-year-old software head as chief executive",
-   "w": "Appointment of Mahito Shikama raises expectations of revival in merger talks with rival Nissan",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-10T07:58:38Z",
-   "url": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-   "w": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-10T07:55:47Z",
-   "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html"
-  },
-  {
    "h": "Sanofi : la nouvelle directrice générale, Belén Garijo, veut « reconstruire la capacité à innover » du groupe",
-   "w": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines clés : l’immunologie, les maladies rares et les vaccins.",
+   "w": "Présentée mercredi, la nouvelle feuille de route du groupe pharmaceutique français vise à renforcer les investissements en recherche et développement dans trois domaines-clés : l’immunologie, les maladies rares et les vaccins.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-10T07:26:54Z",
+   "ts": "2026-12-10T07:26:49Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/sanofi-la-nouvelle-directrice-generale-belen-garijo-veut-reconstruire-la-capacite-a-innover-du-groupe_6820286_3234.html"
-  },
-  {
-   "h": "How London became the world’s cocktail capital",
-   "w": "The secret ingredients? A remarkable mix of homegrown and international talent, with a generous splash of playful experimentalism",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-10T07:25:00Z",
-   "url": "https://www.ft.com/content/90b36218-393f-431f-a00f-2bfe312c9271"
-  },
-  {
-   "h": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "w": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-10T07:24:51Z",
-   "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html"
   },
   {
    "h": "Euro numérique : l’UE ouvre la voie au lancement du concurrent européen de Visa et Mastercard",
@@ -2523,14 +2629,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/euro-numerique-l-union-europeenne-ouvre-la-voie-au-lancement-du-concurrent-europeen-de-visa-et-mastercard_6820285_3234.html"
   },
   {
-   "h": "India’s Modi kicks off global trade diplomacy tour",
-   "w": "Prime minister looks to sign off deals with Canada and EU and push to finalise long-awaited US pact",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-10T07:16:33Z",
-   "url": "https://www.ft.com/content/6200b9e7-2577-4867-9018-696b197abaab?syn-25a6b1a6=1"
-  },
-  {
    "h": "Frank Elderson: Interview with Milano Finanza",
    "w": "",
    "syms": [],
@@ -2539,28 +2637,28 @@
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
   },
   {
-   "h": "Why Britain pays banks to sell gilts",
-   "w": "Syndication for the nation",
+   "h": "Vietnam trial highlights effort to prevent scam centers from taking root",
+   "w": "",
    "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-10T06:45:52Z",
-   "url": "https://www.ft.com/content/b430a742-5392-4603-bf4f-6125f4af3c10"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-10T06:03:00.426388Z",
+   "url": "https://asia.nikkei.com/spotlight/society/crime/vietnam-trial-highlights-effort-to-prevent-scam-centers-from-taking-root"
   },
   {
-   "h": "Hawks, flying in unison",
-   "w": "Plus, earnings are worryingly high",
+   "h": "Honda taps 49-year-old as new CEO to boost software, match China's speed",
+   "w": "",
    "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-10T06:30:01Z",
-   "url": "https://www.ft.com/content/7ef50d1c-613e-4f11-9077-e7ef73b3245b?syn-25a6b1a6=1"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-10T06:03:00.426388Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-taps-49-year-old-as-new-ceo-to-boost-software-match-china-s-speed"
   },
   {
-   "h": "US bid for Austrian engine maker exposes Europe’s sovereignty dilemma",
-   "w": "Also in this newsletter: A Nato field trip to visit France’s nuclear deterrent",
+   "h": "Toyota and Japan peers risk losing R&D ground to BYD, Tesla",
+   "w": "",
    "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-10T06:00:02Z",
-   "url": "https://www.ft.com/content/a01ca919-c2c0-4209-87e8-e6e6a8c524f2?syn-25a6b1a6=1"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-10T06:03:00.426388Z",
+   "url": "https://asia.nikkei.com/business/automobiles/toyota-and-japan-peers-risk-losing-r-d-ground-to-byd-tesla"
   },
   {
    "h": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
@@ -2569,16 +2667,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-10T05:47:09Z",
    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
-  },
-  {
-   "h": "FirstFT: Nvidia discloses subpoena over Megaspeed in overdue filing",
-   "w": "Also in today’s newsletter: Fed raises rates and Europe’s plastic peril",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-10T05:30:53Z",
-   "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1"
   },
   {
    "h": "En Belgique, la mise en sommeil du géant européen du PVC",
@@ -2595,30 +2683,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-10T05:00:41Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-europe-le-secteur-de-l-acier-reste-fragilise-malgre-les-mesures-de-protection-de-l-ue_6820222_3234.html"
-  },
-  {
-   "h": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
-   "w": "La sidérurgie italienne a suspendu sa production jusqu’au 15 janvier, face à l’envolée des prix de l’énergie. Les entreprises du secteur demandent aussi une meilleure protection contre les importations extra-européennes.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-10T05:00:27Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html"
-  },
-  {
-   "h": "La testatrice victime d’un délire de persécution, mais lucide sur la portée de ses actes est-elle saine d’esprit ?",
-   "w": "Une femme modifie son testament et ses assurances-vie au profit d’associations, avec la conviction que sa famille veut la spolier.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-10T05:00:23Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-testatrice-victime-d-un-delire-de-persecution-mais-lucide-sur-la-portee-de-ses-actes-est-elle-saine-d-esprit_6820215_3234.html"
-  },
-  {
-   "h": "« L’Hubris des dirigeants » : pourquoi la « réflexion managériale » s’éloigne de plus en plus de la réalité du terrain",
-   "w": "Le sociologue autrichien Erhard Friedberg pointe dans son essai la fragilité des coopérations au sein des organisations et le caractère imprévisible de l’engagement des travailleurs qui, tous, disposent d’une « marge de liberté ».",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-10T05:00:08Z",
-   "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/10/l-hubris-des-dirigeants-pourquoi-la-reflexion-manageriale-s-eloigne-de-plus-en-plus-de-la-realite-du-terrain_6820213_6768900.html"
   },
   {
    "h": "Cactus and chips is TSMC's Arizona special dish",
@@ -2651,14 +2715,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-10T04:23:33.070538Z",
    "url": "https://asia.nikkei.com/editor-s-picks/interview/facebook-whistleblower-warns-of-ai-dangers-in-social-media"
-  },
-  {
-   "h": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-   "w": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-10T03:25:23Z",
-   "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
   },
   {
    "h": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -2739,32 +2795,6 @@
    "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo"
   },
   {
-   "h": "Another failing Indian airline? SpiceJet struggles with no savior in sight",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-10T00:14:51.748258Z",
-   "url": "https://asia.nikkei.com/business/transportation/another-failing-indian-airline-spicejet-struggles-with-no-savior-in-sight"
-  },
-  {
-   "h": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-10T00:14:51.748258Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement"
-  },
-  {
-   "h": "US moves to block Chinese automakers from market through 2042",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-10T00:14:51.748258Z",
-   "url": "https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042"
-  },
-  {
    "h": "More teetotallers, more trade wars - the woes facing California's wine industry",
    "w": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
    "syms": [],
@@ -2773,40 +2803,12 @@
    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-   "w": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-09T23:53:13Z",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-  },
-  {
-   "h": "House advances bill to curb congressional stock trading, with few legislative days left",
-   "w": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-09T23:24:29Z",
-   "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html"
-  },
-  {
    "h": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
    "w": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-09T23:24:09Z",
    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
-  },
-  {
-   "h": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-   "w": "Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.",
-   "syms": [
-    "BTC"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-09T23:24:00Z",
-   "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories"
   },
   {
    "h": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
@@ -2835,22 +2837,20 @@
    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
   },
   {
-   "h": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-   "w": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-09T22:52:00Z",
-   "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories"
-  },
-  {
    "h": "Do blacklisted Russian firms still channel a vital alloy to America?",
    "w": "China may not be the only risky source of strategic metals",
    "syms": [],
    "src": "The Economist — Finance",
    "ts": "2026-12-09T22:23:54Z",
    "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america"
+  },
+  {
+   "h": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "w": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-09T22:10:57Z",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
   },
   {
    "h": "Fed raises interest rates as Trump demands a cut - here's what it means",
