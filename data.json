@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:45:40.987319Z",
+ "generated_at": "2026-12-12T04:17:34.439133Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -146,9 +146,9 @@
    ]
   },
   "DJI": {
-   "p": 48993.8789,
+   "p": 48993.8984,
    "prev": 49148.5898,
-   "chg": -154.7109,
+   "chg": -154.6914,
    "pct": -0.31,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
@@ -178,7 +178,7 @@
     50738.8,
     50735.17,
     49148.59,
-    48993.88
+    48993.9
    ]
   },
   "RUT": {
@@ -223,7 +223,7 @@
    "pct": -11.36,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-11T21:00:00Z",
+   "ts": "2026-12-11T21:15:00Z",
    "open": 27.37,
    "lo": 22.68,
    "hi": 27.95,
@@ -238,6 +238,7 @@
     26.62,
     26.36,
     28.29,
+    26.8,
     23.81,
     21.96,
     19.26,
@@ -656,16 +657,16 @@
    ]
   },
   "DXY": {
-   "p": 105.493,
+   "p": 105.634,
    "prev": 105.67,
-   "chg": -0.177,
-   "pct": -0.17,
+   "chg": -0.036,
+   "pct": -0.03,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-11T22:00:00Z",
-   "open": 105.633,
-   "lo": 104.951,
-   "hi": 105.695,
+   "ts": "2026-12-11T05:00:00Z",
+   "open": 105.63,
+   "lo": 104.95,
+   "hi": 105.7,
    "h": [
     102.91,
     103.17,
@@ -688,7 +689,7 @@
     104.74,
     104.65,
     105.67,
-    105.49
+    105.51
    ]
   },
   "XAU": {
@@ -773,7 +774,7 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-11T22:00:00Z",
-   "open": 89.44,
+   "open": 87.53,
    "lo": 82.02,
    "hi": 87.62,
    "vol": 35319,
@@ -803,17 +804,17 @@
    ]
   },
   "BTC": {
-   "p": 47456.1016,
+   "p": 47453.6797,
    "prev": 46876.6289,
-   "chg": 579.4727,
-   "pct": 1.24,
+   "chg": 577.0508,
+   "pct": 1.23,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T02:45:40.987319Z",
+   "ts": "2026-12-12T04:17:34.439133Z",
    "open": 46934.4688,
    "lo": 46934.4688,
    "hi": 47541.1797,
-   "vol": 25175404544,
+   "vol": 24350164992,
    "h": [
     58798.98,
     60094.09,
@@ -836,7 +837,7 @@
     47297.52,
     50420.13,
     46876.63,
-    47456.1
+    47453.68
    ]
   }
  },
@@ -892,9 +893,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 3060719943680,
-   "pe": 13.6982,
+   "pe": 13.481,
    "fpe": 7.6587,
-   "eps": 9.31,
+   "eps": 9.46,
    "feps": 16.6517,
    "revTTM": 361808003072,
    "netIncome": 226256994304,
@@ -937,9 +938,9 @@
    "ccy": "USD",
    "mcap": 3266857140224,
    "pe": 22.9598,
-   "fpe": 18.1572,
+   "fpe": 18.1753,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1107,9 +1108,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1965994803200,
-   "fpe": 49.6699,
+   "fpe": 52.7872,
    "eps": 0.24,
-   "feps": 2.9144,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1185,9 +1186,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1757006921728,
-   "pe": 22.677,
+   "pe": 23.0961,
    "fpe": 19.3301,
-   "eps": 30.31,
+   "eps": 29.76,
    "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
@@ -1268,16 +1269,16 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1674589372416,
-   "pe": 37.6799,
-   "fpe": 11.4165,
-   "eps": 9.31,
-   "feps": 30.7274,
+   "pe": 44.5178,
+   "fpe": 18.1904,
+   "eps": 7.88,
+   "feps": 19.2849,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4773629865,
    "beta": 1.503,
-   "div": 2.6,
-   "divYield": 0.741,
+   "div": 2.88,
+   "divYield": 0.821,
    "target": 503.8764,
    "targetHi": 690.0,
    "targetLo": 350.0,
@@ -1303,7 +1304,7 @@
    "exDiv": 1789948800,
    "divDate": 1790726400,
    "lastDiv": 0.65,
-   "trailDiv": 2.67
+   "trailDiv": 2.6
   },
   "005930.KS": {
    "name": "Samsung Electronics Co., Ltd.",
@@ -1351,9 +1352,9 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 1224649736192,
-   "pe": 44.6238,
+   "pe": 44.4651,
    "fpe": 26.9849,
-   "eps": 30.81,
+   "eps": 30.92,
    "feps": 50.9492,
    "revTTM": 86461997056,
    "netIncome": 27580000256,
@@ -1384,7 +1385,7 @@
    "earnEnd": 1801661400,
    "earnEst": true,
    "exDiv": 1794528000,
-   "divDate": 1796860800,
+   "divDate": 1804636800,
    "lastDiv": 1.73,
    "trailDiv": 6.69
   },
@@ -1395,9 +1396,9 @@
    "industry": "Insurance - Diversified",
    "ccy": "USD",
    "mcap": 1191260454912,
-   "pe": 15.6933,
+   "pe": 15.7727,
    "fpe": 24.5751,
-   "eps": 35.73,
+   "eps": 35.55,
    "feps": 22.8166,
    "revTTM": 395362009088,
    "netIncome": 77084000256,
@@ -1472,9 +1473,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 858861535232,
-   "pe": 10.1809,
+   "pe": 9.5489,
    "fpe": 3.717,
-   "eps": 74.33,
+   "eps": 79.25,
    "feps": 203.5924,
    "revTTM": 133188001792,
    "netIncome": 84968996864,
@@ -1516,10 +1517,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 983236411392,
-   "pe": 44.9891,
-   "fpe": 38.463,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 47.2129,
+   "fpe": 38.4823,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1551,7 +1552,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1590,7 +1591,7 @@
    "earnEnd": 1799933400,
    "earnEst": false,
    "exDiv": 1799193600,
-   "divDate": 1793404800,
+   "divDate": 1801353600,
    "lastDiv": 1.65,
    "trailDiv": 6.15
   },
@@ -1642,9 +1643,9 @@
    "ccy": "USD",
    "mcap": 800530038784,
    "pe": 34.8539,
-   "fpe": 25.0519,
+   "fpe": 25.0634,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1685,9 +1686,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 622244593664,
-   "pe": 15.6451,
+   "pe": 16.5624,
    "fpe": 12.3176,
-   "eps": 9.75,
+   "eps": 9.21,
    "feps": 12.3839,
    "revTTM": 388231987200,
    "netIncome": 40621998080,
@@ -1816,10 +1817,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 576134905856,
-   "pe": 34.6065,
-   "fpe": 28.5537,
-   "eps": 19.11,
-   "feps": 23.1609,
+   "pe": 34.4982,
+   "fpe": 28.5036,
+   "eps": 19.17,
+   "feps": 23.2016,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1861,9 +1862,9 @@
    "ccy": "USD",
    "mcap": 513987444736,
    "pe": 49.9622,
-   "fpe": 17.9297,
+   "fpe": 17.9232,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1902,10 +1903,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 387265298432,
-   "pe": 14.572,
-   "fpe": 12.0306,
-   "eps": 13.62,
-   "feps": 16.497,
+   "pe": 14.5506,
+   "fpe": 11.987,
+   "eps": 13.64,
+   "feps": 16.5571,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1946,10 +1947,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 465505517568,
-   "pe": 50.5241,
-   "fpe": 41.8588,
-   "eps": 20.76,
-   "feps": 25.0576,
+   "pe": 51.2399,
+   "fpe": 41.7375,
+   "eps": 20.47,
+   "feps": 25.1304,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443812005,
@@ -1990,10 +1991,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 433299947520,
-   "pe": 120.6913,
-   "fpe": 70.6629,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 118.3092,
+   "fpe": 70.0777,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2117,8 +2118,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9581406208,
-   "eps": -2.12,
-   "feps": -1.3642,
+   "eps": -2.14,
+   "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2145,7 +2146,7 @@
    "earnEnd": 1803934800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "fpe_ns": -17.5271
+   "fpe_ns": -15.7574
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2160,8 +2161,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 122.6913,
+   "shares": 572600000,
+   "divYield": 2.578,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2213,6 +2219,86 @@
  ],
  "news": [
   {
+   "h": "American Securities cède des actions SOLV Energy lors d’une offre publique",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T04:02:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/american-securities-cede-des-actions-solv-energy-lors-dune-offre-publique-93CH-3734156"
+  },
+  {
+   "h": "Le PDG de SentinelOne, Tomer Weingarten, cède 2,77 M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T04:02:13Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-sentinelone-tomer-weingarten-cede-277-m-dactions-93CH-3734155"
+  },
+  {
+   "h": "Un administrateur de Winchester Bancorp achète pour 13.545$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T04:02:10Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-winchester-bancorp-achete-pour-13545-dactions-ordinaires-93CH-3734154"
+  },
+  {
+   "h": "Des entités Lightspeed cèdent pour 11,7 M$ d’actions Navan",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:48:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-lightspeed-cedent-pour-117-m-dactions-navan-93CH-3734152"
+  },
+  {
+   "h": "Un administrateur de Live Nation vend des actions pour 193.480$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:47:17Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-live-nation-vend-des-actions-pour-193480-93CH-3734151"
+  },
+  {
+   "h": "Un dirigeant de Hewlett Packard Enterprise cède des actions pour 385.966$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:47:06Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-hewlett-packard-enterprise-cede-des-actions-pour-385966-93CH-3734150"
+  },
+  {
+   "h": "Saba Capital achète pour 183.475$ d’actions du fonds Ellsworth Growth & Income",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:46:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-achete-pour-183475-dactions-du-fonds-ellsworth-growth--income-93CH-3734149"
+  },
+  {
+   "h": "Une cyberattaque présumée perturbe l’assurance maladie dans neuf États américains",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:44:00Z",
+   "url": "https://fr.investing.com/news/stock-market-news/une-cyberattaque-presumee-perturbe-lassurance-maladie-dans-neuf-etats-americains-3734148"
+  },
+  {
+   "h": "Un dirigeant de Hewlett Packard Enterprise cède des actions pour 170.265$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:32:22Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-hewlett-packard-enterprise-cede-des-actions-pour-170265-93CH-3734147"
+  },
+  {
+   "h": "Un administrateur d’IonQ vend des actions pour 75.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T03:31:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dionq-vend-des-actions-pour-75000-93CH-3734146"
+  },
+  {
    "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
    "w": "“He was with a man in a black suit, asking her to sign a document.”",
    "syms": [],
@@ -2221,36 +2307,20 @@
    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
   },
   {
-   "h": "Diameter et Redwood profitent de la hausse de la dette de Merlin Entertainments",
-   "w": "",
+   "h": "US Senate averts shutdown by passing short-term funding bill",
+   "w": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:21:12Z",
-   "url": "https://fr.investing.com/news/company-news/diameter-et-redwood-profitent-de-la-hausse-de-la-dette-de-merlin-entertainments-3734136"
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T02:26:58Z",
+   "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
   },
   {
-   "h": "Le PDG de HeartFlow cède des actions pour 1,33 million $",
-   "w": "",
+   "h": "Modi hosts rally in Toronto as India and Canada seek trade deal",
+   "w": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:17:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-heartflow-cede-des-actions-pour-133-million--93CH-3734135"
-  },
-  {
-   "h": "Le PDG d’Agora achète pour 205.576$ d’actions de la société",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:17:02Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dagora-achete-pour-205576-dactions-de-la-societe-93CH-3734134"
-  },
-  {
-   "h": "Le conseiller juridique de Gilead Sciences cède des actions pour 51.249$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:16:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-conseiller-juridique-de-gilead-sciences-cede-des-actions-pour-51249-93CH-3734133"
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-12T02:16:51Z",
+   "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
   },
   {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
@@ -2269,60 +2339,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html"
   },
   {
-   "h": "Un directeur d’Apollo vend des actions pour 6,26 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:02:35Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dapollo-vend-des-actions-pour-626-millions--93CH-3734132"
-  },
-  {
-   "h": "Saba Capital acquiert pour 1,46 M$ d’actions BlackRock TCP Capital",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:02:07Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-acquiert-pour-146-m-dactions-blackrock-tcp-capital-93CH-3734131"
-  },
-  {
-   "h": "Le directeur des opérations de Kodiak Gas Services vend pour 43.550$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T02:01:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-kodiak-gas-services-vend-pour-43550-dactions-93CH-3734130"
-  },
-  {
    "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
    "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-12T02:01:00Z",
    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le PDG de CrowdStrike George Kurtz cède 2,39 millions $ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T01:47:45Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-crowdstrike-george-kurtz-cede-239-millions--dactions-93CH-3734129"
-  },
-  {
-   "h": "Un dirigeant de Universal Technical Institute vend des actions pour 236.168$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T01:46:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-universal-technical-institute-vend-des-actions-pour-236168-93CH-3734128"
-  },
-  {
-   "h": "Un directeur de Bluejay Diagnostics cède 29$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T01:46:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-bluejay-diagnostics-cede-29-dactions-93CH-3734127"
   },
   {
    "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
@@ -2419,6 +2441,38 @@
    "src": "MarketWatch",
    "ts": "2026-12-11T22:23:00Z",
    "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T22:17:34.439133Z",
+   "url": "https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys"
+  },
+  {
+   "h": "Okinawa's Junglia theme park to offer annual pass to boost attendance",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T22:17:34.439133Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
+  },
+  {
+   "h": "Japan's Sojitz to buy US food, beverage plant builder Dennis",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T22:17:34.439133Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-sojitz-to-buy-us-food-beverage-plant-builder-dennis"
+  },
+  {
+   "h": "Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T22:17:34.439133Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria"
   },
   {
    "h": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
@@ -2634,14 +2688,6 @@
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
   },
   {
-   "h": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T18:51:01.614790Z",
-   "url": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp"
-  },
-  {
    "h": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
    "w": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
    "syms": [
@@ -2686,22 +2732,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html"
   },
   {
-   "h": "Directors’ Deals: Babcock insider sells post contract award",
-   "w": "Shares surge following announcement of submarine deal",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-11T18:00:07Z",
-   "url": "https://www.ft.com/content/d40f62a5-59d2-46fc-9802-21a557603e41"
-  },
-  {
-   "h": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
-   "w": "CMA report shows drivers being charged up to 12 pence more per litre in areas with less competition",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-11T18:00:06Z",
-   "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1"
-  },
-  {
    "h": "US battery probe poses new tariff threat for China and Asian suppliers",
    "w": "",
    "syms": [],
@@ -2718,36 +2748,12 @@
    "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules"
   },
   {
-   "h": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T17:50:02.907830Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia"
-  },
-  {
    "h": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
    "w": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution du terminal du port autonome de la capitale.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-11T16:53:59Z",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html"
-  },
-  {
-   "h": "Japan's social support for foreigners lags as rules tighten",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T16:47:36.826821Z",
-   "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten"
-  },
-  {
-   "h": "Nissan to invest $1.4bn to expand production in 3 US plants",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T16:47:36.826821Z",
-   "url": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants"
   },
   {
    "h": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
