@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:50:02.907830Z",
+ "generated_at": "2026-12-12T00:51:01.614790Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -397,10 +397,10 @@
    ]
   },
   "UKX": {
-   "p": 10790.9199,
+   "p": 10780.2402,
    "prev": 10877.2998,
-   "chg": -86.3799,
-   "pct": -0.79,
+   "chg": -97.0596,
+   "pct": -0.89,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-11T16:30:00Z",
@@ -408,6 +408,7 @@
    "lo": 10665.6201,
    "hi": 10877.4199,
    "h": [
+    10835.5,
     10863.1,
     10902.6,
     10881.6,
@@ -428,8 +429,7 @@
     10976.9,
     10951.7,
     10978.2,
-    10877.3,
-    10790.92
+    10877.3
    ]
   },
   "DAX": {
@@ -545,12 +545,12 @@
    "prev": 1.0892,
    "chg": -0.0101,
    "pct": -0.93,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-11T22:30:00Z",
-   "open": 1.0768,
-   "lo": 1.0763,
-   "hi": 1.0852,
+   "open": 1.0767,
+   "lo": 1.0765,
+   "hi": 1.0848,
    "h": [
     1.109521,
     1.105021,
@@ -573,7 +573,7 @@
     1.087146,
     1.086602,
     1.089206,
-    1.079098
+    1.076195
    ]
   },
   "USDJPY": {
@@ -584,9 +584,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-11T22:00:00Z",
-   "open": 161.529,
-   "lo": 160.956,
-   "hi": 161.709,
+   "open": 161.515,
+   "lo": 160.984,
+   "hi": 161.704,
    "h": [
     159.73,
     159.88,
@@ -609,7 +609,7 @@
     160.33,
     160.73,
     161.09,
-    161.37
+    161.56
    ]
   },
   "GBPUSD": {
@@ -617,11 +617,11 @@
    "prev": 1.305,
    "chg": -0.0133,
    "pct": -1.02,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-11T22:30:00Z",
    "open": 1.2913,
-   "lo": 1.2898,
+   "lo": 1.2897,
    "hi": 1.2973,
    "h": [
     1.327669,
@@ -645,7 +645,7 @@
     1.299832,
     1.301643,
     1.30504,
-    1.291789
+    1.290772
    ]
   },
   "DXY": {
@@ -730,7 +730,7 @@
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-11T22:00:00Z",
    "open": 81.37,
-   "lo": 75.71,
+   "lo": 75.68,
    "hi": 81.39,
    "vol": 275114,
    "h": [
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 46930.3711,
+   "p": 47156.6797,
    "prev": 46876.6289,
-   "chg": 53.7422,
-   "pct": 0.11,
+   "chg": 280.0508,
+   "pct": 0.6,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-11T23:50:02.907830Z",
-   "open": 46875.6094,
-   "lo": 45677.1133,
-   "hi": 47393.3438,
-   "vol": 25402658816,
+   "ts": "2026-12-12T00:51:01.614790Z",
+   "open": 46934.4688,
+   "lo": 46934.4688,
+   "hi": 47250.9922,
+   "vol": 25408735232,
    "h": [
     58798.98,
     60094.09,
@@ -829,7 +829,7 @@
     47297.52,
     50420.13,
     46876.63,
-    46930.37
+    47156.68
    ]
   }
  },
@@ -930,9 +930,9 @@
    "ccy": "USD",
    "mcap": 3266857140224,
    "pe": 22.9598,
-   "fpe": 18.1753,
+   "fpe": 18.1572,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1965994803200,
-   "fpe": 52.7872,
+   "fpe": 49.6699,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1178,9 +1178,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1757006921728,
-   "pe": 23.0961,
+   "pe": 22.677,
    "fpe": 19.3301,
-   "eps": 29.76,
+   "eps": 30.31,
    "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
@@ -1261,10 +1261,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1674589372416,
-   "pe": 44.5178,
-   "fpe": 18.1904,
-   "eps": 7.88,
-   "feps": 19.2849,
+   "pe": 37.6799,
+   "fpe": 11.4165,
+   "eps": 9.31,
+   "feps": 30.7274,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4773629865,
@@ -1296,7 +1296,7 @@
    "exDiv": 1789948800,
    "divDate": 1790726400,
    "lastDiv": 0.65,
-   "trailDiv": 2.6
+   "trailDiv": 2.67
   },
   "005930.KS": {
    "name": "Samsung Electronics Co., Ltd.",
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 983236411392,
-   "pe": 47.2129,
-   "fpe": 38.4823,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.9891,
+   "fpe": 38.463,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1554,9 +1554,9 @@
    "ccy": "USD",
    "mcap": 804384145408,
    "pe": 12.7055,
-   "fpe": 11.8015,
+   "fpe": 11.7985,
    "eps": 23.84,
-   "feps": 25.6661,
+   "feps": 25.6727,
    "revTTM": 190732992512,
    "netIncome": 64526999552,
    "shares": 2655609509,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 800530038784,
    "pe": 34.8539,
-   "fpe": 25.0634,
+   "fpe": 25.0519,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1809,10 +1809,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 576134905856,
-   "pe": 34.4982,
-   "fpe": 28.5036,
-   "eps": 19.17,
-   "feps": 23.2016,
+   "pe": 34.6065,
+   "fpe": 28.5537,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 513987444736,
    "pe": 49.9622,
-   "fpe": 17.9232,
+   "fpe": 17.9297,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,10 +1895,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 387265298432,
-   "pe": 14.5506,
-   "fpe": 11.987,
-   "eps": 13.64,
-   "feps": 16.5571,
+   "pe": 14.572,
+   "fpe": 12.0306,
+   "eps": 13.62,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1939,10 +1939,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 465505517568,
-   "pe": 51.2399,
-   "fpe": 41.7375,
-   "eps": 20.47,
-   "feps": 25.1304,
+   "pe": 50.5241,
+   "fpe": 41.8588,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 303154003968,
    "netIncome": 9226000384,
    "shares": 443812005,
@@ -1983,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 433299947520,
-   "pe": 118.3092,
-   "fpe": 70.0777,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 120.6913,
+   "fpe": 70.6629,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2110,8 +2110,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9581406208,
-   "eps": -2.14,
-   "feps": -1.5174,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2138,7 +2138,7 @@
    "earnEnd": 1803934800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "fpe_ns": -15.7574
+   "fpe_ns": -17.5271
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2153,13 +2153,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 122.6913,
-   "shares": 572600000,
-   "divYield": 2.578,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2211,6 +2206,118 @@
  ],
  "news": [
   {
+   "h": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "w": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T00:45:12Z",
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
+  },
+  {
+   "h": "PMV Pharmaceuticals lance une offre d’actions jusqu’à 75 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:28:57Z",
+   "url": "https://fr.investing.com/news/sec-filings/pmv-pharmaceuticals-lance-une-offre-dactions-jusqua-75-millions--93CH-3734099"
+  },
+  {
+   "h": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+   "w": "At least 575,000 customers affected by incidents at three European airlines",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T00:28:21Z",
+   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Ryanair reports data breach, affecting half a million passengers",
+   "w": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-12T00:28:04Z",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Kennametal nomme Elizabeth Spoust vice-présidente et contrôleur financier",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:25:30Z",
+   "url": "https://fr.investing.com/news/sec-filings/kennametal-nomme-elizabeth-spoust-vicepresidente-et-controleur-financier-93CH-3734098"
+  },
+  {
+   "h": "Yorkton Equity Group proche de la vente d’un complexe de maisons en rangée à Kelowna",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:24:59Z",
+   "url": "https://fr.investing.com/news/company-news/yorkton-equity-group-proche-de-la-vente-dun-complexe-de-maisons-en-rangee-a-kelowna-93CH-3734097"
+  },
+  {
+   "h": "Everus Construction Group impose une période de blocage sur son plan 401(k)",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:21:19Z",
+   "url": "https://fr.investing.com/news/sec-filings/everus-construction-group-impose-une-periode-de-blocage-sur-son-plan-401k-93CH-3734094"
+  },
+  {
+   "h": "Un dirigeant de Verisk Analytics cède des actions pour 1,19 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:20:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-verisk-analytics-cede-des-actions-pour-119-m-93CH-3734093"
+  },
+  {
+   "h": "Trump reporte l’accord nucléaire saoudien en attendant la normalisation avec Israël",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:18:48Z",
+   "url": "https://fr.investing.com/news/economy-news/trump-reporte-laccord-nucleaire-saoudien-en-attendant-la-normalisation-avec-israel-3734095"
+  },
+  {
+   "h": "International Paper modifie son accord de prêt avec une facilité de 700 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:17:11Z",
+   "url": "https://fr.investing.com/news/sec-filings/international-paper-modifie-son-accord-de-pret-avec-une-facilite-de-700-millions--93CH-3734092"
+  },
+  {
+   "h": "Un dirigeant de BlackSky Technology cède des actions pour 188.088$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:16:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-blacksky-technology-cede-des-actions-pour-188088-93CH-3734091"
+  },
+  {
+   "h": "Le PDG de BlackSky vend des actions ordinaires pour 401.607$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:16:44Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-blacksky-vend-des-actions-ordinaires-pour-401607-93CH-3734090"
+  },
+  {
+   "h": "Un administrateur d’AudioEye achète des actions pour 76.500$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T00:16:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-daudioeye-achete-des-actions-pour-76500-93CH-3734089"
+  },
+  {
+   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T00:13:00Z",
+   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+  },
+  {
    "h": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
    "w": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
    "syms": [],
@@ -2225,94 +2332,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-11T23:30:33Z",
    "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Decoy Therapeutics conclut un nouvel accord de vente ATM et met fin au précédent",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:29:56Z",
-   "url": "https://fr.investing.com/news/sec-filings/decoy-therapeutics-conclut-un-nouvel-accord-de-vente-atm-et-met-fin-au-precedent-93CH-3734065"
-  },
-  {
-   "h": "GridAI Power annonce la démission de son auditeur Macias Gini & O’Connell",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:26:02Z",
-   "url": "https://fr.investing.com/news/sec-filings/gridai-power-annonce-la-demission-de-son-auditeur-macias-gini--oconnell-93CH-3734064"
-  },
-  {
-   "h": "Les dirigeants de Palladyne AI renoncent à leurs attributions d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:21:52Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-dirigeants-de-palladyne-ai-renoncent-a-leurs-attributions-dactions-93CH-3734063"
-  },
-  {
-   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T23:20:00Z",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Baldwin Insurance Group accélère les rémunérations de ses dirigeants avant une fusion",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:17:44Z",
-   "url": "https://fr.investing.com/news/sec-filings/baldwin-insurance-group-accelere-les-remunerations-de-ses-dirigeants-avant-une-fusion-93CH-3734062"
-  },
-  {
-   "h": "Un administrateur d’EverCommerce vend des actions pour 83.627$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:16:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-devercommerce-vend-des-actions-pour-83627-93CH-3734061"
-  },
-  {
-   "h": "GalaxyEdge Acquisition Corp modifie son accord de fusion et met à jour sa structure actionnariale",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:12:45Z",
-   "url": "https://fr.investing.com/news/sec-filings/galaxyedge-acquisition-corp-modifie-son-accord-de-fusion-et-met-a-jour-sa-structure-actionnariale-93CH-3734060"
-  },
-  {
-   "h": "Actinium Pharmaceuticals modifie les conditions d’acquisition des actions de son directeur financier",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:09:09Z",
-   "url": "https://fr.investing.com/news/sec-filings/actinium-pharmaceuticals-modifie-les-conditions-dacquisition-des-actions-de-son-directeur-financier-93CH-3734059"
-  },
-  {
-   "h": "BlueFlare procède à un regroupement d’actions de 1 pour 100 le 18 décembre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:05:32Z",
-   "url": "https://fr.investing.com/news/sec-filings/blueflare-procede-a-un-regroupement-dactions-de-1-pour-100-le-18-decembre-93CH-3734058"
-  },
-  {
-   "h": "Le directeur financier d’International Seaways vend pour 1,04 million $ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:02:10Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dinternational-seaways-vend-pour-104-million--dactions-93CH-3734057"
-  },
-  {
-   "h": "Un dirigeant de Definium Therapeutics cède des actions pour 2,16M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-11T23:02:09Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-definium-therapeutics-cede-des-actions-pour-216m-93CH-3734056"
   },
   {
    "h": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
@@ -2351,14 +2370,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-11T22:27:00Z",
    "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "w": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-11T22:25:40Z",
-   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
   },
   {
    "h": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
@@ -2437,14 +2448,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-11T21:29:00Z",
    "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Ryanair reports data breach, affecting half a million passengers",
-   "w": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-11T21:22:27Z",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "US stocks recover after sell-off",
@@ -2528,14 +2531,6 @@
    "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
   },
   {
-   "h": "Ryanair reveals data breach affecting 500,000 customers",
-   "w": "Airline says incident occurred with payments processor Apexx and involved the names, addresses and booking numbers of customers",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-11T19:55:42Z",
-   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
-  },
-  {
    "h": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
    "w": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
    "syms": [],
@@ -2574,6 +2569,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-11T19:00:01Z",
    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+  },
+  {
+   "h": "Japan tightens controls on purchases of security-sensitive land",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T18:51:01.614790Z",
+   "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land"
+  },
+  {
+   "h": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T18:51:01.614790Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
+  },
+  {
+   "h": "Indonesia's Agriculture Minister Amran Sulaiman sworn in as new VP",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T18:51:01.614790Z",
+   "url": "https://asia.nikkei.com/politics/indonesia-s-agriculture-minister-amran-sulaiman-sworn-in-as-new-vp"
   },
   {
    "h": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
@@ -2732,36 +2751,12 @@
    "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
   },
   {
-   "h": "China's industrial edge blocks Southeast Asia's growth path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T15:43:14.168851Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
-  },
-  {
-   "h": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T15:43:14.168851Z",
-   "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure"
-  },
-  {
    "h": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
    "w": "Bercy a annoncé le lancement du label Finance Europe pour le 1ᵉʳ janvier 2027, qui doit identifier les produits financiers soutenant les entreprises européennes. Le rejet récent d’un projet de réglementation en matière de protection des investisseurs particuliers interroge toutefois sur la capacité de l’Union européenne à durcir les règles de commercialisation des placements pour unifier les march",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-11T15:30:01Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/l-europe-cible-l-epargne-des-menages-mais-peine-a-les-proteger-davantage_6820720_3234.html"
-  },
-  {
-   "h": "Toyota risks emissions fines if excluded from EU incentives for EVs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T14:32:04.233169Z",
-   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
   },
   {
    "h": "La création d’une « clause de confiance » dans l’édition, demandée par plus de 300 auteurs, est dans l’impasse",
