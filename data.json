@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T05:53:24.210926Z",
+ "generated_at": "2026-12-12T07:12:30.762204Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -801,19 +801,18 @@
    ]
   },
   "BTC": {
-   "p": 47520.5703,
-   "prev": 46876.6289,
-   "chg": 643.9414,
-   "pct": 1.37,
+   "p": 47575.9883,
+   "prev": 46930.4453,
+   "chg": 645.543,
+   "pct": 1.38,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T05:53:24.210926Z",
+   "ts": "2026-12-12T07:12:30.762204Z",
    "open": 46934.4688,
    "lo": 46934.4688,
    "hi": 47627.6719,
-   "vol": 24572850176,
+   "vol": 24223584256,
    "h": [
-    58798.98,
     60094.09,
     61161.91,
     61210.98,
@@ -834,7 +833,8 @@
     47297.52,
     50420.13,
     46876.63,
-    47520.57
+    46930.45,
+    47575.99
    ]
   }
  },
@@ -1276,7 +1276,7 @@
    "beta": 1.503,
    "div": 2.88,
    "divYield": 0.821,
-   "target": 503.8764,
+   "target": 503.98,
    "targetHi": 690.0,
    "targetLo": 350.0,
    "rating": "Strong buy",
@@ -1954,7 +1954,7 @@
    "beta": 0.823,
    "div": 5.88,
    "divYield": 0.561,
-   "target": 1105.1389,
+   "target": 1109.0555,
    "targetHi": 1315.0,
    "targetLo": 770.0,
    "rating": "Buy",
@@ -2211,6 +2211,104 @@
  ],
  "news": [
   {
+   "h": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
+   "w": "Les deux dirigeants doivent signer un accord de libre-échange au terme de mois de négociations. Les relations s’étaient détériorées en 2023 lorsque Ottawa avait accusé New Delhi d’avoir orchestré le meurtre à Vancouver d’un séparatiste sikh naturalisé canadien.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T06:51:37Z",
+   "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html"
+  },
+  {
+   "h": "La guerre en Iran menace le transport maritime dans le Golfe",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:41:55Z",
+   "url": "https://fr.investing.com/news/economy-news/la-guerre-en-iran-menace-le-transport-maritime-dans-le-golfe-3734185"
+  },
+  {
+   "h": "Le directeur d’Ethan Allen, Steve Oblak, achète pour 70.780$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:32:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-dethan-allen-steve-oblak-achete-pour-70780-dactions-93CH-3734184"
+  },
+  {
+   "h": "Le PDG de Teladoc Health vend des actions pour 135.636$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:32:23Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-teladoc-health-vend-des-actions-pour-135636-93CH-3734183"
+  },
+  {
+   "h": "Un dirigeant de CRA International cède plus de 531.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:32:17Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-cra-international-cede-plus-de-531000-dactions-93CH-3734182"
+  },
+  {
+   "h": "Le directeur R&D de Tango Therapeutics cède des actions pour 240.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:32:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-rd-de-tango-therapeutics-cede-des-actions-pour-240000-93CH-3734181"
+  },
+  {
+   "h": "Un dirigeant de Sprouts Farmers Market cède des actions pour 301.663$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:17:36Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sprouts-farmers-market-cede-des-actions-pour-301663-93CH-3734180"
+  },
+  {
+   "h": "La directrice financière de Nvidia vend des actions pour 980.904$",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:17:26Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-financiere-de-nvidia-vend-des-actions-pour-980904-93CH-3734179"
+  },
+  {
+   "h": "Un administrateur d’Amprius Technologies achète pour 373.995$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T06:17:05Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-damprius-technologies-achete-pour-373995-dactions-93CH-3734178"
+  },
+  {
+   "h": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
+   "w": "La demande de courant de la part des centres de données prévus au Royaume-Uni dépasse les capacités du réseau. Plusieurs opérateurs ont déjà jeté l’éponge.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T06:00:11Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html"
+  },
+  {
+   "h": "Europe is betting on homegrown energy startups to power its AI ambitions",
+   "w": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T06:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+  },
+  {
+   "h": "A pro-business mayor is shaking up France’s presidential race",
+   "w": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T06:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html"
+  },
+  {
    "h": "Le président exécutif de Tutor Perini cède des actions pour 4,33 millions $",
    "w": "",
    "syms": [],
@@ -2225,14 +2323,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-12T05:47:01Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-doportun-financial-vend-des-actions-pour-58136-93CH-3734174"
-  },
-  {
-   "h": "Un dirigeant de Ramaco Resources achète pour 50.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T05:31:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-ramaco-resources-achete-pour-50000-dactions-93CH-3734173"
   },
   {
    "h": "L’Europe du Nord met un coup de frein sur les data centers",
@@ -2251,36 +2341,60 @@
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html"
   },
   {
-   "h": "Un administrateur d’Axos Financial cède des actions pour 172.614$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T05:16:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-daxos-financial-cede-des-actions-pour-172614-93CH-3734171"
-  },
-  {
-   "h": "Un administrateur de Cryoport vend des actions pour 248.003$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T05:01:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-cryoport-vend-des-actions-pour-248003-93CH-3734170"
-  },
-  {
-   "h": "Le président de Willamette Valley Vineyards achète des actions pour 7.800$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T05:01:45Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-willamette-valley-vineyards-achete-des-actions-pour-7800-93CH-3734169"
-  },
-  {
    "h": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
    "w": "Dix ans après la loi Macron, qui a instauré un service gratuit d’accompagnement au changement de banque, les Français privilégient l’ouverture de comptes supplémentaires, notamment en ligne, plutôt que de quitter leur établissement historique.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T05:00:59Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html"
+  },
+  {
+   "h": "Vistry shareholders balk at housebuilder’s £500mn cash call",
+   "w": "Some investors say they will not support Bovis Homes owner’s fundraising",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1"
+  },
+  {
+   "h": "MPs’ pension fund pulls BlackRock equity investments",
+   "w": "The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35"
+  },
+  {
+   "h": "Birkenstock’s anti-fashion pitch comes undone",
+   "w": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1"
+  },
+  {
+   "h": "How bike maker Brompton can ride out the cycle",
+   "w": "The privately owned group still has a lot going for it",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/020ccea6-8c40-44bf-b524-6737a75778b7?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Stop the Waymo — I want to get off",
+   "w": "Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The divisions laid bare on Israel’s streets",
+   "w": "Election that ousted Benjamin Netanyahu exposed deep rifts in Israeli society",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T05:00:37Z",
+   "url": "https://www.ft.com/content/885b01a5-0f47-408f-80d3-9ddf0cec1518?syn-25a6b1a6=1"
   },
   {
    "h": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
@@ -2301,38 +2415,52 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
   },
   {
-   "h": "Les actions de la zone euro peuvent-elles regagner leur avantage sur le Royaume-Uni et la Suisse ?",
-   "w": "",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T04:57:41Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-actions-de-la-zone-euro-peuventelles-regagner-leur-avantage-sur-le-royaumeuni-et-la-suisse--3734168"
+   "h": "Hizbollah confronts Lebanon’s government in the streets of Beirut",
+   "w": "Iran-backed militant group sets up barricades of burning tyres in days-long stand-off over disarmament plan",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T05:00:28Z",
+   "url": "https://www.ft.com/content/6c1f0bef-53fa-4193-9b29-06bb7b6ef760?syn-25a6b1a6=1"
   },
   {
-   "h": "Un administrateur de Lee Enterprises achète 260.713$ d’actions ordinaires",
-   "w": "",
+   "h": "Market strategists should be bolder",
+   "w": "If index targets are a signalling tool, what is the point of herding around the same number in the year-end ritual of forecasts?",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T04:47:59Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-lee-enterprises-achete-260713-dactions-ordinaires-93CH-3734167"
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-12T05:00:27Z",
+   "url": "https://www.ft.com/content/b86278f2-3cbc-4e62-a744-d0d2ff6abe75?syn-25a6b1a6=1"
   },
   {
-   "h": "Un dirigeant d’Adaptive Biotechnologies cède des actions pour 2,22 millions $",
-   "w": "",
+   "h": "Offices are busy again — so why won’t investors buy them?",
+   "w": "The best buildings are busy again, but the institutions willing to invest in them might have shrunk for good",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T04:46:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dadaptive-biotechnologies-cede-des-actions-pour-222-millions--93CH-3734166"
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:27Z",
+   "url": "https://www.ft.com/content/92dcb18e-f424-4f96-a080-c6bc40511d61?syn-25a6b1a6=1"
   },
   {
-   "h": "Un dirigeant d’International Seaways cède des actions pour 593.583$",
-   "w": "",
+   "h": "Early Anthropic backer accuses AI labs of putting profits over safety",
+   "w": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, says AI companies are walking humanity off a cliff",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T04:46:36Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dinternational-seaways-cede-des-actions-pour-593583-93CH-3734165"
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:27Z",
+   "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1"
+  },
+  {
+   "h": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+   "w": "This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T05:00:27Z",
+   "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The unbearable loneliness of Flávio Bolsonaro",
+   "w": "Political influence of Brazil’s most powerful rightwing family is fading after their defeated presidential candidate fled to the US",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T05:00:27Z",
+   "url": "https://www.ft.com/content/fdca10e2-dbdf-48c7-9e8e-96987a232d7f?syn-25a6b1a6=1"
   },
   {
    "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
@@ -2341,22 +2469,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-12T02:30:00Z",
    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
-  },
-  {
-   "h": "US Senate averts shutdown by passing short-term funding bill",
-   "w": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-12T02:26:58Z",
-   "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Modi hosts rally in Toronto as India and Canada seek trade deal",
-   "w": "Prime minister’s visit to country is first since relations were scarred by murder of a Sikh separatist in British Columbia",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-12T02:16:51Z",
-   "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1?syn-25a6b1a6=1"
   },
   {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
@@ -2391,6 +2503,38 @@
    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
   },
   {
+   "h": "BYD's Racco struggles to break into Japan's EV market",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T01:12:30.762204Z",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market"
+  },
+  {
+   "h": "US battery probe poses new tariff threat for China and Asian suppliers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T01:12:30.762204Z",
+   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+  },
+  {
+   "h": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T01:12:30.762204Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
+  },
+  {
+   "h": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T01:12:30.762204Z",
+   "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules"
+  },
+  {
    "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
    "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
    "syms": [],
@@ -2407,15 +2551,7 @@
    "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
   },
   {
-   "h": "Ryanair, Jet2 and Wizz Air hit by data breaches",
-   "w": "At least 575,000 customers affected by incidents at three European airlines",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-12T00:28:21Z",
-   "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Ryanair reports data breach, affecting half a million passengers",
+   "h": "Ryanair reports data breach affecting 500,000 passengers",
    "w": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
    "syms": [],
    "src": "BBC — Business",
@@ -2453,14 +2589,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-11T23:39:15Z",
    "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-  },
-  {
-   "h": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-   "w": "US president says Russian leader to pause fighting after ‘productive’ phone call",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-11T23:30:33Z",
-   "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
   },
   {
    "h": "19 stocks that were up at least 5% as the S&P 500 sank this week",
@@ -2595,82 +2723,12 @@
    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
   },
   {
-   "h": "US stocks recover after sell-off",
-   "w": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
-   "syms": [
-    "SPX",
-    "BRENT"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-11T21:09:56Z",
-   "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Oil tumbles to four-month low over Iran peace hopes",
-   "w": "Brent crude falls as much as 7.1% following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement",
-   "syms": [
-    "BRENT",
-    "CL"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-11T21:04:24Z",
-   "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Cyber security stocks soar as AI fears mount",
-   "w": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-11T21:00:06Z",
-   "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Business leaders warn Burnham’s 10-year plan could be ‘toxic’ for investors",
-   "w": "Labour MPs and officials are nervous the plan is a ‘rush job’ put out before the Christmas break",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-11T21:00:06Z",
-   "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1"
-  },
-  {
    "h": "Five day trips from Kyoto to escape the crowds",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
    "ts": "2026-12-11T20:45:40.987319Z",
    "url": "https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds"
-  },
-  {
-   "h": "China's industrial edge blocks Southeast Asia's growth path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T20:45:40.987319Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
-  },
-  {
-   "h": "Toyota risks emissions fines if excluded from EU incentives for EVs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T20:45:40.987319Z",
-   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
-  },
-  {
-   "h": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T20:45:40.987319Z",
-   "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure"
-  },
-  {
-   "h": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
-   "w": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-11T20:23:49Z",
-   "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1"
   },
   {
    "h": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
@@ -2700,28 +2758,12 @@
    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
   },
   {
-   "h": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "w": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-11T19:25:30Z",
-   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
-  },
-  {
    "h": "Le vapotage bientôt taxé dans toute l’Europe",
    "w": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-11T19:24:25Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html"
-  },
-  {
-   "h": "Meta soars in a tough week for the market. What's going right there",
-   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-11T19:23:22Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html"
   },
   {
    "h": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
@@ -2732,24 +2774,6 @@
    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
   },
   {
-   "h": "Japan tightens controls on purchases of security-sensitive land",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T18:51:01.614790Z",
-   "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land"
-  },
-  {
-   "h": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
-   "w": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
-   "syms": [
-    "UKX"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-11T18:46:49Z",
-   "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1"
-  },
-  {
    "h": "Le renforcement des pouvoirs des préfets attaqué devant le Conseil d’Etat",
    "w": "La plus haute juridiction administrative a examiné, vendredi 11 décembre, des recours déposés par l’UNSA-Fonction publique contre une réforme actée en 2025 par le gouvernement de François Bayrou. Le rapporteur public a conclu au rejet des requêtes.",
    "syms": [],
@@ -2758,46 +2782,12 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html"
   },
   {
-   "h": "Bessent’s market interventions fade as investors bet against ‘the house’",
-   "w": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-11T18:20:58Z",
-   "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Space is becoming the next battlefield",
-   "w": "Cold war treaties need updating for the new orbital arms race",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-11T18:08:41Z",
-   "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1"
-  },
-  {
    "h": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
    "w": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026 comme il était prévu.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-11T18:04:55Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html"
-  },
-  {
-   "h": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
-   "w": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution du terminal du port autonome de la capitale.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-11T16:53:59Z",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html"
-  },
-  {
-   "h": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
-   "w": "Le droit de grève n’existe que depuis 2024 dans les établissements et services d’accompagnement par le travail, dont les 125 000 travailleurs gagnent moins que le smic.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-11T16:32:52Z",
-   "url": "https://www.lemonde.fr/societe/article/2026/12/11/a-l-esat-bastille-des-travailleurs-handicapes-menent-leur-premiere-greve-on-fait-35-heures-mais-on-depend-des-allocations_6820733_3224.html"
   },
   {
    "h": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
