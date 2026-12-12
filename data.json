@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:52:23.356674Z",
+ "generated_at": "2026-12-12T14:56:17.535297Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -554,8 +554,8 @@
    "prev": 1.0892,
    "chg": -0.0101,
    "pct": -0.93,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (EURUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (EURUSD=X) — last update failed",
    "ts": "2026-12-11T22:30:00Z",
    "open": 1.0767,
    "lo": 1.0765,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47828.5898,
+   "p": 48014.5195,
    "prev": 46930.4453,
-   "chg": 898.1445,
-   "pct": 1.91,
+   "chg": 1084.0742,
+   "pct": 2.31,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T13:52:23.356674Z",
+   "ts": "2026-12-12T14:56:17.535297Z",
    "open": 46934.4688,
    "lo": 46934.4688,
-   "hi": 47848.9258,
-   "vol": 21804308480,
+   "hi": 48130.5,
+   "vol": 20113946624,
    "h": [
     60094.09,
     61161.91,
@@ -834,7 +834,7 @@
     50420.13,
     46876.63,
     46930.45,
-    47832.03
+    48017.41
    ]
   }
  },
@@ -2211,12 +2211,126 @@
  ],
  "news": [
   {
+   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:45:00Z",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
+   "w": "Alexandre Brugère dénonce les propos tenus à son encontre par l’élu « insoumis » de Seine-Saint-Denis après sa décision d’interdire une conférence du militant antifasciste Raphaël Arnault.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T14:35:29Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/nouvelle-passe-d-armes-entre-la-prefectorale-et-lfi-le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-thomas-portes_6821176_823448.html"
+  },
+  {
+   "h": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "w": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:30:00Z",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+   "w": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:23:00Z",
+   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:22:00Z",
+   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+  },
+  {
+   "h": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+   "w": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:16:00Z",
+   "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Les compagnies aériennes européennes frappées par une vague de cyberattaques",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T14:08:19Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-compagnies-aeriennes-europeennes-frappees-par-une-vague-de-cyberattaques-3734244"
+  },
+  {
+   "h": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+   "w": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T14:07:16Z",
+   "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+  },
+  {
+   "h": "Iran expands attacks to throttle Gulf oil exports",
+   "w": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-12T14:00:06Z",
+   "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+  },
+  {
+   "h": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "w": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T14:00:00Z",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Virgin Atlantic latest airline snared in data breach",
+   "w": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T13:58:48Z",
+   "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Compte rendu de résultats : Butler National affiche une forte croissance au T2 2027 malgré une baisse du titre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T13:41:52Z",
+   "url": "https://fr.investing.com/news/transcripts/compte-rendu-de-resultats--butler-national-affiche-une-forte-croissance-au-t2-2027-malgre-une-baisse-du-titre-93CH-3734243"
+  },
+  {
    "h": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
    "w": "“I finally decided on two separate brokerage accounts.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-12T13:32:00Z",
    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le président d’Ellsworth Growth & Income Fund achète pour 10.250$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T13:31:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-president-dellsworth-growth--income-fund-achete-pour-10250-dactions-93CH-3734238"
+  },
+  {
+   "h": "Le PDG de Stifel Financial achète pour 1 million $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T13:31:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-stifel-financial-achete-pour-1-million--dactions-93CH-3734239"
   },
   {
    "h": "The next stock-market winners are already revealing themselves. Here’s where to look.",
@@ -2317,24 +2431,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/bdt-capital-partners-cede-des-actions-alliance-laundry-pour-3465m-93CH-3734228"
   },
   {
-   "h": "Le PDG d’Ascent Solar, Paul Warley, achète 6.144$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T12:46:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dascent-solar-paul-warley-achete-6144-dactions-93CH-3734227"
-  },
-  {
-   "h": "Le VP d’Oil-Dri Aaron Christiansen cède des actions pour 775.957$",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T12:46:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-vp-doildri-aaron-christiansen-cede-des-actions-pour-775957-93CH-3734226"
-  },
-  {
    "h": "UK Atomic Energy Authority hit by cyber incident",
    "w": "The organisation spearheading British nuclear fusion efforts is the latest victim of suspected attack",
    "syms": [],
@@ -2343,36 +2439,12 @@
    "url": "https://www.ft.com/content/e989ebf2-345b-4849-97f2-9a3574c38ccc?syn-25a6b1a6=1"
   },
   {
-   "h": "Le directeur juridique de Magnite cède des actions pour 316.846$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T12:32:09Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-magnite-cede-des-actions-pour-316846-93CH-3734223"
-  },
-  {
    "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
    "w": "“My wife loves it and calls it her happy place.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-12T12:30:00Z",
    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Congress avoided a government shutdown — but get ready for more budget battles next year",
-   "w": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T12:30:00Z",
-   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "La Chine convoque GM et d’autres constructeurs américains sur un projet de loi anti-véhicules connectés chinois",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T12:30:00Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-chine-convoque-gm-et-dautres-constructeurs-americains-sur-un-projet-de-loi-antivehicules-connectes-chinois-3734224"
   },
   {
    "h": "Hundreds injured as Serbian arms factory rocked by explosions",
@@ -2399,20 +2471,20 @@
    "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
   },
   {
-   "h": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
-   "w": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
-  },
-  {
    "h": "Cyberattack onslaught has companies shuffling staff and racing to hire",
    "w": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-12T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
+  },
+  {
+   "h": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "w": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T12:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
   },
   {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -2485,6 +2557,30 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T09:00:21Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
+  },
+  {
+   "h": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T08:56:17.535297Z",
+   "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives"
+  },
+  {
+   "h": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T08:56:17.535297Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy"
+  },
+  {
+   "h": "China's industrial edge blocks Southeast Asia's growth path",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T08:56:17.535297Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
   },
   {
    "h": "BYD's Racco struggles to break into Japan's EV market",
@@ -2623,22 +2719,6 @@
    "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35"
   },
   {
-   "h": "Birkenstock’s anti-fashion pitch comes undone",
-   "w": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-12T05:00:37Z",
-   "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1"
-  },
-  {
-   "h": "How bike maker Brompton can ride out the cycle",
-   "w": "The privately owned group still has a lot going for it",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-12T05:00:37Z",
-   "url": "https://www.ft.com/content/020ccea6-8c40-44bf-b524-6737a75778b7?syn-25a6b1a6=1"
-  },
-  {
    "h": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
    "w": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en faisant fi du choix démocratique.",
    "syms": [],
@@ -2657,38 +2737,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
   },
   {
-   "h": "Viral Chinese app lets users crowdsource opinions on impulse buys",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T04:09:17.807108Z",
-   "url": "https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys"
-  },
-  {
-   "h": "Five day trips from Kyoto to escape the crowds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T04:09:17.807108Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds"
-  },
-  {
-   "h": "Okinawa's Junglia theme park to offer annual pass to boost attendance",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T04:09:17.807108Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
-  },
-  {
-   "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "w": "“He was with a man in a black suit, asking her to sign a document.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T02:30:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
-  },
-  {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
    "w": "The government funding bill will extend funding at current levels through March 2027.",
    "syms": [],
@@ -2705,22 +2753,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html"
   },
   {
-   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T02:01:00Z",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T01:02:00Z",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-  },
-  {
    "h": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "w": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
    "syms": [
@@ -2729,26 +2761,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-11T22:29:18Z",
    "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
-  },
-  {
-   "h": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-   "w": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T22:27:00Z",
-   "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-   "w": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting access at American Express and other companies.",
-   "syms": [
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T22:23:00Z",
-   "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
   },
   {
    "h": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -2761,28 +2773,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-   "w": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-11T21:42:31Z",
-   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
-  },
-  {
    "h": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
    "w": "L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-11T19:57:19Z",
    "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
-  },
-  {
-   "h": "Le vapotage bientôt taxé dans toute l’Europe",
-   "w": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-11T19:24:25Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html"
   },
   {
    "h": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
