@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:56:51.758719Z",
+ "generated_at": "2026-12-12T17:56:21.293765Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -295,8 +295,8 @@
    "prev": 22424.4297,
    "chg": -197.0195,
    "pct": -0.88,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^HSI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^HSI) — last update failed",
    "ts": "2026-12-11T08:15:00Z",
    "open": 22044.1191,
    "lo": 21892.9902,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47977.0781,
+   "p": 47910.1016,
    "prev": 46930.4453,
-   "chg": 1046.6328,
-   "pct": 2.23,
+   "chg": 979.6562,
+   "pct": 2.09,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T16:56:51.758719Z",
+   "ts": "2026-12-12T17:56:21.293765Z",
    "open": 46934.4688,
    "lo": 46934.4688,
    "hi": 48234.8438,
-   "vol": 17825206272,
+   "vol": 17635821568,
    "h": [
     60094.09,
     61161.91,
@@ -834,7 +834,7 @@
     50420.13,
     46876.63,
     46930.45,
-    47978.12
+    47912.61
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3266857140224,
    "pe": 22.9598,
-   "fpe": 18.1753,
+   "fpe": 18.1572,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1965994803200,
-   "fpe": 52.7872,
+   "fpe": 49.6699,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1183,9 +1183,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1757006921728,
-   "pe": 23.0961,
+   "pe": 23.4507,
    "fpe": 19.3301,
-   "eps": 29.76,
+   "eps": 29.31,
    "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
@@ -1266,10 +1266,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1674589372416,
-   "pe": 44.5178,
-   "fpe": 18.1904,
-   "eps": 7.88,
-   "feps": 19.2849,
+   "pe": 37.6799,
+   "fpe": 11.4165,
+   "eps": 9.31,
+   "feps": 30.7274,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4773629865,
@@ -1301,7 +1301,7 @@
    "exDiv": 1797811200,
    "divDate": 1790726400,
    "lastDiv": 0.65,
-   "trailDiv": 2.6
+   "trailDiv": 2.67
   },
   "005930.KS": {
    "name": "Samsung Electronics Co., Ltd.",
@@ -1382,7 +1382,7 @@
    "earnEnd": 1801661400,
    "earnEst": true,
    "exDiv": 1794528000,
-   "divDate": 1804636800,
+   "divDate": 1796860800,
    "lastDiv": 1.73,
    "trailDiv": 6.69
   },
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 983236411392,
-   "pe": 47.2129,
-   "fpe": 38.4823,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.9891,
+   "fpe": 38.463,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1588,7 +1588,7 @@
    "earnEnd": 1799933400,
    "earnEst": false,
    "exDiv": 1799193600,
-   "divDate": 1801353600,
+   "divDate": 1793404800,
    "lastDiv": 1.65,
    "trailDiv": 6.15
   },
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 800530038784,
    "pe": 34.8539,
-   "fpe": 25.0634,
+   "fpe": 25.0519,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1814,10 +1814,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 576134905856,
-   "pe": 34.4982,
-   "fpe": 28.5036,
-   "eps": 19.17,
-   "feps": 23.2016,
+   "pe": 34.6065,
+   "fpe": 28.5537,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 513987444736,
    "pe": 49.9622,
-   "fpe": 17.9232,
+   "fpe": 17.9297,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1900,10 +1900,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 387265298432,
-   "pe": 14.5506,
-   "fpe": 11.987,
-   "eps": 13.64,
-   "feps": 16.5571,
+   "pe": 14.572,
+   "fpe": 12.0306,
+   "eps": 13.62,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1944,10 +1944,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 465493983232,
-   "pe": 51.2399,
-   "fpe": 41.7375,
-   "eps": 20.47,
-   "feps": 25.1304,
+   "pe": 50.5241,
+   "fpe": 41.8588,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443801000,
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 433299947520,
-   "pe": 118.3092,
-   "fpe": 70.0777,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 120.6913,
+   "fpe": 70.6629,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2115,8 +2115,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9581406208,
-   "eps": -2.14,
-   "feps": -1.5174,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2143,7 +2143,7 @@
    "earnEnd": 1803934800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "fpe_ns": -15.7574
+   "fpe_ns": -17.5271
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2158,13 +2158,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 122.6913,
-   "shares": 572600000,
-   "divYield": 2.578,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2215,6 +2210,64 @@
   }
  ],
  "news": [
+  {
+   "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "w": "“My wife loves it and calls it her happy place.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T17:45:00Z",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
+   "w": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T17:30:22Z",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html"
+  },
+  {
+   "h": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "w": "L’économiste Jamal Bouoiyour évoque, dans une tribune au « Monde », le paradoxe qui entoure le bitcoin. Il explique que cette monnaie, qui était censée s’affranchir de toute autorité, est finalement contrainte, pour survivre, de s’en remettre aux institutions et aux infrastructures qu’elle prétendait remplacer.",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T17:30:13Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html"
+  },
+  {
+   "h": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "w": "“I finally decided on two separate brokerage accounts.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T17:30:00Z",
+   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+   "w": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T17:27:00Z",
+   "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le directeur financier d’Uranium Energy achète pour 52.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T17:16:40Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-duranium-energy-achete-pour-52000-dactions-93CH-3734260"
+  },
+  {
+   "h": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+   "w": "As the year ends, stock investors are taking a tougher look at the artificial-intelligence buildout, bracing for higher interest rates — and hoping income-tax rules can soften 2026’s rocky finish.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T17:00:00Z",
+   "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf?mod=mw_rss_topstories"
+  },
   {
    "h": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
    "w": "Tax-savvy savers can funnel even more into their Roth retirement accounts next year.",
@@ -2294,14 +2347,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-12T15:32:03Z",
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-qcr-holdings-achete-pour-181k-dactions-93CH-3734255"
-  },
-  {
-   "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "w": "“My wife loves it and calls it her happy place.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T15:30:00Z",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
   },
   {
    "h": "Milstein Properties cède deux tours d’appartements de luxe à Manhattan à UBS",
@@ -2394,14 +2439,6 @@
    "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
   },
   {
-   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:22:00Z",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-  },
-  {
    "h": "Belgian government collapses over budget crisis",
    "w": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
    "syms": [],
@@ -2416,14 +2453,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-12T14:16:48Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-svp-de-lattice-semiconductor-erhaan-shaikh-cede-des-actions-pour-214127-93CH-3734246"
-  },
-  {
-   "h": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-   "w": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:16:00Z",
-   "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories"
   },
   {
    "h": "Les compagnies aériennes européennes frappées par une vague de cyberattaques",
@@ -2452,28 +2481,12 @@
    "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
   },
   {
-   "h": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "w": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:00:00Z",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
-  },
-  {
    "h": "Virgin Atlantic latest airline snared in data breach",
    "w": "Carrier says some of its data was affected during the attack on aviation payment processor Apexx that also hit Ryanair and Jet2",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-12T13:58:48Z",
    "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Compte rendu de résultats : Butler National affiche une forte croissance au T2 2027 malgré une baisse du titre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T13:41:52Z",
-   "url": "https://fr.investing.com/news/transcripts/compte-rendu-de-resultats--butler-national-affiche-une-forte-croissance-au-t2-2027-malgre-une-baisse-du-titre-93CH-3734243"
   },
   {
    "h": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
@@ -2538,6 +2551,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-12T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
+  },
+  {
+   "h": "US battery probe poses new tariff threat for China and Asian suppliers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T11:56:21.293765Z",
+   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+  },
+  {
+   "h": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T11:56:21.293765Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
+  },
+  {
+   "h": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T11:56:21.293765Z",
+   "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules"
   },
   {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -2676,28 +2713,12 @@
    "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
   },
   {
-   "h": "BYD's Racco struggles to break into Japan's EV market",
-   "w": "",
+   "h": "Lego owner set to take over UK theme park giant",
+   "w": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
    "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T07:52:23.356674Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market"
-  },
-  {
-   "h": "Toyota risks emissions fines if excluded from EU incentives for EVs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T07:52:23.356674Z",
-   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
-  },
-  {
-   "h": "Japan tightens controls on purchases of security-sensitive land",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T07:52:23.356674Z",
-   "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land"
+   "src": "BBC — Business",
+   "ts": "2026-12-12T07:25:38Z",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique",
@@ -2746,24 +2767,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-12T05:00:37Z",
    "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1"
-  },
-  {
-   "h": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
-   "w": "En quelques années seulement, l’intelligence artificielle s’est immiscée dans toutes nos projections, des plus intimes aux plus structurelles. Une révolution imposée par les milliardaires de la tech à leur profit, en faisant fi du choix démocratique.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-12T05:00:36Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html"
-  },
-  {
-   "h": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
-   "w": "Les nouvelles restrictions émises le 19 novembre par l’administration Trump sur les centres de données de Malaisie, de Singapour, Thaïlande et d’Indonésie freinent un secteur en surchauffe, alors que les gouvernements peinaient à limiter les retombées négatives en termes d’environnement, de consommation d’énergie et de voisinage.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-12T05:00:30Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html"
   },
   {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
@@ -2866,14 +2869,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-11T00:02:31Z",
    "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "From Christmas parties to leaving dos: Should you always go to work socials?",
-   "w": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-11T00:01:36Z",
-   "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
