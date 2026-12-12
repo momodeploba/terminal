@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:56:21.293765Z",
+ "generated_at": "2026-12-12T18:57:00.723213Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -295,8 +295,8 @@
    "prev": 22424.4297,
    "chg": -197.0195,
    "pct": -0.88,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^HSI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^HSI)",
    "ts": "2026-12-11T08:15:00Z",
    "open": 22044.1191,
    "lo": 21892.9902,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47910.1016,
+   "p": 47703.1406,
    "prev": 46930.4453,
-   "chg": 979.6562,
-   "pct": 2.09,
+   "chg": 772.6953,
+   "pct": 1.65,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T17:56:21.293765Z",
+   "ts": "2026-12-12T18:57:00.723213Z",
    "open": 46934.4688,
    "lo": 46934.4688,
    "hi": 48234.8438,
-   "vol": 17635821568,
+   "vol": 17568595968,
    "h": [
     60094.09,
     61161.91,
@@ -834,7 +834,7 @@
     50420.13,
     46876.63,
     46930.45,
-    47912.61
+    47703.14
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3266857140224,
    "pe": 22.9598,
-   "fpe": 18.1572,
+   "fpe": 18.1753,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1965994803200,
-   "fpe": 49.6699,
+   "fpe": 52.7872,
    "eps": 0.24,
-   "feps": 2.9144,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1183,9 +1183,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1757006921728,
-   "pe": 23.4507,
+   "pe": 23.0961,
    "fpe": 19.3301,
-   "eps": 29.31,
+   "eps": 29.76,
    "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
@@ -1266,10 +1266,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1674589372416,
-   "pe": 37.6799,
-   "fpe": 11.4165,
-   "eps": 9.31,
-   "feps": 30.7274,
+   "pe": 44.5178,
+   "fpe": 18.1904,
+   "eps": 7.88,
+   "feps": 19.2849,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4773629865,
@@ -1301,7 +1301,7 @@
    "exDiv": 1797811200,
    "divDate": 1790726400,
    "lastDiv": 0.65,
-   "trailDiv": 2.67
+   "trailDiv": 2.6
   },
   "005930.KS": {
    "name": "Samsung Electronics Co., Ltd.",
@@ -1382,7 +1382,7 @@
    "earnEnd": 1801661400,
    "earnEst": true,
    "exDiv": 1794528000,
-   "divDate": 1796860800,
+   "divDate": 1804636800,
    "lastDiv": 1.73,
    "trailDiv": 6.69
   },
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 983236411392,
-   "pe": 44.9891,
-   "fpe": 38.463,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 47.2129,
+   "fpe": 38.4823,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1588,7 +1588,7 @@
    "earnEnd": 1799933400,
    "earnEst": false,
    "exDiv": 1799193600,
-   "divDate": 1793404800,
+   "divDate": 1801353600,
    "lastDiv": 1.65,
    "trailDiv": 6.15
   },
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 800530038784,
    "pe": 34.8539,
-   "fpe": 25.0519,
+   "fpe": 25.0634,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1814,10 +1814,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 576134905856,
-   "pe": 34.6065,
-   "fpe": 28.5537,
-   "eps": 19.11,
-   "feps": 23.1609,
+   "pe": 34.4982,
+   "fpe": 28.5036,
+   "eps": 19.17,
+   "feps": 23.2016,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 513987444736,
    "pe": 49.9622,
-   "fpe": 17.9297,
+   "fpe": 17.9232,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1900,10 +1900,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 387265298432,
-   "pe": 14.572,
-   "fpe": 12.0306,
-   "eps": 13.62,
-   "feps": 16.497,
+   "pe": 14.5506,
+   "fpe": 11.987,
+   "eps": 13.64,
+   "feps": 16.5571,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1944,10 +1944,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 465493983232,
-   "pe": 50.5241,
-   "fpe": 41.8588,
-   "eps": 20.76,
-   "feps": 25.0576,
+   "pe": 47.8504,
+   "fpe": 41.7971,
+   "eps": 21.92,
+   "feps": 25.0946,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443801000,
@@ -1979,7 +1979,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.54
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 433299947520,
-   "pe": 120.6913,
-   "fpe": 70.6629,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 118.3092,
+   "fpe": 70.0777,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2115,8 +2115,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9581406208,
-   "eps": -2.12,
-   "feps": -1.3642,
+   "eps": -2.14,
+   "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2143,7 +2143,7 @@
    "earnEnd": 1803934800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "fpe_ns": -17.5271
+   "fpe_ns": -15.7574
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2158,8 +2158,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 122.6913,
+   "shares": 572600000,
+   "divYield": 2.578,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2211,6 +2216,80 @@
  ],
  "news": [
   {
+   "h": "Belgian government collapses over budget crisis",
+   "w": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T18:50:16Z",
+   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1"
+  },
+  {
+   "h": "These investors didn’t blink when their retirement accounts fell 30%",
+   "w": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T18:41:00Z",
+   "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Pourquoi l’argent devra attendre l’été prochain pour surpasser l’or",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T18:34:15Z",
+   "url": "https://fr.investing.com/news/commodities-news/pourquoi-largent-devra-attendre-lete-prochain-pour-surpasser-lor-3734266"
+  },
+  {
+   "h": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+   "w": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T18:28:00Z",
+   "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Bitcoin à l’ère de l’IA : quelle est la réalité de la menace ?",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T18:21:53Z",
+   "url": "https://fr.investing.com/news/forex-news/bitcoin-a-lere-de-lia--quelle-est-la-realite-de-la-menace--3734263"
+  },
+  {
+   "h": "Vente prolongée Cyber Monday : 55% de réduction sur InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T18:21:07Z",
+   "url": "https://fr.investing.com/news/stock-market-news/vente-prolongee-cyber-monday--55-de-reduction-sur-investingpro-3734264"
+  },
+  {
+   "h": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+   "w": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T18:20:23Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
+  },
+  {
+   "h": "US Senate averts shutdown by passing short-term funding bill",
+   "w": "Donald Trump signs deal to maintain government spending at current levels until next year",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T18:07:16Z",
+   "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+  },
+  {
+   "h": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+   "w": "There are a few things to watch for when you are the beneficiary of a Roth.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T17:57:00Z",
+   "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories"
+  },
+  {
    "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
    "w": "“My wife loves it and calls it her happy place.”",
    "syms": [],
@@ -2259,6 +2338,14 @@
    "src": "Investing.com France",
    "ts": "2026-12-12T17:16:40Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-duranium-energy-achete-pour-52000-dactions-93CH-3734260"
+  },
+  {
+   "h": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+   "w": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T17:11:14Z",
+   "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
   },
   {
    "h": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
@@ -2325,12 +2412,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damtech-systems-achete-des-actions-pour-49455-93CH-3734256"
   },
   {
-   "h": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-   "w": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+   "h": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "w": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-12T15:33:14Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html"
+   "ts": "2026-12-12T16:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
   },
   {
    "h": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
@@ -2383,22 +2470,6 @@
    "url": "https://fr.investing.com/news/economy-news/le-premier-ministre-belge-bart-de-wever-demissionne-apres-lechec-des-negociations-budgetaires-3734249"
   },
   {
-   "h": "Un administrateur d’Urban One vend des actions de classe D pour 2.073$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T14:46:31Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-durban-one-vend-des-actions-de-classe-d-pour-2073-93CH-3734247"
-  },
-  {
-   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:45:00Z",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
-  },
-  {
    "h": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
    "w": "Alexandre Brugère dénonce les propos tenus à son encontre par l’élu « insoumis » de Seine-Saint-Denis après sa décision d’interdire une conférence du militant antifasciste Raphaël Arnault.",
    "syms": [],
@@ -2407,60 +2478,12 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/12/nouvelle-passe-d-armes-entre-la-prefectorale-et-lfi-le-prefet-des-hauts-de-seine-depose-plainte-contre-le-depute-thomas-portes_6821176_823448.html"
   },
   {
-   "h": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-   "w": "The outage of Principal Financial Group has locked customers out of their accounts and has led to more questions about what safeguards the industry is missing.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T14:30:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html"
-  },
-  {
    "h": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
    "w": "President Donald Trump's One Big Beautiful Bill Act added new work requirements for Medicaid.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-12T14:30:01Z",
    "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
-  },
-  {
-   "h": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-   "w": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:30:00Z",
-   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Congress avoided a government shutdown — but get ready for new budget battles next year",
-   "w": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T14:23:00Z",
-   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Belgian government collapses over budget crisis",
-   "w": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-12T14:19:49Z",
-   "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Le SVP de Lattice Semiconductor Erhaan Shaikh cède des actions pour 214.127$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T14:16:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-svp-de-lattice-semiconductor-erhaan-shaikh-cede-des-actions-pour-214127-93CH-3734246"
-  },
-  {
-   "h": "Les compagnies aériennes européennes frappées par une vague de cyberattaques",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T14:08:19Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-compagnies-aeriennes-europeennes-frappees-par-une-vague-de-cyberattaques-3734244"
   },
   {
    "h": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
@@ -2521,6 +2544,30 @@
    "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html"
   },
   {
+   "h": "BYD's Racco struggles to break into Japan's EV market",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T12:57:00.723213Z",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market"
+  },
+  {
+   "h": "Toyota risks emissions fines if excluded from EU incentives for EVs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T12:57:00.723213Z",
+   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
+  },
+  {
+   "h": "Japan tightens controls on purchases of security-sensitive land",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T12:57:00.723213Z",
+   "url": "https://asia.nikkei.com/politics/defense/japan-tightens-controls-on-purchases-of-security-sensitive-land"
+  },
+  {
    "h": "UK Atomic Energy Authority hit by cyber incident",
    "w": "The organisation spearheading British nuclear fusion efforts is the latest victim of a suspected attack",
    "syms": [],
@@ -2537,20 +2584,20 @@
    "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html"
   },
   {
-   "h": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "w": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
-  },
-  {
    "h": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
    "w": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-12T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
+  },
+  {
+   "h": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+   "w": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T12:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
   },
   {
    "h": "US battery probe poses new tariff threat for China and Asian suppliers",
@@ -2649,14 +2696,6 @@
    "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten"
   },
   {
-   "h": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
-   "w": "The high correlation overshadows other parts of the investment story",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-12T10:30:06Z",
-   "url": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1"
-  },
-  {
    "h": "Viral Chinese app lets users crowdsource opinions on impulse buys",
    "w": "",
    "syms": [],
@@ -2687,30 +2726,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T09:00:21Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html"
-  },
-  {
-   "h": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T08:56:17.535297Z",
-   "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives"
-  },
-  {
-   "h": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T08:56:17.535297Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy"
-  },
-  {
-   "h": "China's industrial edge blocks Southeast Asia's growth path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T08:56:17.535297Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
   },
   {
    "h": "Lego owner set to take over UK theme park giant",
@@ -2759,14 +2774,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T05:00:59Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html"
-  },
-  {
-   "h": "Vistry shareholders balk at housebuilder’s £500mn cash call",
-   "w": "Some investors say they will not support Bovis Homes owner’s fundraising",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-12T05:00:37Z",
-   "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1"
   },
   {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
