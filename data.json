@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:51:01.614790Z",
+ "generated_at": "2026-12-12T02:45:40.987319Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -9,10 +9,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (NVDA)",
    "ts": "2026-12-11T21:00:00Z",
-   "open": 125.33,
+   "open": 125.35,
    "lo": 123.88,
    "hi": 128.92,
-   "vol": 271591579,
+   "vol": 272607300,
    "h": [
     166.19,
     162.85,
@@ -45,10 +45,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-11T21:00:00Z",
-   "open": 24.605,
+   "open": 24.625,
    "lo": 23.58,
    "hi": 24.81,
-   "vol": 11029963,
+   "vol": 11061100,
    "h": [
     34.5,
     32.6,
@@ -223,7 +223,7 @@
    "pct": -11.36,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-11T21:15:00Z",
+   "ts": "2026-12-11T21:00:00Z",
    "open": 27.37,
    "lo": 22.68,
    "hi": 27.95,
@@ -238,7 +238,6 @@
     26.62,
     26.36,
     28.29,
-    26.8,
     23.81,
     21.96,
     19.26,
@@ -253,16 +252,17 @@
    ]
   },
   "N225": {
-   "p": 57595.5312,
+   "p": 57564.6094,
    "prev": 59814.0391,
-   "chg": -2218.5078,
-   "pct": -3.71,
+   "chg": -2249.4297,
+   "pct": -3.76,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-11T06:30:00Z",
    "open": 58816.4219,
    "lo": 57559.8281,
    "hi": 58869.9102,
+   "vol": 191100000,
    "h": [
     61248.59,
     60819.36,
@@ -284,7 +284,8 @@
     59623.36,
     60012.33,
     59354.99,
-    59814.04
+    59814.04,
+    57564.61
    ]
   },
   "HSI": {
@@ -298,8 +299,8 @@
    "open": 22044.1191,
    "lo": 21892.9902,
    "hi": 22278.2402,
+   "vol": 3185400000,
    "h": [
-    24315.92,
     24008.55,
     23637.6,
     23753.84,
@@ -320,23 +321,23 @@
     22351.86,
     22552.78,
     22443.29,
-    22424.43
+    22424.43,
+    22227.41
    ]
   },
   "SHCOMP": {
-   "p": 3628.311,
+   "p": 3629.0979,
    "prev": 3652.708,
-   "chg": -24.397,
-   "pct": -0.67,
+   "chg": -23.6101,
+   "pct": -0.65,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-11T07:00:00Z",
-   "open": 3616.7024,
+   "open": 3616.7019,
    "lo": 3604.4319,
-   "hi": 3634.0154,
-   "vol": 5778552,
+   "hi": 3634.0149,
+   "vol": 558400,
    "h": [
-    3680.64,
     3655.83,
     3634.35,
     3602.57,
@@ -357,22 +358,23 @@
     3600.62,
     3639.59,
     3635.07,
-    3652.71
+    3652.71,
+    3629.1
    ]
   },
   "STI": {
-   "p": 4783.02,
+   "p": 4777.29,
    "prev": 4909.1401,
-   "chg": -126.1201,
-   "pct": -2.57,
+   "chg": -131.8501,
+   "pct": -2.69,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-11T09:00:00Z",
    "open": 4837.4302,
    "lo": 4772.54,
    "hi": 4845.9702,
+   "vol": 297317700,
    "h": [
-    5289.66,
     5282.7,
     5231.84,
     5183.18,
@@ -393,22 +395,23 @@
     4942.29,
     4940.43,
     4906.18,
-    4909.14
+    4909.14,
+    4777.29
    ]
   },
   "UKX": {
-   "p": 10780.2402,
+   "p": 10790.9004,
    "prev": 10877.2998,
-   "chg": -97.0596,
-   "pct": -0.89,
+   "chg": -86.3994,
+   "pct": -0.79,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-11T16:30:00Z",
-   "open": 10877.1602,
-   "lo": 10665.6201,
-   "hi": 10877.4199,
+   "open": 10877.2002,
+   "lo": 10665.5996,
+   "hi": 10877.4004,
+   "vol": 694279100,
    "h": [
-    10835.5,
     10863.1,
     10902.6,
     10881.6,
@@ -429,22 +432,23 @@
     10976.9,
     10951.7,
     10978.2,
-    10877.3
+    10877.3,
+    10790.9
    ]
   },
   "DAX": {
-   "p": 25271.3008,
+   "p": 25315.5996,
    "prev": 25605.0508,
-   "chg": -333.75,
-   "pct": -1.3,
+   "chg": -289.4512,
+   "pct": -1.13,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-11T16:30:00Z",
    "open": 25114.2891,
    "lo": 24890.7695,
    "hi": 25317.9199,
+   "vol": 53716300,
    "h": [
-    26662.77,
     26771.88,
     26749.95,
     26598.64,
@@ -465,22 +469,23 @@
     25799.36,
     25758.99,
     25975.26,
-    25605.05
+    25605.05,
+    25315.6
    ]
   },
   "CAC": {
-   "p": 8214.0898,
+   "p": 8230.29,
    "prev": 8260.8096,
-   "chg": -46.7197,
-   "pct": -0.57,
+   "chg": -30.5195,
+   "pct": -0.37,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FCHI)",
    "ts": "2026-12-11T16:30:00Z",
    "open": 8135.6299,
    "lo": 8086.2998,
    "hi": 8230.29,
+   "vol": 70566400,
    "h": [
-    8332.87,
     8361.36,
     8368.91,
     8352.0,
@@ -501,22 +506,23 @@
     8346.75,
     8310.46,
     8375.78,
-    8260.81
+    8260.81,
+    8230.29
    ]
   },
   "SX5E": {
-   "p": 6064.6401,
+   "p": 6075.4302,
    "prev": 6120.96,
-   "chg": -56.3198,
-   "pct": -0.92,
+   "chg": -45.5298,
+   "pct": -0.74,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-11T16:30:00Z",
    "open": 6076.77,
    "lo": 5956.3198,
    "hi": 6076.77,
+   "vol": 22594200,
    "h": [
-    6393.39,
     6398.98,
     6386.86,
     6348.35,
@@ -537,7 +543,8 @@
     6188.39,
     6173.87,
     6210.3,
-    6120.96
+    6120.96,
+    6075.43
    ]
   },
   "EURUSD": {
@@ -796,17 +803,17 @@
    ]
   },
   "BTC": {
-   "p": 47156.6797,
+   "p": 47456.1016,
    "prev": 46876.6289,
-   "chg": 280.0508,
-   "pct": 0.6,
+   "chg": 579.4727,
+   "pct": 1.24,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T00:51:01.614790Z",
+   "ts": "2026-12-12T02:45:40.987319Z",
    "open": 46934.4688,
    "lo": 46934.4688,
-   "hi": 47250.9922,
-   "vol": 25408735232,
+   "hi": 47541.1797,
+   "vol": 25175404544,
    "h": [
     58798.98,
     60094.09,
@@ -829,7 +836,7 @@
     47297.52,
     50420.13,
     46876.63,
-    47156.68
+    47456.1
    ]
   }
  },
@@ -2206,20 +2213,140 @@
  ],
  "news": [
   {
+   "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "w": "“He was with a man in a black suit, asking her to sign a document.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T02:30:00Z",
+   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Diameter et Redwood profitent de la hausse de la dette de Merlin Entertainments",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:21:12Z",
+   "url": "https://fr.investing.com/news/company-news/diameter-et-redwood-profitent-de-la-hausse-de-la-dette-de-merlin-entertainments-3734136"
+  },
+  {
+   "h": "Le PDG de HeartFlow cède des actions pour 1,33 million $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:17:19Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-heartflow-cede-des-actions-pour-133-million--93CH-3734135"
+  },
+  {
+   "h": "Le PDG d’Agora achète pour 205.576$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:17:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dagora-achete-pour-205576-dactions-de-la-societe-93CH-3734134"
+  },
+  {
+   "h": "Le conseiller juridique de Gilead Sciences cède des actions pour 51.249$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:16:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-conseiller-juridique-de-gilead-sciences-cede-des-actions-pour-51249-93CH-3734133"
+  },
+  {
+   "h": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "w": "The government funding bill will extend funding at current levels through March 2027.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T02:05:02Z",
+   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "h": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
+   "w": "Les nouvelles restrictions s’appliqueront notamment à certains outils de refroidissement à grande échelle, qui permettent d’accroître la vitesse de calcul des ordinateurs quantiques.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T02:03:44Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html"
+  },
+  {
+   "h": "Un directeur d’Apollo vend des actions pour 6,26 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:02:35Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dapollo-vend-des-actions-pour-626-millions--93CH-3734132"
+  },
+  {
+   "h": "Saba Capital acquiert pour 1,46 M$ d’actions BlackRock TCP Capital",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:02:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-acquiert-pour-146-m-dactions-blackrock-tcp-capital-93CH-3734131"
+  },
+  {
+   "h": "Le directeur des opérations de Kodiak Gas Services vend pour 43.550$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T02:01:44Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-kodiak-gas-services-vend-pour-43550-dactions-93CH-3734130"
+  },
+  {
+   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T02:01:00Z",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le PDG de CrowdStrike George Kurtz cède 2,39 millions $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T01:47:45Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-crowdstrike-george-kurtz-cede-239-millions--dactions-93CH-3734129"
+  },
+  {
+   "h": "Un dirigeant de Universal Technical Institute vend des actions pour 236.168$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T01:46:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-universal-technical-institute-vend-des-actions-pour-236168-93CH-3734128"
+  },
+  {
+   "h": "Un directeur de Bluejay Diagnostics cède 29$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T01:46:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-bluejay-diagnostics-cede-29-dactions-93CH-3734127"
+  },
+  {
+   "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "w": "“My wife loves it and calls it her happy place.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T01:31:00Z",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T01:02:00Z",
+   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+  },
+  {
    "h": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "w": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-12T00:45:12Z",
    "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html"
-  },
-  {
-   "h": "PMV Pharmaceuticals lance une offre d’actions jusqu’à 75 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:28:57Z",
-   "url": "https://fr.investing.com/news/sec-filings/pmv-pharmaceuticals-lance-une-offre-dactions-jusqua-75-millions--93CH-3734099"
   },
   {
    "h": "Ryanair, Jet2 and Wizz Air hit by data breaches",
@@ -2238,86 +2365,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Kennametal nomme Elizabeth Spoust vice-présidente et contrôleur financier",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:25:30Z",
-   "url": "https://fr.investing.com/news/sec-filings/kennametal-nomme-elizabeth-spoust-vicepresidente-et-controleur-financier-93CH-3734098"
-  },
-  {
-   "h": "Yorkton Equity Group proche de la vente d’un complexe de maisons en rangée à Kelowna",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:24:59Z",
-   "url": "https://fr.investing.com/news/company-news/yorkton-equity-group-proche-de-la-vente-dun-complexe-de-maisons-en-rangee-a-kelowna-93CH-3734097"
-  },
-  {
-   "h": "Everus Construction Group impose une période de blocage sur son plan 401(k)",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:21:19Z",
-   "url": "https://fr.investing.com/news/sec-filings/everus-construction-group-impose-une-periode-de-blocage-sur-son-plan-401k-93CH-3734094"
-  },
-  {
-   "h": "Un dirigeant de Verisk Analytics cède des actions pour 1,19 M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:20:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-verisk-analytics-cede-des-actions-pour-119-m-93CH-3734093"
-  },
-  {
-   "h": "Trump reporte l’accord nucléaire saoudien en attendant la normalisation avec Israël",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:18:48Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-reporte-laccord-nucleaire-saoudien-en-attendant-la-normalisation-avec-israel-3734095"
-  },
-  {
-   "h": "International Paper modifie son accord de prêt avec une facilité de 700 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:17:11Z",
-   "url": "https://fr.investing.com/news/sec-filings/international-paper-modifie-son-accord-de-pret-avec-une-facilite-de-700-millions--93CH-3734092"
-  },
-  {
-   "h": "Un dirigeant de BlackSky Technology cède des actions pour 188.088$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:16:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-blacksky-technology-cede-des-actions-pour-188088-93CH-3734091"
-  },
-  {
-   "h": "Le PDG de BlackSky vend des actions ordinaires pour 401.607$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:16:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-blacksky-vend-des-actions-ordinaires-pour-401607-93CH-3734090"
-  },
-  {
-   "h": "Un administrateur d’AudioEye achète des actions pour 76.500$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T00:16:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-daudioeye-achete-des-actions-pour-76500-93CH-3734089"
-  },
-  {
-   "h": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-   "w": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T00:13:00Z",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
-  },
-  {
    "h": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
    "w": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
    "syms": [],
@@ -2332,14 +2379,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-11T23:30:33Z",
    "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-   "w": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-11T22:52:25Z",
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
   },
   {
    "h": "19 stocks that were up at least 5% as the S&P 500 sank this week",
@@ -2442,14 +2481,6 @@
    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories"
   },
   {
-   "h": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
-   "w": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T21:29:00Z",
-   "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories"
-  },
-  {
    "h": "US stocks recover after sell-off",
    "w": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
    "syms": [
@@ -2488,20 +2519,36 @@
    "url": "https://www.ft.com/content/54720cdf-2a70-46a3-83da-c722651d56f6?syn-25a6b1a6=1"
   },
   {
-   "h": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "w": "“He was with a man in a black suit, asking her to sign a document.”",
+   "h": "Five day trips from Kyoto to escape the crowds",
+   "w": "",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T21:00:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T20:45:40.987319Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds"
   },
   {
-   "h": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-   "w": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+   "h": "China's industrial edge blocks Southeast Asia's growth path",
+   "w": "",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-11T20:59:00Z",
-   "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T20:45:40.987319Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
+  },
+  {
+   "h": "Toyota risks emissions fines if excluded from EU incentives for EVs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T20:45:40.987319Z",
+   "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs"
+  },
+  {
+   "h": "Japan ramps 5-year defense budget to $413bn under dual US, China pressure",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-11T20:45:40.987319Z",
+   "url": "https://asia.nikkei.com/politics/defense/japan-ramps-5-year-defense-budget-to-413bn-under-dual-us-china-pressure"
   },
   {
    "h": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
@@ -2679,14 +2726,6 @@
    "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia"
   },
   {
-   "h": "India's tech hub courts Japanese chip investment at Semicon event",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T17:50:02.907830Z",
-   "url": "https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event"
-  },
-  {
    "h": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
    "w": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution du terminal du port autonome de la capitale.",
    "syms": [],
@@ -2711,22 +2750,6 @@
    "url": "https://asia.nikkei.com/business/automobiles/nissan-to-invest-1.4bn-to-expand-production-in-3-us-plants"
   },
   {
-   "h": "Japan's Sojitz to buy US food, beverage plant builder Dennis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T16:47:36.826821Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-sojitz-to-buy-us-food-beverage-plant-builder-dennis"
-  },
-  {
-   "h": "Japan Tobacco seeks to buy Imperial Brands with Marlboro owner Altria",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T16:47:36.826821Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-seeks-to-buy-imperial-brands-with-marlboro-owner-altria"
-  },
-  {
    "h": "A l’ESAT Bastille, des travailleurs handicapés mènent leur première grève : « On fait 35 heures mais on dépend des allocations »",
    "w": "Le droit de grève n’existe que depuis 2024 dans les établissements et services d’accompagnement par le travail, dont les 125 000 travailleurs gagnent moins que le smic.",
    "syms": [],
@@ -2741,14 +2764,6 @@
    "src": "Federal Reserve — press releases",
    "ts": "2026-12-11T16:00:00Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
-  },
-  {
-   "h": "Okinawa's Junglia theme park to offer annual pass to boost attendance",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-11T15:43:14.168851Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
   },
   {
    "h": "L’Europe cible l’épargne des ménages, mais peine à les protéger davantage",
@@ -2825,14 +2840,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-11T11:15:53Z",
    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Dans le Nord, la liquidation de CBA Meubles, symbole de la crise du marché de l’ameublement",
-   "w": "Le tribunal de commerce de Lille n’a pas retenu le projet de reprise porté par d’anciens cadres et a prononcé la liquidation de cette entreprise centenaire implantée à Pérenchies. Les 290 salariés vont être licenciés.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-11T11:00:03Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/11/dans-le-nord-la-liquidation-de-cba-meubles-symbole-de-la-crise-du-marche-de-l-ameublement_6820697_3234.html"
   },
   {
    "h": "UK economy stalls in October but overall growth robust",
