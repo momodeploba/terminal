@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:57:00.723213Z",
+ "generated_at": "2026-12-12T20:16:54.278338Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -222,8 +222,8 @@
    "prev": 26.23,
    "chg": -2.98,
    "pct": -11.36,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^VIX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^VIX) — last update failed",
    "ts": "2026-12-11T21:15:00Z",
    "open": 27.37,
    "lo": 22.68,
@@ -629,11 +629,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-11T22:30:00Z",
-   "open": 1.2913,
-   "lo": 1.2897,
-   "hi": 1.2973,
+   "open": 1.2918,
+   "lo": 1.2918,
+   "hi": 1.2918,
    "h": [
-    1.327669,
     1.323136,
     1.32165,
     1.318461,
@@ -654,7 +653,8 @@
     1.299832,
     1.301643,
     1.30504,
-    1.290772
+    1.290772,
+    1.291789
    ]
   },
   "DXY": {
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47703.1406,
+   "p": 47783.4414,
    "prev": 46930.4453,
-   "chg": 772.6953,
-   "pct": 1.65,
+   "chg": 852.9961,
+   "pct": 1.82,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-12T18:57:00.723213Z",
+   "ts": "2026-12-12T20:16:54.278338Z",
    "open": 46934.4688,
    "lo": 46934.4688,
    "hi": 48234.8438,
-   "vol": 17568595968,
+   "vol": 16998051840,
    "h": [
     60094.09,
     61161.91,
@@ -834,7 +834,7 @@
     50420.13,
     46876.63,
     46930.45,
-    47703.14
+    47783.44
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3266857140224,
    "pe": 22.9598,
-   "fpe": 18.1753,
+   "fpe": 18.1572,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 1965994803200,
-   "fpe": 52.7872,
+   "fpe": 49.6699,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1183,9 +1183,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 1757006921728,
-   "pe": 23.0961,
+   "pe": 23.4507,
    "fpe": 19.3301,
-   "eps": 29.76,
+   "eps": 29.31,
    "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
@@ -1266,10 +1266,10 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1674589372416,
-   "pe": 44.5178,
-   "fpe": 18.1904,
-   "eps": 7.88,
-   "feps": 19.2849,
+   "pe": 37.6799,
+   "fpe": 11.4165,
+   "eps": 9.31,
+   "feps": 30.7274,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4773629865,
@@ -1301,7 +1301,7 @@
    "exDiv": 1797811200,
    "divDate": 1790726400,
    "lastDiv": 0.65,
-   "trailDiv": 2.6
+   "trailDiv": 2.67
   },
   "005930.KS": {
    "name": "Samsung Electronics Co., Ltd.",
@@ -1382,7 +1382,7 @@
    "earnEnd": 1801661400,
    "earnEst": true,
    "exDiv": 1794528000,
-   "divDate": 1804636800,
+   "divDate": 1796860800,
    "lastDiv": 1.73,
    "trailDiv": 6.69
   },
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 983236411392,
-   "pe": 47.2129,
-   "fpe": 38.4823,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.9891,
+   "fpe": 38.463,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1588,7 +1588,7 @@
    "earnEnd": 1799933400,
    "earnEst": false,
    "exDiv": 1799193600,
-   "divDate": 1801353600,
+   "divDate": 1793404800,
    "lastDiv": 1.65,
    "trailDiv": 6.15
   },
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 800530038784,
    "pe": 34.8539,
-   "fpe": 25.0634,
+   "fpe": 25.0519,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1814,10 +1814,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 576134905856,
-   "pe": 34.4982,
-   "fpe": 28.5036,
-   "eps": 19.17,
-   "feps": 23.2016,
+   "pe": 34.6065,
+   "fpe": 28.5537,
+   "eps": 19.11,
+   "feps": 23.1609,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 513987444736,
    "pe": 49.9622,
-   "fpe": 17.9232,
+   "fpe": 17.9297,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1900,10 +1900,10 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 387265298432,
-   "pe": 14.5506,
-   "fpe": 11.987,
-   "eps": 13.64,
-   "feps": 16.5571,
+   "pe": 14.572,
+   "fpe": 12.0306,
+   "eps": 13.62,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1944,10 +1944,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 465493983232,
-   "pe": 47.8504,
-   "fpe": 41.7971,
-   "eps": 21.92,
-   "feps": 25.0946,
+   "pe": 50.5241,
+   "fpe": 41.8588,
+   "eps": 20.76,
+   "feps": 25.0576,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443801000,
@@ -1979,7 +1979,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 4.24
+   "trailDiv": 5.54
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 433299947520,
-   "pe": 118.3092,
-   "fpe": 70.0777,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 120.6913,
+   "fpe": 70.6629,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2115,8 +2115,8 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9581406208,
-   "eps": -2.14,
-   "feps": -1.5174,
+   "eps": -2.12,
+   "feps": -1.3642,
    "revTTM": 142880000,
    "netIncome": -628267008,
    "shares": 311349798,
@@ -2143,7 +2143,7 @@
    "earnEnd": 1803934800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "fpe_ns": -15.7574
+   "fpe_ns": -17.5271
   },
   "ACWI": {
    "name": "iShares MSCI ACWI ETF",
@@ -2158,13 +2158,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 122.6913,
-   "shares": 572600000,
-   "divYield": 2.578,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2216,12 +2211,68 @@
  ],
  "news": [
   {
+   "h": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+   "w": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T20:05:45Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
+  },
+  {
+   "h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+   "w": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T19:50:00Z",
+   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le PDG d’Uranium Energy achète pour 125.000$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T19:31:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-duranium-energy-achete-pour-125000-dactions-de-la-societe-93CH-3734270"
+  },
+  {
+   "h": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+   "w": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-12T19:31:01Z",
+   "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Un directeur d’Artesian Resources vend des actions pour 63.520$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T19:16:27Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dartesian-resources-vend-des-actions-pour-63520-93CH-3734269"
+  },
+  {
+   "h": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "w": "The case against converting disregards an expiring tax break and what tax rates may be in the future",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-12T19:16:00Z",
+   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories"
+  },
+  {
    "h": "Belgian government collapses over budget crisis",
    "w": "Prime Minister Bart De Wever’s resignation is accepted by King Philippe",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-12T18:50:16Z",
    "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Trump signe une loi budgétaire provisoire pour éviter un shutdown",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T18:42:58Z",
+   "url": "https://fr.investing.com/news/most-popular-news/trump-signe-une-loi-budgetaire-provisoire-pour-eviter-un-shutdown-3734267"
   },
   {
    "h": "These investors didn’t blink when their retirement accounts fell 30%",
@@ -2280,6 +2331,14 @@
    "src": "Financial Times — World",
    "ts": "2026-12-12T18:07:16Z",
    "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1"
+  },
+  {
+   "h": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "w": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T18:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html"
   },
   {
    "h": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
@@ -2364,14 +2423,6 @@
    "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories"
   },
   {
-   "h": "11 dead and over 1,000 injured in Serbian arms factory explosions",
-   "w": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-12T16:32:56Z",
-   "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
-  },
-  {
    "h": "Avec les « Panda bonds », le Brésil emprunte en yuans pour réduire sa dépendance aux Etats-Unis",
    "w": "Le président Lula cherche à diversifier les sources de financement de son pays, alors que Washington multiplie les moyens de pression sur ses partenaires entretenant de liens avec la Chine.",
    "syms": [],
@@ -2396,14 +2447,6 @@
    "url": "https://fr.investing.com/news/economy-news/trump-recevra-xi-a-diner-a-la-cloture-du-g20-de-miami-3734259"
   },
   {
-   "h": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
-   "w": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T16:06:00Z",
-   "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories"
-  },
-  {
    "h": "Le PDG d’Amtech Systems achète des actions pour 49.455$",
    "w": "",
    "syms": [],
@@ -2420,36 +2463,12 @@
    "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
   },
   {
-   "h": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-   "w": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T15:33:00Z",
-   "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories"
-  },
-  {
    "h": "Un administrateur de QCR Holdings achète pour 181k$ d’actions",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-12T15:32:03Z",
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-qcr-holdings-achete-pour-181k-dactions-93CH-3734255"
-  },
-  {
-   "h": "Milstein Properties cède deux tours d’appartements de luxe à Manhattan à UBS",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T15:08:26Z",
-   "url": "https://fr.investing.com/news/stock-market-news/milstein-properties-cede-deux-tours-dappartements-de-luxe-a-manhattan-a-ubs-3734253"
-  },
-  {
-   "h": "La thérapie SCD de Beam Therapeutics ne montre aucune crise sévère dans l’essai",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T15:05:29Z",
-   "url": "https://fr.investing.com/news/company-news/la-therapie-scd-de-beam-therapeutics-ne-montre-aucune-crise-severe-dans-lessai-93CH-3734251"
   },
   {
    "h": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
@@ -2460,14 +2479,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T15:00:09Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html"
-  },
-  {
-   "h": "Le Premier ministre belge Bart De Wever démissionne après l’échec des négociations budgétaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T14:48:55Z",
-   "url": "https://fr.investing.com/news/economy-news/le-premier-ministre-belge-bart-de-wever-demissionne-apres-lechec-des-negociations-budgetaires-3734249"
   },
   {
    "h": "Nouvelle passe d’armes entre la préfectorale et LFI : le préfet des Hauts-de-Seine dépose plainte contre le député Thomas Portes",
@@ -2484,6 +2495,38 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-12T14:30:01Z",
    "url": "https://www.cnbc.com/2026/12/12/new-medicaid-work-rules-arrive-in-2027-whos-affected-who-may-be-exempt-.html"
+  },
+  {
+   "h": "Well-behaved chatbots may support children, but cannot replace humans",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T14:16:54.278338Z",
+   "url": "https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans"
+  },
+  {
+   "h": "Hong Kong activist investor files $2.7bn suit against ex-Nidec executives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T14:16:54.278338Z",
+   "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives"
+  },
+  {
+   "h": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T14:16:54.278338Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy"
+  },
+  {
+   "h": "China's industrial edge blocks Southeast Asia's growth path",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T14:16:54.278338Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/china-s-industrial-edge-blocks-southeast-asia-s-growth-path"
   },
   {
    "h": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
@@ -2534,14 +2577,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-12T13:00:01Z",
    "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"
-  },
-  {
-   "h": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
-   "w": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T13:00:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html"
   },
   {
    "h": "BYD's Racco struggles to break into Japan's EV market",
@@ -2616,14 +2651,6 @@
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
   },
   {
-   "h": "Chinese demand for Tokyo condos drops on tougher Japan visa rules",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T11:56:21.293765Z",
-   "url": "https://asia.nikkei.com/business/markets/property/chinese-demand-for-tokyo-condos-drops-on-tougher-japan-visa-rules"
-  },
-  {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "w": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
    "syms": [],
@@ -2696,30 +2723,6 @@
    "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten"
   },
   {
-   "h": "Viral Chinese app lets users crowdsource opinions on impulse buys",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T09:53:52.194644Z",
-   "url": "https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys"
-  },
-  {
-   "h": "Five day trips from Kyoto to escape the crowds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T09:53:52.194644Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds"
-  },
-  {
-   "h": "Okinawa's Junglia theme park to offer annual pass to boost attendance",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T09:53:52.194644Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
-  },
-  {
    "h": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
    "w": "Mi-décembre, Raphaël Glucksmann était le seul candidat à l’élection présidentielle à avoir évalué l’investissement public supplémentaire requis sur le quinquennat, qu’il chiffre à 200 milliards d’euros sur cinq ans, constate l’économiste, dans sa chronique au « Monde ».",
    "syms": [],
@@ -2766,14 +2769,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T05:30:11Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html"
-  },
-  {
-   "h": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
-   "w": "Dix ans après la loi Macron, qui a instauré un service gratuit d’accompagnement au changement de banque, les Français privilégient l’ouverture de comptes supplémentaires, notamment en ligne, plutôt que de quitter leur établissement historique.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-12T05:00:59Z",
-   "url": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html"
   },
   {
    "h": "Senate passes funding bill, averting government shutdown with hours to spare",
