@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:16:54.278338Z",
+ "generated_at": "2026-12-12T21:30:21.197039Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -222,8 +222,8 @@
    "prev": 26.23,
    "chg": -2.98,
    "pct": -11.36,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^VIX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-11T21:15:00Z",
    "open": 27.37,
    "lo": 22.68,
@@ -805,8 +805,8 @@
    "prev": 46930.4453,
    "chg": 852.9961,
    "pct": 1.82,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (BTC-USD)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (BTC-USD) — last update failed",
    "ts": "2026-12-12T20:16:54.278338Z",
    "open": 46934.4688,
    "lo": 46934.4688,
@@ -873,7 +873,7 @@
    "fcf": 105658376192,
    "w52lo": 243.42,
    "w52hi": 360.83,
-   "evEbitda": 29.154,
+   "evEbitda": 28.918,
    "earnTs": 1793653200,
    "earnStart": 1801170000,
    "earnEnd": 1801170000,
@@ -1005,7 +1005,7 @@
    "fcf": -1162499968,
    "w52lo": 262.07,
    "w52hi": 408.61,
-   "evEbitda": 17.502,
+   "evEbitda": 17.295,
    "earnTs": 1793217600,
    "earnStart": 1801688400,
    "earnEnd": 1801688400,
@@ -1047,7 +1047,7 @@
    "fcf": -34731749376,
    "w52lo": 196.0,
    "w52hi": 287.2,
-   "evEbitda": 15.745,
+   "evEbitda": 15.892,
    "earnTs": 1793304000,
    "earnStart": 1801774800,
    "earnEnd": 1801774800,
@@ -1210,7 +1210,7 @@
    "fcf": 16848499712,
    "w52lo": 520.26,
    "w52hi": 779.82,
-   "evEbitda": 14.565,
+   "evEbitda": 15.401,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1251,7 +1251,7 @@
    "fcf": 5210999808,
    "w52lo": 297.38,
    "w52hi": 498.83,
-   "evEbitda": 131.662,
+   "evEbitda": 132.165,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1624,7 +1624,7 @@
    "fcf": 7357125120,
    "w52lo": 188.22,
    "w52hi": 658.52,
-   "evEbitda": 59.382,
+   "evEbitda": 61.27,
    "earnTs": 1793739600,
    "earnStart": 1801602000,
    "earnEnd": 1801602000,
@@ -1666,7 +1666,7 @@
    "fcf": 20983375872,
    "w52lo": 293.89,
    "w52hi": 442.23,
-   "evEbitda": 25.058,
+   "evEbitda": 24.995,
    "earnTs": 1793131200,
    "earnStart": 1800997200,
    "earnEnd": 1800997200,
@@ -1798,7 +1798,7 @@
    "fcf": 10374124544,
    "w52lo": 866.4,
    "w52hi": 1741.0,
-   "evEbitda": 27.39,
+   "evEbitda": 28.096,
    "earnTs": 1801044000,
    "earnStart": 1801044000,
    "earnEnd": 1801044000,
@@ -1971,7 +1971,7 @@
    "fcf": 19901624320,
    "w52lo": 844.06,
    "w52hi": 1123.67,
-   "evEbitda": 31.18,
+   "evEbitda": 30.654,
    "earnTs": 1804194000,
    "earnStart": 1804194000,
    "earnEnd": 1804194000,
@@ -2054,7 +2054,7 @@
    "fcf": 10410250240,
    "w52lo": 72.8,
    "w52hi": 130.37,
-   "evEbitda": 22.863,
+   "evEbitda": 23.149,
    "earnTs": 1802293200,
    "earnStart": 1802293200,
    "earnEnd": 1802293200,
@@ -2137,7 +2137,7 @@
    "fcf": -1892670592,
    "w52lo": 22.5,
    "w52hi": 133.86,
-   "evEbitda": -19.159,
+   "evEbitda": -18.524,
    "earnTs": 1794258000,
    "earnStart": 1803934800,
    "earnEnd": 1803934800,
@@ -2211,6 +2211,110 @@
  ],
  "news": [
   {
+   "h": "Un dirigeant de First Financial Bancorp cède des actions pour 198k$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T21:02:20Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-first-financial-bancorp-cede-des-actions-pour-198k-93CH-3734291"
+  },
+  {
+   "h": "Le VP de T. Rowe Price Arif Husain cède 471.040$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T21:02:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-vp-de-t-rowe-price-arif-husain-cede-471040-dactions-93CH-3734289"
+  },
+  {
+   "h": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+   "w": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-12T20:40:15Z",
+   "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+   "w": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-12T20:39:54Z",
+   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+  },
+  {
+   "h": "Un administrateur d’USCB Financial Holdings achète pour 54.570$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:32:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-duscb-financial-holdings-achete-pour-54570-dactions-93CH-3734288"
+  },
+  {
+   "h": "Le président de Fidelity D&D Bancorp achète des actions pour 14.963$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:31:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-fidelity-dd-bancorp-achete-des-actions-pour-14963-93CH-3734287"
+  },
+  {
+   "h": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+   "w": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-12T20:28:14Z",
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+  },
+  {
+   "h": "Le vice-président Vance annonce la fin de l’ère du mondialisme avant le G20 de Miami",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:24:45Z",
+   "url": "https://fr.investing.com/news/economy-news/le-vicepresident-vance-annonce-la-fin-de-lere-du-mondialisme-avant-le-g20-de-miami-3734285"
+  },
+  {
+   "h": "Disc Medicine présente des données de Phase 2 sur l’anémie à l’ASH",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:21:35Z",
+   "url": "https://fr.investing.com/news/company-news/disc-medicine-presente-des-donnees-de-phase-2-sur-lanemie-a-lash-93CH-3734280"
+  },
+  {
+   "h": "La thérapie anticancéreuse ARNm de Moderna affiche 45% de réponse dans un essai sur le myélome",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:21:33Z",
+   "url": "https://fr.investing.com/news/company-news/la-therapie-anticancereuse-arnm-de-moderna-affiche-45-de-reponse-dans-un-essai-sur-le-myelome-93CH-3734279"
+  },
+  {
+   "h": "Des dépôts aux investissements : l’Europe amorce-t-elle un tournant durable ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:21:31Z",
+   "url": "https://fr.investing.com/news/stock-market-news/des-depots-aux-investissements--leurope-amorcetelle-un-tournant-durable--3734283"
+  },
+  {
+   "h": "Le CARVYKTI de Legend Biotech affiche des résultats durables dans le myélome à l’ASH",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:05:57Z",
+   "url": "https://fr.investing.com/news/company-news/le-carvykti-de-legend-biotech-affiche-des-resultats-durables-dans-le-myelome-a-lash-93CH-3734273"
+  },
+  {
+   "h": "Le LY5830966 de Lilly réduit la rate dans un essai sur la myélofibrose",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-12T20:05:50Z",
+   "url": "https://fr.investing.com/news/company-news/le-ly5830966-de-lilly-reduit-la-rate-dans-un-essai-sur-la-myelofibrose-93CH-3734272"
+  },
+  {
    "h": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
    "w": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
    "syms": [],
@@ -2227,28 +2331,12 @@
    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
   },
   {
-   "h": "Le PDG d’Uranium Energy achète pour 125.000$ d’actions de la société",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T19:31:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-duranium-energy-achete-pour-125000-dactions-de-la-societe-93CH-3734270"
-  },
-  {
    "h": "11 dead and over 1,700 injured in Serbian arms factory explosions",
    "w": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-12T19:31:01Z",
    "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Un directeur d’Artesian Resources vend des actions pour 63.520$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T19:16:27Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dartesian-resources-vend-des-actions-pour-63520-93CH-3734269"
   },
   {
    "h": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
@@ -2267,14 +2355,6 @@
    "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30?syn-25a6b1a6=1"
   },
   {
-   "h": "Trump signe une loi budgétaire provisoire pour éviter un shutdown",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T18:42:58Z",
-   "url": "https://fr.investing.com/news/most-popular-news/trump-signe-une-loi-budgetaire-provisoire-pour-eviter-un-shutdown-3734267"
-  },
-  {
    "h": "These investors didn’t blink when their retirement accounts fell 30%",
    "w": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
    "syms": [],
@@ -2283,38 +2363,12 @@
    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories"
   },
   {
-   "h": "Pourquoi l’argent devra attendre l’été prochain pour surpasser l’or",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T18:34:15Z",
-   "url": "https://fr.investing.com/news/commodities-news/pourquoi-largent-devra-attendre-lete-prochain-pour-surpasser-lor-3734266"
-  },
-  {
    "h": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
    "w": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-12T18:28:00Z",
    "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Bitcoin à l’ère de l’IA : quelle est la réalité de la menace ?",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T18:21:53Z",
-   "url": "https://fr.investing.com/news/forex-news/bitcoin-a-lere-de-lia--quelle-est-la-realite-de-la-menace--3734263"
-  },
-  {
-   "h": "Vente prolongée Cyber Monday : 55% de réduction sur InvestingPro",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T18:21:07Z",
-   "url": "https://fr.investing.com/news/stock-market-news/vente-prolongee-cyber-monday--55-de-reduction-sur-investingpro-3734264"
   },
   {
    "h": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
@@ -2357,14 +2411,6 @@
    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
   },
   {
-   "h": "La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie",
-   "w": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-12T17:30:22Z",
-   "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html"
-  },
-  {
    "h": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
    "w": "L’économiste Jamal Bouoiyour évoque, dans une tribune au « Monde », le paradoxe qui entoure le bitcoin. Il explique que cette monnaie, qui était censée s’affranchir de toute autorité, est finalement contrainte, pour survivre, de s’en remettre aux institutions et aux infrastructures qu’elle prétendait remplacer.",
    "syms": [
@@ -2389,22 +2435,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-12T17:27:00Z",
    "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le directeur financier d’Uranium Energy achète pour 52.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T17:16:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-duranium-energy-achete-pour-52000-dactions-93CH-3734260"
-  },
-  {
-   "h": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
-   "w": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-12T17:11:14Z",
-   "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1"
   },
   {
    "h": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
@@ -2439,22 +2469,6 @@
    "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html"
   },
   {
-   "h": "Trump recevra Xi à dîner à l’issue du sommet du G20 à Miami",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T16:07:46Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-recevra-xi-a-diner-a-la-cloture-du-g20-de-miami-3734259"
-  },
-  {
-   "h": "Le PDG d’Amtech Systems achète des actions pour 49.455$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T16:02:06Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damtech-systems-achete-des-actions-pour-49455-93CH-3734256"
-  },
-  {
    "h": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
    "w": "High-yield fixed income exchange-traded funds are a strategic way for investors to navigate the turbulent stock market, according to Pimco's Jerome Schneider.",
    "syms": [],
@@ -2463,12 +2477,36 @@
    "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html"
   },
   {
-   "h": "Un administrateur de QCR Holdings achète pour 181k$ d’actions",
+   "h": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-12T15:32:03Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-qcr-holdings-achete-pour-181k-dactions-93CH-3734255"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T15:30:21.197039Z",
+   "url": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties"
+  },
+  {
+   "h": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T15:30:21.197039Z",
+   "url": "https://asia.nikkei.com/business/technology/viral-chinese-app-lets-users-crowdsource-opinions-on-impulse-buys"
+  },
+  {
+   "h": "Five day trips from Kyoto to escape the crowds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T15:30:21.197039Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/five-day-trips-from-kyoto-to-escape-the-crowds"
+  },
+  {
+   "h": "Okinawa's Junglia theme park to offer annual pass to boost attendance",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-12T15:30:21.197039Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/okinawa-s-junglia-theme-park-to-offer-annual-pass-to-boost-attendance"
   },
   {
    "h": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
@@ -2555,14 +2593,6 @@
    "url": "https://www.ft.com/content/bf4f5eb7-5827-43ec-bcb6-9d2088050674?syn-25a6b1a6=1"
   },
   {
-   "h": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "w": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T13:01:01Z",
-   "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html"
-  },
-  {
    "h": "En France, la difficile course aux petits réacteurs nucléaires",
    "w": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles techniques et financiers.",
    "syms": [],
@@ -2627,28 +2657,12 @@
    "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html"
   },
   {
-   "h": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-   "w": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-12T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html"
-  },
-  {
    "h": "US battery probe poses new tariff threat for China and Asian suppliers",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
    "ts": "2026-12-12T11:56:21.293765Z",
    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
-  },
-  {
-   "h": "AI boom lifts Japan's unicorn pipeline to record 19 companies",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T11:56:21.293765Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies"
   },
   {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -2697,30 +2711,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-12T11:00:08Z",
    "url": "https://www.ft.com/content/b8a8239e-0deb-4723-98f7-5a9ef1860a07?syn-25a6b1a6=1"
-  },
-  {
-   "h": "7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T10:56:51.758719Z",
-   "url": "https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup"
-  },
-  {
-   "h": "US-China AI safety talks falter under fresh chip export curbs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T10:56:51.758719Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
-  },
-  {
-   "h": "Japan's social support for foreigners lags as rules tighten",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-12T10:56:51.758719Z",
-   "url": "https://asia.nikkei.com/spotlight/japan-immigration/japan-s-social-support-for-foreigners-lags-as-rules-tighten"
   },
   {
    "h": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
@@ -2777,6 +2767,16 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-12T02:05:02Z",
    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+  },
+  {
+   "h": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "w": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-11T22:29:18Z",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
   },
   {
    "h": "Jensen Huang was unsure if he had security clearance. How is that possible?",
