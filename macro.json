@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:54:47.517518Z",
+ "generated_at": "2026-12-12T16:57:44.569182Z",
  "eco": {
   "prints": [
    {
@@ -213,7 +213,7 @@
   "consensus": {
    "rows": [
     {
-     "ts": "2026-12-07T09:15:00Z",
+     "ts": "2026-12-07T14:15:00Z",
      "ctry": "UK",
      "cur": "GBP",
      "ev": "BOE Gov Bailey Speaks",
@@ -226,7 +226,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-07T13:30:00Z",
+     "ts": "2026-12-07T18:30:00Z",
      "ctry": "Euro area",
      "cur": "EUR",
      "ev": "ECB President-Designate Hernandez de Cos Speaks",
@@ -239,7 +239,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-08T14:30:00Z",
+     "ts": "2026-12-08T19:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Treasury Sec Bessent Speaks",
@@ -252,7 +252,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-09T09:10:00Z",
+     "ts": "2026-12-09T14:10:00Z",
      "ctry": "Euro area",
      "cur": "EUR",
      "ev": "ECB President Lagarde Speaks",
@@ -265,7 +265,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-09T19:00:00Z",
+     "ts": "2026-12-10T00:00:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Federal Funds Rate",
@@ -273,12 +273,12 @@
      "imp": 3,
      "cons": "4.25%",
      "prev": "4.00%",
-     "act": "4.0%",
+     "act": "4.2%",
      "cov": true,
-     "surp": -0.25
+     "surp": -0.05
     },
     {
-     "ts": "2026-12-09T19:00:00Z",
+     "ts": "2026-12-10T00:00:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "FOMC Economic Projections",
@@ -291,7 +291,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-09T19:00:00Z",
+     "ts": "2026-12-10T00:00:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "FOMC Statement",
@@ -304,7 +304,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-09T19:30:00Z",
+     "ts": "2026-12-10T00:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "FOMC Press Conference",
@@ -317,7 +317,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-10T08:30:00Z",
+     "ts": "2026-12-10T13:30:00Z",
      "ctry": "Switzerland",
      "cur": "CHF",
      "ev": "SNB Monetary Policy Assessment",
@@ -330,7 +330,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-10T08:30:00Z",
+     "ts": "2026-12-10T13:30:00Z",
      "ctry": "Switzerland",
      "cur": "CHF",
      "ev": "SNB Policy Rate",
@@ -343,7 +343,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-10T09:00:00Z",
+     "ts": "2026-12-10T14:00:00Z",
      "ctry": "Switzerland",
      "cur": "CHF",
      "ev": "SNB Press Conference",
@@ -356,7 +356,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-10T13:30:00Z",
+     "ts": "2026-12-10T18:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Core CPI m/m",
@@ -369,7 +369,7 @@
      "surp": 0.0
     },
     {
-     "ts": "2026-12-10T13:30:00Z",
+     "ts": "2026-12-10T18:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Core CPI y/y",
@@ -382,7 +382,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-10T13:30:00Z",
+     "ts": "2026-12-10T18:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "CPI m/m",
@@ -395,7 +395,7 @@
      "surp": 0.0
     },
     {
-     "ts": "2026-12-10T13:30:00Z",
+     "ts": "2026-12-10T18:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "CPI y/y",
@@ -408,7 +408,7 @@
      "surp": 0.0
     },
     {
-     "ts": "2026-12-11T07:00:00Z",
+     "ts": "2026-12-11T12:00:00Z",
      "ctry": "UK",
      "cur": "GBP",
      "ev": "GDP m/m",
@@ -421,7 +421,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-11T19:00:00Z",
+     "ts": "2026-12-12T00:00:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "FOMC Member Waller Speaks",
@@ -435,7 +435,7 @@
     }
    ],
    "feeds": {
-    "semaine en cours": "ok (json, 103 événements)",
+    "semaine en cours": "ok (xml, 103 événements)",
     "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
    },
    "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
