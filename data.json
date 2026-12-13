@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:27:32.306169Z",
+ "generated_at": "2026-12-13T18:21:52.278656Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -42,8 +42,8 @@
    "prev": 24.93,
    "chg": -1.02,
    "pct": -4.09,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-11T21:00:00Z",
    "open": 24.625,
    "lo": 23.58,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 47808.1719,
+   "p": 47938.5586,
    "prev": 47602.0625,
-   "chg": 206.1094,
-   "pct": 0.43,
+   "chg": 336.4961,
+   "pct": 0.71,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-13T17:27:32.306169Z",
+   "ts": "2026-12-13T18:21:52.278656Z",
    "open": 47601.4688,
    "lo": 47504.6836,
    "hi": 48631.3516,
-   "vol": 15584453632,
+   "vol": 15720301568,
    "h": [
     61161.91,
     61210.98,
@@ -830,7 +830,7 @@
     46876.63,
     46930.45,
     47602.06,
-    47808.17
+    47938.56
    ]
   }
  },
@@ -1295,7 +1295,7 @@
    "earnEnd": 1804107600,
    "earnEst": false,
    "exDiv": 1797811200,
-   "divDate": 1790726400,
+   "divDate": 1798675200,
    "lastDiv": 0.65,
    "trailDiv": 2.67
   },
@@ -2212,6 +2212,102 @@
  ],
  "news": [
   {
+   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-13T18:15:00Z",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "w": "“My wife loves it and calls it her happy place.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-13T18:00:00Z",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories"
+  },
+  {
+   "h": "France’s free-market radical taking on Marine Le Pen",
+   "w": "Cannes mayor David Lisnard presents himself as the voice of ‘common sense’ at rally in Lyon",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-13T17:49:51Z",
+   "url": "https://www.ft.com/content/2604e18c-4fb1-45b5-b458-b74fc6fea305?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Le Premier ministre israélien Eisenkot devrait rencontrer Trump en Floride",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:48:20Z",
+   "url": "https://fr.investing.com/news/world-news/le-premier-ministre-israelien-eisenkot-devrait-rencontrer-trump-en-floride-3734385"
+  },
+  {
+   "h": "Le directeur des opérations de Carlsmed vend des actions pour 16.695$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:46:49Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-carlsmed-vend-des-actions-pour-16695-93CH-3734384"
+  },
+  {
+   "h": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+   "w": "At the G20 Business Roundtable, Vice ⁠President JD Vance urged top executives to fund Trump Accounts for their employees’ children.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-13T17:42:59Z",
+   "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html"
+  },
+  {
+   "h": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "w": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-13T17:39:45Z",
+   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html"
+  },
+  {
+   "h": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+   "w": "There may be pain ahead, but there are too many reasons to stay the course.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-13T17:35:20Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html"
+  },
+  {
+   "h": "Ivo Tzenov, actionnaire à 10% de LanzaTech, acquiert des actions pour 17.550$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:32:06Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/ivo-tzenov-actionnaire-a-10-de-lanzatech-acquiert-des-actions-pour-17550-93CH-3734383"
+  },
+  {
+   "h": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+   "w": "“I finally decided on two separate brokerage accounts.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-13T17:30:00Z",
+   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Donegal Mutual acquiert pour 335.104$ d’actions Donegal Group",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:16:55Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/donegal-mutual-acquiert-pour-335104-dactions-donegal-group-93CH-3734382"
+  },
+  {
+   "h": "Un directeur de Gaia achète pour 3.856$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-gaia-achete-pour-3856-dactions-de-la-societe-93CH-3734381"
+  },
+  {
    "h": "Japan Post Holdings réduit sa participation dans Aflac pour 1,29 million $",
    "w": "",
    "syms": [],
@@ -2221,10 +2317,10 @@
   },
   {
    "h": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
-   "w": "Le syndicat des compagnies aériennes autonomes, qui rassemble huit transporteurs tricolores, va demander au conseil d’Etat de faire annuler l’autorisation donnée par l’Etat à ce chantier qui augmentera de façon sensible les redevances aéroportuaires de ses adhérents.",
+   "w": "Le Syndicat des compagnies aériennes autonomes, qui rassemble huit transporteurs tricolores, va demander au Conseil d’Etat de faire annuler l’autorisation donnée par l’Etat à ce chantier qui augmentera de façon sensible les redevances aéroportuaires de ses adhérents.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-13T17:00:11Z",
+   "ts": "2026-12-13T17:00:09Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html"
   },
   {
@@ -2268,14 +2364,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-dartivion-cede-des-actions-pour-125401-93CH-3734378"
   },
   {
-   "h": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
-   "w": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-13T16:05:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html"
-  },
-  {
    "h": "Stop moving the goalposts on the green transition",
    "w": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
    "syms": [],
@@ -2300,14 +2388,6 @@
    "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
   },
   {
-   "h": "4 big things we're watching in the stock market this week",
-   "w": "The Street's already shaken confidence in the AI trade will face major tests.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-13T15:40:54Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html"
-  },
-  {
    "h": "Un administrateur de Church & Dwight vend pour 1,31 million $ d’actions",
    "w": "",
    "syms": [],
@@ -2322,30 +2402,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-13T15:31:25Z",
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-northrim-bancorp-achete-des-actions-pour-1085-93CH-3734375"
-  },
-  {
-   "h": "Le Viêt Nam va supprimer ses droits de douane sur les produits industriels américains",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T15:30:08Z",
-   "url": "https://fr.investing.com/news/economy-news/le-viet-nam-va-supprimer-ses-droits-de-douane-sur-les-produits-industriels-americains-3734374"
-  },
-  {
-   "h": "Le PDG de Customers Bancorp achète pour 359.844$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T15:16:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-customers-bancorp-achete-pour-359844-dactions-93CH-3734373"
-  },
-  {
-   "h": "Un administrateur de Renasant vend des actions pour 340.909$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T15:01:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-renasant-vend-des-actions-pour-340909-93CH-3734372"
   },
   {
    "h": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
@@ -2397,22 +2453,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-13T14:50:37Z",
    "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
-  },
-  {
-   "h": "Un administrateur de Citizens & Northern achète des actions pour 4.640$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T14:46:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-citizens--northern-achete-des-actions-pour-4640-93CH-3734371"
-  },
-  {
-   "h": "Un administrateur de Citizens & Northern achète des actions pour 212$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T14:46:23Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-citizens--northern-achete-des-actions-pour-212-93CH-3734370"
   },
   {
    "h": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
@@ -2467,14 +2507,6 @@
    "url": "https://www.ft.com/content/53b656af-955c-4474-9fd6-76dedeb1b5e0?syn-25a6b1a6=1"
   },
   {
-   "h": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-   "w": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-13T13:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html"
-  },
-  {
    "h": "AI is changing how shoppers find gifts this holiday season",
    "w": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
    "syms": [],
@@ -2489,6 +2521,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-13T13:00:01Z",
    "url": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html"
+  },
+  {
+   "h": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T12:21:52.278656Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical"
+  },
+  {
+   "h": "7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T12:21:52.278656Z",
+   "url": "https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup"
+  },
+  {
+   "h": "US-China AI safety talks falter under fresh chip export curbs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T12:21:52.278656Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
   },
   {
    "h": "A year of unintended consequences",
@@ -2571,14 +2627,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html"
   },
   {
-   "h": "Burnham’s 10-year plan looks to squeeze empty shops and revive libraries",
-   "w": "UK prime minister proposes charging landlords higher business rates if their properties remain unoccupied, alongside other reforms to create ‘thriving high streets’",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-13T10:52:34Z",
-   "url": "https://www.ft.com/content/f45dfbb5-0dfa-45da-9e6b-827a11f80af2?syn-25a6b1a6=1"
-  },
-  {
    "h": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
    "w": "Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était auparavant chargé uniquement des abords.",
    "syms": [],
@@ -2629,14 +2677,6 @@
    "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives"
   },
   {
-   "h": "Takaichi's use of conspiracy YouTuber raises questions over democracy",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T09:02:54.418153Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-use-of-conspiracy-youtuber-raises-questions-over-democracy"
-  },
-  {
    "h": "Affaire Nvidia : « Pour gagner la course à l’IA, les Etats-Unis comptent plus sur leur puissance militaire et économique que sur leur supériorité technologique »",
    "w": "Dans une tribune au « Monde », l’économiste Daniel Gros appelle l’Europe à tirer des leçons géopolitiques de l’affaire de détournement vers la Chine des puces du géant américain et à profiter de sa maîtrise des machines nécessaires à la fabrication des microprocesseurs pour intelligence artificielle.",
    "syms": [
@@ -2645,22 +2685,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-13T09:00:06Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/13/affaire-nvidia-pour-gagner-la-course-a-l-ia-les-etats-unis-comptent-plus-sur-leur-puissance-militaire-et-economique-que-sur-leur-superiorite-technologique_6821364_3232.html"
-  },
-  {
-   "h": "Asia's policy rate decisions, G20 in Miami, Sara Duterte's verdict",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T07:59:47.910552Z",
-   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/asia-s-policy-rate-decisions-g20-in-miami-sara-duterte-s-verdict"
-  },
-  {
-   "h": "US, China each have an Achilles' heel in the race to dominate AI",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T07:59:47.910552Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai"
   },
   {
    "h": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
@@ -2759,22 +2783,6 @@
    "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
   },
   {
-   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T23:00:00Z",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
-  },
-  {
-   "h": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-   "w": "“I finally decided on two separate brokerage accounts.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T22:30:00Z",
-   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories"
-  },
-  {
    "h": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
    "w": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de 1 million de particuliers et professionnels.",
    "syms": [],
@@ -2797,14 +2805,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-12T19:16:00Z",
    "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories"
-  },
-  {
-   "h": "These investors didn’t blink when their retirement accounts fell 30%",
-   "w": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T18:41:00Z",
-   "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories"
   },
   {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
