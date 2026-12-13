@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:11:08.930570Z",
+ "generated_at": "2026-12-13T17:27:32.306169Z",
  "quotes": {
   "NVDA": {
    "p": 127.53,
@@ -42,8 +42,8 @@
    "prev": 24.93,
    "chg": -1.02,
    "pct": -4.09,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (ASTS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
    "ts": "2026-12-11T21:00:00Z",
    "open": 24.625,
    "lo": 23.58,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 47798.3906,
+   "p": 47808.1719,
    "prev": 47602.0625,
-   "chg": 196.3281,
-   "pct": 0.41,
+   "chg": 206.1094,
+   "pct": 0.43,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-13T16:11:08.930570Z",
+   "ts": "2026-12-13T17:27:32.306169Z",
    "open": 47601.4688,
-   "lo": 47534.8281,
+   "lo": 47504.6836,
    "hi": 48631.3516,
-   "vol": 15728433152,
+   "vol": 15584453632,
    "h": [
     61161.91,
     61210.98,
@@ -830,7 +830,7 @@
     46876.63,
     46930.45,
     47602.06,
-    47798.39
+    47808.17
    ]
   }
  },
@@ -1328,7 +1328,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 102700.0,
+   "w52lo": 0.0,
    "w52hi": 374500.0,
    "evEbitda": 2.963,
    "earnTs": 1793167200,
@@ -1449,7 +1449,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 525000.0,
+   "w52lo": 0.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.389,
    "earnTs": 1793080800,
@@ -2212,12 +2212,76 @@
  ],
  "news": [
   {
+   "h": "Japan Post Holdings réduit sa participation dans Aflac pour 1,29 million $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T17:02:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/japan-post-holdings-reduit-sa-participation-dans-aflac-pour-129-million--93CH-3734380"
+  },
+  {
+   "h": "Extension des aéroports parisiens : des compagnies aériennes françaises veulent lancer un recours contre le projet",
+   "w": "Le syndicat des compagnies aériennes autonomes, qui rassemble huit transporteurs tricolores, va demander au conseil d’Etat de faire annuler l’autorisation donnée par l’Etat à ce chantier qui augmentera de façon sensible les redevances aéroportuaires de ses adhérents.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-13T17:00:11Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/extension-des-aeroports-parisiens-des-compagnies-aeriennes-francaises-veulent-lancer-un-recours-contre-le-projet_6821400_3234.html"
+  },
+  {
+   "h": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "w": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-13T17:00:00Z",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Serbia steps up security as it seeks cause of arms factory explosions",
+   "w": "Increased protection of military and defence sites comes after thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-13T16:50:11Z",
+   "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Le VP de RBC Bearings John Feeney cède des actions pour 78.771$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T16:46:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-vp-de-rbc-bearings-john-feeney-cede-des-actions-pour-78771-93CH-3734379"
+  },
+  {
+   "h": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "w": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-13T16:25:00Z",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Une dirigeante d’Artivion cède des actions pour 125.401$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-13T16:16:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-dartivion-cede-des-actions-pour-125401-93CH-3734378"
+  },
+  {
    "h": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
    "w": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-13T16:05:01Z",
    "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html"
+  },
+  {
+   "h": "Stop moving the goalposts on the green transition",
+   "w": "Unpredictable government decisions on targets for sustainable fuels and vehicles threaten investment",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-13T16:00:07Z",
+   "url": "https://www.ft.com/content/215f85be-d653-436d-be01-cc5ba560d325"
   },
   {
    "h": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
@@ -2311,6 +2375,14 @@
    "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
   },
   {
+   "h": "Netanyahu says bid to return to power has ‘only just begun’",
+   "w": "Thousands of rightwing Israelis answered now former premier’s call to rally in Tel Aviv on Saturday night",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-13T14:59:10Z",
+   "url": "https://www.ft.com/content/0dc1bd13-0a91-4e5e-9cf3-2a60b8d0ceff?syn-25a6b1a6=1"
+  },
+  {
    "h": "Judge blocks Trump’s attempt to redesign historic public golf course",
    "w": "Ruling is latest blow to president’s attempt to refashion Washington landmarks",
    "syms": [],
@@ -2343,14 +2415,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-citizens--northern-achete-des-actions-pour-212-93CH-3734370"
   },
   {
-   "h": "Le CLN-049 de Cullinan affiche un taux de réponse de 52,6 % dans un essai sur la LAM",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T14:05:35Z",
-   "url": "https://fr.investing.com/news/company-news/le-cln049-de-cullinan-affiche-un-taux-de-reponse-de-526--dans-un-essai-sur-la-lam-93CH-3734367"
-  },
-  {
    "h": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
    "w": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
    "syms": [
@@ -2367,22 +2431,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-13T14:00:00Z",
    "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories"
-  },
-  {
-   "h": "La trésorière de Kroger, Carin Fike, cède des actions pour 445.901$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T13:46:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-tresoriere-de-kroger-carin-fike-cede-des-actions-pour-445901-93CH-3734366"
-  },
-  {
-   "h": "Le contrôleur de Kroger Brian Nichols cède 75.578$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-13T13:46:38Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-controleur-de-kroger-brian-nichols-cede-75578-dactions-93CH-3734365"
   },
   {
    "h": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -2409,14 +2457,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-13T13:37:55Z",
    "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html"
-  },
-  {
-   "h": "Serbia seeks cause of arms factory explosions as death toll rises",
-   "w": "Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-13T13:26:28Z",
-   "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1"
   },
   {
    "h": "Everybody should have a 10-year plan",
@@ -2491,6 +2531,38 @@
    "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up"
   },
   {
+   "h": "Takaichi seeks to win over Trump on Japan's defense spending at G20",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T11:27:32.306169Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/takaichi-seeks-to-win-over-trump-on-japan-s-defense-spending-at-g20"
+  },
+  {
+   "h": "Footloose in Chennai: A tour of my hometown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T11:27:32.306169Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown"
+  },
+  {
+   "h": "Yotel seeks further growth in Asia with its small but stylish rooms",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T11:27:32.306169Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/yotel-seeks-further-growth-in-asia-with-its-small-but-stylish-rooms"
+  },
+  {
+   "h": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-13T11:27:32.306169Z",
+   "url": "https://asia.nikkei.com/economy/trade/japan-ecuador-move-toward-trade-talks-as-tokyo-expands-south-american-ties"
+  },
+  {
    "h": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
    "w": "Après le cinquième placement de la verrerie en redressement judiciaire en une vingtaine d’années, le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui la reprend via sa holding Tomé.",
    "syms": [],
@@ -2539,14 +2611,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-13T10:11:08.930570Z",
    "url": "https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans"
-  },
-  {
-   "h": "Cameron could be removed from Lords for low attendance",
-   "w": "Former Tory prime minister among those peers at risk of being ejected from chamber under government plans",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-13T10:01:42Z",
-   "url": "https://www.ft.com/content/aec7f905-5ed1-45fa-baca-68ad46078c4f?syn-25a6b1a6=1"
   },
   {
    "h": "Historic buildings get a makeover on Bangkok's riverfront",
@@ -2599,44 +2663,12 @@
    "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai"
   },
   {
-   "h": "7-Eleven Japan woos 1mn Vietnamese, Nepalese residents with new food lineup",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T07:59:47.910552Z",
-   "url": "https://asia.nikkei.com/business/retail/7-eleven-japan-woos-1mn-vietnamese-nepalese-residents-with-new-food-lineup"
-  },
-  {
    "h": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
    "w": "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-13T07:00:06Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html"
-  },
-  {
-   "h": "Pakistan seeks Africa-style zero-tariff with China; experts skeptical",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T06:31:53.486974Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/pakistan-seeks-africa-style-zero-tariff-with-china-experts-skeptical"
-  },
-  {
-   "h": "US-China AI safety talks falter under fresh chip export curbs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T06:31:53.486974Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
-  },
-  {
-   "h": "BYD's Racco struggles to break into Japan's EV market",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-13T06:31:53.486974Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market"
   },
   {
    "h": "Palace warning over Andrew bankers' North Korea links",
@@ -2669,14 +2701,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-13T05:00:33Z",
    "url": "https://www.lemonde.fr/societe/article/2026/12/13/mercedes-erra-publicitaire-une-fois-passe-la-frontiere-franco-espagnole-je-n-ai-plus-ete-la-meme_6821348_3224.html"
-  },
-  {
-   "h": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
-   "w": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-13T05:00:17Z",
-   "url": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1"
   },
   {
    "h": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
@@ -2743,14 +2767,6 @@
    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
   },
   {
-   "h": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "w": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T22:45:00Z",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
-  },
-  {
    "h": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
    "w": "“I finally decided on two separate brokerage accounts.”",
    "syms": [],
@@ -2765,14 +2781,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-12T20:39:51Z",
    "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
-  },
-  {
-   "h": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-   "w": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, de l’éducation nationale et de l’agriculture.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-12T20:05:45Z",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
   },
   {
    "h": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
@@ -2797,14 +2805,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-12T18:41:00Z",
    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
-   "w": "At least 29 states and the District of Columbia will delay work requirements for Medicaid coverage, getting more time to sort through administrative burdens and educate the public about the new rules.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-12T18:28:00Z",
-   "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories"
   },
   {
    "h": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
