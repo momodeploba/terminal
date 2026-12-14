@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:12:38.518327Z",
+ "generated_at": "2026-12-14T15:16:00.604364Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-13",
+    "pub": "2026-12-14",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-13",
+    "pub": "2026-12-14",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-13",
+    "pub": "2026-12-14",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-13",
+    "pub": "2026-12-14",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -578,7 +578,7 @@
     }
    ],
    "feeds": {
-    "semaine en cours": "ok (json, 132 événements)",
+    "semaine en cours": "ok (json, 131 événements)",
     "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
    },
    "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
@@ -586,7 +586,7 @@
  },
  "wirp": {
   "effr": 4.14,
-  "effr_ts": "2026-12-10",
+  "effr_ts": "2026-12-11",
   "range": [
    4.0,
    4.25
@@ -595,63 +595,63 @@
    {
     "d": "2027-01-27",
     "pre": 4.14,
-    "post": 4.345,
-    "move_bp": 20.5,
+    "post": 4.35,
+    "move_bp": 21.0,
     "p_cut": 0,
-    "p_hike": 82
+    "p_hike": 84
    },
    {
     "d": "2027-03-17",
-    "pre": 4.345,
-    "post": 4.511,
-    "move_bp": 16.6,
+    "pre": 4.35,
+    "post": 4.538,
+    "move_bp": 18.8,
     "p_cut": 0,
-    "p_hike": 66
+    "p_hike": 75
    },
    {
     "d": "2027-04-28",
-    "pre": 4.511,
-    "post": 4.59,
-    "move_bp": 7.9,
-    "p_cut": 0,
-    "p_hike": 32
-   },
-   {
-    "d": "2027-06-09",
-    "pre": 4.59,
-    "post": 4.661,
-    "move_bp": 7.1,
+    "pre": 4.538,
+    "post": 4.61,
+    "move_bp": 7.2,
     "p_cut": 0,
     "p_hike": 29
    },
    {
-    "d": "2027-07-28",
-    "pre": 4.661,
-    "post": 4.68,
-    "move_bp": 1.9,
+    "d": "2027-06-09",
+    "pre": 4.61,
+    "post": 4.696,
+    "move_bp": 8.6,
     "p_cut": 0,
-    "p_hike": 7
+    "p_hike": 34
+   },
+   {
+    "d": "2027-07-28",
+    "pre": 4.696,
+    "post": 4.705,
+    "move_bp": 0.9,
+    "p_cut": 0,
+    "p_hike": 4
    },
    {
     "d": "2027-09-15",
-    "pre": 4.68,
-    "post": 4.67,
-    "move_bp": -1.0,
-    "p_cut": 4,
+    "pre": 4.705,
+    "post": 4.705,
+    "move_bp": 0.0,
+    "p_cut": 0,
     "p_hike": 0
    },
    {
     "d": "2027-10-27",
-    "pre": 4.67,
-    "post": 4.635,
-    "move_bp": -3.5,
-    "p_cut": 14,
+    "pre": 4.705,
+    "post": 4.66,
+    "move_bp": -4.5,
+    "p_cut": 18,
     "p_hike": 0
    },
    {
     "d": "2027-11-17",
-    "pre": 4.635,
-    "post": 4.635,
+    "pre": 4.66,
+    "post": 4.66,
     "move_bp": 0.0,
     "p_cut": 0,
     "p_hike": 0
@@ -671,70 +671,70 @@
     },
     {
      "t": "3M",
-     "y": 4.364,
+     "y": 4.377,
      "y1m": 4.32,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "6M",
-     "y": 4.562,
+     "y": 4.581,
      "y1m": 4.42,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.678,
+     "y": 4.7,
      "y1m": 4.65,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.755,
+     "y": 4.778,
      "y1m": 4.88,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.736,
+     "y": 4.757,
      "y1m": 4.92,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.728,
+     "y": 4.746,
      "y1m": 4.98,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.787,
+     "y": 4.806,
      "y1m": 5.05,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "10A",
-     "y": 4.875,
+     "y": 4.895,
      "y1m": 5.15,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "20A",
-     "y": 5.291,
+     "y": 5.312,
      "y1m": 5.52,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.255,
+     "y": 5.272,
      "y1m": 5.47,
      "ts": "2026-12-14",
      "live": true
@@ -864,9 +864,9 @@
   {
    "k": "Effective fed funds rate (EFFR)",
    "v": 4.14,
-   "prev": 3.89,
+   "prev": 4.14,
    "fmt": "%",
-   "ts": "2026-12-10",
+   "ts": "2026-12-11",
    "src": "FRED EFFR"
   },
   {
