@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:01:06.247513Z",
+ "generated_at": "2026-12-14T22:01:01.470643Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -63,7 +63,7 @@
     "prev": 181000.0,
     "fmt": "n",
     "ts": "2026-12-05",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,7 +85,7 @@
     "prev": 0.83,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-14",
+    "pub": "2026-12-13",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -258,7 +258,7 @@
      "ev": "PPI m/m",
      "ev_en": "PPI m/m",
      "imp": 3,
-     "cons": "-0.2%",
+     "cons": "-0.1%",
      "prev": "0.3%",
      "act": null,
      "cov": true,
@@ -284,7 +284,7 @@
      "ev": "French Flash Manufacturing PMI",
      "ev_en": "French Flash Manufacturing PMI",
      "imp": 2,
-     "cons": "48.0",
+     "cons": "47.9",
      "prev": "47.9",
      "act": null,
      "cov": false,
@@ -323,7 +323,7 @@
      "ev": "German Flash Services PMI",
      "ev_en": "German Flash Services PMI",
      "imp": 2,
-     "cons": "54.7",
+     "cons": "54.6",
      "prev": "54.0",
      "act": null,
      "cov": false,
@@ -414,7 +414,7 @@
      "ev": "MPC Official Bank Rate Votes",
      "ev_en": "MPC Official Bank Rate Votes",
      "imp": 3,
-     "cons": "6-0-3",
+     "cons": "5-0-4",
      "prev": "9-0-0",
      "act": null,
      "cov": false,
@@ -466,7 +466,7 @@
      "ev": "Philly Fed Manufacturing Index",
      "ev_en": "Philly Fed Manufacturing Index",
      "imp": 2,
-     "cons": "11.8",
+     "cons": "12.3",
      "prev": "6.3",
      "act": null,
      "cov": false,
@@ -531,7 +531,7 @@
      "ev": "Retail Sales m/m",
      "ev_en": "Retail Sales m/m",
      "imp": 2,
-     "cons": "-0.2%",
+     "cons": "-0.3%",
      "prev": "0.7%",
      "act": null,
      "cov": false,
@@ -595,63 +595,63 @@
    {
     "d": "2027-01-27",
     "pre": 4.14,
-    "post": 4.35,
-    "move_bp": 21.0,
+    "post": 4.345,
+    "move_bp": 20.5,
     "p_cut": 0,
-    "p_hike": 84
+    "p_hike": 82
    },
    {
     "d": "2027-03-17",
-    "pre": 4.35,
-    "post": 4.527,
+    "pre": 4.345,
+    "post": 4.522,
     "move_bp": 17.7,
     "p_cut": 0,
     "p_hike": 71
    },
    {
     "d": "2027-04-28",
-    "pre": 4.527,
-    "post": 4.595,
-    "move_bp": 6.8,
+    "pre": 4.522,
+    "post": 4.58,
+    "move_bp": 5.8,
     "p_cut": 0,
-    "p_hike": 27
+    "p_hike": 23
    },
    {
     "d": "2027-06-09",
-    "pre": 4.595,
-    "post": 4.666,
+    "pre": 4.58,
+    "post": 4.651,
     "move_bp": 7.1,
     "p_cut": 0,
     "p_hike": 29
    },
    {
     "d": "2027-07-28",
-    "pre": 4.666,
-    "post": 4.67,
-    "move_bp": 0.4,
+    "pre": 4.651,
+    "post": 4.66,
+    "move_bp": 0.9,
     "p_cut": 0,
-    "p_hike": 1
+    "p_hike": 3
    },
    {
     "d": "2027-09-15",
-    "pre": 4.67,
-    "post": 4.66,
-    "move_bp": -1.0,
-    "p_cut": 4,
+    "pre": 4.66,
+    "post": 4.64,
+    "move_bp": -2.0,
+    "p_cut": 8,
     "p_hike": 0
    },
    {
     "d": "2027-10-27",
-    "pre": 4.66,
-    "post": 4.62,
+    "pre": 4.64,
+    "post": 4.6,
     "move_bp": -4.0,
     "p_cut": 16,
     "p_hike": 0
    },
    {
     "d": "2027-11-17",
-    "pre": 4.62,
-    "post": 4.62,
+    "pre": 4.6,
+    "post": 4.6,
     "move_bp": 0.0,
     "p_cut": 0,
     "p_hike": 0
@@ -664,35 +664,35 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.186,
+     "y": 4.188,
      "y1m": 4.1,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "3M",
-     "y": 4.374,
+     "y": 4.371,
      "y1m": 4.32,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "6M",
-     "y": 4.581,
+     "y": 4.584,
      "y1m": 4.42,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.676,
+     "y": 4.681,
      "y1m": 4.65,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.721,
+     "y": 4.719,
      "y1m": 4.88,
      "ts": "2026-12-14",
      "live": true
@@ -706,7 +706,7 @@
     },
     {
      "t": "5A",
-     "y": 4.691,
+     "y": 4.689,
      "y1m": 4.98,
      "ts": "2026-12-14",
      "live": true
@@ -720,21 +720,21 @@
     },
     {
      "t": "10A",
-     "y": 4.851,
+     "y": 4.847,
      "y1m": 5.15,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "20A",
-     "y": 5.272,
+     "y": 5.27,
      "y1m": 5.52,
      "ts": "2026-12-14",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.235,
+     "y": 5.232,
      "y1m": 5.47,
      "ts": "2026-12-14",
      "live": true
@@ -887,34 +887,34 @@
   },
   {
    "k": "3-month T-bill",
-   "v": 4.25,
-   "prev": 4.26,
+   "v": 4.26,
+   "prev": 4.25,
    "fmt": "%",
-   "ts": "2026-12-10",
+   "ts": "2026-12-11",
    "src": "FRED DTB3"
   },
   {
    "k": "6-month T-bill",
-   "v": 4.39,
-   "prev": 4.4,
+   "v": 4.4,
+   "prev": 4.39,
    "fmt": "%",
-   "ts": "2026-12-10",
+   "ts": "2026-12-11",
    "src": "FRED DTB6"
   },
   {
    "k": "2-year Treasury",
-   "v": 4.78,
+   "v": 4.74,
    "prev": 4.78,
    "fmt": "%",
-   "ts": "2026-12-10",
+   "ts": "2026-12-11",
    "src": "FRED DGS2"
   },
   {
    "k": "10-year Treasury",
-   "v": 4.93,
-   "prev": 4.92,
+   "v": 4.88,
+   "prev": 4.93,
    "fmt": "%",
-   "ts": "2026-12-10",
+   "ts": "2026-12-11",
    "src": "FRED DGS10"
   },
   {
