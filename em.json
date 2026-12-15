@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:24:16+00:00",
+ "generated_at": "2026-12-15T00:38:48+00:00",
  "disclaimer": "Personal project, not affiliated with Millennium. Desk data (notes, banks, scores, procedures) is fictional. Market data is real but delayed.",
  "currencies": {
   "BRL": {
@@ -2477,18 +2477,18 @@
   ]
  },
  "market": {
-  "generated_at": "2026-12-14T23:24:16+00:00",
+  "generated_at": "2026-12-15T00:38:48+00:00",
   "source": "Yahoo Finance (delayed)",
   "fx": [
    {
     "ccy": "BRL",
     "pair": "USDBRL",
-    "last": 5.7705,
-    "chg1d": -0.09,
-    "z": -0.09,
-    "chg1m": 2.3,
-    "vol1m": 18.8,
-    "vol_pct": 91,
+    "last": 5.7439,
+    "chg1d": -0.55,
+    "z": -0.56,
+    "chg1m": 1.83,
+    "vol1m": 18.9,
+    "vol_pct": 90,
     "level": "high",
     "date": "2026-12-14",
     "spark": [
@@ -2551,22 +2551,21 @@
      5.7107,
      5.6766,
      5.7755,
-     5.7705
+     5.7439
     ]
    },
    {
     "ccy": "MXN",
     "pair": "USDMXN",
-    "last": 19.8115,
-    "chg1d": -0.94,
-    "z": -1.55,
-    "chg1m": 6.57,
-    "vol1m": 12.6,
-    "vol_pct": 84,
+    "last": 19.8046,
+    "chg1d": -0.16,
+    "z": -0.26,
+    "chg1m": 6.9,
+    "vol1m": 12.4,
+    "vol_pct": 82,
     "level": "watch",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     17.216,
      17.2856,
      17.5413,
      17.7387,
@@ -2625,18 +2624,19 @@
      19.8691,
      19.7647,
      19.9995,
-     19.8115
+     19.8359,
+     19.8046
     ]
    },
    {
     "ccy": "COP",
     "pair": "USDCOP",
-    "last": 3513.49,
-    "chg1d": -0.71,
-    "z": -0.51,
-    "chg1m": 5.99,
-    "vol1m": 44.7,
-    "vol_pct": 97,
+    "last": 3420.0186,
+    "chg1d": -3.35,
+    "z": -2.42,
+    "chg1m": 3.17,
+    "vol1m": 46.3,
+    "vol_pct": 98,
     "level": "high",
     "date": "2026-12-14",
     "spark": [
@@ -2699,20 +2699,21 @@
      3494.51,
      3501.4199,
      3538.6799,
-     3513.49
-    ]
+     3420.0186
+    ],
+    "unconfirmed": false
    },
    {
     "ccy": "CLP",
     "pair": "USDCLP",
-    "last": 1031.65,
-    "chg1d": -0.52,
-    "z": -0.57,
-    "chg1m": 3.77,
-    "vol1m": 27.1,
-    "vol_pct": 97,
+    "last": 1008.7581,
+    "chg1d": -2.73,
+    "z": -2.97,
+    "chg1m": 1.46,
+    "vol1m": 28.8,
+    "vol_pct": 100,
     "level": "high",
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "spark": [
      947.47,
      946.75,
@@ -2773,22 +2774,22 @@
      1027.71,
      1022.76,
      1037.05,
-     1031.65
-    ]
+     1008.7581
+    ],
+    "unconfirmed": false
    },
    {
     "ccy": "ZAR",
     "pair": "USDZAR",
-    "last": 17.6239,
-    "chg1d": -0.11,
-    "z": -0.15,
-    "chg1m": 5.16,
-    "vol1m": 12.1,
-    "vol_pct": 52,
+    "last": 17.6224,
+    "chg1d": 0.96,
+    "z": 1.25,
+    "chg1m": 4.12,
+    "vol1m": 12.8,
+    "vol_pct": 67,
     "level": "normal",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     16.22,
      16.1618,
      16.3682,
      16.4305,
@@ -2847,22 +2848,22 @@
      17.4313,
      17.3446,
      17.6436,
-     17.6239
+     17.4548,
+     17.6224
     ]
    },
    {
     "ccy": "TRY",
     "pair": "USDTRY",
-    "last": 51.2141,
-    "chg1d": 0.06,
-    "z": 0.61,
-    "chg1m": 1.85,
+    "last": 51.241,
+    "chg1d": 0.08,
+    "z": 0.81,
+    "chg1m": 1.79,
     "vol1m": 1.5,
-    "vol_pct": 61,
+    "vol_pct": 62,
     "level": "normal",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     48.8073,
      48.8362,
      48.8509,
      48.9494,
@@ -2921,22 +2922,22 @@
      51.0648,
      51.0024,
      51.1839,
-     51.2141
+     51.2009,
+     51.241
     ]
    },
    {
     "ccy": "PLN",
     "pair": "USDPLN",
-    "last": 4.155,
-    "chg1d": -0.15,
-    "z": -0.3,
-    "chg1m": 4.3,
-    "vol1m": 9.1,
-    "vol_pct": 81,
+    "last": 4.1572,
+    "chg1d": 0.43,
+    "z": 0.85,
+    "chg1m": 4.08,
+    "vol1m": 9.5,
+    "vol_pct": 84,
     "level": "watch",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     3.7871,
      3.7973,
      3.8443,
      3.8467,
@@ -2995,22 +2996,22 @@
      4.098,
      4.0778,
      4.1613,
-     4.155
+     4.1393,
+     4.1572
     ]
    },
    {
     "ccy": "HUF",
     "pair": "USDHUF",
-    "last": 342.55,
-    "chg1d": 0.11,
-    "z": 0.15,
-    "chg1m": 3.75,
-    "vol1m": 8.7,
-    "vol_pct": 17,
+    "last": 342.602,
+    "chg1d": 0.57,
+    "z": 0.77,
+    "chg1m": 3.76,
+    "vol1m": 9.0,
+    "vol_pct": 25,
     "level": "normal",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     315.149,
      315.412,
      320.555,
      321.221,
@@ -3069,22 +3070,22 @@
      338.778,
      337.043,
      342.17,
-     342.55
+     340.675,
+     342.602
     ]
    },
    {
     "ccy": "ILS",
     "pair": "USDILS",
-    "last": 3.3467,
-    "chg1d": 1.28,
-    "z": 1.92,
-    "chg1m": 4.85,
-    "vol1m": 15.7,
-    "vol_pct": 92,
-    "level": "high",
-    "date": "2026-12-14",
+    "last": 3.3359,
+    "chg1d": 0.43,
+    "z": 0.65,
+    "chg1m": 3.73,
+    "vol1m": 15.2,
+    "vol_pct": 88,
+    "level": "watch",
+    "date": "2026-12-15",
     "spark": [
-     3.0134,
      3.0136,
      3.0324,
      3.0466,
@@ -3143,18 +3144,19 @@
      3.2702,
      3.2728,
      3.3043,
-     3.3467
+     3.3216,
+     3.3359
     ]
    },
    {
     "ccy": "INR",
     "pair": "USDINR",
-    "last": 92.17,
-    "chg1d": -0.62,
-    "z": -1.3,
-    "chg1m": -1.98,
-    "vol1m": 7.3,
-    "vol_pct": 65,
+    "last": 92.381,
+    "chg1d": -0.39,
+    "z": -0.82,
+    "chg1m": -1.76,
+    "vol1m": 7.2,
+    "vol_pct": 63,
     "level": "normal",
     "date": "2026-12-14",
     "spark": [
@@ -3217,22 +3219,21 @@
      92.5423,
      92.4976,
      92.746,
-     92.17
+     92.381
     ]
    },
    {
     "ccy": "KRW",
     "pair": "USDKRW",
-    "last": 1324.0,
-    "chg1d": -0.14,
-    "z": -0.22,
-    "chg1m": -0.73,
-    "vol1m": 6.4,
-    "vol_pct": 1,
+    "last": 1326.48,
+    "chg1d": 0.24,
+    "z": 0.36,
+    "chg1m": -0.51,
+    "vol1m": 6.5,
+    "vol_pct": 2,
     "level": "normal",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     1373.6801,
      1350.36,
      1362.5,
      1367.36,
@@ -3291,17 +3292,18 @@
      1317.26,
      1317.1,
      1325.91,
-     1324.0
+     1323.3199,
+     1326.48
     ]
    },
    {
     "ccy": "IDR",
     "pair": "USDIDR",
-    "last": 18330.0,
-    "chg1d": -0.24,
-    "z": -0.31,
-    "chg1m": 3.95,
-    "vol1m": 31.6,
+    "last": 18400.0,
+    "chg1d": 0.14,
+    "z": 0.18,
+    "chg1m": 4.35,
+    "vol1m": 31.5,
     "vol_pct": 95,
     "level": "high",
     "date": "2026-12-14",
@@ -3365,22 +3367,21 @@
      18379.0,
      18364.0996,
      18374.0,
-     18330.0
+     18400.0
     ]
    },
    {
     "ccy": "TWD",
     "pair": "USDTWD",
     "last": 33.054,
-    "chg1d": 0.05,
-    "z": 0.17,
-    "chg1m": 0.35,
+    "chg1d": 0.03,
+    "z": 0.1,
+    "chg1m": 0.54,
     "vol1m": 5.2,
-    "vol_pct": 67,
+    "vol_pct": 66,
     "level": "normal",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "spark": [
-     31.7384,
      31.6795,
      31.7895,
      31.8062,
@@ -3439,22 +3440,22 @@
      32.9607,
      32.999,
      33.0366,
+     33.0444,
      33.054
     ]
    },
    {
     "ccy": "CNH",
     "pair": "USDCNH",
-    "last": 6.6945,
-    "chg1d": 0.25,
-    "z": 1.64,
-    "chg1m": 0.36,
-    "vol1m": 1.5,
-    "vol_pct": 36,
-    "level": "watch",
-    "date": "2026-12-14",
+    "last": 6.6853,
+    "chg1d": 0.11,
+    "z": 0.72,
+    "chg1m": 0.21,
+    "vol1m": 1.3,
+    "vol_pct": 28,
+    "level": "normal",
+    "date": "2026-12-15",
     "spark": [
-     6.6953,
      6.6996,
      6.7111,
      6.7111,
@@ -3513,16 +3514,17 @@
      6.6743,
      6.6739,
      6.6781,
-     6.6945
+     6.6781,
+     6.6853
     ]
    }
   ],
   "insights": [
-   "ILS weakened 1.28% vs USD today, a 1.9-sigma move vs its 1-year history.",
-   "CNH weakened 0.25% vs USD today, a 1.6-sigma move vs its 1-year history.",
+   "CLP strengthened 2.73% vs USD today, a 3.0-sigma move vs its 1-year history.",
+   "COP strengthened 3.35% vs USD today, a 2.4-sigma move vs its 1-year history.",
    "1-month volatility in the top 15% of the past year for: BRL, COP, CLP, ILS, IDR. Expect wider spreads.",
-   "Largest 1-month move: MXN lost 6.6% vs USD.",
-   "6 of 14 EM currencies trade in a normal regime today."
+   "Largest 1-month move: MXN lost 6.9% vs USD.",
+   "7 of 14 EM currencies trade in a normal regime today."
   ]
  },
  "holidays": [
@@ -3721,6 +3723,13 @@
    "country": "ZA",
    "name": "New Year's Day",
    "impact": "Local market closed: value date moves"
+  },
+  {
+   "date": "2027-01-05",
+   "ccy": "IDR",
+   "country": "ID",
+   "name": "Isra Mikraj Nabi Muhammad",
+   "impact": "Moves the NDF fixing and the value date"
   }
  ]
 }
