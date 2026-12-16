@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:38:50.495639Z",
+ "generated_at": "2026-12-16T19:21:18.325878Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -63,7 +63,7 @@
     "prev": 181000.0,
     "fmt": "n",
     "ts": "2026-12-05",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -96,7 +96,7 @@
     "prev": 48.1,
     "fmt": "n",
     "ts": "2026-10-01",
-    "pub": "2026-12-15",
+    "pub": "2026-12-16",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
@@ -110,6 +110,16 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -654,7 +664,7 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.185,
+     "y": 4.179,
      "y1m": 4.1,
      "ts": "2026-12-16",
      "live": true
@@ -668,42 +678,42 @@
     },
     {
      "t": "6M",
-     "y": 4.589,
+     "y": 4.592,
      "y1m": 4.42,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.677,
+     "y": 4.68,
      "y1m": 4.62,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.708,
+     "y": 4.711,
      "y1m": 4.83,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.699,
+     "y": 4.703,
      "y1m": 4.87,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.717,
+     "y": 4.719,
      "y1m": 4.93,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.79,
+     "y": 4.791,
      "y1m": 5.01,
      "ts": "2026-12-16",
      "live": true
@@ -717,14 +727,14 @@
     },
     {
      "t": "20A",
-     "y": 5.331,
+     "y": 5.325,
      "y1m": 5.51,
      "ts": "2026-12-16",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.296,
+     "y": 5.291,
      "y1m": 5.46,
      "ts": "2026-12-16",
      "live": true
@@ -925,10 +935,10 @@
   },
   {
    "k": "Fed reverse repo ($bn)",
-   "v": 0.332,
-   "prev": 0.329,
+   "v": 9.871,
+   "prev": 0.332,
    "fmt": "Md",
-   "ts": "2026-12-15",
+   "ts": "2026-12-16",
    "src": "FRED RRPONTSYD"
   },
   {
