@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:58:31.459637Z",
+ "generated_at": "2026-12-18T23:25:09.570208Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -433,10 +433,10 @@
    ]
   },
   "DAX": {
-   "p": 25464.8809,
+   "p": 25478.1191,
    "prev": 25175.5098,
-   "chg": 289.3711,
-   "pct": 1.15,
+   "chg": 302.6094,
+   "pct": 1.2,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-18T16:30:00Z",
@@ -444,6 +444,7 @@
    "lo": 25156.2891,
    "hi": 25483.4609,
    "h": [
+    25736.24,
     25463.81,
     24802.78,
     25337.27,
@@ -464,15 +465,14 @@
     25358.32,
     25141.77,
     24823.37,
-    25175.51,
-    25464.88
+    25175.51
    ]
   },
   "CAC": {
-   "p": 8154.3101,
+   "p": 8167.5298,
    "prev": 8074.4502,
-   "chg": 79.8599,
-   "pct": 0.99,
+   "chg": 93.0796,
+   "pct": 1.15,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FCHI)",
    "ts": "2026-12-18T16:30:00Z",
@@ -480,6 +480,7 @@
    "lo": 8057.04,
    "hi": 8168.8999,
    "h": [
+    8146.83,
     8080.74,
     7927.75,
     8044.84,
@@ -500,15 +501,14 @@
     8216.08,
     8124.02,
     8012.95,
-    8074.45,
-    8154.31
+    8074.45
    ]
   },
   "SX5E": {
-   "p": 6120.5898,
+   "p": 6125.8799,
    "prev": 6051.2798,
-   "chg": 69.3101,
-   "pct": 1.15,
+   "chg": 74.6001,
+   "pct": 1.23,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-18T16:30:00Z",
@@ -516,6 +516,7 @@
    "lo": 6037.4102,
    "hi": 6126.8101,
    "h": [
+    6154.39,
     6113.86,
     5941.95,
     6074.47,
@@ -536,8 +537,7 @@
     6075.15,
     6008.3,
     5948.72,
-    6051.28,
-    6120.59
+    6051.28
    ]
   },
   "EURUSD": {
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 45691.5898,
+   "p": 45574.5312,
    "prev": 44772.5352,
-   "chg": 919.0547,
-   "pct": 2.05,
+   "chg": 801.9961,
+   "pct": 1.79,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-18T22:58:31.459637Z",
+   "ts": "2026-12-18T23:25:09.570208Z",
    "open": 44769.4688,
    "lo": 43881.8672,
    "hi": 46057.0273,
-   "vol": 26355720192,
+   "vol": 26275723264,
    "h": [
     59866.37,
     59321.42,
@@ -829,7 +829,7 @@
     44234.39,
     43988.54,
     44772.54,
-    45700.33
+    45574.53
    ]
   }
  },
@@ -1017,9 +1017,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2858777575424,
-   "pe": 21.0326,
+   "pe": 21.3727,
    "fpe": 24.1855,
-   "eps": 12.57,
+   "eps": 12.37,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -2205,12 +2205,70 @@
  ],
  "news": [
   {
+   "h": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+   "w": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-18T23:12:00Z",
+   "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
+  },
+  {
+   "h": "NRX Pharmaceuticals élit Dennis McBride au conseil d’administration",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:10:01Z",
+   "url": "https://fr.investing.com/news/sec-filings/nrx-pharmaceuticals-elit-dennis-mcbride-au-conseil-dadministration-93CH-3741994"
+  },
+  {
+   "h": "YHN Acquisition I va racheter ses actions publiques et procéder au retrait du NASDAQ",
+   "w": "",
+   "syms": [
+    "NDX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:06:32Z",
+   "url": "https://fr.investing.com/news/sec-filings/yhn-acquisition-i-va-racheter-ses-actions-publiques-et-proceder-au-retrait-du-nasdaq-93CH-3741993"
+  },
+  {
+   "h": "Soar AI change d’auditeur et réengage Elliott Davis pour 2026",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:03:04Z",
+   "url": "https://fr.investing.com/news/sec-filings/soar-ai-change-dauditeur-et-reengage-elliott-davis-pour-2026-93CH-3741992"
+  },
+  {
+   "h": "Le PDG de FS Credit Opportunities achète pour 729.119$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:01:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-fs-credit-opportunities-achete-pour-729119-dactions-93CH-3741991"
+  },
+  {
+   "h": "KULR Technologie annonce le départ d’un dirigeant et les résultats de son assemblée annuelle",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T22:59:19Z",
+   "url": "https://fr.investing.com/news/sec-filings/kulr-technologie-annonce-le-depart-dun-dirigeant-et-les-resultats-de-son-assemblee-annuelle-93CH-3741990"
+  },
+  {
    "h": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
    "w": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-18T22:58:07Z",
    "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Oxford Square Capital va racheter 10 millions $ de billets à 5,50% en janvier",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T22:55:33Z",
+   "url": "https://fr.investing.com/news/sec-filings/oxford-square-capital-va-racheter-10-millions--de-billets-a-550-en-janvier-93CH-3741989"
   },
   {
    "h": "Nuvve Holding élit un administrateur et ratifie son auditeur lors de son assemblée annuelle",
@@ -2245,22 +2303,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-donemednet-vend-des-actions-pour-71350-93CH-3741985"
   },
   {
-   "h": "Un dirigeant de Fair Isaac cède plus de 2,4M$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:46:31Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-fair-isaac-cede-plus-de-24m-dactions-ordinaires-93CH-3741984"
-  },
-  {
-   "h": "Playboy finalise l’acquisition d’un hôtel à Miami Beach et modifie son accord de crédit",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:45:46Z",
-   "url": "https://fr.investing.com/news/sec-filings/playboy-finalise-lacquisition-dun-hotel-a-miami-beach-et-modifie-son-accord-de-credit-93CH-3741983"
-  },
-  {
    "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "w": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "syms": [],
@@ -2269,42 +2311,10 @@
    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
   },
   {
-   "h": "Osiris Copper prévoit une consolidation d’actions de 6 pour 1",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:41:13Z",
-   "url": "https://fr.investing.com/news/company-news/osiris-copper-prevoit-une-consolidation-dactions-de-6-pour-1-93CH-3741982"
-  },
-  {
-   "h": "Tonix Pharmaceuticals reçoit un avis de modification de dépôt d’ANDA pour le générique de TONMYA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:40:13Z",
-   "url": "https://fr.investing.com/news/sec-filings/tonix-pharmaceuticals-recoit-un-avis-de-modification-de-depot-danda-pour-le-generique-de-tonmya-93CH-3741981"
-  },
-  {
-   "h": "Le directeur des opérations de Healthcare Triangle démissionne de ses fonctions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:36:08Z",
-   "url": "https://fr.investing.com/news/sec-filings/le-directeur-des-operations-de-healthcare-triangle-demissionne-de-ses-fonctions-93CH-3741979"
-  },
-  {
-   "h": "Le directeur d’Elutia Kevin Rakin achète pour 321.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:32:14Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-delutia-kevin-rakin-achete-pour-321000-dactions-93CH-3741978"
-  },
-  {
    "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
    "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
    "syms": [],
-   "src": "Financial Times — Companies",
+   "src": "Financial Times — Markets",
    "ts": "2026-12-18T22:32:13Z",
    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
   },
@@ -2477,6 +2487,16 @@
    "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1"
   },
   {
+   "h": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "syms": [
+    "NDX"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-18T19:31:31Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
+  },
+  {
    "h": "Amazon signs deal with rival Zipline to boost drone deliveries",
    "w": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
    "syms": [],
@@ -2565,14 +2585,6 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html"
   },
   {
-   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "w": "“I cannot get my head around spending.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T18:00:00Z",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-  },
-  {
    "h": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
    "w": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
    "syms": [],
@@ -2589,20 +2601,38 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html"
   },
   {
+   "h": "Japan to boost offshore wind power with financial support",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:25:09.570208Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
+  },
+  {
+   "h": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:25:09.570208Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+  },
+  {
+   "h": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:25:09.570208Z",
+   "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027"
+  },
+  {
    "h": "Airbags Takata : l’accord de médiation contesté",
    "w": "Un avocat de victimes juge l’indemnisation concédée par Stellantis moins avantageuse que celle imposée par la justice en Italie.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-18T17:23:39Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html"
-  },
-  {
-   "h": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "w": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T17:11:02Z",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
   },
   {
    "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
@@ -2693,32 +2723,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-18T15:50:25.929184Z",
    "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
-  },
-  {
-   "h": "Asian shares gain after Nvidia powers rise in US tech stocks",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T15:50:25.929184Z",
-   "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks"
-  },
-  {
-   "h": "Eurasia moves to center of US strategic competition with China",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T15:50:25.929184Z",
-   "url": "https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china"
-  },
-  {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T15:14:31.503475Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
   },
   {
    "h": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
