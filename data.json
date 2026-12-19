@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:55:22.936775Z",
+ "generated_at": "2026-12-19T00:34:19.554242Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -397,10 +397,10 @@
    ]
   },
   "UKX": {
-   "p": 10684.8398,
+   "p": 10707.2197,
    "prev": 10596.2998,
-   "chg": 88.54,
-   "pct": 0.84,
+   "chg": 110.9199,
+   "pct": 1.05,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-18T16:30:00Z",
@@ -408,6 +408,7 @@
    "lo": 10588.3701,
    "hi": 10712.5898,
    "h": [
+    10551.2,
     10452.7,
     10346.3,
     10480.8,
@@ -428,8 +429,7 @@
     10757.7,
     10604.9,
     10496.6,
-    10596.3,
-    10684.84
+    10596.3
    ]
   },
   "DAX": {
@@ -545,12 +545,12 @@
    "prev": 1.0672,
    "chg": -0.0,
    "pct": -0.0,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
-   "open": 1.0732,
-   "lo": 1.0667,
-   "hi": 1.0748,
+   "open": 1.0733,
+   "lo": 1.067,
+   "hi": 1.0747,
    "h": [
     1.097201,
     1.096972,
@@ -573,7 +573,7 @@
     1.074322,
     1.075963,
     1.067168,
-    1.067122
+    1.073065
    ]
   },
   "USDJPY": {
@@ -584,9 +584,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 161.478,
-   "lo": 160.774,
-   "hi": 161.874,
+   "open": 161.473,
+   "lo": 160.782,
+   "hi": 161.766,
    "h": [
     159.38,
     159.71,
@@ -609,7 +609,7 @@
     161.76,
     161.79,
     162.14,
-    161.78
+    161.5
    ]
   },
   "GBPUSD": {
@@ -617,11 +617,11 @@
    "prev": 1.276,
    "chg": 0.001,
    "pct": 0.08,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.2791,
-   "lo": 1.2764,
+   "lo": 1.2766,
    "hi": 1.2817,
    "h": [
     1.314665,
@@ -645,7 +645,7 @@
     1.284852,
     1.28406,
     1.276047,
-    1.277009
+    1.27923
    ]
   },
   "DXY": {
@@ -692,8 +692,8 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 3717.5,
-   "lo": 3644.2,
+   "open": 3675.7,
+   "lo": 3644.3,
    "hi": 3731.8,
    "vol": 102032,
    "h": [
@@ -729,7 +729,7 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 80.65,
+   "open": 78.69,
    "lo": 79.85,
    "hi": 81.53,
    "vol": 162714,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 45725.2891,
+   "p": 45960.6094,
    "prev": 44772.5352,
-   "chg": 952.7539,
-   "pct": 2.13,
+   "chg": 1188.0742,
+   "pct": 2.65,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-18T23:55:22.936775Z",
-   "open": 44769.4688,
-   "lo": 43881.8672,
-   "hi": 46057.0273,
-   "vol": 25872842752,
+   "ts": "2026-12-19T00:34:19.554242Z",
+   "open": 45702.7305,
+   "lo": 45702.7305,
+   "hi": 45940.0312,
+   "vol": 25397870592,
    "h": [
     59866.37,
     59321.42,
@@ -829,7 +829,7 @@
     44234.39,
     43988.54,
     44772.54,
-    45725.29
+    45960.61
    ]
   }
  },
@@ -868,7 +868,7 @@
    "fcf": 105658376192,
    "w52lo": 243.42,
    "w52hi": 360.83,
-   "evEbitda": 28.078,
+   "evEbitda": 28.843,
    "earnTs": 1793653200,
    "earnStart": 1801170000,
    "earnEnd": 1801170000,
@@ -912,7 +912,7 @@
    "fcf": 77337624576,
    "w52lo": 118.25,
    "w52hi": 243.37,
-   "evEbitda": 13.435,
+   "evEbitda": 13.775,
    "earnTs": 1794949200,
    "earnStart": 1803502800,
    "earnEnd": 1803502800,
@@ -930,9 +930,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.681,
+   "fpe": 18.6624,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -956,7 +956,7 @@
    "fcf": 2994125056,
    "w52lo": 349.2,
    "w52hi": 559.15,
-   "evEbitda": 16.194,
+   "evEbitda": 16.662,
    "earnTs": 1793217600,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1000,7 +1000,7 @@
    "fcf": -1162499968,
    "w52lo": 259.0,
    "w52hi": 408.61,
-   "evEbitda": 18.029,
+   "evEbitda": 18.199,
    "earnTs": 1793217600,
    "earnStart": 1801688400,
    "earnEnd": 1801688400,
@@ -1042,7 +1042,7 @@
    "fcf": -34731749376,
    "w52lo": 196.0,
    "w52hi": 287.2,
-   "evEbitda": 16.307,
+   "evEbitda": 16.598,
    "earnTs": 1793304000,
    "earnStart": 1801774800,
    "earnEnd": 1801774800,
@@ -1083,7 +1083,7 @@
    "fcf": 1042594725888,
    "w52lo": 286.38,
    "w52hi": 487.47,
-   "evEbitda": 3.309,
+   "evEbitda": 3.286,
    "earnTs": 1792067400,
    "earnStart": 1799933400,
    "earnEnd": 1799933400,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 56.1566,
+   "fpe": 52.8403,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1120,7 +1120,7 @@
    "debt": 39217999872,
    "w52lo": 104.83,
    "w52hi": 225.64,
-   "evEbitda": 172.056,
+   "evEbitda": 173.896,
    "earnTs": 1792526400,
    "earnStart": 1802206800,
    "earnEnd": 1802206800,
@@ -1205,7 +1205,7 @@
    "fcf": 16848499712,
    "w52lo": 520.26,
    "w52hi": 779.82,
-   "evEbitda": 15.763,
+   "evEbitda": 15.953,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1246,7 +1246,7 @@
    "fcf": 5210999808,
    "w52lo": 297.38,
    "w52hi": 498.83,
-   "evEbitda": 142.545,
+   "evEbitda": 149.231,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1288,7 +1288,7 @@
    "fcf": 33230999552,
    "w52lo": 278.0,
    "w52hi": 495.0,
-   "evEbitda": 29.585,
+   "evEbitda": 29.735,
    "earnTs": 1804107600,
    "earnStart": 1804107600,
    "earnEnd": 1804107600,
@@ -1371,7 +1371,7 @@
    "fcf": 9343699968,
    "w52lo": 850.51,
    "w52hi": 1475.25,
-   "evEbitda": 26.347,
+   "evEbitda": 26.156,
    "earnTs": 1793277000,
    "earnStart": 1801661400,
    "earnEnd": 1801661400,
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 46.3042,
-   "fpe": 37.7416,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.1232,
+   "fpe": 37.7226,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1536,7 +1536,7 @@
    "fcf": 4599124992,
    "w52lo": 102.15,
    "w52hi": 135.16,
-   "evEbitda": 22.391,
+   "evEbitda": 22.678,
    "earnTs": 1802957400,
    "earnStart": 1802957400,
    "earnEnd": 1802957400,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.0715,
+   "fpe": 29.1285,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1619,7 +1619,7 @@
    "fcf": 7357125120,
    "w52lo": 188.22,
    "w52hi": 658.52,
-   "evEbitda": 74.06,
+   "evEbitda": 74.893,
    "earnTs": 1793739600,
    "earnStart": 1801602000,
    "earnEnd": 1801602000,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 798311514112,
    "pe": 34.7573,
-   "fpe": 24.9939,
+   "fpe": 24.9825,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1661,7 +1661,7 @@
    "fcf": 20983375872,
    "w52lo": 293.89,
    "w52hi": 442.23,
-   "evEbitda": 24.663,
+   "evEbitda": 24.926,
    "earnTs": 1793131200,
    "earnStart": 1800997200,
    "earnEnd": 1800997200,
@@ -1705,7 +1705,7 @@
    "fcf": 28318750720,
    "w52lo": 115.96,
    "w52hi": 188.5,
-   "evEbitda": 8.225,
+   "evEbitda": 8.444,
    "earnTs": 1793363400,
    "earnStart": 1801229400,
    "earnEnd": 1801229400,
@@ -1749,7 +1749,7 @@
    "fcf": 18501875712,
    "w52lo": 200.91,
    "w52hi": 290.25,
-   "evEbitda": 18.442,
+   "evEbitda": 18.525,
    "earnTs": 1800970200,
    "earnStart": 1800970200,
    "earnEnd": 1800970200,
@@ -1836,7 +1836,7 @@
    "fcf": 16629250048,
    "w52lo": 464.52,
    "w52hi": 682.16,
-   "evEbitda": 25.014,
+   "evEbitda": 25.355,
    "earnTs": 1793277000,
    "earnStart": 1801143000,
    "earnEnd": 1801143000,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5775,
+   "fpe": 17.5838,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1878,7 +1878,7 @@
    "fcf": 17693124608,
    "w52lo": 190.75,
    "w52hi": 302.98,
-   "evEbitda": 18.026,
+   "evEbitda": 18.042,
    "earnTs": 1793363400,
    "earnStart": 1801661400,
    "earnEnd": 1801661400,
@@ -1896,9 +1896,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.3406,
+   "fpe": 12.1579,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1922,7 +1922,7 @@
    "fcf": 26048374784,
    "w52lo": 147.19,
    "w52hi": 236.48,
-   "evEbitda": 7.063,
+   "evEbitda": 7.191,
    "earnTs": 1793363400,
    "earnStart": 1801229400,
    "earnEnd": 1801229400,
@@ -1940,9 +1940,9 @@
    "ccy": "USD",
    "mcap": 461976829952,
    "pe": 47.4918,
-   "fpe": 41.4839,
+   "fpe": 41.534,
    "eps": 21.92,
-   "feps": 25.0946,
+   "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443773236,
@@ -1966,7 +1966,7 @@
    "fcf": 19721000960,
    "w52lo": 846.8,
    "w52hi": 1123.67,
-   "evEbitda": 30.368,
+   "evEbitda": 31.024,
    "earnTs": 1804194000,
    "earnStart": 1804194000,
    "earnEnd": 1804194000,
@@ -1983,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 134.3816,
-   "fpe": 79.5978,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 137.0873,
+   "fpe": 80.2625,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2008,7 +2008,7 @@
    "fcf": 2652487680,
    "w52lo": 106.37,
    "w52hi": 212.94,
-   "evEbitda": 136.844,
+   "evEbitda": 143.637,
    "earnTs": 1793653200,
    "earnStart": 1801515600,
    "earnEnd": 1801515600,
@@ -2049,7 +2049,7 @@
    "fcf": 10410250240,
    "w52lo": 72.8,
    "w52hi": 132.32,
-   "evEbitda": 24.604,
+   "evEbitda": 25.699,
    "earnTs": 1802293200,
    "earnStart": 1802293200,
    "earnEnd": 1802293200,
@@ -2093,7 +2093,7 @@
    "fcf": 4349000192,
    "w52lo": 67.27,
    "w52hi": 100.56,
-   "evEbitda": 24.491,
+   "evEbitda": 24.636,
    "earnTs": 1793104200,
    "earnStart": 1802179800,
    "earnEnd": 1802179800,
@@ -2131,7 +2131,7 @@
    "fcf": -1892670592,
    "w52lo": 21.742,
    "w52hi": 133.86,
-   "evEbitda": -19.8,
+   "evEbitda": -21.145,
    "earnTs": 1794258000,
    "earnStart": 1803934800,
    "earnEnd": 1803934800,
@@ -2152,13 +2152,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.8623,
-   "shares": 572600000,
-   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2210,52 +2205,92 @@
  ],
  "news": [
   {
-   "h": "Le directeur juridique de Cogent Biosciences cède des actions pour 417.146€",
+   "h": "Le directeur financier d’Okta vend des actions pour 11,8 millions $",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-18T23:50:23Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-cogent-biosciences-cede-des-actions-pour-417146-93CH-3742024"
+   "ts": "2026-12-19T00:17:19Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dokta-vend-des-actions-pour-118-millions--93CH-3742036"
   },
   {
-   "h": "Silence Therapeutics annonce la résiliation de son accord de collaboration avec AstraZeneca",
+   "h": "Le PDG de Via Transport vend des actions pour 2,2 M$ pour couvrir ses impôts",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-18T23:48:01Z",
-   "url": "https://fr.investing.com/news/sec-filings/silence-therapeutics-annonce-la-resiliation-de-son-accord-de-collaboration-avec-astrazeneca-93CH-3742023"
+   "ts": "2026-12-19T00:16:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-via-transport-vend-des-actions-pour-22-m-pour-couvrir-ses-impots-93CH-3742035"
   },
   {
-   "h": "Le directeur des opérations de Reddit vend des actions pour 5,79 millions $",
+   "h": "Le PDG de PhenixFIN David Lorber achète pour 196.835$ d’actions",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-18T23:47:24Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-reddit-vend-des-actions-pour-579-millions--93CH-3742022"
+   "ts": "2026-12-19T00:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-phenixfin-david-lorber-achete-pour-196835-dactions-93CH-3742034"
   },
   {
-   "h": "Le fonds de pension Ontario Teachers’ vend 1,15 million $ d’actions Traeger",
-   "w": "",
+   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "w": "“I cannot get my head around spending.”",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:47:16Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-fonds-de-pension-ontario-teachers-vend-115-million--dactions-traeger-93CH-3742021"
+   "src": "MarketWatch",
+   "ts": "2026-12-19T00:15:00Z",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
   },
   {
-   "h": "Le directeur Avraham Shemesh achète pour 16.378$ d’actions Creative Media",
+   "h": "V2X nomme Ernst & Young comme nouvel auditeur, remplaçant RSM US",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-18T23:46:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-avraham-shemesh-achete-pour-16378-dactions-creative-media-93CH-3742020"
+   "ts": "2026-12-19T00:12:00Z",
+   "url": "https://fr.investing.com/news/sec-filings/v2x-nomme-ernst--young-comme-nouvel-auditeur-remplacant-rsm-us-93CH-3742033"
   },
   {
-   "h": "Un directeur d’Hyperliquid Strategies cède des actions pour 1,52 M$",
+   "h": "Wintrust Financial prolonge son accord de créances jusqu’en 2027",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-18T23:46:32Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dhyperliquid-strategies-cede-des-actions-pour-152-m-93CH-3742019"
+   "ts": "2026-12-19T00:07:03Z",
+   "url": "https://fr.investing.com/news/sec-filings/wintrust-financial-prolonge-son-accord-de-creances-jusquen-2027-93CH-3742032"
+  },
+  {
+   "h": "Le directeur de Neuronetics, Avinash Amin, démissionne du conseil d’administration",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T00:03:20Z",
+   "url": "https://fr.investing.com/news/sec-filings/le-directeur-de-neuronetics-avinash-amin-demissionne-du-conseil-dadministration-93CH-3742031"
+  },
+  {
+   "h": "Le président de SBA Communications Jeffrey Stoops cède 9,08M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T00:02:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-sba-communications-jeffrey-stoops-cede-908m-dactions-93CH-3742029"
+  },
+  {
+   "h": "Le directeur de Wintrust Financial Peter D. Crist démissionne du conseil",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:59:36Z",
+   "url": "https://fr.investing.com/news/sec-filings/le-directeur-de-wintrust-financial-peter-d-crist-demissionne-du-conseil-93CH-3742027"
+  },
+  {
+   "h": "La SEC supprime une règle boursière vieille de plusieurs décennies",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:58:22Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-sec-supprime-une-regle-boursiere-vieille-de-plusieurs-decennies-3742028"
+  },
+  {
+   "h": "AppLovin finalise son transfert d’incorporation du Delaware au Nevada",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:55:51Z",
+   "url": "https://fr.investing.com/news/sec-filings/applovin-finalise-son-transfert-dincorporation-du-delaware-au-nevada-93CH-3742026"
   },
   {
    "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2264,38 +2299,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:45:00Z",
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le conseil d’administration de DoorDash détermine que Keith Yandell n’est plus dirigeant",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:44:53Z",
-   "url": "https://fr.investing.com/news/sec-filings/le-conseil-dadministration-de-doordash-determine-que-keith-yandell-nest-plus-dirigeant-93CH-3742018"
-  },
-  {
-   "h": "Warner Music Group met à jour les contrats de Tom Corson et Guy Moot",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:41:12Z",
-   "url": "https://fr.investing.com/news/sec-filings/warner-music-group-met-a-jour-les-contrats-de-tom-corson-et-guy-moot-93CH-3742017"
-  },
-  {
-   "h": "La directrice des opérations de Revolution Medicines cède des actions pour 624.733$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:39:13Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-des-operations-de-revolution-medicines-cede-des-actions-pour-624733-93CH-3742016"
-  },
-  {
-   "h": "Manolo Sanchez démissionne du conseil d’administration de Stewart Information Services",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:36:22Z",
-   "url": "https://fr.investing.com/news/sec-filings/manolo-sanchez-demissionne-du-conseil-dadministration-de-stewart-information-services-93CH-3742015"
   },
   {
    "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
@@ -2556,20 +2559,36 @@
    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1"
   },
   {
+   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T18:34:19.554242Z",
+   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
+  },
+  {
+   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T18:34:19.554242Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
+  },
+  {
+   "h": "Japan overhauls its defense strategy: 5 things to know",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T18:34:19.554242Z",
+   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
+  },
+  {
    "h": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
    "w": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-18T18:25:00Z",
    "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
-   "w": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T18:24:00Z",
-   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories"
   },
   {
    "h": "Burnham acknowledges King Charles’ ‘legitimate’ concerns over plan to scrap Lords",
@@ -2688,38 +2707,12 @@
    "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
   },
   {
-   "h": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T16:58:31.459637Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
-  },
-  {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
    "w": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-18T16:25:48Z",
    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T16:23:57.650635Z",
-   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
-  },
-  {
-   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T16:23:57.650635Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
    "h": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
