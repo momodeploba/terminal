@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:18:26.945410Z",
+ "generated_at": "2026-12-19T04:57:31.171425Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -223,7 +223,7 @@
    "pct": -14.67,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-18T21:15:00Z",
+   "ts": "2026-12-18T21:00:00Z",
    "open": 21.19,
    "lo": 17.15,
    "hi": 21.19,
@@ -233,7 +233,6 @@
     26.62,
     26.36,
     28.29,
-    26.8,
     23.81,
     21.96,
     19.26,
@@ -657,16 +656,16 @@
    ]
   },
   "DXY": {
-   "p": 105.968,
+   "p": 106.441,
    "prev": 106.05,
-   "chg": -0.082,
-   "pct": -0.08,
+   "chg": 0.391,
+   "pct": 0.37,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-18T05:00:00Z",
-   "open": 106.05,
-   "lo": 105.81,
-   "hi": 106.47,
+   "ts": "2026-12-18T22:00:00Z",
+   "open": 106.048,
+   "lo": 105.812,
+   "hi": 106.474,
    "h": [
     103.86,
     103.9,
@@ -689,7 +688,7 @@
     105.72,
     106.62,
     106.05,
-    106.29
+    106.44
    ]
   },
   "XAU": {
@@ -804,17 +803,17 @@
    ]
   },
   "BTC": {
-   "p": 47043.7891,
+   "p": 46883.3281,
    "prev": 44772.5352,
-   "chg": 2271.2539,
-   "pct": 5.07,
+   "chg": 2110.793,
+   "pct": 4.71,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T04:18:26.945410Z",
+   "ts": "2026-12-19T04:57:31.171425Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26978566144,
+   "vol": 26961483776,
    "h": [
     59866.37,
     59321.42,
@@ -837,7 +836,7 @@
     44234.39,
     43988.54,
     44772.54,
-    47043.79
+    46883.33
    ]
   }
  },
@@ -1999,11 +1998,11 @@
    "netIncome": 3669104896,
    "shares": 2306705341,
    "beta": 1.637,
-   "target": 222.5764,
+   "target": 224.0584,
    "targetHi": 274.0,
    "targetLo": 80.0,
    "rating": "Buy",
-   "analysts": 31,
+   "analysts": 32,
    "revGrowth": 95.9,
    "epsGrowth": 144.4,
    "grossMargin": 84.744,
@@ -2214,84 +2213,92 @@
  ],
  "news": [
   {
-   "h": "Turtle Creek cède des actions JELD-WEN pour 525.330$",
+   "h": "Un administrateur d’authID achète des actions pour 7.592$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:51:02Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/turtle-creek-cede-des-actions-jeldwen-pour-525330-93CH-3742090"
+   "ts": "2026-12-19T04:32:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dauthid-achete-des-actions-pour-7592-93CH-3742101"
   },
   {
-   "h": "Une entité Lightspeed cède des actions Netskope pour 167.477$",
-   "w": "",
+   "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T03:47:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-entite-lightspeed-cede-des-actions-netskope-pour-167477-93CH-3742089"
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T04:28:46Z",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
   },
   {
-   "h": "Des entités Lightspeed cèdent pour 167.477$ d’actions Netskope",
+   "h": "Anthropic renforce les garde-fous de Claude face aux risques de l’IA",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:47:32Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-lightspeed-cedent-pour-167477-dactions-netskope-93CH-3742088"
+   "ts": "2026-12-19T04:20:08Z",
+   "url": "https://fr.investing.com/news/company-news/anthropic-renforce-les-gardefous-de-claude-pour-freiner-lia-3742099"
   },
   {
-   "h": "Un dirigeant de Clover Health vend des actions pour 11.887$ pour couvrir ses obligations fiscales",
+   "h": "Un administrateur d’IES Holdings achète pour 444.950$ d’actions ordinaires",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:46:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-clover-health-vend-des-actions-pour-11887-pour-couvrir-ses-obligations-fiscales-93CH-3742087"
+   "ts": "2026-12-19T04:16:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dies-holdings-achete-pour-444950-dactions-ordinaires-93CH-3742098"
   },
   {
-   "h": "Une directrice de Sharplink cède des actions pour 117.700$",
+   "h": "Le PDG de Regional Health Properties achète pour 5.403$ d’actions",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:46:27Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-de-sharplink-cede-des-actions-pour-117700-93CH-3742086"
+   "ts": "2026-12-19T04:16:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-regional-health-properties-achete-pour-5403-dactions-93CH-3742097"
   },
   {
-   "h": "L’administration Trump avance près de 7 milliards $ en ventes d’armes à Israël",
+   "h": "Un dirigeant de Walmart cède des actions pour 343.853$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:41:56Z",
-   "url": "https://fr.investing.com/news/economy-news/ladministration-trump-avance-pres-de-7-milliards--en-ventes-darmes-a-israel-3742084"
+   "ts": "2026-12-19T04:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-walmart-cede-des-actions-pour-343853-93CH-3742096"
   },
   {
-   "h": "Le PDG de Power FPI (REIT) achète des actions privilégiées pour 8.636$",
+   "h": "Le directeur comptable de Fastly, Jeffrey Ford, cède des actions pour 364.000$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:32:07Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-power-fpi-reit-achete-des-actions-privilegiees-pour-8636-93CH-3742083"
+   "ts": "2026-12-19T04:16:40Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-comptable-de-fastly-jeffrey-ford-cede-des-actions-pour-364000-93CH-3742095"
   },
   {
-   "h": "Un dirigeant de Sunrun cède des actions pour 89.727$",
+   "h": "Le PDG de Walmart, John Furner, cède des actions pour 1,56 million $",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:31:41Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sunrun-cede-des-actions-pour-89727-93CH-3742082"
+   "ts": "2026-12-19T04:02:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-walmart-john-furner-cede-des-actions-pour-156-million--93CH-3742094"
   },
   {
-   "h": "Un administrateur de Farmers & Merchants Bancorp achète pour 25.007$ d’actions",
+   "h": "Marc Andreessen cède des actions Samsara pour 24,69 millions $",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:31:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-farmers--merchants-bancorp-achete-pour-25007-dactions-93CH-3742081"
+   "ts": "2026-12-19T04:02:34Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/marc-andreessen-cede-des-actions-samsara-pour-2469-millions--93CH-3742093"
   },
   {
-   "h": "Le directeur des opérations de BJ’s Restaurants cède des actions pour 18.135$",
+   "h": "Un dirigeant de Fastly cède plus de 1,4 million $ d’actions ordinaires",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-19T03:16:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-bjs-restaurants-cede-des-actions-pour-18135-93CH-3742080"
+   "ts": "2026-12-19T04:02:28Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-fastly-cede-plus-de-14-million--dactions-ordinaires-93CH-3742092"
+  },
+  {
+   "h": "Un dirigeant de Progyny cède des actions pour 21.492$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T04:01:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-progyny-cede-des-actions-pour-21492-93CH-3742091"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2318,14 +2325,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:45:00Z",
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T23:35:23Z",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2358,6 +2357,38 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-18T22:58:07Z",
    "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:57:31.171425Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
+  },
+  {
+   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:57:31.171425Z",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
+  },
+  {
+   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:57:31.171425Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
+  },
+  {
+   "h": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:57:31.171425Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
   },
   {
    "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -2548,16 +2579,6 @@
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
   },
   {
-   "h": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:59:51.107741Z",
-   "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027"
-  },
-  {
    "h": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
    "w": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
    "syms": [
@@ -2576,30 +2597,6 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-18T20:44:52Z",
    "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:18:46.958610Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:18:46.958610Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
-  },
-  {
-   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:18:46.958610Z",
-   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
    "h": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
