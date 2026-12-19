@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:51:58.427263Z",
+ "generated_at": "2026-12-19T07:39:39.715440Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -42,8 +42,8 @@
    "prev": 25.96,
    "chg": 2.16,
    "pct": 8.32,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (ASTS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 25.205,
    "lo": 25.205,
@@ -765,12 +765,12 @@
    ]
   },
   "BRENT": {
-   "p": 87.8,
+   "p": 88.23,
    "prev": 89.66,
-   "chg": -1.86,
-   "pct": -2.07,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (BZ=F) — last update failed",
+   "chg": -1.43,
+   "pct": -1.59,
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 89.1,
    "lo": 88.47,
@@ -801,19 +801,18 @@
    ]
   },
   "BTC": {
-   "p": 47012.9297,
-   "prev": 44772.5352,
-   "chg": 2240.3945,
-   "pct": 5.0,
+   "p": 47154.1016,
+   "prev": 45702.8281,
+   "chg": 1451.2734,
+   "pct": 3.18,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T06:51:58.427263Z",
+   "ts": "2026-12-19T07:39:39.715440Z",
    "open": 45702.7305,
    "lo": 45702.7305,
-   "hi": 47140.5625,
-   "vol": 26882023424,
+   "hi": 47168.7852,
+   "vol": 26849140736,
    "h": [
-    59866.37,
     59321.42,
     59959.48,
     59535.66,
@@ -834,7 +833,8 @@
     44234.39,
     43988.54,
     44772.54,
-    47012.93
+    45702.83,
+    47154.1
    ]
   }
  },
@@ -2216,6 +2216,62 @@
  ],
  "news": [
   {
+   "h": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
+   "w": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien. Un « projet fou » pour l’ONG Transport & Environnement.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T07:34:49Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html"
+  },
+  {
+   "h": "Topline Capital acquiert pour 1,16 million $ d’actions Zevia PBC",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:17:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/topline-capital-acquiert-pour-116-million--dactions-zevia-pbc-93CH-3742125"
+  },
+  {
+   "h": "La vice-présidente finances de Tyra Biosciences cède des actions pour 22.400$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:17:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-vicepresidente-finances-de-tyra-biosciences-cede-des-actions-pour-22400-93CH-3742124"
+  },
+  {
+   "h": "Le directeur technique d’Akamai Technologies vend des actions pour 472.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-dakamai-technologies-vend-des-actions-pour-472000-93CH-3742123"
+  },
+  {
+   "h": "Le boom record des levées de fonds IA à Taïwan face aux risques de 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:10:56Z",
+   "url": "https://fr.investing.com/news/stock-market-news/le-boom-record-des-levees-de-fonds-ia-a-taiwan-face-aux-risques-de-2027-3742121"
+  },
+  {
+   "h": "Kevin Tang acquiert 2.754$ d’actions Skye Bioscience",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:02:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/kevin-tang-acquiert-2754-dactions-skye-bioscience-93CH-3742120"
+  },
+  {
+   "h": "La guerre en Iran menace la reprise du Golfe face aux sanctions pétrolières américaines",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:36:51Z",
+   "url": "https://fr.investing.com/news/economy-news/la-guerre-en-iran-menace-la-reprise-du-golfe-face-aux-sanctions-americaines-3742118"
+  },
+  {
    "h": "Le PDG de Trimble cède des actions pour 479.970$",
    "w": "",
    "syms": [],
@@ -2248,62 +2304,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/towerbrook-cede-pour-144-m-dactions-jjill-en-deux-seances-93CH-3742113"
   },
   {
-   "h": "Un dirigeant d’eBay vend des actions pour 87.139$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:02:06Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-debay-vend-des-actions-pour-87139-93CH-3742111"
-  },
-  {
-   "h": "Une dirigeante de Sempra vend des actions pour 293.090$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:01:57Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-de-sempra-vend-des-actions-pour-293090-93CH-3742110"
-  },
-  {
    "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "w": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-19T06:00:01Z",
    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
-  },
-  {
-   "h": "Le Bitcoin dépasse les 47.000$ alors que les risques de garde remodèlent le marché crypto",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:56:06Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-sechange-audessus-de-47-000--alors-que-les-risques-de-garde-remodelent-le-marche-crypto-3742112"
-  },
-  {
-   "h": "Le directeur technique d’eBay cède des actions pour 242.900$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:46:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-debay-cede-des-actions-pour-242900-93CH-3742109"
-  },
-  {
-   "h": "Un dirigeant d’eBay cède des actions pour 553.583$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:31:58Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-debay-cede-des-actions-pour-553583-93CH-3742108"
-  },
-  {
-   "h": "Topline Capital achète pour 1,16 million $ d’actions Zevia PBC",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:31:56Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/topline-capital-achete-pour-116-million--dactions-zevia-pbc-93CH-3742107"
   },
   {
    "h": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
@@ -2322,20 +2328,20 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
   },
   {
-   "h": "Le régime matrimonial est-il vraiment pour la vie ?",
-   "w": "Le régime permet au couple de fixer un cadre qui peut évoluer à chaque étape importante de la vie, explique Thomas Prud’Homoz, notaire associé chez KL Conseil.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:00:43Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html"
-  },
-  {
    "h": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
    "w": "Face aux menaces qui pèsent sur le modèle social français, la sociologue suggère, dans sa chronique au « Monde », de fusionner les cotisations sociales des entreprises et des salariés pour que les prestations universelles ne reposent pas uniquement sur les revenus du travail.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:00:43Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
+  },
+  {
+   "h": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "w": "Le régime permet au couple de fixer un cadre qui peut évoluer à chaque étape importante de la vie, explique Thomas Prud’Homoz, notaire associé chez KL Conseil.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:00:43Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html"
   },
   {
    "h": "Tidings from ‘A Christmas Carol’ for the IPO market",
@@ -2438,7 +2444,7 @@
    "w": "« La France sous dépendances » (3/8). Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:00:13Z",
+   "ts": "2026-12-19T05:00:08Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html"
   },
   {
@@ -2448,6 +2454,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-19T04:28:46Z",
    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+  },
+  {
+   "h": "Trump hints at possible meeting with North Korea's Kim next year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T01:39:39.715440Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
+  },
+  {
+   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T01:39:39.715440Z",
+   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
+  },
+  {
+   "h": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T01:39:39.715440Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
   },
   {
    "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
@@ -2554,30 +2584,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:12:00Z",
    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:57:31.171425Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
-  },
-  {
-   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:57:31.171425Z",
-   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
-  },
-  {
-   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:57:31.171425Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
    "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
@@ -2800,14 +2806,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-18T10:28:56Z",
    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Le grossiste Metro, témoin des turbulences dans la restauration depuis le 17 octobre",
-   "w": "Poste d’observation du secteur de la restauration, le grossiste Metro, qui a réalisé un chiffre d’affaires annuel de 5,328 milliards d’euros en France, a constaté un « à-coup sur les ventes » depuis cet automne.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T10:28:07Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
   },
   {
    "h": "ECB wage tracker at 2.7% in 2027",
