@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:57:31.171425Z",
+ "generated_at": "2026-12-19T05:28:40.291684Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -84,7 +84,7 @@
    "open": 7199.2598,
    "lo": 7181.0601,
    "hi": 7317.1299,
-   "vol": 6803049000,
+   "vol": 8882850000,
    "h": [
     7175.83,
     6910.39,
@@ -110,17 +110,17 @@
    ]
   },
   "NDX": {
-   "p": 27826.7617,
+   "p": 27826.7598,
    "prev": 27406.2891,
-   "chg": 420.4727,
+   "chg": 420.4707,
    "pct": 1.53,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-18T21:00:00Z",
    "open": 27336.3691,
-   "lo": 27245.5273,
-   "hi": 27838.7852,
-   "vol": 3298809000,
+   "lo": 27245.5293,
+   "hi": 27838.7891,
+   "vol": 13357710000,
    "h": [
     26517.05,
     25028.98,
@@ -146,9 +146,9 @@
    ]
   },
   "DJI": {
-   "p": 49574.6016,
+   "p": 49574.6289,
    "prev": 48973.7891,
-   "chg": 600.8125,
+   "chg": 600.8398,
    "pct": 1.23,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
@@ -156,7 +156,7 @@
    "open": 49158.9297,
    "lo": 49019.6289,
    "hi": 49850.1094,
-   "vol": 1240573574,
+   "vol": 1240570000,
    "h": [
     49097.06,
     48147.33,
@@ -178,20 +178,21 @@
     47713.51,
     47916.42,
     48973.79,
-    49574.6
+    49574.63
    ]
   },
   "RUT": {
-   "p": 2687.1677,
+   "p": 2687.1699,
    "prev": 2667.8601,
-   "chg": 19.3076,
+   "chg": 19.3098,
    "pct": 0.72,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-18T21:00:00Z",
-   "open": 2659.1169,
-   "lo": 2654.6687,
-   "hi": 2702.0737,
+   "open": 2659.1201,
+   "lo": 2654.6699,
+   "hi": 2702.0701,
+   "vol": 8882850000,
    "h": [
     2655.11,
     2581.79,
@@ -555,11 +556,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
-   "open": 1.0733,
-   "lo": 1.067,
-   "hi": 1.0747,
+   "open": 1.0669,
+   "lo": 1.0669,
+   "hi": 1.0669,
    "h": [
-    1.097201,
     1.096972,
     1.097153,
     1.09081,
@@ -580,7 +580,8 @@
     1.074322,
     1.075963,
     1.067168,
-    1.073065
+    1.073065,
+    1.066894
    ]
   },
   "USDJPY": {
@@ -627,11 +628,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
-   "open": 1.2791,
-   "lo": 1.2766,
-   "hi": 1.2817,
+   "open": 1.2772,
+   "lo": 1.2772,
+   "hi": 1.2772,
    "h": [
-    1.314665,
     1.308644,
     1.309466,
     1.303475,
@@ -652,7 +652,8 @@
     1.284852,
     1.28406,
     1.276047,
-    1.27923
+    1.27923,
+    1.277205
    ]
   },
   "DXY": {
@@ -663,11 +664,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 106.048,
-   "lo": 105.812,
-   "hi": 106.474,
+   "open": 106.05,
+   "lo": 105.81,
+   "hi": 106.47,
    "h": [
-    103.86,
     103.9,
     103.81,
     104.32,
@@ -688,7 +688,7 @@
     105.72,
     106.62,
     106.05,
-    106.44
+    106.29
    ]
   },
   "XAU": {
@@ -699,12 +699,11 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 3675.7,
-   "lo": 3644.3,
+   "open": 3717.5,
+   "lo": 3644.2,
    "hi": 3731.8,
-   "vol": 102032,
+   "vol": 114616,
    "h": [
-    3741.9,
     3685.5,
     3515.4,
     3651.4,
@@ -725,7 +724,7 @@
     3738.1,
     3638.8,
     3734.6,
-    3675.1
+    3677.9
    ]
   },
   "CL": {
@@ -736,12 +735,11 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 78.69,
-   "lo": 79.85,
-   "hi": 81.53,
-   "vol": 162714,
+   "open": 81.15,
+   "lo": 80.36,
+   "hi": 82.15,
+   "vol": 78113,
    "h": [
-    83.26,
     83.21,
     83.98,
     80.17,
@@ -762,7 +760,7 @@
     76.08,
     78.34,
     81.51,
-    81.05
+    81.25
    ]
   },
   "BRENT": {
@@ -773,12 +771,11 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 87.29,
-   "lo": 86.64,
-   "hi": 88.57,
-   "vol": 33201,
+   "open": 89.1,
+   "lo": 88.47,
+   "hi": 90.66,
+   "vol": 22781,
    "h": [
-    91.95,
     91.98,
     92.57,
     89.37,
@@ -799,21 +796,21 @@
     83.17,
     86.18,
     89.66,
-    88.23
+    90.02
    ]
   },
   "BTC": {
-   "p": 46883.3281,
+   "p": 46931.6211,
    "prev": 44772.5352,
-   "chg": 2110.793,
-   "pct": 4.71,
+   "chg": 2159.0859,
+   "pct": 4.82,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T04:57:31.171425Z",
+   "ts": "2026-12-19T05:28:40.291684Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26961483776,
+   "vol": 26971777024,
    "h": [
     59866.37,
     59321.42,
@@ -836,7 +833,7 @@
     44234.39,
     43988.54,
     44772.54,
-    46883.33
+    46931.62
    ]
   }
  },
@@ -848,9 +845,9 @@
    "industry": "Consumer Electronics",
    "ccy": "USD",
    "mcap": 4908390023168,
-   "pe": 37.6125,
+   "pe": 36.5937,
    "fpe": 31.9457,
-   "eps": 8.98,
+   "eps": 9.23,
    "feps": 10.5729,
    "revTTM": 478833999872,
    "netIncome": 132175003648,
@@ -1113,7 +1110,7 @@
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
-   "target": 252.4185,
+   "target": 253.0338,
    "targetHi": 800.0,
    "targetLo": 70.0,
    "rating": "Buy",
@@ -1685,17 +1682,17 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 629464825856,
-   "pe": 15.8755,
-   "fpe": 12.6504,
-   "eps": 9.72,
-   "feps": 12.1981,
+   "pe": 15.4464,
+   "fpe": 12.667,
+   "eps": 9.99,
+   "feps": 12.1821,
    "revTTM": 388231987200,
    "netIncome": 40621998080,
    "shares": 4079222444,
    "beta": 0.193,
    "div": 4.28,
    "divYield": 2.774,
-   "target": 183.3478,
+   "target": 183.5652,
    "targetHi": 213.0,
    "targetLo": 162.0,
    "rating": "Buy",
@@ -1826,7 +1823,7 @@
    "beta": 0.752,
    "div": 4.0,
    "divYield": 0.611,
-   "target": 733.4587,
+   "target": 733.8337,
    "targetHi": 800.0,
    "targetLo": 570.0,
    "rating": "Strong buy",
@@ -2083,7 +2080,7 @@
    "beta": 0.262,
    "div": 2.12,
    "divYield": 2.27,
-   "target": 100.8,
+   "target": 101.08,
    "targetHi": 112.0,
    "targetLo": 88.0,
    "rating": "Buy",
@@ -2213,6 +2210,54 @@
  ],
  "news": [
   {
+   "h": "Un dirigeant de Guidewire Software cède plus de 276.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:02:21Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-guidewire-software-cede-plus-de-276000-dactions-93CH-3742106"
+  },
+  {
+   "h": "Un administrateur de Farmers & Merchants Bancorp achète pour 30.830$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:02:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-farmers--merchants-bancorp-achete-pour-30830-dactions-93CH-3742105"
+  },
+  {
+   "h": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "w": "Le régime permet au couple de fixer un cadre qui peut évoluer à chaque étape importante de la vie, explique Thomas Prud’Homoz, notaire associé chez KL Conseil.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:00:43Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html"
+  },
+  {
+   "h": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+   "w": "Face aux menaces qui pèsent sur le modèle social français, la sociologue suggère, dans sa chronique au « Monde », de fusionner les cotisations sociales des entreprises et des salariés pour que les prestations universelles ne reposent pas uniquement sur les revenus du travail.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:00:43Z",
+   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
+  },
+  {
+   "h": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+   "w": "« La France sous dépendances » (3/8). Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:00:13Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html"
+  },
+  {
+   "h": "Kroger recrute un ancien cadre de Walmart comme directeur des achats",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T04:57:43Z",
+   "url": "https://fr.investing.com/news/company-news/kroger-recrute-un-ancien-cadre-de-walmart-comme-directeur-des-achats-3742102"
+  },
+  {
    "h": "Un administrateur d’authID achète des actions pour 7.592$",
    "w": "",
    "syms": [],
@@ -2277,30 +2322,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-walmart-john-furner-cede-des-actions-pour-156-million--93CH-3742094"
   },
   {
-   "h": "Marc Andreessen cède des actions Samsara pour 24,69 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:02:34Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/marc-andreessen-cede-des-actions-samsara-pour-2469-millions--93CH-3742093"
-  },
-  {
-   "h": "Un dirigeant de Fastly cède plus de 1,4 million $ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:02:28Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-fastly-cede-plus-de-14-million--dactions-ordinaires-93CH-3742092"
-  },
-  {
-   "h": "Un dirigeant de Progyny cède des actions pour 21.492$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:01:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-progyny-cede-des-actions-pour-21492-93CH-3742091"
-  },
-  {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "w": "“I cannot get my head around spending.”",
    "syms": [],
@@ -2341,6 +2362,30 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-18T23:30:31Z",
    "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Myanmar's mushrooming private schools face tighter regulations",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T23:28:40.291684Z",
+   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
+  },
+  {
+   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T23:28:40.291684Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
+  },
+  {
+   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T23:28:40.291684Z",
+   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
    "h": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
@@ -2495,14 +2540,6 @@
    "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
   },
   {
-   "h": "Japan overhauls its defense strategy: 5 things to know",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T21:37:52.339537Z",
-   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
-  },
-  {
    "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
    "w": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
    "syms": [],
@@ -2561,22 +2598,6 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-18T21:00:09Z",
    "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535"
-  },
-  {
-   "h": "Japan to boost offshore wind power with financial support",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:59:51.107741Z",
-   "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
-  },
-  {
-   "h": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:59:51.107741Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
   },
   {
    "h": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
@@ -2815,30 +2836,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-18T07:48:21Z",
    "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Après la France, Patrick Drahi en passe de quitter les Etats-Unis en lâchant les rênes d’Optimum, son câblo-opérateur lourdement endetté",
-   "w": "Le milliardaire franco-israélien a conclu un accord avec ses créanciers pour réduire la dette colossale de cet important fournisseur d’Internet et de télévision outre-Atlantique. Mais il est contraint, en contrepartie, d’en céder complètement le contrôle.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T07:30:08Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/apres-la-france-patrick-drahi-en-passe-de-quitter-les-etats-unis-en-lachant-les-renes-d-optimum-son-cablo-operateur-lourdement-endette_6822783_3234.html"
-  },
-  {
-   "h": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
-   "w": "Le président-directeur général du groupe français, reconnu comme un des leaders européens de l’hébergement pour les entreprises, lance ses propres modèles et services d’intelligence artificielle. Il y voit, explique-t-il dans un entretien au « Monde », un enjeu « d’indépendance stratégique ».",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T07:07:36Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html"
-  },
-  {
-   "h": "« La taxation des plus hauts patrimoines est à la fois nécessaire et juste »",
-   "w": "L’ancien ministre des finances Eric Lombard et quatre économistes dont Olivier Blanchard et Jean Pisani-Ferry proposent un impôt sur la fortune de 0,5 % par an au-dessus de 5 millions d’euros de patrimoine.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T05:47:44Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/18/la-taxation-des-plus-hauts-patrimoines-est-a-la-fois-necessaire-et-juste_6822773_3232.html"
   },
   {
    "h": "Crypto thefts soar past $9bn to new high, researchers say",
