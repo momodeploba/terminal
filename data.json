@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:28:40.291684Z",
+ "generated_at": "2026-12-19T06:01:48.783504Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -224,7 +224,7 @@
    "pct": -14.67,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-18T21:00:00Z",
+   "ts": "2026-12-18T21:15:00Z",
    "open": 21.19,
    "lo": 17.15,
    "hi": 21.19,
@@ -234,6 +234,7 @@
     26.62,
     26.36,
     28.29,
+    26.8,
     23.81,
     21.96,
     19.26,
@@ -692,10 +693,10 @@
    ]
   },
   "XAU": {
-   "p": 3675.1001,
+   "p": 3677.8999,
    "prev": 3734.6001,
-   "chg": -59.5,
-   "pct": -1.59,
+   "chg": -56.7002,
+   "pct": -1.52,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -728,10 +729,10 @@
    ]
   },
   "CL": {
-   "p": 81.05,
+   "p": 80.69,
    "prev": 81.51,
-   "chg": -0.46,
-   "pct": -0.56,
+   "chg": -0.82,
+   "pct": -1.01,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -764,10 +765,10 @@
    ]
   },
   "BRENT": {
-   "p": 88.23,
+   "p": 87.8,
    "prev": 89.66,
-   "chg": -1.43,
-   "pct": -1.59,
+   "chg": -1.86,
+   "pct": -2.07,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -800,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 46931.6211,
+   "p": 47038.0781,
    "prev": 44772.5352,
-   "chg": 2159.0859,
-   "pct": 4.82,
+   "chg": 2265.543,
+   "pct": 5.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T05:28:40.291684Z",
+   "ts": "2026-12-19T06:01:48.783504Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26971777024,
+   "vol": 26975543296,
    "h": [
     59866.37,
     59321.42,
@@ -833,7 +834,7 @@
     44234.39,
     43988.54,
     44772.54,
-    46931.62
+    47038.08
    ]
   }
  },
@@ -2210,6 +2211,38 @@
  ],
  "news": [
   {
+   "h": "Un dirigeant d’eBay cède des actions pour 553.583$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:31:58Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-debay-cede-des-actions-pour-553583-93CH-3742108"
+  },
+  {
+   "h": "Topline Capital achète pour 1,16 million $ d’actions Zevia PBC",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:31:56Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/topline-capital-achete-pour-116-million--dactions-zevia-pbc-93CH-3742107"
+  },
+  {
+   "h": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+   "w": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 m² via une société civile immobilière.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:30:20Z",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+  },
+  {
+   "h": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+   "w": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-19T05:30:03Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
+  },
+  {
    "h": "Un dirigeant de Guidewire Software cède plus de 276.000$ d’actions",
    "w": "",
    "syms": [],
@@ -2240,6 +2273,102 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:00:43Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
+  },
+  {
+   "h": "Tidings from ‘A Christmas Carol’ for the IPO market",
+   "w": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-19T05:00:41Z",
+   "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b"
+  },
+  {
+   "h": "For a brief moment, a blue bucket promised a more wholesome world",
+   "w": "We all secretly long for a simpler existence in which five gallons of liquid can be moved with minimal spills",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-19T05:00:41Z",
+   "url": "https://www.ft.com/content/55a2d8b7-437c-41b7-9ade-4e391baae4cd"
+  },
+  {
+   "h": "The BBC’s real problem is with the public",
+   "w": "While politicians debate the views and role of a core British institution, the audience is tuning out",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-19T05:00:41Z",
+   "url": "https://www.ft.com/content/dca6fcd3-de98-41cd-9654-bcc85073d021"
+  },
+  {
+   "h": "Car finance fiasco gives banks an unwanted Christmas gift",
+   "w": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-19T05:00:40Z",
+   "url": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Macquarie hands KCom to lenders after £500mn writedown",
+   "w": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-19T05:00:40Z",
+   "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
+  },
+  {
+   "h": "Speculation over further UK tax rises could deter investment, warn economists",
+   "w": "Andy Burnham’s decision to push back decisions on paying for his 10-year plan until next autumn risks creating uncertainty over outlook for fiscal policy",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T05:00:40Z",
+   "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Anthropic analysts take many paths to non-enlightenment",
+   "w": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-19T05:00:30Z",
+   "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+   "w": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T05:00:30Z",
+   "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The FT stock picking game reaches a thrilling conclusion",
+   "w": "It was like the hare and the tortoise — if the hare won",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-19T05:00:21Z",
+   "url": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1"
+  },
+  {
+   "h": "What kids can learn from their first side hustle",
+   "w": "‘Gen Alpha’ are taking their financial future into their own hands",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T05:00:21Z",
+   "url": "https://www.ft.com/content/8696804e-3dbb-4fcf-95be-7a858c98c3cc?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Deadly factory blast tests Serbia’s fragile transition of power",
+   "w": "Student-led movement must set up government, figure out its own role and investigate disaster all at once",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T05:00:21Z",
+   "url": "https://www.ft.com/content/2cd696cd-ea9e-4917-92fb-58f24a3dfa12?syn-25a6b1a6=1"
+  },
+  {
+   "h": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
+   "w": "What makes the American comedy writer well-placed to chart the rise of Sam Altman and our replacement by ‘a new species’?",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-19T05:00:20Z",
+   "url": "https://www.ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690"
   },
   {
    "h": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
@@ -2306,22 +2435,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-walmart-cede-des-actions-pour-343853-93CH-3742096"
   },
   {
-   "h": "Le directeur comptable de Fastly, Jeffrey Ford, cède des actions pour 364.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:16:40Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-comptable-de-fastly-jeffrey-ford-cede-des-actions-pour-364000-93CH-3742095"
-  },
-  {
-   "h": "Le PDG de Walmart, John Furner, cède des actions pour 1,56 million $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:02:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-walmart-john-furner-cede-des-actions-pour-156-million--93CH-3742094"
-  },
-  {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "w": "“I cannot get my head around spending.”",
    "syms": [],
@@ -2330,14 +2443,28 @@
    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
   },
   {
-   "h": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-   "w": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-18T23:46:30Z",
-   "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1"
+   "h": "Japan to boost offshore wind power with financial support",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:01:48.783504Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
+  },
+  {
+   "h": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:01:48.783504Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+  },
+  {
+   "h": "Japan overhauls its defense strategy: 5 things to know",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:01:48.783504Z",
+   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
   },
   {
    "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2354,14 +2481,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:32:00Z",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-  },
-  {
-   "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-   "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-18T23:30:31Z",
-   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
   },
   {
    "h": "Myanmar's mushrooming private schools face tighter regulations",
@@ -2394,14 +2513,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:12:00Z",
    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-   "w": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-18T22:58:07Z",
-   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
   },
   {
    "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
@@ -2444,14 +2555,6 @@
    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
   },
   {
-   "h": "Cambridge university chancellor investigated over sexual misconduct allegations",
-   "w": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-18T22:25:29Z",
-   "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1"
-  },
-  {
    "h": "Trump hints at possible meeting with North Korea's Kim next year",
    "w": "",
    "syms": [],
@@ -2466,24 +2569,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-18T22:18:26.945410Z",
    "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
-   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:18:26.945410Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
-  },
-  {
-   "h": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:18:26.945410Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
   },
   {
    "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -2532,14 +2617,6 @@
    "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
   },
   {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T21:37:52.339537Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
-  },
-  {
    "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
    "w": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
    "syms": [],
@@ -2564,42 +2641,6 @@
    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
   },
   {
-   "h": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
-   "w": "Wall Street boutique struggles to retain talent after collapse of merger talks with Piper Sandler this year",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-18T21:19:26Z",
-   "url": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1"
-  },
-  {
-   "h": "France adopts pre-election budget, warding off market backlash",
-   "w": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-18T21:17:08Z",
-   "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1"
-  },
-  {
-   "h": "US stocks extend gains after one-day surge",
-   "w": "Wall Street reverses early losses to add to Thursday’s big rally",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-18T21:06:15Z",
-   "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1"
-  },
-  {
-   "h": "How the cyber hackers stole Australian Christmas",
-   "w": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-18T21:00:09Z",
-   "url": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535"
-  },
-  {
    "h": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
    "w": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
    "syms": [
@@ -2608,24 +2649,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T20:47:00Z",
    "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-   "w": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-18T20:44:52Z",
-   "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-   "w": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-18T20:10:32Z",
-   "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1"
   },
   {
    "h": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -2644,14 +2667,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T19:54:20Z",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-  },
-  {
-   "h": "Former Ukraine army chief resigns from role as ambassador to UK",
-   "w": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and ex-wartime commander",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-18T19:36:08Z",
-   "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1"
   },
   {
    "h": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
@@ -2686,14 +2701,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T18:37:00Z",
    "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Robinhood users trading with Grok AI can opt out of human controls",
-   "w": "Retail-focused brokerages are competing to make AI available to traders",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-18T18:34:38Z",
-   "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1"
   },
   {
    "h": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
@@ -2792,22 +2799,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-18T10:28:07Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-grossiste-metro-temoin-des-turbulences-dans-la-restauration-depuis-le-17-octobre_6822806_3234.html"
-  },
-  {
-   "h": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis pour conjurer une demande anémique",
-   "w": "Les sites français de Sochaux et de Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T09:30:09Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html"
-  },
-  {
-   "h": "Le sud de la Sarthe aux prises avec les fermetures d’entreprise : « Ça a duré un quart d’heure, on nous a présenté trois slides, et c’était terminé »",
-   "w": "Le territoire peine à se relever des pertes d’emplois industriels accumulées depuis vingt ans. Dernier coup dur : l’arrêt du fabricant d’emballages de luxe Pusterla à Mayet.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-18T09:00:07Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-sud-de-la-sarthe-aux-prises-avec-les-fermetures-d-entreprise-ca-a-dure-un-quart-d-heure-on-nous-a-presente-trois-slides-et-c-etait-termine_6822791_3234.html"
   },
   {
    "h": "ECB wage tracker at 2.7% in 2027",
