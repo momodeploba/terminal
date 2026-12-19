@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:59:51.107741Z",
+ "generated_at": "2026-12-19T03:37:52.339537Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -186,8 +186,8 @@
    "prev": 2667.8601,
    "chg": 19.3076,
    "pct": 0.72,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^RUT)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^RUT) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 2659.1169,
    "lo": 2654.6687,
@@ -803,17 +803,17 @@
    ]
   },
   "BTC": {
-   "p": 46724.3008,
+   "p": 46863.0,
    "prev": 44772.5352,
-   "chg": 1951.7656,
-   "pct": 4.36,
+   "chg": 2090.4648,
+   "pct": 4.67,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T02:59:51.107741Z",
+   "ts": "2026-12-19T03:37:52.339537Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26681096192,
+   "vol": 26847911936,
    "h": [
     59866.37,
     59321.42,
@@ -836,7 +836,7 @@
     44234.39,
     43988.54,
     44772.54,
-    46724.3
+    46863.0
    ]
   }
  },
@@ -1063,9 +1063,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 1841509040128,
-   "pe": 23.011,
+   "pe": 23.146,
    "fpe": 15.1576,
-   "eps": 15.43,
+   "eps": 15.34,
    "feps": 23.4245,
    "revTTM": 4944817553408,
    "netIncome": 2527571476480,
@@ -1236,7 +1236,7 @@
    "netIncome": 3220000000,
    "shares": 3952757946,
    "beta": 1.713,
-   "target": 406.7221,
+   "target": 406.9081,
    "targetHi": 600.0,
    "targetLo": 128.11,
    "rating": "Buy",
@@ -1351,9 +1351,9 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 1171329646592,
-   "pe": 42.681,
+   "pe": 43.002,
    "fpe": 25.7311,
-   "eps": 30.81,
+   "eps": 30.58,
    "feps": 51.1055,
    "revTTM": 86461997056,
    "netIncome": 27580000256,
@@ -1560,9 +1560,9 @@
    "industry": "Banks - Diversified",
    "ccy": "USD",
    "mcap": 807916142592,
-   "pe": 12.7613,
+   "pe": 12.6237,
    "fpe": 11.8725,
-   "eps": 23.84,
+   "eps": 24.1,
    "feps": 25.6247,
    "revTTM": 190732992512,
    "netIncome": 64526999552,
@@ -1651,7 +1651,7 @@
    "beta": 0.768,
    "div": 3.12,
    "divYield": 0.729,
-   "target": 458.2884,
+   "target": 459.3147,
    "targetHi": 500.0,
    "targetLo": 358.0,
    "rating": "Strong buy",
@@ -1729,9 +1729,9 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 611721609216,
-   "pe": 38.5599,
+   "pe": 38.3852,
    "fpe": 22.5861,
-   "eps": 6.59,
+   "eps": 6.62,
    "feps": 11.2508,
    "revTTM": 99334995968,
    "netIncome": 16094999552,
@@ -1800,7 +1800,7 @@
    "fcf": 10374124544,
    "w52lo": 886.0,
    "w52hi": 1741.0,
-   "evEbitda": 30.089,
+   "evEbitda": 30.648,
    "earnTs": 1801044000,
    "earnStart": 1801044000,
    "earnEnd": 1801044000,
@@ -2212,6 +2212,38 @@
  ],
  "news": [
   {
+   "h": "Le directeur des opérations de BJ’s Restaurants cède des actions pour 18.135$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:16:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-bjs-restaurants-cede-des-actions-pour-18135-93CH-3742080"
+  },
+  {
+   "h": "Un directeur de Creative Media & Community Trust achète pour 16.378$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T02:47:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-creative-media--community-trust-achete-pour-16378-dactions-93CH-3742077"
+  },
+  {
+   "h": "Le PDG de PubMatic cède pour 1,16 million $ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T02:47:13Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-pubmatic-cede-pour-116-million--dactions-de-la-societe-93CH-3742076"
+  },
+  {
+   "h": "Un dirigeant de PubMatic vend des actions pour 179.346$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T02:46:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-pubmatic-vend-des-actions-pour-179346-93CH-3742075"
+  },
+  {
    "h": "Thrivent Financial acquiert 7 millions $ d’actions privilégiées BrandywineGLOBAL",
    "w": "",
    "syms": [],
@@ -2258,38 +2290,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-19T02:24:59Z",
    "url": "https://fr.investing.com/news/stock-market-news/la-hausse-des-depenses-en-cybersecurite-profitetelle-aux-entreprises-informatiques-indiennes--3742068"
-  },
-  {
-   "h": "Un directeur de Grindr cède des actions pour 8,73 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:17:26Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-grindr-cede-des-actions-pour-873-millions--93CH-3742067"
-  },
-  {
-   "h": "Le directeur financier d’Adaptive Biotechnologies cède des actions pour 1,74 million $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:17:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dadaptive-biotechnologies-cede-des-actions-pour-174-million--93CH-3742066"
-  },
-  {
-   "h": "Le président d’agilon health, Benjamin Shaker, cède des actions pour 1,19M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:17:16Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-president-dagilon-health-benjamin-shaker-cede-des-actions-pour-119m-93CH-3742065"
-  },
-  {
-   "h": "Ethereum 10% face à la confiance des investisseurs",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:05:07Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/ethereum--10-face-a-la-confiance-des-investisseurs-3742064"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2418,6 +2418,32 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T21:38:05Z",
    "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+  },
+  {
+   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T21:37:52.339537Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
+  },
+  {
+   "h": "Japan overhauls its defense strategy: 5 things to know",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T21:37:52.339537Z",
+   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
+  },
+  {
+   "h": "Asian shares gain after Nvidia powers rise in US tech stocks",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T21:37:52.339537Z",
+   "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks"
   },
   {
    "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -2600,16 +2626,6 @@
    "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
-   "h": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T19:36:09.941749Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
-  },
-  {
    "h": "Former Ukraine army chief resigns from role as ambassador to UK",
    "w": "Surprising move renews focus on relationship between President Volodymyr Zelenskyy and ex-wartime commander",
    "syms": [],
@@ -2658,22 +2674,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-18T18:34:38Z",
    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1"
-  },
-  {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T18:34:19.554242Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
-   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T18:34:19.554242Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
   },
   {
    "h": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
