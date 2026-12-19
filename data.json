@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:01:48.783504Z",
+ "generated_at": "2026-12-19T06:51:58.427263Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -693,10 +693,10 @@
    ]
   },
   "XAU": {
-   "p": 3677.8999,
+   "p": 3675.1001,
    "prev": 3734.6001,
-   "chg": -56.7002,
-   "pct": -1.52,
+   "chg": -59.5,
+   "pct": -1.59,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -729,10 +729,10 @@
    ]
   },
   "CL": {
-   "p": 80.69,
+   "p": 81.05,
    "prev": 81.51,
-   "chg": -0.82,
-   "pct": -1.01,
+   "chg": -0.46,
+   "pct": -0.56,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -769,8 +769,8 @@
    "prev": 89.66,
    "chg": -1.86,
    "pct": -2.07,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (BZ=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (BZ=F) — last update failed",
    "ts": "2026-12-18T22:00:00Z",
    "open": 89.1,
    "lo": 88.47,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47038.0781,
+   "p": 47012.9297,
    "prev": 44772.5352,
-   "chg": 2265.543,
-   "pct": 5.06,
+   "chg": 2240.3945,
+   "pct": 5.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T06:01:48.783504Z",
+   "ts": "2026-12-19T06:51:58.427263Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26975543296,
+   "vol": 26882023424,
    "h": [
     59866.37,
     59321.42,
@@ -834,7 +834,7 @@
     44234.39,
     43988.54,
     44772.54,
-    47038.08
+    47012.93
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.6624,
+   "fpe": 18.681,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 52.8403,
+   "fpe": 56.1566,
    "eps": 0.24,
-   "feps": 2.9144,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 44.1232,
-   "fpe": 37.7226,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 46.3042,
+   "fpe": 37.7416,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1600,9 +1600,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.1285,
+   "fpe": 29.0715,
    "eps": 4.68,
-   "feps": 17.6061,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 798311514112,
    "pe": 34.7573,
-   "fpe": 24.9825,
+   "fpe": 24.9939,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5838,
+   "fpe": 17.5775,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1901,9 +1901,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.1579,
+   "fpe": 12.3406,
    "eps": 13.62,
-   "feps": 16.497,
+   "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1945,9 +1945,9 @@
    "ccy": "USD",
    "mcap": 461976829952,
    "pe": 47.4918,
-   "fpe": 41.534,
+   "fpe": 41.4839,
    "eps": 21.92,
-   "feps": 25.0643,
+   "feps": 25.0946,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443773236,
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 137.0873,
-   "fpe": 80.2625,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 134.3816,
+   "fpe": 79.5978,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2158,8 +2158,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.8623,
+   "shares": 572600000,
+   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2211,6 +2216,80 @@
  ],
  "news": [
   {
+   "h": "Le PDG de Trimble cède des actions pour 479.970$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:31:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-trimble-cede-des-actions-pour-479970-93CH-3742117"
+  },
+  {
+   "h": "Un administrateur de Tilly’s vend des actions pour 151.378$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:31:42Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-tillys-vend-des-actions-pour-151378-93CH-3742116"
+  },
+  {
+   "h": "Un administrateur d’Ascent Solar achète des actions pour 3.197$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:16:28Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dascent-solar-achete-des-actions-pour-3197-93CH-3742115"
+  },
+  {
+   "h": "TowerBrook cède pour 1,44 M$ d’actions J.Jill en deux séances",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:02:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/towerbrook-cede-pour-144-m-dactions-jjill-en-deux-seances-93CH-3742113"
+  },
+  {
+   "h": "Un dirigeant d’eBay vend des actions pour 87.139$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:02:06Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-debay-vend-des-actions-pour-87139-93CH-3742111"
+  },
+  {
+   "h": "Une dirigeante de Sempra vend des actions pour 293.090$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T06:01:57Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-de-sempra-vend-des-actions-pour-293090-93CH-3742110"
+  },
+  {
+   "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "w": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T06:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+  },
+  {
+   "h": "Le Bitcoin dépasse les 47.000$ alors que les risques de garde remodèlent le marché crypto",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:56:06Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-sechange-audessus-de-47-000--alors-que-les-risques-de-garde-remodelent-le-marche-crypto-3742112"
+  },
+  {
+   "h": "Le directeur technique d’eBay cède des actions pour 242.900$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T05:46:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-debay-cede-des-actions-pour-242900-93CH-3742109"
+  },
+  {
    "h": "Un dirigeant d’eBay cède des actions pour 553.583$",
    "w": "",
    "syms": [],
@@ -2228,7 +2307,7 @@
   },
   {
    "h": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-   "w": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 m² via une société civile immobilière.",
+   "w": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:30:20Z",
@@ -2241,22 +2320,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:30:03Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
-  },
-  {
-   "h": "Un dirigeant de Guidewire Software cède plus de 276.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:02:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-guidewire-software-cede-plus-de-276000-dactions-93CH-3742106"
-  },
-  {
-   "h": "Un administrateur de Farmers & Merchants Bancorp achète pour 30.830$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T05:02:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-farmers--merchants-bancorp-achete-pour-30830-dactions-93CH-3742105"
   },
   {
    "h": "Le régime matrimonial est-il vraiment pour la vie ?",
@@ -2379,22 +2442,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html"
   },
   {
-   "h": "Kroger recrute un ancien cadre de Walmart comme directeur des achats",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:57:43Z",
-   "url": "https://fr.investing.com/news/company-news/kroger-recrute-un-ancien-cadre-de-walmart-comme-directeur-des-achats-3742102"
-  },
-  {
-   "h": "Un administrateur d’authID achète des actions pour 7.592$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:32:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dauthid-achete-des-actions-pour-7592-93CH-3742101"
-  },
-  {
    "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "syms": [],
@@ -2403,36 +2450,38 @@
    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
   },
   {
-   "h": "Anthropic renforce les garde-fous de Claude face aux risques de l’IA",
+   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:20:08Z",
-   "url": "https://fr.investing.com/news/company-news/anthropic-renforce-les-gardefous-de-claude-pour-freiner-lia-3742099"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:51:58.427263Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
   },
   {
-   "h": "Un administrateur d’IES Holdings achète pour 444.950$ d’actions ordinaires",
+   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:16:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dies-holdings-achete-pour-444950-dactions-ordinaires-93CH-3742098"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:51:58.427263Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
   },
   {
-   "h": "Le PDG de Regional Health Properties achète pour 5.403$ d’actions",
+   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:16:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-regional-health-properties-achete-pour-5403-dactions-93CH-3742097"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:51:58.427263Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
   },
   {
-   "h": "Un dirigeant de Walmart cède des actions pour 343.853$",
+   "h": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
    "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T04:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-walmart-cede-des-actions-pour-343853-93CH-3742096"
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T00:51:58.427263Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2457,14 +2506,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T00:01:48.783504Z",
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-  },
-  {
-   "h": "Japan overhauls its defense strategy: 5 things to know",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T00:01:48.783504Z",
-   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
   },
   {
    "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -2539,36 +2580,12 @@
    "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
-   "h": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:57:31.171425Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-  },
-  {
    "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "w": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-18T22:43:03Z",
    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-  },
-  {
-   "h": "Trump hints at possible meeting with North Korea's Kim next year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:18:26.945410Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
-  },
-  {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T22:18:26.945410Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
   },
   {
    "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
@@ -2659,14 +2676,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T19:58:58Z",
    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-  },
-  {
-   "h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "w": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T19:54:20Z",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
   },
   {
    "h": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
