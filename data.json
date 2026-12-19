@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:36:54.336874Z",
+ "generated_at": "2026-12-19T11:06:47.772334Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 46975.1797,
+   "p": 47098.6719,
    "prev": 45702.8281,
-   "chg": 1272.3516,
-   "pct": 2.78,
+   "chg": 1395.8438,
+   "pct": 3.05,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T10:36:54.336874Z",
+   "ts": "2026-12-19T11:06:47.772334Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47369.9883,
-   "vol": 26442764288,
+   "vol": 26150260736,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    46975.18
+    47098.67
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.6624,
+   "fpe": 18.681,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 52.8403,
+   "fpe": 56.1566,
    "eps": 0.24,
-   "feps": 2.9144,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 44.1232,
-   "fpe": 37.7226,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 46.3042,
+   "fpe": 37.7416,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1600,9 +1600,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.1285,
+   "fpe": 29.0715,
    "eps": 4.68,
-   "feps": 17.6061,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 798311514112,
    "pe": 34.7573,
-   "fpe": 24.9825,
+   "fpe": 24.9939,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5838,
+   "fpe": 17.5775,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1901,9 +1901,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.1579,
+   "fpe": 12.3406,
    "eps": 13.62,
-   "feps": 16.497,
+   "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1945,9 +1945,9 @@
    "ccy": "USD",
    "mcap": 461976829952,
    "pe": 47.4918,
-   "fpe": 41.534,
+   "fpe": 41.4839,
    "eps": 21.92,
-   "feps": 25.0643,
+   "feps": 25.0946,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443773236,
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 137.0873,
-   "fpe": 80.2625,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 134.3816,
+   "fpe": 79.5978,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2158,8 +2158,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.8623,
+   "shares": 572600000,
+   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2210,6 +2215,38 @@
   }
  ],
  "news": [
+  {
+   "h": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+   "w": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T11:00:00Z",
+   "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Le directeur financier de GeneDx Holdings vend des actions pour 186.214$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T10:32:19Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-genedx-holdings-vend-des-actions-pour-186214-93CH-3742153"
+  },
+  {
+   "h": "Un directeur de Prospect Capital achète pour 26.750$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T10:31:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-prospect-capital-achete-pour-26750-dactions-ordinaires-93CH-3742152"
+  },
+  {
+   "h": "Cosnova cible le marché américain de la beauté avec Walmart",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T10:26:11Z",
+   "url": "https://fr.investing.com/news/company-news/cosnova-cible-le-marche-americain-de-la-beaute-avec-walmart-3742150"
+  },
   {
    "h": "Un dirigeant de Korro Bio vend des actions pour 17.585$",
    "w": "",
@@ -2291,14 +2328,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
   },
   {
-   "h": "Consilium Frontière acquiert pour 1 M$ d’actions Fusemachines",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T09:01:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/consilium-frontiere-acquiert-pour-1-m-dactions-fusemachines-93CH-3742138"
-  },
-  {
    "h": "From the archive: ‘Tell them I’m not a bad guy’",
    "w": "The penitent forger who fooled museums across America. First published in 2011",
    "syms": [],
@@ -2315,28 +2344,12 @@
    "url": "https://www.ft.com/content/46a79de0-2f44-405f-a4cc-210bcc560100?syn-25a6b1a6=1"
   },
   {
-   "h": "La FAA envisage de laisser l’IA diriger les avions avec peu d’intervention humaine",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T08:57:14Z",
-   "url": "https://fr.investing.com/news/economy-news/la-faa-envisage-de-laisser-lia-diriger-les-avions-avec-peu-dintervention-humaine-3742140"
-  },
-  {
    "h": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
    "w": "Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a signé le contrat définitif d’acquisition du numéro deux français des télécoms.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T08:54:10Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
-  },
-  {
-   "h": "La vice-présidente exécutive de Jabil vend des actions pour 2,03 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T08:46:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-vicepresidente-executive-de-jabil-vend-des-actions-pour-203-millions--93CH-3742137"
   },
   {
    "h": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
@@ -2377,6 +2390,30 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:30:02Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
+  },
+  {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T05:06:47.772334Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
+  },
+  {
+   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T05:06:47.772334Z",
+   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
+  },
+  {
+   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T05:06:47.772334Z",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
   },
   {
    "h": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
@@ -2457,14 +2494,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-19T05:00:30Z",
    "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The FT stock picking game reaches a thrilling conclusion",
-   "w": "It was like the hare and the tortoise — if the hare won",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-19T05:00:21Z",
-   "url": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1"
   },
   {
    "h": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
@@ -2553,30 +2582,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T03:29:53.473821Z",
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-  },
-  {
-   "h": "Kashmir's iconic chinar trees threatened by development boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T02:57:29.489783Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T02:57:29.489783Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T02:57:29.489783Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
