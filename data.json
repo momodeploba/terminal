@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:37:52.339537Z",
+ "generated_at": "2026-12-19T04:18:26.945410Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -146,9 +146,9 @@
    ]
   },
   "DJI": {
-   "p": 49574.6289,
+   "p": 49574.6016,
    "prev": 48973.7891,
-   "chg": 600.8398,
+   "chg": 600.8125,
    "pct": 1.23,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
@@ -178,7 +178,7 @@
     47713.51,
     47916.42,
     48973.79,
-    49574.63
+    49574.6
    ]
   },
   "RUT": {
@@ -186,8 +186,8 @@
    "prev": 2667.8601,
    "chg": 19.3076,
    "pct": 0.72,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^RUT) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-18T21:00:00Z",
    "open": 2659.1169,
    "lo": 2654.6687,
@@ -223,7 +223,7 @@
    "pct": -14.67,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-18T21:00:00Z",
+   "ts": "2026-12-18T21:15:00Z",
    "open": 21.19,
    "lo": 17.15,
    "hi": 21.19,
@@ -233,6 +233,7 @@
     26.62,
     26.36,
     28.29,
+    26.8,
     23.81,
     21.96,
     19.26,
@@ -656,16 +657,16 @@
    ]
   },
   "DXY": {
-   "p": 106.441,
+   "p": 105.968,
    "prev": 106.05,
-   "chg": 0.391,
-   "pct": 0.37,
+   "chg": -0.082,
+   "pct": -0.08,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-18T22:00:00Z",
-   "open": 106.048,
-   "lo": 105.812,
-   "hi": 106.474,
+   "ts": "2026-12-18T05:00:00Z",
+   "open": 106.05,
+   "lo": 105.81,
+   "hi": 106.47,
    "h": [
     103.86,
     103.9,
@@ -688,7 +689,7 @@
     105.72,
     106.62,
     106.05,
-    106.44
+    106.29
    ]
   },
   "XAU": {
@@ -803,17 +804,17 @@
    ]
   },
   "BTC": {
-   "p": 46863.0,
+   "p": 47043.7891,
    "prev": 44772.5352,
-   "chg": 2090.4648,
-   "pct": 4.67,
+   "chg": 2271.2539,
+   "pct": 5.07,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T03:37:52.339537Z",
+   "ts": "2026-12-19T04:18:26.945410Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47140.5625,
-   "vol": 26847911936,
+   "vol": 26978566144,
    "h": [
     59866.37,
     59321.42,
@@ -836,7 +837,7 @@
     44234.39,
     43988.54,
     44772.54,
-    46863.0
+    47043.79
    ]
   }
  },
@@ -892,9 +893,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 3389279961088,
-   "pe": 15.1686,
+   "pe": 14.8029,
    "fpe": 8.4957,
-   "eps": 9.31,
+   "eps": 9.54,
    "feps": 16.6224,
    "revTTM": 361808003072,
    "netIncome": 226256994304,
@@ -902,7 +903,7 @@
    "beta": 2.318,
    "div": 1.0,
    "divYield": 0.708,
-   "target": 232.0731,
+   "target": 231.211,
    "targetHi": 350.0,
    "targetLo": 135.0,
    "rating": "Buy",
@@ -946,7 +947,7 @@
    "beta": 1.057,
    "div": 3.92,
    "divYield": 0.867,
-   "target": 634.695,
+   "target": 634.1395,
    "targetHi": 870.0,
    "targetLo": 440.0,
    "rating": "Strong buy",
@@ -1395,9 +1396,9 @@
    "industry": "Insurance - Diversified",
    "ccy": "USD",
    "mcap": 1224084291584,
-   "pe": 16.1257,
+   "pe": 15.855,
    "fpe": 25.2522,
-   "eps": 35.73,
+   "eps": 36.34,
    "feps": 22.8166,
    "revTTM": 395362009088,
    "netIncome": 77084000256,
@@ -1472,9 +1473,9 @@
    "industry": "Semiconductors",
    "ccy": "USD",
    "mcap": 915176947712,
-   "pe": 7.2738,
+   "pe": 7.7558,
    "fpe": 3.9136,
-   "eps": 110.86,
+   "eps": 103.97,
    "feps": 206.0443,
    "revTTM": 133188001792,
    "netIncome": 84968996864,
@@ -1482,7 +1483,7 @@
    "beta": 2.46,
    "div": 0.6,
    "divYield": 0.074,
-   "target": 1352.8,
+   "target": 1312.9111,
    "targetHi": 3000.0,
    "targetLo": 361.0,
    "rating": "Strong buy",
@@ -2123,10 +2124,11 @@
    "netIncome": -628267008,
    "shares": 311349798,
    "beta": 2.942,
-   "target": 55.6833,
+   "target": 53.3231,
    "targetHi": 108.0,
-   "targetLo": 30.0,
-   "analysts": 12,
+   "targetLo": 25.0,
+   "rating": "Buy",
+   "analysts": 13,
    "revGrowth": 187.1,
    "grossMargin": 37.05,
    "opMargin": -393.346,
@@ -2212,84 +2214,84 @@
  ],
  "news": [
   {
+   "h": "Turtle Creek cède des actions JELD-WEN pour 525.330$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:51:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/turtle-creek-cede-des-actions-jeldwen-pour-525330-93CH-3742090"
+  },
+  {
+   "h": "Une entité Lightspeed cède des actions Netskope pour 167.477$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:47:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-entite-lightspeed-cede-des-actions-netskope-pour-167477-93CH-3742089"
+  },
+  {
+   "h": "Des entités Lightspeed cèdent pour 167.477$ d’actions Netskope",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:47:32Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/des-entites-lightspeed-cedent-pour-167477-dactions-netskope-93CH-3742088"
+  },
+  {
+   "h": "Un dirigeant de Clover Health vend des actions pour 11.887$ pour couvrir ses obligations fiscales",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:46:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-clover-health-vend-des-actions-pour-11887-pour-couvrir-ses-obligations-fiscales-93CH-3742087"
+  },
+  {
+   "h": "Une directrice de Sharplink cède des actions pour 117.700$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:46:27Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-de-sharplink-cede-des-actions-pour-117700-93CH-3742086"
+  },
+  {
+   "h": "L’administration Trump avance près de 7 milliards $ en ventes d’armes à Israël",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:41:56Z",
+   "url": "https://fr.investing.com/news/economy-news/ladministration-trump-avance-pres-de-7-milliards--en-ventes-darmes-a-israel-3742084"
+  },
+  {
+   "h": "Le PDG de Power FPI (REIT) achète des actions privilégiées pour 8.636$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:32:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-power-fpi-reit-achete-des-actions-privilegiees-pour-8636-93CH-3742083"
+  },
+  {
+   "h": "Un dirigeant de Sunrun cède des actions pour 89.727$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:31:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sunrun-cede-des-actions-pour-89727-93CH-3742082"
+  },
+  {
+   "h": "Un administrateur de Farmers & Merchants Bancorp achète pour 25.007$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T03:31:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-farmers--merchants-bancorp-achete-pour-25007-dactions-93CH-3742081"
+  },
+  {
    "h": "Le directeur des opérations de BJ’s Restaurants cède des actions pour 18.135$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-19T03:16:48Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-bjs-restaurants-cede-des-actions-pour-18135-93CH-3742080"
-  },
-  {
-   "h": "Un directeur de Creative Media & Community Trust achète pour 16.378$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:47:25Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-creative-media--community-trust-achete-pour-16378-dactions-93CH-3742077"
-  },
-  {
-   "h": "Le PDG de PubMatic cède pour 1,16 million $ d’actions de la société",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:47:13Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-pubmatic-cede-pour-116-million--dactions-de-la-societe-93CH-3742076"
-  },
-  {
-   "h": "Un dirigeant de PubMatic vend des actions pour 179.346$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:46:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-pubmatic-vend-des-actions-pour-179346-93CH-3742075"
-  },
-  {
-   "h": "Thrivent Financial acquiert 7 millions $ d’actions privilégiées BrandywineGLOBAL",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:35:29Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/thrivent-financial-acquiert-7-millions--dactions-privilegiees-brandywineglobal-93CH-3742074"
-  },
-  {
-   "h": "Le directeur financier de Cogent Biosciences cède des actions pour 533.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:32:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-cogent-biosciences-cede-des-actions-pour-533000-93CH-3742073"
-  },
-  {
-   "h": "Le PDG de Tempus AI vend des actions pour 12,9 millions de dollars",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:32:25Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-tempus-ai-vend-des-actions-pour-129-millions-de-dollars-93CH-3742072"
-  },
-  {
-   "h": "Le PDG d’Agora, Bin Zhao, acquiert des actions pour 115.148$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:32:11Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dagora-bin-zhao-acquiert-des-actions-pour-115148-93CH-3742071"
-  },
-  {
-   "h": "Le PDG de HF Foods achète pour 7.011$ d’actions de la société",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:31:45Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-hf-foods-achete-pour-7011-dactions-de-la-societe-93CH-3742070"
-  },
-  {
-   "h": "La cybersécurité en hausse : quel bénéfice pour l’IT indien ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T02:24:59Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-hausse-des-depenses-en-cybersecurite-profitetelle-aux-entreprises-informatiques-indiennes--3742068"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2374,6 +2376,40 @@
    "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1"
   },
   {
+   "h": "Trump hints at possible meeting with North Korea's Kim next year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:18:26.945410Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
+  },
+  {
+   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:18:26.945410Z",
+   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
+  },
+  {
+   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:18:26.945410Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
+  },
+  {
+   "h": "Japan cooking oil maker Nisshin Oillio to buy US peer, build Italy factory",
+   "w": "",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T22:18:26.945410Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-cooking-oil-maker-nisshin-oillio-to-buy-us-peer-build-italy-factory"
+  },
+  {
    "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
    "w": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
    "syms": [
@@ -2434,16 +2470,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-18T21:37:52.339537Z",
    "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
-  },
-  {
-   "h": "Asian shares gain after Nvidia powers rise in US tech stocks",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T21:37:52.339537Z",
-   "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks"
   },
   {
    "h": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
@@ -2576,14 +2602,6 @@
    "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
-   "h": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T20:18:46.958610Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
-  },
-  {
    "h": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
    "w": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
    "syms": [],
@@ -2608,22 +2626,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T19:54:20Z",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
-  },
-  {
-   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T19:36:09.941749Z",
-   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
-  },
-  {
-   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T19:36:09.941749Z",
-   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
    "h": "Former Ukraine army chief resigns from role as ambassador to UK",
