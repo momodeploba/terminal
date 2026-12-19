@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19T14:00:07.855217Z",
+ "generated_at": "2026-12-19T14:29:38.111153Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
    "prev": 137.77,
    "chg": 3.45,
    "pct": 2.5,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (NVDA)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (NVDA) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 137.69,
    "lo": 134.57,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47261.4414,
+   "p": 47229.3281,
    "prev": 45702.8281,
-   "chg": 1558.6133,
-   "pct": 3.41,
+   "chg": 1526.5,
+   "pct": 3.34,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T14:00:07.855217Z",
+   "ts": "2026-12-19T14:29:38.111153Z",
    "open": 45702.7305,
    "lo": 45702.7305,
    "hi": 47369.9883,
-   "vol": 25226866688,
+   "vol": 24870529024,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47261.44
+    47229.33
    ]
   }
  },
@@ -2211,6 +2211,30 @@
  ],
  "news": [
   {
+   "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+   "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-19T14:25:15Z",
+   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+   "w": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-19T14:00:00Z",
+   "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+   "w": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-19T14:00:00Z",
+   "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories"
+  },
+  {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "w": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
    "syms": [],
@@ -2268,6 +2292,14 @@
    "src": "Investing.com France",
    "ts": "2026-12-19T13:16:37Z",
    "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-travel--leisure-vend-des-actions-pour-107401-93CH-3742169"
+  },
+  {
+   "h": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+   "w": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-19T13:10:02Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
   },
   {
    "h": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
@@ -2472,6 +2504,30 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html"
   },
   {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T08:29:38.111153Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
+  },
+  {
+   "h": "Myanmar's mushrooming private schools face tighter regulations",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T08:29:38.111153Z",
+   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
+  },
+  {
+   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T08:29:38.111153Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
+  },
+  {
    "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
    "w": "",
    "syms": [],
@@ -2552,30 +2608,6 @@
    "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
   },
   {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T06:06:54.408020Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
-  },
-  {
-   "h": "Japan to boost offshore wind power with financial support",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T06:06:54.408020Z",
-   "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
-  },
-  {
-   "h": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T06:06:54.408020Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-  },
-  {
    "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
    "w": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "syms": [],
@@ -2648,22 +2680,6 @@
    "url": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1"
   },
   {
-   "h": "Macquarie hands KCom to lenders after £500mn writedown",
-   "w": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-19T05:00:40Z",
-   "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd"
-  },
-  {
-   "h": "Speculation over further UK tax rises could deter investment, warn economists",
-   "w": "Burnham’s decision not to explain how he will pay for his 10-year plan until next autumn risks creating uncertainty over the outlook for fiscal policy",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-19T05:00:40Z",
-   "url": "https://www.ft.com/content/1dc590be-95dc-4ac1-979b-d53c77606879?syn-25a6b1a6=1"
-  },
-  {
    "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
    "syms": [],
@@ -2732,16 +2748,6 @@
    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
-   "h": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-   "w": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T21:47:00Z",
-   "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
-  },
-  {
    "h": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
    "w": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
    "syms": [
@@ -2758,16 +2764,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T21:26:06Z",
    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
-  },
-  {
-   "h": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "syms": [
-    "NDX"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T19:31:31Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html"
   },
   {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
