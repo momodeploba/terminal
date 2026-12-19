@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:39:39.715440Z",
+ "generated_at": "2026-12-19T08:19:22.820343Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -42,8 +42,8 @@
    "prev": 25.96,
    "chg": 2.16,
    "pct": 8.32,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-18T21:00:00Z",
    "open": 25.205,
    "lo": 25.205,
@@ -693,10 +693,10 @@
    ]
   },
   "XAU": {
-   "p": 3675.1001,
+   "p": 3677.8999,
    "prev": 3734.6001,
-   "chg": -59.5,
-   "pct": -1.59,
+   "chg": -56.7002,
+   "pct": -1.52,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -729,10 +729,10 @@
    ]
   },
   "CL": {
-   "p": 81.05,
+   "p": 80.69,
    "prev": 81.51,
-   "chg": -0.46,
-   "pct": -0.56,
+   "chg": -0.82,
+   "pct": -1.01,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -765,10 +765,10 @@
    ]
   },
   "BRENT": {
-   "p": 88.23,
+   "p": 87.8,
    "prev": 89.66,
-   "chg": -1.43,
-   "pct": -1.59,
+   "chg": -1.86,
+   "pct": -2.07,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47154.1016,
+   "p": 47333.4688,
    "prev": 45702.8281,
-   "chg": 1451.2734,
-   "pct": 3.18,
+   "chg": 1630.6406,
+   "pct": 3.57,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T07:39:39.715440Z",
+   "ts": "2026-12-19T08:19:22.820343Z",
    "open": 45702.7305,
    "lo": 45702.7305,
-   "hi": 47168.7852,
-   "vol": 26849140736,
+   "hi": 47369.9883,
+   "vol": 27117402112,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47154.1
+    47333.47
    ]
   }
  },
@@ -935,9 +935,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.681,
+   "fpe": 18.6624,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1105,9 +1105,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 56.1566,
+   "fpe": 52.8403,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1514,10 +1514,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 46.3042,
-   "fpe": 37.7416,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.1232,
+   "fpe": 37.7226,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1549,7 +1549,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1600,9 +1600,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.0715,
+   "fpe": 29.1285,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1640,9 +1640,9 @@
    "ccy": "USD",
    "mcap": 798311514112,
    "pe": 34.7573,
-   "fpe": 24.9939,
+   "fpe": 24.9825,
    "eps": 12.32,
-   "feps": 17.1326,
+   "feps": 17.1404,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1859,9 +1859,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5775,
+   "fpe": 17.5838,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1901,9 +1901,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.3406,
+   "fpe": 12.1579,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1945,9 +1945,9 @@
    "ccy": "USD",
    "mcap": 461976829952,
    "pe": 47.4918,
-   "fpe": 41.4839,
+   "fpe": 41.534,
    "eps": 21.92,
-   "feps": 25.0946,
+   "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443773236,
@@ -1988,10 +1988,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 134.3816,
-   "fpe": 79.5978,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 137.0873,
+   "fpe": 80.2625,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2158,13 +2158,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.8623,
-   "shares": 572600000,
-   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2216,12 +2211,44 @@
  ],
  "news": [
   {
+   "h": "Quel est le potentiel de revenus de Tesla grâce au FSD en Europe ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:49:18Z",
+   "url": "https://fr.investing.com/news/stock-market-news/quel-est-le-potentiel-de-revenus-de-tesla-grace-au-fsd-en-europe--3742129"
+  },
+  {
+   "h": "Le PDG d’Evolent Health vend des actions ordinaires pour 68.428$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:46:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-devolent-health-vend-des-actions-ordinaires-pour-68428-93CH-3742127"
+  },
+  {
+   "h": "Le directeur financier de Guidewire Logiciel vend plus de 444.000$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:46:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-guidewire-logiciel-vend-plus-de-444000-dactions-93CH-3742128"
+  },
+  {
    "h": "Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe »",
    "w": "Pour valider l’accord sur la préférence européenne dans certains secteurs industriels, les Vingt-Sept risquent d’autoriser les ventes de voitures neuves à moteurs thermiques alimentés aux biocarburants comme l’exige la cheffe du gouvernement italien. Un « projet fou » pour l’ONG Transport & Environnement.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T07:34:49Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html"
+  },
+  {
+   "h": "Un administrateur de Dream Finders Homes achète pour 10.095$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T07:31:18Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-dream-finders-homes-achete-pour-10095-dactions-93CH-3742126"
   },
   {
    "h": "Topline Capital acquiert pour 1,16 million $ d’actions Zevia PBC",
@@ -2270,38 +2297,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-19T06:36:51Z",
    "url": "https://fr.investing.com/news/economy-news/la-guerre-en-iran-menace-la-reprise-du-golfe-face-aux-sanctions-americaines-3742118"
-  },
-  {
-   "h": "Le PDG de Trimble cède des actions pour 479.970$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:31:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-trimble-cede-des-actions-pour-479970-93CH-3742117"
-  },
-  {
-   "h": "Un administrateur de Tilly’s vend des actions pour 151.378$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:31:42Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-tillys-vend-des-actions-pour-151378-93CH-3742116"
-  },
-  {
-   "h": "Un administrateur d’Ascent Solar achète des actions pour 3.197$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:16:28Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dascent-solar-achete-des-actions-pour-3197-93CH-3742115"
-  },
-  {
-   "h": "TowerBrook cède pour 1,44 M$ d’actions J.Jill en deux séances",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T06:02:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/towerbrook-cede-pour-144-m-dactions-jjill-en-deux-seances-93CH-3742113"
   },
   {
    "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
@@ -2456,6 +2451,30 @@
    "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
   },
   {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T02:19:22.820343Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
+  },
+  {
+   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T02:19:22.820343Z",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
+  },
+  {
+   "h": "Kansai Electric buys Rihga Royal Hotel Osaka from property investor BGO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T02:19:22.820343Z",
+   "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
+  },
+  {
    "h": "Trump hints at possible meeting with North Korea's Kim next year",
    "w": "",
    "syms": [],
@@ -2552,30 +2571,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-18T23:32:00Z",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T23:28:40.291684Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T23:28:40.291684Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
-  },
-  {
-   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T23:28:40.291684Z",
-   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
   },
   {
    "h": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
