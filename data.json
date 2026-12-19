@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:25:09.570208Z",
+ "generated_at": "2026-12-18T23:55:22.936775Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -581,7 +581,7 @@
    "prev": 162.144,
    "chg": -0.365,
    "pct": -0.23,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 161.478,
@@ -653,7 +653,7 @@
    "prev": 106.05,
    "chg": 0.391,
    "pct": 0.37,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 106.048,
@@ -689,11 +689,11 @@
    "prev": 3734.6001,
    "chg": -59.5,
    "pct": -1.59,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 3675.7,
-   "lo": 3644.3,
+   "open": 3717.5,
+   "lo": 3644.2,
    "hi": 3731.8,
    "vol": 102032,
    "h": [
@@ -726,10 +726,10 @@
    "prev": 81.51,
    "chg": -0.46,
    "pct": -0.56,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 78.69,
+   "open": 80.65,
    "lo": 79.85,
    "hi": 81.53,
    "vol": 162714,
@@ -763,7 +763,7 @@
    "prev": 89.66,
    "chg": -1.43,
    "pct": -1.59,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 87.29,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 45574.5312,
+   "p": 45725.2891,
    "prev": 44772.5352,
-   "chg": 801.9961,
-   "pct": 1.79,
+   "chg": 952.7539,
+   "pct": 2.13,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-18T23:25:09.570208Z",
+   "ts": "2026-12-18T23:55:22.936775Z",
    "open": 44769.4688,
    "lo": 43881.8672,
    "hi": 46057.0273,
-   "vol": 26275723264,
+   "vol": 25872842752,
    "h": [
     59866.37,
     59321.42,
@@ -829,7 +829,7 @@
     44234.39,
     43988.54,
     44772.54,
-    45574.53
+    45725.29
    ]
   }
  },
@@ -930,9 +930,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.6624,
+   "fpe": 18.681,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 52.8403,
+   "fpe": 56.1566,
    "eps": 0.24,
-   "feps": 2.9144,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 44.1232,
-   "fpe": 37.7226,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 46.3042,
+   "fpe": 37.7416,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.1285,
+   "fpe": 29.0715,
    "eps": 4.68,
-   "feps": 17.6061,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1635,9 +1635,9 @@
    "ccy": "USD",
    "mcap": 798311514112,
    "pe": 34.7573,
-   "fpe": 24.9825,
+   "fpe": 24.9939,
    "eps": 12.32,
-   "feps": 17.1404,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1854,9 +1854,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5838,
+   "fpe": 17.5775,
    "eps": 5.82,
-   "feps": 16.2177,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1896,9 +1896,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.1579,
+   "fpe": 12.3406,
    "eps": 13.62,
-   "feps": 16.497,
+   "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1940,9 +1940,9 @@
    "ccy": "USD",
    "mcap": 461976829952,
    "pe": 47.4918,
-   "fpe": 41.534,
+   "fpe": 41.4839,
    "eps": 21.92,
-   "feps": 25.0643,
+   "feps": 25.0946,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
    "shares": 443773236,
@@ -1983,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 137.0873,
-   "fpe": 80.2625,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 134.3816,
+   "fpe": 79.5978,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2152,8 +2152,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.8623,
+   "shares": 572600000,
+   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2205,54 +2210,124 @@
  ],
  "news": [
   {
+   "h": "Le directeur juridique de Cogent Biosciences cède des actions pour 417.146€",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:50:23Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-cogent-biosciences-cede-des-actions-pour-417146-93CH-3742024"
+  },
+  {
+   "h": "Silence Therapeutics annonce la résiliation de son accord de collaboration avec AstraZeneca",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:48:01Z",
+   "url": "https://fr.investing.com/news/sec-filings/silence-therapeutics-annonce-la-resiliation-de-son-accord-de-collaboration-avec-astrazeneca-93CH-3742023"
+  },
+  {
+   "h": "Le directeur des opérations de Reddit vend des actions pour 5,79 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:47:24Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-reddit-vend-des-actions-pour-579-millions--93CH-3742022"
+  },
+  {
+   "h": "Le fonds de pension Ontario Teachers’ vend 1,15 million $ d’actions Traeger",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:47:16Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-fonds-de-pension-ontario-teachers-vend-115-million--dactions-traeger-93CH-3742021"
+  },
+  {
+   "h": "Le directeur Avraham Shemesh achète pour 16.378$ d’actions Creative Media",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:46:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-avraham-shemesh-achete-pour-16378-dactions-creative-media-93CH-3742020"
+  },
+  {
+   "h": "Un directeur d’Hyperliquid Strategies cède des actions pour 1,52 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:46:32Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-dhyperliquid-strategies-cede-des-actions-pour-152-m-93CH-3742019"
+  },
+  {
+   "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "w": "“He’s promised to pay me back in full by the end of March.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-18T23:45:00Z",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le conseil d’administration de DoorDash détermine que Keith Yandell n’est plus dirigeant",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:44:53Z",
+   "url": "https://fr.investing.com/news/sec-filings/le-conseil-dadministration-de-doordash-determine-que-keith-yandell-nest-plus-dirigeant-93CH-3742018"
+  },
+  {
+   "h": "Warner Music Group met à jour les contrats de Tom Corson et Guy Moot",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:41:12Z",
+   "url": "https://fr.investing.com/news/sec-filings/warner-music-group-met-a-jour-les-contrats-de-tom-corson-et-guy-moot-93CH-3742017"
+  },
+  {
+   "h": "La directrice des opérations de Revolution Medicines cède des actions pour 624.733$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:39:13Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-des-operations-de-revolution-medicines-cede-des-actions-pour-624733-93CH-3742016"
+  },
+  {
+   "h": "Manolo Sanchez démissionne du conseil d’administration de Stewart Information Services",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-18T23:36:22Z",
+   "url": "https://fr.investing.com/news/sec-filings/manolo-sanchez-demissionne-du-conseil-dadministration-de-stewart-information-services-93CH-3742015"
+  },
+  {
+   "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-18T23:35:23Z",
+   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-18T23:32:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+   "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-18T23:30:31Z",
+   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
+  },
+  {
    "h": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
    "w": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-18T23:12:00Z",
    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories"
-  },
-  {
-   "h": "NRX Pharmaceuticals élit Dennis McBride au conseil d’administration",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:10:01Z",
-   "url": "https://fr.investing.com/news/sec-filings/nrx-pharmaceuticals-elit-dennis-mcbride-au-conseil-dadministration-93CH-3741994"
-  },
-  {
-   "h": "YHN Acquisition I va racheter ses actions publiques et procéder au retrait du NASDAQ",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:06:32Z",
-   "url": "https://fr.investing.com/news/sec-filings/yhn-acquisition-i-va-racheter-ses-actions-publiques-et-proceder-au-retrait-du-nasdaq-93CH-3741993"
-  },
-  {
-   "h": "Soar AI change d’auditeur et réengage Elliott Davis pour 2026",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:03:04Z",
-   "url": "https://fr.investing.com/news/sec-filings/soar-ai-change-dauditeur-et-reengage-elliott-davis-pour-2026-93CH-3741992"
-  },
-  {
-   "h": "Le PDG de FS Credit Opportunities achète pour 729.119$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T23:01:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-fs-credit-opportunities-achete-pour-729119-dactions-93CH-3741991"
-  },
-  {
-   "h": "KULR Technologie annonce le départ d’un dirigeant et les résultats de son assemblée annuelle",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:59:19Z",
-   "url": "https://fr.investing.com/news/sec-filings/kulr-technologie-annonce-le-depart-dun-dirigeant-et-les-resultats-de-son-assemblee-annuelle-93CH-3741990"
   },
   {
    "h": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
@@ -2263,60 +2338,12 @@
    "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1"
   },
   {
-   "h": "Oxford Square Capital va racheter 10 millions $ de billets à 5,50% en janvier",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:55:33Z",
-   "url": "https://fr.investing.com/news/sec-filings/oxford-square-capital-va-racheter-10-millions--de-billets-a-550-en-janvier-93CH-3741989"
-  },
-  {
-   "h": "Nuvve Holding élit un administrateur et ratifie son auditeur lors de son assemblée annuelle",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:49:56Z",
-   "url": "https://fr.investing.com/news/sec-filings/nuvve-holding-elit-un-administrateur-et-ratifie-son-auditeur-lors-de-son-assemblee-annuelle-93CH-3741988"
-  },
-  {
-   "h": "Le contrôleur de Phillips 66 cède des actions pour 480.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:46:38Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-controleur-de-phillips-66-cede-des-actions-pour-480000-93CH-3741987"
-  },
-  {
-   "h": "Un grand actionnaire de Sysco Holdings cède des actions pour 5,05 milliards $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:46:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-grand-actionnaire-de-sysco-holdings-cede-des-actions-pour-505-milliards--93CH-3741986"
-  },
-  {
-   "h": "Le directeur financier d’Onemednet vend des actions pour 71.350$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-18T22:46:33Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-donemednet-vend-des-actions-pour-71350-93CH-3741985"
-  },
-  {
    "h": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "w": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-18T22:43:03Z",
    "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-  },
-  {
-   "h": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-   "w": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-18T22:32:13Z",
-   "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
   },
   {
    "h": "Cambridge university chancellor investigated over sexual misconduct allegations",
@@ -2505,14 +2532,6 @@
    "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
   },
   {
-   "h": "Google launches Gemini Helium AI model that can cut coding costs",
-   "w": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T19:20:57Z",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
-  },
-  {
    "h": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
    "w": "Le tribunal des activités économiques de Paris, qui tenait vendredi une audience à huis clos, n’a retenu aucune des offres de reprise du grand magasin parisien. La liquidation judiciaire sera officiellement annoncée le 11 janvier 2027, selon l’avocat des salariés.",
    "syms": [],
@@ -2553,14 +2572,6 @@
    "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories"
   },
   {
-   "h": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-   "w": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T18:18:00Z",
-   "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories"
-  },
-  {
    "h": "Burnham acknowledges King Charles’ ‘legitimate’ concerns over plan to scrap Lords",
    "w": "UK prime minister also faces growing criticism from within Labour Party over the proposal",
    "syms": [],
@@ -2569,20 +2580,38 @@
    "url": "https://www.ft.com/content/82152eaf-9cab-48fd-8941-088f99742fec?syn-25a6b1a6=1"
   },
   {
-   "h": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-   "w": "Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-18T18:14:00Z",
-   "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories"
-  },
-  {
    "h": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
    "w": "Dans son nouvel essai, l’écrivain rend compte des audiences qui tentèrent, en 2025, de faire la lumière sur le financement de groupes armés en Syrie par le cimentier. Il capte avec finesse, sur un ton tragi-comique, ce que la justice révèle du capitalisme.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-18T18:00:04Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html"
+  },
+  {
+   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:55:22.936775Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
+  },
+  {
+   "h": "Asian shares gain after Nvidia powers rise in US tech stocks",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:55:22.936775Z",
+   "url": "https://asia.nikkei.com/business/markets/asian-shares-gain-after-nvidia-powers-rise-in-us-tech-stocks"
+  },
+  {
+   "h": "Eurasia moves to center of US strategic competition with China",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-18T17:55:22.936775Z",
+   "url": "https://asia.nikkei.com/opinion/eurasia-moves-to-center-of-us-strategic-competition-with-china"
   },
   {
    "h": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -2693,36 +2722,12 @@
    "url": "https://asia.nikkei.com/business/markets/property/kansai-electric-buys-rihga-royal-hotel-osaka-from-property-investor-bgo"
   },
   {
-   "h": "Japan overhauls its defense strategy: 5 things to know",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T16:23:57.650635Z",
-   "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know"
-  },
-  {
    "h": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
    "w": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-18T16:11:13Z",
    "url": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html"
-  },
-  {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T15:50:25.929184Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
-   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-18T15:50:25.929184Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
   },
   {
    "h": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
