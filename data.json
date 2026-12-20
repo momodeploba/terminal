@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:38:21.744742Z",
+ "generated_at": "2026-12-20T17:31:57.583596Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -554,8 +554,8 @@
    "prev": 1.0672,
    "chg": -0.0,
    "pct": -0.0,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (EURUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (EURUSD=X) — last update failed",
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.0669,
    "lo": 1.0669,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46527.1602,
+   "p": 46792.8086,
    "prev": 47046.8398,
-   "chg": -519.6797,
-   "pct": -1.1,
+   "chg": -254.0312,
+   "pct": -0.54,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T16:38:21.744742Z",
+   "ts": "2026-12-20T17:31:57.583596Z",
    "open": 47038.0664,
    "lo": 46065.4805,
    "hi": 47361.457,
-   "vol": 15855183872,
+   "vol": 15668165632,
    "h": [
     59959.48,
     59535.66,
@@ -830,7 +830,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46535.67
+    46792.81
    ]
   }
  },
@@ -1163,7 +1163,7 @@
    "fcf": 343484628992,
    "w52lo": 23.29,
    "w52hi": 27.96,
-   "evEbitda": 7.388,
+   "evEbitda": 7.415,
    "earnTs": 1793707200,
    "earnStart": 1804845600,
    "earnEnd": 1804845600,
@@ -1328,7 +1328,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 109300.0,
+   "w52lo": 0.0,
    "w52hi": 374500.0,
    "evEbitda": 3.007,
    "earnTs": 1793167200,
@@ -1449,7 +1449,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 567000.0,
+   "w52lo": 0.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.586,
    "earnTs": 1793080800,
@@ -2212,12 +2212,68 @@
  ],
  "news": [
   {
+   "h": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
+   "w": "Des bus de substitution sont mis en place entre Bourg-la-Reine et Orsay-Ville. La RATP conseille aux usagers de privilégier le télétravail ou de reporter leurs déplacements.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T17:25:34Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html"
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-20T17:05:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le PDG d’Old Republic vend des actions pour 300.925$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T17:02:35Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dold-republic-vend-des-actions-pour-300925-93CH-3742327"
+  },
+  {
+   "h": "Un administrateur d’Atmos Energy vend des actions pour 74.023$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T17:01:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-datmos-energy-vend-des-actions-pour-74023-93CH-3742326"
+  },
+  {
+   "h": "A 175 ans, la maison Bouvet Ladubay continue de buller",
+   "w": "Juliette Monmousseau, quatrième génération à gérer le domaine, bichonne ses crémants de Loire et saumurs qui en font la réputation et s’exportent aux quatre coins de la planète.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T17:00:02Z",
+   "url": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html"
+  },
+  {
+   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-20T16:45:00Z",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+  },
+  {
    "h": "There are two affordability crises",
    "w": "Households can’t afford daily life and governments cannot afford to protect them",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Global economy",
    "ts": "2026-12-20T16:00:01Z",
    "url": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Which economy did best in 2026?",
+   "w": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+   "syms": [],
+   "src": "The Economist — Finance",
+   "ts": "2026-12-20T15:56:00Z",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026"
   },
   {
    "h": "Les actions à surveiller du 21 au 25 décembre 2026",
@@ -2292,22 +2348,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dos-therapies-achete-des-actions-pour-50568-93CH-3742315"
   },
   {
-   "h": "Un directeur de Ceribell cède des actions pour 741.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:01:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-ceribell-cede-des-actions-pour-741000-93CH-3742314"
-  },
-  {
-   "h": "Le vice-président de Colony Bankcorp achète des actions pour 6.238$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:01:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-vicepresident-de-colony-bankcorp-achete-des-actions-pour-6238-93CH-3742313"
-  },
-  {
    "h": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
    "w": "Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
    "syms": [
@@ -2348,14 +2388,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-20T14:00:00Z",
    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-  },
-  {
-   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "w": "“I’m referring to banks and other institutions being cyber attacked.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-20T13:30:00Z",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
   },
   {
    "h": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
@@ -2408,14 +2440,6 @@
    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
   },
   {
-   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-20T13:00:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-  },
-  {
    "h": "Moderna’s surge shows hope in the cancer fight",
    "w": "New approaches are promising, but early detection and prevention matter too",
    "syms": [],
@@ -2464,6 +2488,32 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-20T12:00:01Z",
    "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T11:31:57.583596Z",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
+  },
+  {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T11:31:57.583596Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
+  },
+  {
+   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T11:31:57.583596Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
   },
   {
    "h": "OpenAI faces harsher demands from lenders as doubts about its future grow",
@@ -2556,14 +2606,6 @@
    "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut"
   },
   {
-   "h": "Bali must put limits on its tourism boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:08:38.462842Z",
-   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
-  },
-  {
    "h": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
    "w": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire.",
    "syms": [],
@@ -2586,22 +2628,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-20T08:41:59Z",
    "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T08:21:47.300195Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
-  },
-  {
-   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T08:21:47.300195Z",
-   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
   },
   {
    "h": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains »",
@@ -2768,22 +2794,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T12:00:00Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
-  },
-  {
-   "h": "Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités",
-   "w": "Les budgets de l’Etat et de la Sécurité sociale, qui ont été définitivement adoptés vendredi 18 décembre, prévoient une réduction importante des effectifs au ministère du travail mais aussi à France Travail. Les allocations-chômage, tout comme les indemnités de rupture conventionnelle, de licenciement, et les indemnités journalières pour les arrêts de travail vont être davantage taxées.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T11:30:10Z",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html"
-  },
-  {
-   "h": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-   "w": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T09:10:24Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
   },
   {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -3034,14 +3044,6 @@
    "src": "ECB — press releases",
    "ts": "2026-12-10T07:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
-  },
-  {
-   "h": "Do blacklisted Russian firms still channel a vital alloy to America?",
-   "w": "China may not be the only risky source of strategic metals",
-   "syms": [],
-   "src": "The Economist — Finance",
-   "ts": "2026-12-09T22:23:54Z",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america"
   }
  ],
  "summary": {
