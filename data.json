@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:32:32.293691Z",
+ "generated_at": "2026-12-20T13:25:22.992075Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46529.4219,
+   "p": 47183.6406,
    "prev": 47046.8398,
-   "chg": -517.418,
-   "pct": -1.1,
+   "chg": 136.8008,
+   "pct": 0.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T12:32:32.293691Z",
+   "ts": "2026-12-20T13:25:22.992075Z",
    "open": 47038.0664,
    "lo": 46272.1719,
-   "hi": 47038.0664,
-   "vol": 13365580800,
+   "hi": 47361.457,
+   "vol": 13818737664,
    "h": [
     59959.48,
     59535.66,
@@ -830,7 +830,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46529.42
+    47183.64
    ]
   }
  },
@@ -2207,12 +2207,136 @@
  ],
  "news": [
   {
+   "h": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
+   "w": "La journée de mobilisation contre la vie chère, samedi, a connu une affluence réduite et s’est déroulée globalement dans le calme. Des incidents ont été constatés dans plusieurs villes, mais loin des scènes de dégradations et de pillages du 17 octobre.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T13:10:07Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html"
+  },
+  {
+   "h": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "w": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T13:08:38Z",
+   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+  },
+  {
+   "h": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+   "w": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T13:04:02Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
+  },
+  {
+   "h": "Un dirigeant de Mitek Systems cède des actions pour 306.510$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T13:02:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-mitek-systems-cede-des-actions-pour-306510-93CH-3742291"
+  },
+  {
+   "h": "Une dirigeante de Paylocity vend des actions pour 416.652$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T13:02:00Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-dirigeante-de-paylocity-vend-des-actions-pour-416652-93CH-3742290"
+  },
+  {
+   "h": "Running shoes are booming. Wall Street isn't sold",
+   "w": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "syms": [
+    "SPX"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T13:00:01Z",
+   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html"
+  },
+  {
+   "h": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+   "w": "As AI toys face bans over privacy and safety issues, childhood development experts raise another red flag: how the products could replace human interaction.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T13:00:01Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html"
+  },
+  {
+   "h": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+   "w": "Contrarian analysts continue to believe the market’s trend is down",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-20T13:00:00Z",
+   "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories"
+  },
+  {
+   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-20T13:00:00Z",
+   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Un directeur d’Universal Electronics vend des actions pour 172.375$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T12:46:42Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-duniversal-electronics-vend-des-actions-pour-172375-93CH-3742289"
+  },
+  {
+   "h": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+   "w": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+   "syms": [
+    "SPX"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T12:45:45Z",
+   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
+  },
+  {
+   "h": "Un administrateur de DocGo achète des actions pour 28.500$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T12:32:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-docgo-achete-des-actions-pour-28500-93CH-3742286"
+  },
+  {
+   "h": "Le PDG de Live Oak Bancshares cède 562.356$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T12:32:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-live-oak-bancshares-cede-562356-dactions-ordinaires-93CH-3742287"
+  },
+  {
+   "h": "Le directeur des opérations de Hims & Hers vend des actions pour 124.895$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T12:32:02Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-operations-de-hims--hers-vend-des-actions-pour-124895-93CH-3742285"
+  },
+  {
    "h": "New Berkshire buys push its Delta stake above 10%",
    "w": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-20T12:30:21Z",
    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+  },
+  {
+   "h": "Le président de CarGurus cède des actions pour 326.100$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T12:16:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-cargurus-cede-des-actions-pour-326100-93CH-3742284"
   },
   {
    "h": "Le co-directeur des opérations d’Alexandria Real Estate vend des actions pour 509.727$",
@@ -2234,7 +2358,7 @@
    "h": "The economics of Manchester United’s decline",
    "w": "The fall of a footballing giant reveals the costs of a broken production function",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Global economy",
    "ts": "2026-12-20T12:00:01Z",
    "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
   },
@@ -2255,68 +2379,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-lakeland-financial-achete-pour-519600-dactions-93CH-3742281"
   },
   {
-   "h": "Beam Therapeutics bondit de 63% après le signal sous-évalué d’InvestingPro",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T11:12:36Z",
-   "url": "https://fr.investing.com/news/investment-ideas/beam-therapeutics-bondit-de-63-apres-le-signal-sousevalue-dinvestingpro-93CH-3742280"
-  },
-  {
-   "h": "La Juste Valeur d’InvestingPro avait prédit la chute de 46% de Celcuity 11 mois à l’avance",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T11:04:13Z",
-   "url": "https://fr.investing.com/news/investment-ideas/la-juste-valeur-dinvestingpro-avait-predit-la-chute-de-46-de-celcuity-11-mois-a-lavance-93CH-3742278"
-  },
-  {
-   "h": "Un outil de piratage chinois dopé à l’IA déclenche une vague d’attaques contre les banques mondiales",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T11:01:29Z",
-   "url": "https://fr.investing.com/news/stock-market-news/un-outil-de-piratage-chinois-alimente-par-lia-cible-les-banques-mondiales-3742277"
-  },
-  {
    "h": "OpenAI faces harsher demands from lenders as doubts about its future grow",
    "w": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-20T11:00:01Z",
    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Un administrateur de QuickLogic vend des actions pour 14.120$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T10:31:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-quicklogic-vend-des-actions-pour-14120-93CH-3742275"
-  },
-  {
-   "h": "Le Sénat américain bloque le budget défense de 1.150 milliards $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T10:25:23Z",
-   "url": "https://fr.investing.com/news/economy-news/le-senat-americain-bloque-le-budget-defense-de-1150-milliards--3742274"
-  },
-  {
-   "h": "Un directeur du BlackRock MuniYield Quality Fund vend pour 8.210$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T10:16:16Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-du-blackrock-muniyield-quality-fund-vend-pour-8210-dactions-93CH-3742273"
-  },
-  {
-   "h": "Le PDG d’Amtech Systems achète pour 30.000$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T09:46:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-damtech-systems-achete-pour-30000-dactions-93CH-3742272"
   },
   {
    "h": "Iran bans sale of GTA 6 over violence and nudity",
@@ -2357,6 +2425,32 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T08:00:07Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/en-instrumentalisant-la-peur-d-une-crise-de-la-dette-les-rentiers-reclament-et-obtiennent-un-rendement-plus-eleve-sur-les-titres-souverains_6823717_3232.html"
+  },
+  {
+   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T07:25:22.992075Z",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
+  },
+  {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T07:25:22.992075Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
+  },
+  {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T07:25:22.992075Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
   },
   {
    "h": "A slow cruise up the Mekong through Laos",
@@ -2507,30 +2601,6 @@
    "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1"
   },
   {
-   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T04:51:45.706967Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
-  },
-  {
-   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T04:51:45.706967Z",
-   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
-  },
-  {
-   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T04:51:45.706967Z",
-   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
-  },
-  {
    "h": "I asked an AI bot to make my phone calls. Here's what happened",
    "w": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
    "syms": [],
@@ -2553,14 +2623,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-19T22:00:00Z",
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T22:00:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2629,14 +2691,6 @@
    "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories"
   },
   {
-   "h": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-   "w": "How to prepare your kids for those pervasive consumer installment loans.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-19T15:00:00Z",
-   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories"
-  },
-  {
    "h": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
    "w": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
    "syms": [],
@@ -2651,14 +2705,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-19T14:30:01Z",
    "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html"
-  },
-  {
-   "h": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "w": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T13:10:02Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html"
   },
   {
    "h": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
@@ -2727,30 +2773,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
   },
   {
-   "h": "L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France",
-   "w": "« En faisant entrer l’Etat fédéral au capital de KNDS, nous assurons les capacités de défense de l’Allemagne sur le plan stratégique », a salué la ministre de l’économie, Katherina Reiche.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T08:40:24Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html"
-  },
-  {
-   "h": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "w": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T06:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
-  },
-  {
-   "h": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "w": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T04:28:46Z",
-   "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-  },
-  {
    "h": "Jim Cramer’s guide to investing: two lessons every investor should learn",
    "w": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
    "syms": [
@@ -2759,24 +2781,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-18T23:14:06Z",
    "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html"
-  },
-  {
-   "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "w": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-   "syms": [
-    "NDX"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T22:13:40Z",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-  },
-  {
-   "h": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "w": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-18T21:27:34Z",
-   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
   },
   {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
