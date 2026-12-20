@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:07:16.916553Z",
+ "generated_at": "2026-12-20T00:58:05.343632Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -662,8 +662,8 @@
    "prev": 106.05,
    "chg": 0.391,
    "pct": 0.37,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 106.05,
    "lo": 105.81,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 46894.3008,
+   "p": 46930.0117,
    "prev": 45702.8281,
-   "chg": 1191.4727,
-   "pct": 2.61,
+   "chg": 1227.1836,
+   "pct": 2.69,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T00:07:16.916553Z",
+   "ts": "2026-12-20T00:58:05.343632Z",
    "open": 47038.0664,
-   "lo": 46880.3477,
+   "lo": 46840.8711,
    "hi": 47038.0664,
-   "vol": 18015481856,
+   "vol": 17309462528,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    46894.3
+    46930.01
    ]
   }
  },
@@ -2211,6 +2211,14 @@
  ],
  "news": [
   {
+   "h": "La tempête parfaite de la Technologie n’est pas terminée : Yorkville mise sur l’IA",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:55:00Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-tempete-parfaite-de-la-tech-nest-pas-terminee--yorkville-mise-sur-lia-3742215"
+  },
+  {
    "h": "Un dirigeant de Sezzle cède des actions pour 88.635$",
    "w": "",
    "syms": [],
@@ -2291,14 +2299,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-wyndham-hotels-vend-des-actions-pour-144-million--93CH-3742204"
   },
   {
-   "h": "Le VP de Kinder Morgan Michael Garthwaite cède des actions pour 48k$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T22:46:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-vp-de-kinder-morgan-michael-garthwaite-cede-des-actions-pour-48k-93CH-3742203"
-  },
-  {
    "h": "Vance booed by Republican activists as 2028 shadow campaign heats up",
    "w": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
    "syms": [],
@@ -2355,6 +2355,46 @@
    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
+   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:58:05.343632Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
+  },
+  {
+   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:58:05.343632Z",
+   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
+  },
+  {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:58:05.343632Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
+  },
+  {
+   "h": "Myanmar's mushrooming private schools face tighter regulations",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:58:05.343632Z",
+   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
+  },
+  {
+   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:58:05.343632Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
+  },
+  {
    "h": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "w": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
    "syms": [
@@ -2371,22 +2411,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T18:07:16.916553Z",
    "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
-  },
-  {
-   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T18:07:16.916553Z",
-   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
-  },
-  {
-   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T18:07:16.916553Z",
-   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
   },
   {
    "h": "A slow cruise up the Mekong through Laos",
@@ -2437,35 +2461,11 @@
    "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
   },
   {
-   "h": "Bali must put limits on its tourism boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:55:05.699807Z",
-   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
-  },
-  {
-   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:55:05.699807Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
-  },
-  {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:55:05.699807Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
-  },
-  {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
-   "w": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grandes banques du pays, au motif qu’en posséder un dans son domicile porte chance et profite aux finances des foyers.",
+   "w": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux finances du foyer.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-19T16:00:16Z",
+   "ts": "2026-12-19T16:00:12Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
   },
   {
