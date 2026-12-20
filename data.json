@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T17:31:57.583596Z",
+ "generated_at": "2026-12-20T18:17:40.117989Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
    "prev": 137.77,
    "chg": 3.45,
    "pct": 2.5,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (NVDA)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (NVDA) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 137.69,
    "lo": 134.57,
@@ -554,8 +554,8 @@
    "prev": 1.0672,
    "chg": -0.0,
    "pct": -0.0,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (EURUSD=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.0669,
    "lo": 1.0669,
@@ -658,10 +658,10 @@
    ]
   },
   "DXY": {
-   "p": 106.441,
+   "p": 106.292,
    "prev": 106.05,
-   "chg": 0.391,
-   "pct": 0.37,
+   "chg": 0.242,
+   "pct": 0.23,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-18T22:00:00Z",
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46792.8086,
+   "p": 46700.7891,
    "prev": 47046.8398,
-   "chg": -254.0312,
-   "pct": -0.54,
+   "chg": -346.0508,
+   "pct": -0.74,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T17:31:57.583596Z",
+   "ts": "2026-12-20T18:17:40.117989Z",
    "open": 47038.0664,
    "lo": 46065.4805,
    "hi": 47361.457,
-   "vol": 15668165632,
+   "vol": 15352076288,
    "h": [
     59959.48,
     59535.66,
@@ -830,7 +830,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46792.81
+    46699.23
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.681,
+   "fpe": 18.6624,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1101,9 +1101,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 56.1566,
+   "fpe": 52.8403,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1223,9 +1223,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1554738315264,
-   "fpe": 181.6775,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.5824,
+   "eps": 0.95,
+   "feps": 2.1543,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1253,7 +1253,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.0333
+   "pe_ns": 414.0316
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1499,7 +1499,7 @@
    "earnEnd": 1805918400,
    "earnEst": true,
    "exDiv": 1791936000,
-   "divDate": 1793232000,
+   "divDate": 1799798400,
    "lastDiv": 0.15,
    "trailDiv": 0.6
   },
@@ -1510,10 +1510,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 46.3042,
-   "fpe": 37.7416,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.1232,
+   "fpe": 37.7226,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1545,7 +1545,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1596,9 +1596,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.0715,
+   "fpe": 29.1285,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1635,10 +1635,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 798311514112,
-   "pe": 34.7573,
-   "fpe": 24.9939,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.3944,
+   "fpe": 24.9676,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1855,9 +1855,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5775,
+   "fpe": 17.5838,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1897,9 +1897,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.3406,
+   "fpe": 12.1579,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1940,9 +1940,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 461976829952,
-   "pe": 46.5156,
+   "pe": 47.4918,
    "fpe": 41.534,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1975,7 +1975,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1984,10 +1984,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 134.3816,
-   "fpe": 79.5978,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 137.0873,
+   "fpe": 80.2625,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2111,7 +2111,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11268471808,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2154,13 +2154,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.8623,
-   "shares": 572600000,
-   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2212,6 +2207,48 @@
  ],
  "news": [
   {
+   "h": "Burnham orders inquiry to find source of briefing against King Charles",
+   "w": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-20T18:13:01Z",
+   "url": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1"
+  },
+  {
+   "h": "La directrice des ressources humaines de Deere vend des actions pour 68.036$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:02:10Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-des-ressources-humaines-de-deere-vend-des-actions-pour-68036-93CH-3742328"
+  },
+  {
+   "h": "China’s AI industry is in a dark mood",
+   "w": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-20T18:00:01Z",
+   "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "w": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T17:39:54Z",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+  },
+  {
+   "h": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+   "w": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires ancestraux. Une étude de L’Atelier parisien d’urbanisme recompose de façon inédite la structure du financement et suggère des pistes d’évolution.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T17:30:04Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html"
+  },
+  {
    "h": "La circulation du RER B restera « fortement perturbée » dans les prochains jours après un incendie à Massy-Palaiseau",
    "w": "Des bus de substitution sont mis en place entre Bourg-la-Reine et Orsay-Ville. La RATP conseille aux usagers de privilégier le télétravail ou de reporter leurs déplacements.",
    "syms": [],
@@ -2221,7 +2258,7 @@
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "w": "“I’m referring to banks and other institutions being cyber attacked.”",
+   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-20T17:05:00Z",
@@ -2340,14 +2377,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-culp-achete-pour-17800-dactions-de-la-societe-93CH-3742316"
   },
   {
-   "h": "Un administrateur d’OS Therapies achète des actions pour 50.568$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:16:33Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-dos-therapies-achete-des-actions-pour-50568-93CH-3742315"
-  },
-  {
    "h": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
    "w": "Within the S&amp;P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
    "syms": [
@@ -2414,6 +2443,14 @@
    "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
   },
   {
+   "h": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+   "w": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T13:04:02Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
+  },
+  {
    "h": "Running shoes are booming. Wall Street isn't sold",
    "w": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
    "syms": [
@@ -2472,6 +2509,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T12:30:21Z",
    "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html"
+  },
+  {
+   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T12:17:40.117989Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
+  },
+  {
+   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T12:17:40.117989Z",
+   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
+  },
+  {
+   "h": "Bali must put limits on its tourism boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T12:17:40.117989Z",
+   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
   },
   {
    "h": "Is the tech sell-off over?",
@@ -2580,46 +2641,12 @@
    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
-   "w": "",
-   "syms": [
-    "N225"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:08:38.462842Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll"
-  },
-  {
-   "h": "Taiwan's diplomatic scene bustles despite international exclusion",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:08:38.462842Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion"
-  },
-  {
-   "h": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:08:38.462842Z",
-   "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut"
-  },
-  {
    "h": "« La crise grecque de 2010 n’a strictement rien à voir avec la situation économique de la France »",
    "w": "Le professeur d’économie Bertrand Roudaut déplore, dans une tribune au « Monde », les comparaisons entre les exemples français et grec et fustige les candidats à l’élection présidentielle qui se présentent en père la rigueur en espérant se donner un gage de sérieux budgétaire.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T09:00:09Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/la-crise-grecque-de-2010-n-a-strictement-rien-a-voir-avec-la-situation-economique-de-la-france_6823724_3232.html"
-  },
-  {
-   "h": "Burnham seeks to heal rift with King over House of Lords abolition",
-   "w": "Prime minister says unauthorised briefings against monarch, who has aired concerns over proposal, must ‘stop immediately’",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T08:57:31Z",
-   "url": "https://www.ft.com/content/5fbc4104-a691-45ed-ae7e-5d66e549d841?syn-25a6b1a6=1"
   },
   {
    "h": "Dozens injured in Israel as anti-government protests turn violent",
@@ -2682,14 +2709,6 @@
    "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1"
   },
   {
-   "h": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
-   "w": "An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/792291d3-82b2-4286-82ef-129d3ff0767f?syn-25a6b1a6=1"
-  },
-  {
    "h": "I asked an AI bot to make my phone calls. Here's what happened",
    "w": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
    "syms": [],
@@ -2730,16 +2749,6 @@
    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories"
   },
   {
-   "h": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-   "w": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-   "syms": [
-    "SPX"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T18:19:58Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-  },
-  {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
    "w": "Comme chaque année, les Sud-Coréens s’arrachent les calendriers offerts dans les agences des cinq plus grands établissements du pays, au motif qu’en posséder un dans son domicile profite aux finances du foyer.",
    "syms": [],
@@ -2772,28 +2781,12 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html"
   },
   {
-   "h": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-   "w": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T13:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
-  },
-  {
    "h": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
    "w": "« La machine “Frontières” » (2/2). Ventes d’actions au groupe Bolloré, dons défiscalisés, passages sur CNews facturés, diversification de ses activités commerciales : l’ambitieux multientrepreneur d’extrême droite sait mettre à profit ses sociétés pour récolter de l’argent, souvent en échange d’actions d’influence et de propagande électorale.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T12:39:27Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html"
-  },
-  {
-   "h": "Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine",
-   "w": "Le géant de l’aéronautique européen, qui doit construire 9 436 avions dans les dix prochaines années, étend ses capacités et veut bâtir une nouvelle usine à Cornebarrieu, baptisée « Saint-Eloi du futur ».",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T12:00:00Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html"
   },
   {
    "h": "We have never seen this many cyber-attacks. This is why they're happening",
