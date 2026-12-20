@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:44:12.935404Z",
+ "generated_at": "2026-12-20T04:24:14.224345Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 46388.5391,
+   "p": 46419.8906,
    "prev": 45702.8281,
-   "chg": 685.7109,
-   "pct": 1.5,
+   "chg": 717.0625,
+   "pct": 1.57,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T03:44:12.935404Z",
+   "ts": "2026-12-20T04:24:14.224345Z",
    "open": 47038.0664,
    "lo": 46272.1719,
    "hi": 47038.0664,
-   "vol": 14941337600,
+   "vol": 15133599744,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    46388.54
+    46419.89
    ]
   }
  },
@@ -1165,7 +1165,7 @@
    "cash": 247142006784,
    "debt": 360191000576,
    "fcf": 343484628992,
-   "w52lo": 23.29,
+   "w52lo": 0.0,
    "w52hi": 27.96,
    "evEbitda": 7.388,
    "earnTs": 1793707200,
@@ -2211,6 +2211,46 @@
  ],
  "news": [
   {
+   "h": "Le PDG de Marvell Technology vend des actions pour 1,14 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T04:02:20Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-marvell-technology-vend-des-actions-pour-114-m-93CH-3742241"
+  },
+  {
+   "h": "Un administrateur de RBC Bearings cède des actions pour 2,08M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T04:02:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-rbc-bearings-cede-des-actions-pour-208m-93CH-3742240"
+  },
+  {
+   "h": "Le département australien des Affaires intérieures victime d’une cyberattaque",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T03:56:17Z",
+   "url": "https://fr.investing.com/news/economy-news/le-departement-australien-des-affaires-interieures-victime-dune-cyberattaque-3742238"
+  },
+  {
+   "h": "La directrice comptable de Maplebear cède des actions pour 169.826$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T03:47:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-comptable-de-maplebear-cede-des-actions-pour-169826-93CH-3742237"
+  },
+  {
+   "h": "Un dirigeant de DexCom vend des actions pour 132.294$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T03:32:14Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dexcom-vend-des-actions-pour-132294-93CH-3742236"
+  },
+  {
    "h": "Un administrateur de Dorman Products cède des actions pour 365.707$",
    "w": "",
    "syms": [],
@@ -2251,54 +2291,36 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-blackstone-mortgage-trust-vend-des-actions-pour-11558-93CH-3742228"
   },
   {
-   "h": "Le directeur financier de ServiceTitan vend des actions pour 81.368$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T02:46:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-servicetitan-vend-des-actions-pour-81368-93CH-3742227"
-  },
-  {
-   "h": "La PDG d’AMD Lisa Su cède des actions pour 16,4 millions de dollars",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T02:02:41Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-pdg-damd-lisa-su-cede-des-actions-pour-164-millions-de-dollars-93CH-3742224"
-  },
-  {
-   "h": "Un dirigeant d’IBEX cède des actions pour 170.400$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T02:01:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dibex-cede-des-actions-pour-170400-93CH-3742223"
-  },
-  {
-   "h": "Le directeur technique de Ceribell vend des actions pour 94.264$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T01:46:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-ceribell-vend-des-actions-pour-94264-93CH-3742220"
-  },
-  {
-   "h": "Wall Street mise sur un rebond des actions chinoises après un 2026 difficile",
-   "w": "",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T01:45:52Z",
-   "url": "https://fr.investing.com/news/stock-market-news/wall-street-mise-sur-un-rebond-des-actions-chinoises-apres-un-2026-difficile-3742221"
-  },
-  {
    "h": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "w": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-19T23:00:00Z",
    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T22:24:14.224345Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
+  },
+  {
+   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T22:24:14.224345Z",
+   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
+  },
+  {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T22:24:14.224345Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
   },
   {
    "h": "Vance booed by Republican activists as 2028 shadow campaign heats up",
@@ -2405,14 +2427,6 @@
    "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
   },
   {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T20:20:48.785078Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "w": "“I cannot get my head around spending.”",
    "syms": [],
@@ -2427,22 +2441,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-19T20:00:00Z",
    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Bali must put limits on its tourism boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T19:41:59.469988Z",
-   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
-  },
-  {
-   "h": "Japan's defense strategy overhaul a 'step in right direction': Pentagon official",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T19:41:59.469988Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
   },
   {
    "h": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
