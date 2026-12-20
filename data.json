@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:02:23.396044Z",
+ "generated_at": "2026-12-20T22:48:15.608937Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -559,7 +559,7 @@
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.0669,
    "lo": 1.0669,
-   "hi": 1.0669,
+   "hi": 1.0683,
    "h": [
     1.096972,
     1.097153,
@@ -582,7 +582,7 @@
     1.075963,
     1.067168,
     1.073065,
-    1.066894
+    1.067464
    ]
   },
   "USDJPY": {
@@ -594,8 +594,8 @@
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-18T22:00:00Z",
    "open": 161.697,
-   "lo": 161.697,
-   "hi": 161.709,
+   "lo": 161.476,
+   "hi": 161.723,
    "h": [
     159.71,
     158.93,
@@ -630,8 +630,8 @@
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-18T22:30:00Z",
    "open": 1.2772,
-   "lo": 1.2772,
-   "hi": 1.2782,
+   "lo": 1.2768,
+   "hi": 1.2783,
    "h": [
     1.308644,
     1.309466,
@@ -654,20 +654,20 @@
     1.28406,
     1.276047,
     1.27923,
-    1.278233
+    1.277531
    ]
   },
   "DXY": {
    "p": 106.441,
-   "prev": 106.05,
-   "chg": 0.391,
-   "pct": 0.37,
-   "st": "EOD",
+   "prev": 106.29,
+   "chg": 0.151,
+   "pct": 0.14,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-18T22:00:00Z",
-   "open": 106.05,
-   "lo": 105.81,
-   "hi": 106.47,
+   "ts": "2026-12-20T22:15:00Z",
+   "open": 106.441,
+   "lo": 105.812,
+   "hi": 106.474,
    "h": [
     103.81,
     104.32,
@@ -688,7 +688,8 @@
     105.72,
     106.62,
     106.05,
-    106.29
+    106.29,
+    106.44
    ]
   },
   "XAU": {
@@ -797,17 +798,17 @@
    ]
   },
   "BTC": {
-   "p": 46411.0195,
+   "p": 45731.9102,
    "prev": 47046.8398,
-   "chg": -635.8203,
-   "pct": -1.35,
+   "chg": -1314.9297,
+   "pct": -2.79,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T22:02:23.396044Z",
+   "ts": "2026-12-20T22:48:15.608937Z",
    "open": 47038.0664,
-   "lo": 46065.4805,
+   "lo": 45820.1367,
    "hi": 47361.457,
-   "vol": 15213413376,
+   "vol": 15469445120,
    "h": [
     59959.48,
     59535.66,
@@ -830,7 +831,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46411.02
+    45731.91
    ]
   }
  },
@@ -2207,12 +2208,28 @@
  ],
  "news": [
   {
-   "h": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+   "h": "SpaceX aborts Starship test flight due to fuel leak",
    "w": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-20T21:30:01Z",
+   "ts": "2026-12-20T22:39:30Z",
    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+  },
+  {
+   "h": "Le directeur financier de Pagaya vend des actions d’une valeur de 8.904$ pour couvrir ses impôts",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:16:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-pagaya-vend-des-actions-dune-valeur-de-8904-pour-couvrir-ses-impots-93CH-3742344"
+  },
+  {
+   "h": "FirstFT: OpenAI faces harsher demands from lenders",
+   "w": "Also in today’s newsletter: US intelligence points to Russia in deadly Serbian blast and Hizbollah’s show of strength in central Beirut",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T21:59:56Z",
+   "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1"
   },
   {
    "h": "L’épargne-retraite américaine manque de diversification, selon Apollo",
@@ -2221,6 +2238,14 @@
    "src": "Investing.com France",
    "ts": "2026-12-20T20:48:15Z",
    "url": "https://fr.investing.com/news/economy-news/lepargneretraite-americaine-manque-de-diversification-selon-apollo-3742338"
+  },
+  {
+   "h": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+   "w": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T20:30:37Z",
+   "url": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1"
   },
   {
    "h": "Perspectives internet 2027 : thèmes clés et actions à surveiller",
@@ -2353,14 +2378,6 @@
    "url": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1"
   },
   {
-   "h": "La directrice des ressources humaines de Deere vend des actions pour 68.036$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:02:10Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-des-ressources-humaines-de-deere-vend-des-actions-pour-68036-93CH-3742328"
-  },
-  {
    "h": "China’s AI industry is in a dark mood",
    "w": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
    "syms": [],
@@ -2407,6 +2424,32 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T17:00:02Z",
    "url": "https://www.lemonde.fr/m-styles/article/2026/12/20/a-175-ans-la-maison-bouvet-ladubay-continue-de-buller_6823769_4497319.html"
+  },
+  {
+   "h": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
+   "w": "",
+   "syms": [
+    "N225"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T16:48:15.608937Z",
+   "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll"
+  },
+  {
+   "h": "Taiwan's diplomatic scene bustles despite international exclusion",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T16:48:15.608937Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion"
+  },
+  {
+   "h": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T16:48:15.608937Z",
+   "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut"
   },
   {
    "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2559,30 +2602,6 @@
    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
   },
   {
-   "h": "2 Hotel Keihan properties in Japan join Hyatt's network",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T13:41:54.563763Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network"
-  },
-  {
-   "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T13:41:54.563763Z",
-   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
-  },
-  {
-   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T13:41:54.563763Z",
-   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
-  },
-  {
    "h": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "w": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
    "syms": [],
@@ -2657,22 +2676,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-20T12:00:01Z",
    "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The economics of Manchester United’s decline",
-   "w": "The fall of a footballing giant reveals the costs of a broken production function",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-20T12:00:01Z",
-   "url": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1"
-  },
-  {
-   "h": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-   "w": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-20T11:00:01Z",
-   "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
   },
   {
    "h": "Iran bans sale of GTA 6 over violence and nudity",
