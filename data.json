@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:20:48.785078Z",
+ "generated_at": "2026-12-20T03:03:47.204507Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -114,8 +114,8 @@
    "prev": 27406.2891,
    "chg": 420.4707,
    "pct": 1.53,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-18T21:00:00Z",
    "open": 27336.3691,
    "lo": 27245.5293,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 46685.0781,
+   "p": 46375.0195,
    "prev": 45702.8281,
-   "chg": 982.25,
-   "pct": 2.15,
+   "chg": 672.1914,
+   "pct": 1.47,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T02:20:48.785078Z",
+   "ts": "2026-12-20T03:03:47.204507Z",
    "open": 47038.0664,
-   "lo": 46689.3008,
+   "lo": 46576.7422,
    "hi": 47038.0664,
-   "vol": 15107775488,
+   "vol": 15023180800,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    46685.08
+    46375.02
    ]
   }
  },
@@ -2211,6 +2211,14 @@
  ],
  "news": [
   {
+   "h": "Le directeur financier de ServiceTitan vend des actions pour 81.368$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T02:46:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-servicetitan-vend-des-actions-pour-81368-93CH-3742227"
+  },
+  {
    "h": "La PDG d’AMD Lisa Su cède des actions pour 16,4 millions de dollars",
    "w": "",
    "syms": [],
@@ -2285,14 +2293,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-7015-93CH-3742213"
   },
   {
-   "h": "Le directeur financier de TFS Financial vend des actions pour 115.218$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T23:32:03Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-tfs-financial-vend-des-actions-pour-115218-93CH-3742212"
-  },
-  {
    "h": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "w": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "syms": [],
@@ -2331,6 +2331,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-19T21:30:00Z",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "A slow cruise up the Mekong through Laos",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T21:03:47.204507Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
+  },
+  {
+   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T21:03:47.204507Z",
+   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
+  },
+  {
+   "h": "Trump hints at possible meeting with North Korea's Kim next year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T21:03:47.204507Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
   },
   {
    "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
@@ -2429,22 +2453,6 @@
    "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
   },
   {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T18:58:05.343632Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T18:58:05.343632Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
-  },
-  {
    "h": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "w": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
    "syms": [
@@ -2453,14 +2461,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-19T18:19:58Z",
    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-  },
-  {
-   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T18:07:16.916553Z",
-   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
   },
   {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
