@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:45:55.215611Z",
+ "generated_at": "2026-12-20T00:07:16.916553Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -662,8 +662,8 @@
    "prev": 106.05,
    "chg": 0.391,
    "pct": 0.37,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
    "ts": "2026-12-18T22:00:00Z",
    "open": 106.05,
    "lo": 105.81,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47049.0703,
+   "p": 46894.3008,
    "prev": 45702.8281,
-   "chg": 1346.2422,
-   "pct": 2.95,
+   "chg": 1191.4727,
+   "pct": 2.61,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-19T23:45:55.215611Z",
-   "open": 45702.7305,
-   "lo": 45702.7305,
-   "hi": 47388.9883,
-   "vol": 18380236800,
+   "ts": "2026-12-20T00:07:16.916553Z",
+   "open": 47038.0664,
+   "lo": 46880.3477,
+   "hi": 47038.0664,
+   "vol": 18015481856,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47049.07
+    46894.3
    ]
   }
  },
@@ -2211,6 +2211,30 @@
  ],
  "news": [
   {
+   "h": "Un dirigeant de Sezzle cède des actions pour 88.635$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:46:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-sezzle-cede-des-actions-pour-88635-93CH-3742214"
+  },
+  {
+   "h": "Un dirigeant de Beta Bionics cède des actions pour 7.015$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:32:08Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-7015-93CH-3742213"
+  },
+  {
+   "h": "Le directeur financier de TFS Financial vend des actions pour 115.218$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-19T23:32:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-tfs-financial-vend-des-actions-pour-115218-93CH-3742212"
+  },
+  {
    "h": "Un dirigeant de Beta Bionics cède des actions pour 619.639$",
    "w": "",
    "syms": [],
@@ -2273,30 +2297,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-19T22:46:53Z",
    "url": "https://fr.investing.com/news/insider-trading-news/le-vp-de-kinder-morgan-michael-garthwaite-cede-des-actions-pour-48k-93CH-3742203"
-  },
-  {
-   "h": "Pourquoi 2027 est ce qui compte vraiment pour l’action Airbus",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T22:40:32Z",
-   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-2027-est-ce-qui-compte-vraiment-pour-laction-airbus-3742207"
-  },
-  {
-   "h": "Le PDG d’ANI Pharmaceuticals vend des actions pour 385.230$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T22:16:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dani-pharmaceuticals-vend-des-actions-pour-385230-93CH-3742202"
-  },
-  {
-   "h": "Le PDG de General American Investors achète pour 7.424$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T22:16:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-general-american-investors-achete-pour-7424-dactions-ordinaires-93CH-3742201"
   },
   {
    "h": "Vance booed by Republican activists as 2028 shadow campaign heats up",
@@ -2363,6 +2363,30 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-19T18:19:58Z",
    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+  },
+  {
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:07:16.916553Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
+  },
+  {
+   "h": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:07:16.916553Z",
+   "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
+  },
+  {
+   "h": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T18:07:16.916553Z",
+   "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
   },
   {
    "h": "A slow cruise up the Mekong through Laos",
@@ -2435,30 +2459,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T16:55:05.699807Z",
    "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
-  },
-  {
-   "h": "Kashmir's iconic chinar trees threatened by development boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:20:28.443535Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
-  },
-  {
-   "h": "Myanmar's mushrooming private schools face tighter regulations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:20:28.443535Z",
-   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
-  },
-  {
-   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T16:20:28.443535Z",
-   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
   },
   {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
