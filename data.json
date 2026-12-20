@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T18:17:40.117989Z",
+ "generated_at": "2026-12-20T19:05:48.340650Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
    "prev": 137.77,
    "chg": 3.45,
    "pct": 2.5,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (NVDA) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (NVDA)",
    "ts": "2026-12-18T21:00:00Z",
    "open": 137.69,
    "lo": 134.57,
@@ -658,10 +658,10 @@
    ]
   },
   "DXY": {
-   "p": 106.292,
+   "p": 106.441,
    "prev": 106.05,
-   "chg": 0.242,
-   "pct": 0.23,
+   "chg": 0.391,
+   "pct": 0.37,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-18T22:00:00Z",
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 46700.7891,
+   "p": 46817.7812,
    "prev": 47046.8398,
-   "chg": -346.0508,
-   "pct": -0.74,
+   "chg": -229.0586,
+   "pct": -0.49,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T18:17:40.117989Z",
+   "ts": "2026-12-20T19:05:48.340650Z",
    "open": 47038.0664,
    "lo": 46065.4805,
    "hi": 47361.457,
-   "vol": 15352076288,
+   "vol": 15249026048,
    "h": [
     59959.48,
     59535.66,
@@ -830,7 +830,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46699.23
+    46817.79
    ]
   }
  },
@@ -2207,6 +2207,86 @@
  ],
  "news": [
   {
+   "h": "Le directeur d’USCB Financial, Howard Feinglass, achète pour 8.540$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:47:15Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-duscb-financial-howard-feinglass-achete-pour-8540-dactions-93CH-3742334"
+  },
+  {
+   "h": "Un administrateur de CrossAmerica achète pour 15.280$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:46:51Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-crossamerica-achete-pour-15280-dactions-93CH-3742333"
+  },
+  {
+   "h": "Robert Wolf achète 45.660$ de parts du fonds First Trust",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:46:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/robert-wolf-achete-45660-de-parts-du-fonds-first-trust-93CH-3742332"
+  },
+  {
+   "h": "Le PDG de LifeMD, Justin Schreiber, achète pour 113.520$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:31:51Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-lifemd-justin-schreiber-achete-pour-113520-dactions-93CH-3742331"
+  },
+  {
+   "h": "La famille Teebank cède des actions Republic Bancorp pour 78,96M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:31:38Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-famille-teebank-cede-des-actions-republic-bancorp-pour-7896m-93CH-3742330"
+  },
+  {
+   "h": "US intelligence points to Russia in deadly Serbian blast",
+   "w": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-20T18:28:16Z",
+   "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Anthropic to block Claude from being used to pretrain new AI models",
+   "w": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T18:19:02Z",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "h": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+   "w": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T18:18:29Z",
+   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
+  },
+  {
+   "h": "Un directeur de BV Financial vend des actions pour 76.828$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T18:16:43Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-bv-financial-vend-des-actions-pour-76828-93CH-3742329"
+  },
+  {
+   "h": "Serbians to get a new president for Christmas",
+   "w": "Balkan election, early market closures, US and UK GDP updates",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-20T18:15:01Z",
+   "url": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1"
+  },
+  {
    "h": "Burnham orders inquiry to find source of briefing against King Charles",
    "w": "Prime minister attempts to heal rift between Number 10 and Buckingham Palace after monarch’s comments over House of Lords reform",
    "syms": [],
@@ -2226,9 +2306,17 @@
    "h": "China’s AI industry is in a dark mood",
    "w": "Setbacks severely dented the ability to keep pace with increasingly powerful American models",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Companies",
    "ts": "2026-12-20T18:00:01Z",
    "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Record numbers of people fly home for Christmas",
+   "w": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T18:00:01Z",
+   "url": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1"
   },
   {
    "h": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
@@ -2297,6 +2385,14 @@
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
   },
   {
+   "h": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
+   "w": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T16:30:02Z",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html"
+  },
+  {
    "h": "There are two affordability crises",
    "w": "Households can’t afford daily life and governments cannot afford to protect them",
    "syms": [],
@@ -2321,60 +2417,12 @@
    "url": "https://fr.investing.com/news/stock-market-news/les-actions-a-surveiller-du-21-au-25-decembre-2026-3742324"
   },
   {
-   "h": "Un vice-président de Nuveen Municipal High Income achète des parts du fonds",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:46:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-vicepresident-de-nuveen-municipal-high-income-achete-des-parts-du-fonds-93CH-3742323"
-  },
-  {
-   "h": "Un dirigeant de Nuveen Municipal High Income achète pour 41.900$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:46:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-nuveen-municipal-high-income-achete-pour-41900-dactions-93CH-3742322"
-  },
-  {
-   "h": "La directrice de Culp, Lynn D. Heatherton, achète pour 7.240$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:46:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-de-culp-lynn-d-heatherton-achete-pour-7240-dactions-93CH-3742321"
-  },
-  {
-   "h": "Un administrateur de Winchester Bancorp achète pour 12.995$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:46:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-winchester-bancorp-achete-pour-12995-dactions-93CH-3742320"
-  },
-  {
-   "h": "Une directrice d’USCB Financial achète près de 14.000$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:31:36Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-duscb-financial-achete-pres-de-14000-dactions-ordinaires-93CH-3742317"
-  },
-  {
    "h": "Crise du logement : « La médiocrité architecturale est le fruit d’un système où chacun se défausse sur l’autre »",
    "w": "Dans une tribune au « Monde », l’urbaniste François Tirot dénonce le renvoi de responsabilités entre élus, promoteurs et architectes face à la crise du logement, et esquisse des pistes pour une architecture plus qualitative.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T15:30:08Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html"
-  },
-  {
-   "h": "Le directeur financier de Culp achète pour 17.800$ d’actions de la société",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T15:16:47Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-culp-achete-pour-17800-dactions-de-la-societe-93CH-3742316"
   },
   {
    "h": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
@@ -2403,14 +2451,6 @@
    "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html"
   },
   {
-   "h": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
-   "w": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-20T14:00:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html"
-  },
-  {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "w": "“I cannot get my head around spending.”",
    "syms": [],
@@ -2435,20 +2475,30 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html"
   },
   {
-   "h": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "w": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-20T13:08:38Z",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+   "h": "Takaichi cabinet approval rating falls 2 points to 58%: Nikkei poll",
+   "w": "",
+   "syms": [
+    "N225"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T13:05:48.340650Z",
+   "url": "https://asia.nikkei.com/politics/takaichi-cabinet-approval-rating-falls-2-points-to-58-nikkei-poll"
   },
   {
-   "h": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-   "w": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+   "h": "Taiwan's diplomatic scene bustles despite international exclusion",
+   "w": "",
    "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-20T13:04:02Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T13:05:48.340650Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion"
+  },
+  {
+   "h": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T13:05:48.340650Z",
+   "url": "https://asia.nikkei.com/business/companies/japanese-ramen-chain-puts-chicken-bone-broth-on-menu-in-hopes-of-halal-debut"
   },
   {
    "h": "Running shoes are booming. Wall Street isn't sold",
@@ -2493,14 +2543,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T12:45:45Z",
    "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html"
-  },
-  {
-   "h": "US intelligence points to Russia in deadly Serbian blast",
-   "w": "Belgrade is reluctant to blame its traditional ally Moscow for explosion that killed 16 people ahead of presidential election",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T12:38:04Z",
-   "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1"
   },
   {
    "h": "New Berkshire buys push its Delta stake above 10%",
@@ -2609,30 +2651,6 @@
    "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
   },
   {
-   "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:42:50.437235Z",
-   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
-  },
-  {
-   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:42:50.437235Z",
-   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
-  },
-  {
-   "h": "Trump hints at possible meeting with North Korea's Kim next year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T09:42:50.437235Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
-  },
-  {
    "h": "Iran bans sale of GTA 6 over violence and nudity",
    "w": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
    "syms": [],
@@ -2689,24 +2707,6 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-20T05:00:11Z",
    "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1"
-  },
-  {
-   "h": "National Theatre should try on Wall Street’s methods as well as its money",
-   "w": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1"
-  },
-  {
-   "h": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-   "w": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1"
   },
   {
    "h": "I asked an AI bot to make my phone calls. Here's what happened",

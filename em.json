@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:24:47+00:00",
+ "generated_at": "2026-12-20T19:12:10+00:00",
  "disclaimer": "Personal project, not affiliated with Millennium. Desk data (notes, banks, scores, procedures) is fictional. Market data is real but delayed.",
  "currencies": {
   "BRL": {
@@ -2477,16 +2477,16 @@
   ]
  },
  "market": {
-  "generated_at": "2026-12-20T18:24:47+00:00",
+  "generated_at": "2026-12-20T19:12:10+00:00",
   "source": "Yahoo Finance (delayed)",
   "fx": [
    {
     "ccy": "BRL",
     "pair": "USDBRL",
-    "last": 5.6782,
-    "chg1d": 0.25,
-    "z": 0.26,
-    "chg1m": -4.3,
+    "last": 5.6522,
+    "chg1d": -0.2,
+    "z": -0.21,
+    "chg1m": -4.74,
     "vol1m": 16.7,
     "vol_pct": 74,
     "level": "normal",
@@ -2551,19 +2551,19 @@
      5.7812,
      5.7604,
      5.6638,
-     5.6782
+     5.6522
     ]
    },
    {
     "ccy": "MXN",
     "pair": "USDMXN",
-    "last": 20.108,
-    "chg1d": 0.92,
-    "z": 1.52,
-    "chg1m": 5.33,
+    "last": 20.1,
+    "chg1d": 0.88,
+    "z": 1.46,
+    "chg1m": 5.29,
     "vol1m": 9.3,
     "vol_pct": 53,
-    "level": "watch",
+    "level": "normal",
     "date": "2026-12-20",
     "spark": [
      17.972,
@@ -2625,7 +2625,7 @@
      19.9126,
      19.9853,
      19.9238,
-     20.108
+     20.1
     ]
    },
    {
@@ -2853,9 +2853,9 @@
    {
     "ccy": "TRY",
     "pair": "USDTRY",
-    "last": 51.4004,
+    "last": 51.4022,
     "chg1d": -0.01,
-    "z": -0.12,
+    "z": -0.08,
     "chg1m": 1.66,
     "vol1m": 1.8,
     "vol_pct": 70,
@@ -2921,17 +2921,17 @@
      51.2349,
      51.256,
      51.4065,
-     51.4004
+     51.4022
     ]
    },
    {
     "ccy": "PLN",
     "pair": "USDPLN",
-    "last": 4.1434,
-    "chg1d": 0.0,
-    "z": 0.01,
-    "chg1m": 2.5,
-    "vol1m": 10.5,
+    "last": 4.1428,
+    "chg1d": -0.01,
+    "z": -0.02,
+    "chg1m": 2.49,
+    "vol1m": 10.6,
     "vol_pct": 88,
     "level": "watch",
     "date": "2026-12-20",
@@ -2995,16 +2995,16 @@
      4.1424,
      4.1823,
      4.1432,
-     4.1434
+     4.1428
     ]
    },
    {
     "ccy": "HUF",
     "pair": "USDHUF",
-    "last": 342.72,
-    "chg1d": 0.62,
-    "z": 0.84,
-    "chg1m": 0.87,
+    "last": 342.69,
+    "chg1d": 0.61,
+    "z": 0.83,
+    "chg1m": 0.86,
     "vol1m": 8.5,
     "vol_pct": 13,
     "level": "normal",
@@ -3069,7 +3069,7 @@
      341.763,
      343.389,
      340.619,
-     342.72
+     342.69
     ]
    },
    {
@@ -3518,10 +3518,9 @@
    }
   ],
   "insights": [
-   "MXN weakened 0.92% vs USD today, a 1.5-sigma move vs its 1-year history.",
    "1-month volatility in the top 15% of the past year for: COP, CLP, PLN, ILS, IDR. Expect wider spreads.",
    "Largest 1-month move: MXN lost 5.3% vs USD.",
-   "8 of 14 EM currencies trade in a normal regime today."
+   "9 of 14 EM currencies trade in a normal regime today."
   ]
  },
  "holidays": [
