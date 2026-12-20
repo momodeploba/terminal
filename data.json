@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:48:15.608937Z",
+ "generated_at": "2026-12-20T23:23:24.142453Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -443,8 +443,8 @@
    "prev": 25175.5098,
    "chg": 289.3711,
    "pct": 1.15,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^GDAXI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^GDAXI) — last update failed",
    "ts": "2026-12-18T16:30:00Z",
    "open": 25159.4805,
    "lo": 25156.2891,
@@ -582,7 +582,7 @@
     1.075963,
     1.067168,
     1.073065,
-    1.067464
+    1.06735
    ]
   },
   "USDJPY": {
@@ -595,7 +595,7 @@
    "ts": "2026-12-18T22:00:00Z",
    "open": 161.697,
    "lo": 161.476,
-   "hi": 161.723,
+   "hi": 161.79,
    "h": [
     159.71,
     158.93,
@@ -618,7 +618,7 @@
     161.79,
     162.14,
     161.5,
-    161.71
+    161.78
    ]
   },
   "GBPUSD": {
@@ -654,20 +654,20 @@
     1.28406,
     1.276047,
     1.27923,
-    1.277531
+    1.277221
    ]
   },
   "DXY": {
-   "p": 106.441,
+   "p": 106.399,
    "prev": 106.29,
-   "chg": 0.151,
-   "pct": 0.14,
+   "chg": 0.109,
+   "pct": 0.1,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-20T22:15:00Z",
+   "ts": "2026-12-20T23:15:00Z",
    "open": 106.441,
-   "lo": 105.812,
-   "hi": 106.474,
+   "lo": 106.381,
+   "hi": 106.417,
    "h": [
     103.81,
     104.32,
@@ -689,21 +689,21 @@
     106.62,
     106.05,
     106.29,
-    106.44
+    106.4
    ]
   },
   "XAU": {
-   "p": 3677.8999,
-   "prev": 3734.6001,
-   "chg": -56.7002,
-   "pct": -1.52,
-   "st": "EOD",
+   "p": 3686.6001,
+   "prev": 3677.8999,
+   "chg": 8.7002,
+   "pct": 0.24,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-18T22:00:00Z",
-   "open": 3717.5,
-   "lo": 3644.2,
-   "hi": 3731.8,
-   "vol": 102037,
+   "ts": "2026-12-20T23:15:00Z",
+   "open": 3677.8999,
+   "lo": 3674.2,
+   "hi": 3686.8999,
+   "vol": 1456,
    "h": [
     3515.4,
     3651.4,
@@ -724,21 +724,22 @@
     3738.1,
     3638.8,
     3734.6,
-    3677.9
+    3677.9,
+    3686.6
    ]
   },
   "CL": {
-   "p": 80.69,
-   "prev": 81.51,
-   "chg": -0.82,
-   "pct": -1.01,
-   "st": "EOD",
+   "p": 81.0,
+   "prev": 81.25,
+   "chg": -0.25,
+   "pct": -0.31,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-18T22:00:00Z",
-   "open": 80.65,
-   "lo": 79.85,
-   "hi": 81.53,
-   "vol": 162714,
+   "ts": "2026-12-20T23:15:00Z",
+   "open": 81.26,
+   "lo": 80.91,
+   "hi": 81.26,
+   "vol": 750,
    "h": [
     83.98,
     80.17,
@@ -759,21 +760,22 @@
     76.08,
     78.34,
     81.51,
-    80.69
+    81.25,
+    81.0
    ]
   },
   "BRENT": {
-   "p": 87.8,
-   "prev": 89.66,
-   "chg": -1.86,
-   "pct": -2.07,
-   "st": "EOD",
+   "p": 88.13,
+   "prev": 90.02,
+   "chg": -1.89,
+   "pct": -2.1,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-18T22:00:00Z",
-   "open": 87.29,
-   "lo": 86.64,
-   "hi": 88.57,
-   "vol": 33201,
+   "ts": "2026-12-20T23:15:00Z",
+   "open": 88.43,
+   "lo": 88.09,
+   "hi": 88.5,
+   "vol": 95,
    "h": [
     92.57,
     89.37,
@@ -794,21 +796,22 @@
     83.17,
     86.18,
     89.66,
-    87.8
+    90.02,
+    88.13
    ]
   },
   "BTC": {
-   "p": 45731.9102,
+   "p": 46286.4297,
    "prev": 47046.8398,
-   "chg": -1314.9297,
-   "pct": -2.79,
+   "chg": -760.4102,
+   "pct": -1.62,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T22:48:15.608937Z",
+   "ts": "2026-12-20T23:23:24.142453Z",
    "open": 47038.0664,
-   "lo": 45820.1367,
+   "lo": 45879.4375,
    "hi": 47361.457,
-   "vol": 15469445120,
+   "vol": 16021921792,
    "h": [
     59959.48,
     59535.66,
@@ -831,7 +834,7 @@
     44772.54,
     45702.83,
     47046.84,
-    45731.91
+    46286.43
    ]
   }
  },
@@ -975,10 +978,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3472931946496,
-   "pe": 14.7514,
-   "fpe": 18.3349,
-   "eps": 19.15,
-   "feps": 15.4072,
+   "pe": 14.6141,
+   "fpe": 18.3454,
+   "eps": 19.33,
+   "feps": 15.3984,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -2208,12 +2211,68 @@
  ],
  "news": [
   {
+   "h": "Le PDG d’Atlanta Braves Holdings cède des actions pour 331.486$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:02:32Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-datlanta-braves-holdings-cede-des-actions-pour-331486-93CH-3742351"
+  },
+  {
+   "h": "Un dirigeant d’Atlanta Braves Holdings cède des actions pour 47.602$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:02:19Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-datlanta-braves-holdings-cede-des-actions-pour-47602-93CH-3742350"
+  },
+  {
+   "h": "Le directeur de Robinhood, Meyer Malka, acquiert pour 14,9M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:47:21Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-robinhood-meyer-malka-acquiert-pour-149m-dactions-93CH-3742349"
+  },
+  {
+   "h": "Un dirigeant de Dollar General cède des actions pour 628.952$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:47:18Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dollar-general-cede-des-actions-pour-628952-93CH-3742348"
+  },
+  {
+   "h": "Le directeur financier d’Atlanta Braves Holdings vend des actions pour 194.030$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:46:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-datlanta-braves-holdings-vend-des-actions-pour-194030-93CH-3742347"
+  },
+  {
    "h": "SpaceX aborts Starship test flight due to fuel leak",
    "w": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-20T22:39:30Z",
    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+  },
+  {
+   "h": "Le directeur de Vivmark Residential Neithercut cède pour 6,67M$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:32:24Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-vivmark-residential-neithercut-cede-pour-667m-dactions-93CH-3742346"
+  },
+  {
+   "h": "Une directrice de Pagaya vend des actions pour 108.025$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T22:31:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-de-pagaya-vend-des-actions-pour-108025-93CH-3742345"
   },
   {
    "h": "Le directeur financier de Pagaya vend des actions d’une valeur de 8.904$ pour couvrir ses impôts",
@@ -2274,14 +2333,6 @@
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
   },
   {
-   "h": "Le PDG de Republic Bancorp acquiert 46,35 millions $ d’actions de classe A",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T19:47:04Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-republic-bancorp-acquiert-4635-millions--dactions-de-classe-a-93CH-3742335"
-  },
-  {
    "h": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
    "w": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
    "syms": [],
@@ -2306,46 +2357,6 @@
    "url": "https://www.ft.com/content/16bff084-e82d-4067-9b77-100f60549689?syn-25a6b1a6=1"
   },
   {
-   "h": "Le directeur d’USCB Financial, Howard Feinglass, achète pour 8.540$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:47:15Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-duscb-financial-howard-feinglass-achete-pour-8540-dactions-93CH-3742334"
-  },
-  {
-   "h": "Un administrateur de CrossAmerica achète pour 15.280$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:46:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-crossamerica-achete-pour-15280-dactions-93CH-3742333"
-  },
-  {
-   "h": "Robert Wolf achète 45.660$ de parts du fonds First Trust",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:46:25Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/robert-wolf-achete-45660-de-parts-du-fonds-first-trust-93CH-3742332"
-  },
-  {
-   "h": "Le PDG de LifeMD, Justin Schreiber, achète pour 113.520$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:31:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-lifemd-justin-schreiber-achete-pour-113520-dactions-93CH-3742331"
-  },
-  {
-   "h": "La famille Teebank cède des actions Republic Bancorp pour 78,96M$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:31:38Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-famille-teebank-cede-des-actions-republic-bancorp-pour-7896m-93CH-3742330"
-  },
-  {
    "h": "US intelligence points to Russia in deadly Serbian blast",
    "w": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
    "syms": [],
@@ -2360,14 +2371,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T18:18:29Z",
    "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
-  },
-  {
-   "h": "Un directeur de BV Financial vend des actions pour 76.828$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T18:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-bv-financial-vend-des-actions-pour-76828-93CH-3742329"
   },
   {
    "h": "Serbians to get a new president for Christmas",
@@ -2408,6 +2411,30 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T17:25:34Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/la-circulation-du-rer-b-restera-fortement-perturbee-dans-les-prochains-jours-apres-un-incendie-a-massy-palaiseau_6823776_3234.html"
+  },
+  {
+   "h": "2 Hotel Keihan properties in Japan join Hyatt's network",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T17:23:24.142453Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network"
+  },
+  {
+   "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T17:23:24.142453Z",
+   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
+  },
+  {
+   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T17:23:24.142453Z",
+   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2568,30 +2595,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T14:30:01Z",
    "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html"
-  },
-  {
-   "h": "The kingmaker, the upstart and Japan's first female leader",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T14:21:34.357040Z",
-   "url": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader"
-  },
-  {
-   "h": "A slow cruise up the Mekong through Laos",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T14:21:34.357040Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
-  },
-  {
-   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T14:21:34.357040Z",
-   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
