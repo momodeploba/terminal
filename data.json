@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:03:46.938162Z",
+ "generated_at": "2026-12-20T05:39:03.353030Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -114,8 +114,8 @@
    "prev": 27406.2891,
    "chg": 420.4707,
    "pct": 1.53,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^NDX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 27336.3691,
    "lo": 27245.5293,
@@ -766,15 +766,14 @@
    "prev": 89.66,
    "chg": -1.86,
    "pct": -2.07,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (BZ=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-18T22:00:00Z",
-   "open": 89.1,
-   "lo": 88.47,
-   "hi": 90.66,
-   "vol": 22781,
+   "open": 87.29,
+   "lo": 86.64,
+   "hi": 88.57,
+   "vol": 33201,
    "h": [
-    91.98,
     92.57,
     89.37,
     91.4,
@@ -794,21 +793,21 @@
     83.17,
     86.18,
     89.66,
-    90.02
+    87.8
    ]
   },
   "BTC": {
-   "p": 46319.9297,
+   "p": 46302.1289,
    "prev": 45702.8281,
-   "chg": 617.1016,
-   "pct": 1.35,
+   "chg": 599.3008,
+   "pct": 1.31,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T05:03:46.938162Z",
+   "ts": "2026-12-20T05:39:03.353030Z",
    "open": 47038.0664,
    "lo": 46272.1719,
    "hi": 47038.0664,
-   "vol": 14747259904,
+   "vol": 15023812608,
    "h": [
     59321.42,
     59959.48,
@@ -831,7 +830,7 @@
     43988.54,
     44772.54,
     45702.83,
-    46319.93
+    46302.13
    ]
   }
  },
@@ -932,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3357753737216,
    "pe": 23.5986,
-   "fpe": 18.681,
+   "fpe": 18.6624,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1102,9 +1101,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2091483922432,
-   "fpe": 56.1566,
+   "fpe": 52.8403,
    "eps": 0.24,
-   "feps": 2.7423,
+   "feps": 2.9144,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1224,9 +1223,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1554738315264,
-   "fpe": 181.6775,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.5824,
+   "eps": 0.95,
+   "feps": 2.1543,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1254,7 +1253,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.0333
+   "pe_ns": 414.0316
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1511,10 +1510,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 964311252992,
-   "pe": 46.3042,
-   "fpe": 37.7416,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.1232,
+   "fpe": 37.7226,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1546,7 +1545,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1597,9 +1596,9 @@
    "ccy": "USD",
    "mcap": 848783867904,
    "pe": 109.5812,
-   "fpe": 29.0715,
+   "fpe": 29.1285,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1636,10 +1635,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 798311514112,
-   "pe": 34.7573,
-   "fpe": 24.9939,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.3944,
+   "fpe": 24.9676,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1856,9 +1855,9 @@
    "ccy": "USD",
    "mcap": 504071159808,
    "pe": 48.9983,
-   "fpe": 17.5775,
+   "fpe": 17.5838,
    "eps": 5.82,
-   "feps": 16.2236,
+   "feps": 16.2177,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1898,9 +1897,9 @@
    "ccy": "USD",
    "mcap": 391362969600,
    "pe": 14.7261,
-   "fpe": 12.3406,
+   "fpe": 12.1579,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1941,9 +1940,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 461976829952,
-   "pe": 46.5156,
+   "pe": 47.4918,
    "fpe": 41.534,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1976,7 +1975,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1985,10 +1984,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 492163956736,
-   "pe": 134.3816,
-   "fpe": 79.5978,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 137.0873,
+   "fpe": 80.2625,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2112,7 +2111,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11268471808,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2155,13 +2154,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.8623,
-   "shares": 572600000,
-   "divYield": 2.596,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2213,6 +2207,32 @@
  ],
  "news": [
   {
+   "h": "Catherine N. Lux, grande actionnaire de Sempreon, cède des actions pour 688.602$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T05:02:23Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/catherine-n-lux-grande-actionnaire-de-sempreon-cede-des-actions-pour-688602-93CH-3742247"
+  },
+  {
+   "h": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+   "w": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de David Lisnard.",
+   "syms": [
+    "CAC"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T05:00:26Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html"
+  },
+  {
+   "h": "Dans les médicaments, la souveraineté promise par Emmanuel Macron se fait attendre",
+   "w": "« La France sous dépendances » (4/8). Malgré quelques avancées, le bilan des plans d’action lancés après la crise liée au Covid-19, qui avait mis en lumière la perte de contrôle des approvisionnements en médicaments et produits critiques du pays, est contrasté.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-20T05:00:14Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
+  },
+  {
    "h": "La crise de livraison UniUni bloque plus de 100.000 colis aux États-Unis",
    "w": "",
    "syms": [],
@@ -2261,7 +2281,7 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-rbc-bearings-cede-des-actions-pour-208m-93CH-3742240"
   },
   {
-   "h": "Le département australien des Affaires intérieures victime d’une cyberattaque",
+   "h": "Le département australien des Affaires intérieures touché par une cyberattaque",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
@@ -2285,12 +2305,28 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dexcom-vend-des-actions-pour-132294-93CH-3742236"
   },
   {
-   "h": "Un administrateur de Dorman Products cède des actions pour 365.707$",
+   "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:17:10Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-dorman-products-cede-des-actions-pour-365707-93CH-3742234"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T23:39:03.353030Z",
+   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
+  },
+  {
+   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T23:39:03.353030Z",
+   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
+  },
+  {
+   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T23:39:03.353030Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
   },
   {
    "h": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
@@ -2403,30 +2439,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-19T21:30:00Z",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-  },
-  {
-   "h": "A slow cruise up the Mekong through Laos",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T21:03:47.204507Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
-  },
-  {
-   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T21:03:47.204507Z",
-   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
-  },
-  {
-   "h": "Trump hints at possible meeting with North Korea's Kim next year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T21:03:47.204507Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
   },
   {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -2687,22 +2699,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T05:30:20Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
-  },
-  {
-   "h": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-   "w": "Avec 523 875 habitants au 1ᵉʳ janvier 2025, Toulouse monte sur le podium des villes les plus peuplées du pays, selon les chiffres de l’Insee publiés jeudi. Un dynamisme démographique lourd d’enjeux, dont celui du logement.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:30:02Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html"
-  },
-  {
-   "h": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
-   "w": "Face aux menaces qui pèsent sur le modèle social français, la sociologue suggère, dans sa chronique au « Monde », de fusionner les cotisations sociales des entreprises et des salariés pour que les prestations universelles ne reposent pas uniquement sur les revenus du travail.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-19T05:00:43Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html"
   },
   {
    "h": "Tidings from ‘A Christmas Carol’ for the IPO market",
