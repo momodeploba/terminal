@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:41:59.469988Z",
+ "generated_at": "2026-12-20T02:20:48.785078Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -114,8 +114,8 @@
    "prev": 27406.2891,
    "chg": 420.4707,
    "pct": 1.53,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^NDX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
    "ts": "2026-12-18T21:00:00Z",
    "open": 27336.3691,
    "lo": 27245.5293,
@@ -801,17 +801,17 @@
    ]
   },
   "BTC": {
-   "p": 47002.8516,
+   "p": 46685.0781,
    "prev": 45702.8281,
-   "chg": 1300.0234,
-   "pct": 2.84,
+   "chg": 982.25,
+   "pct": 2.15,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T01:41:59.469988Z",
+   "ts": "2026-12-20T02:20:48.785078Z",
    "open": 47038.0664,
-   "lo": 46840.8711,
+   "lo": 46689.3008,
    "hi": 47038.0664,
-   "vol": 16002831360,
+   "vol": 15107775488,
    "h": [
     59321.42,
     59959.48,
@@ -834,7 +834,7 @@
     43988.54,
     44772.54,
     45702.83,
-    47002.85
+    46685.08
    ]
   }
  },
@@ -2211,6 +2211,40 @@
  ],
  "news": [
   {
+   "h": "La PDG d’AMD Lisa Su cède des actions pour 16,4 millions de dollars",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T02:02:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-pdg-damd-lisa-su-cede-des-actions-pour-164-millions-de-dollars-93CH-3742224"
+  },
+  {
+   "h": "Un dirigeant d’IBEX cède des actions pour 170.400$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T02:01:49Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dibex-cede-des-actions-pour-170400-93CH-3742223"
+  },
+  {
+   "h": "Le directeur technique de Ceribell vend des actions pour 94.264$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T01:46:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-ceribell-vend-des-actions-pour-94264-93CH-3742220"
+  },
+  {
+   "h": "Wall Street mise sur un rebond des actions chinoises après un 2026 difficile",
+   "w": "",
+   "syms": [
+    "SPX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T01:45:52Z",
+   "url": "https://fr.investing.com/news/stock-market-news/wall-street-mise-sur-un-rebond-des-actions-chinoises-apres-un-2026-difficile-3742221"
+  },
+  {
    "h": "La directrice de DraftKings Jocelyn Moore cède des actions pour 89.270$",
    "w": "",
    "syms": [],
@@ -2259,38 +2293,6 @@
    "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-tfs-financial-vend-des-actions-pour-115218-93CH-3742212"
   },
   {
-   "h": "Un dirigeant de Beta Bionics cède des actions pour 619.639$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T23:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-beta-bionics-cede-des-actions-pour-619639-93CH-3742211"
-  },
-  {
-   "h": "Un administrateur d’Arcutis Biotherapeutics cède des actions pour 152.241$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T23:02:28Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-darcutis-biotherapeutics-cede-des-actions-pour-152241-93CH-3742210"
-  },
-  {
-   "h": "Le PDG d’Expro achète pour 257.625$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T23:02:05Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dexpro-achete-pour-257625-dactions-93CH-3742209"
-  },
-  {
-   "h": "Le PDG de BJ’s Wholesale Club cède des actions pour 771.644$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-19T23:01:55Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-bjs-wholesale-club-cede-des-actions-pour-771644-93CH-3742208"
-  },
-  {
    "h": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "w": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "syms": [],
@@ -2331,6 +2333,38 @@
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
   },
   {
+   "h": "LG pivots to physical AI as Chinese rivals surge in appliances",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T20:20:48.785078Z",
+   "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
+  },
+  {
+   "h": "Japanese companies issue record $160bn in foreign-currency bonds",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T20:20:48.785078Z",
+   "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
+  },
+  {
+   "h": "Japan's Aeon to install perovskite solar cells on shopping centers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T20:20:48.785078Z",
+   "url": "https://asia.nikkei.com/business/energy/japan-s-aeon-to-install-perovskite-solar-cells-on-shopping-centers"
+  },
+  {
+   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-19T20:20:48.785078Z",
+   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
+  },
+  {
    "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "w": "“I cannot get my head around spending.”",
    "syms": [],
@@ -2361,14 +2395,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T19:41:59.469988Z",
    "url": "https://asia.nikkei.com/politics/international-relations/japan-s-defense-strategy-overhaul-a-step-in-right-direction-pentagon-official"
-  },
-  {
-   "h": "Vietnam's Mekong Delta rice crop threatened by El Nino and energy crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T19:41:59.469988Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/vietnam-s-mekong-delta-rice-crop-threatened-by-el-nino-and-energy-crisis"
   },
   {
    "h": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
@@ -2435,30 +2461,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-19T18:07:16.916553Z",
    "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
-  },
-  {
-   "h": "A slow cruise up the Mekong through Laos",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T17:45:55.215611Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
-  },
-  {
-   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T17:45:55.215611Z",
-   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
-  },
-  {
-   "h": "Trump hints at possible meeting with North Korea's Kim next year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T17:45:55.215611Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year"
   },
   {
    "h": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
