@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:12:54.989830Z",
+ "generated_at": "2026-12-20T07:12:35.820322Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -797,19 +797,18 @@
    ]
   },
   "BTC": {
-   "p": 46529.1406,
-   "prev": 45702.8281,
-   "chg": 826.3125,
-   "pct": 1.81,
+   "p": 46430.5391,
+   "prev": 47046.8398,
+   "chg": -616.3008,
+   "pct": -1.31,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T06:12:54.989830Z",
+   "ts": "2026-12-20T07:12:35.820322Z",
    "open": 47038.0664,
    "lo": 46272.1719,
    "hi": 47038.0664,
-   "vol": 14922357760,
+   "vol": 14662134784,
    "h": [
-    59321.42,
     59959.48,
     59535.66,
     59621.58,
@@ -830,7 +829,8 @@
     43988.54,
     44772.54,
     45702.83,
-    46529.14
+    47046.84,
+    46430.54
    ]
   }
  },
@@ -1161,7 +1161,7 @@
    "cash": 247142006784,
    "debt": 360191000576,
    "fcf": 343484628992,
-   "w52lo": 0.0,
+   "w52lo": 23.29,
    "w52hi": 27.96,
    "evEbitda": 7.388,
    "earnTs": 1793707200,
@@ -2207,6 +2207,48 @@
  ],
  "news": [
   {
+   "h": "Un administrateur de Texas Pacific Land achète pour 1.822$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T06:31:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-texas-pacific-land-achete-pour-1822-dactions-93CH-3742253"
+  },
+  {
+   "h": "Le directeur financier de Zumiez cède des actions pour 81.002$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T06:31:42Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-zumiez-cede-des-actions-pour-81002-93CH-3742252"
+  },
+  {
+   "h": "Les importations ferroviaires de l’Iran bondissent de 332% face aux nouvelles menaces sur le commerce énergétique du Golfe",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T06:19:17Z",
+   "url": "https://fr.investing.com/news/economy-news/les-importations-ferroviaires-de-liran-bondissent-de-332-face-aux-nouvelles-menaces-3742254"
+  },
+  {
+   "h": "Un dirigeant d’Old Republic vend des actions pour 277.827$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T06:16:45Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dold-republic-vend-des-actions-pour-277827-93CH-3742251"
+  },
+  {
+   "h": "Le Bitcoin se maintient au-dessus de 46.000$ malgré les sorties d’ETF",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T05:48:01Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-se-maintient-audessus-de-46000-malgre-les-sorties-detf-3742249"
+  },
+  {
    "h": "Le directeur comptable de Dropbox cède des actions pour 46.778$",
    "w": "",
    "syms": [],
@@ -2241,6 +2283,32 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/20/dans-les-medicaments-la-souverainete-promise-par-emmanuel-macron-se-fait-attendre_6823679_3234.html"
   },
   {
+   "h": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+   "w": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1"
+  },
+  {
+   "h": "National Theatre should try on Wall Street’s methods as well as its money",
+   "w": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
+   "syms": [
+    "SPX"
+   ],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1"
+  },
+  {
+   "h": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+   "w": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T05:00:11Z",
+   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1"
+  },
+  {
    "h": "Can social care in the Scottish Borders offer a model for Andy Burnham?",
    "w": "An Asda café in Galashiels is a community ‘one-stop shop’ blurring often rigid divisions between different public services",
    "syms": [],
@@ -2265,36 +2333,10 @@
    "url": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1"
   },
   {
-   "h": "Shipowners look to Indian ports for safety as Iran steps up attacks",
-   "w": "Rise in strikes off Emirati coast has increased demand for more distant locations to transfer Middle East cargoes",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1"
-  },
-  {
-   "h": "National Theatre should try on Wall Street’s methods as well as its money",
-   "w": "UK arts organisations keen to attract private donors might consider taking on a little more risk for a little more return",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/3156b623-130f-4dc9-ab7d-fd71545e9d05?syn-25a6b1a6=1"
-  },
-  {
-   "h": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
-   "w": "UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:11Z",
-   "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1"
-  },
-  {
    "h": "Made in China: homegrown luxury brands challenge Europe’s old guard",
    "w": "Labels win over Chinese consumers with local designs and lower prices",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Companies",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb?syn-25a6b1a6=1"
   },
@@ -2302,9 +2344,25 @@
    "h": "India’s data centre backlash",
    "w": "Shortages of water underline anxiety about the build-out of AI infrastructure",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Companies",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Europe warned of threat to tax revenues from AI revolution",
+   "w": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Only one-third of English schools have meaningful AI policies",
+   "w": "Educators call for greater insights and guidance on use of the technology by students",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-20T05:00:02Z",
+   "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1"
   },
   {
    "h": "Who wants to be Ukraine’s ambassador to Washington?",
@@ -2313,22 +2371,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-20T05:00:02Z",
    "url": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Europe warned of threat to tax revenues from AI revolution",
-   "w": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:02Z",
-   "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Only one-third of English schools have meaningful AI policies",
-   "w": "Educators call for greater insights and guidance on use of the technology by students",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-20T05:00:02Z",
-   "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1"
   },
   {
    "h": "Sovereign wealth funds review UK property investments ahead of new tax",
@@ -2363,44 +2405,38 @@
    "url": "https://fr.investing.com/news/insider-trading-news/des-inities-de-big-digital-energy-achetent-pour-137009-dactions-93CH-3742243"
   },
   {
-   "h": "Une directrice d’Eastern Co achète pour 25.162$ d’actions",
+   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
    "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:16:43Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-deastern-co-achete-pour-25162-dactions-93CH-3742242"
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T01:12:35.820322Z",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
   },
   {
-   "h": "Le PDG de Marvell Technology vend des actions pour 1,14 M$",
+   "h": "Japan weather agency warns snow in Tokyo area to cause disruptions",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:02:20Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-marvell-technology-vend-des-actions-pour-114-m-93CH-3742241"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T01:12:35.820322Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-weather-agency-warns-snow-in-tokyo-area-to-cause-disruptions2"
   },
   {
-   "h": "Un administrateur de RBC Bearings cède des actions pour 2,08M$",
+   "h": "Myanmar's mushrooming private schools face tighter regulations",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T04:02:07Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-rbc-bearings-cede-des-actions-pour-208m-93CH-3742240"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T01:12:35.820322Z",
+   "url": "https://asia.nikkei.com/business/education/myanmar-s-mushrooming-private-schools-face-tighter-regulations"
   },
   {
-   "h": "Le département australien des Affaires intérieures touché par une cyberattaque",
+   "h": "Honda's young new CEO says bosses own mistakes. Soon, he'll be the boss",
    "w": "",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:56:17Z",
-   "url": "https://fr.investing.com/news/economy-news/le-departement-australien-des-affaires-interieures-victime-dune-cyberattaque-3742238"
-  },
-  {
-   "h": "La directrice comptable de Maplebear cède des actions pour 169.826$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T03:47:03Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-comptable-de-maplebear-cede-des-actions-pour-169826-93CH-3742237"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T01:12:35.820322Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-soon-he-ll-be-the-boss"
   },
   {
    "h": "A slow cruise up the Mekong through Laos",
@@ -2467,44 +2503,12 @@
    "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
   },
   {
-   "h": "EU at impasse on excluding Japan, South Korea from EV parts incentives",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T23:03:46.938162Z",
-   "url": "https://asia.nikkei.com/business/automobiles/eu-at-impasse-on-excluding-japan-south-korea-from-ev-parts-incentives"
-  },
-  {
    "h": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "w": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-19T23:00:00Z",
    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T22:24:14.224345Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
-  },
-  {
-   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T22:24:14.224345Z",
-   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
-  },
-  {
-   "h": "Kashmir's iconic chinar trees threatened by development boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-19T22:24:14.224345Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
   },
   {
    "h": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
