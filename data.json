@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:23:24.142453Z",
+ "generated_at": "2026-12-21T00:03:25.609146Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -266,9 +266,6 @@
    "hi": 60915.4414,
    "vol": 253300000,
    "h": [
-    59024.28,
-    59444.21,
-    56436.65,
     58644.63,
     57011.62,
     57499.16,
@@ -443,8 +440,8 @@
    "prev": 25175.5098,
    "chg": 289.3711,
    "pct": 1.15,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^GDAXI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-18T16:30:00Z",
    "open": 25159.4805,
    "lo": 25156.2891,
@@ -550,18 +547,17 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0671,
-   "prev": 1.0672,
-   "chg": -0.0,
-   "pct": -0.0,
-   "st": "EOD",
+   "p": 1.0685,
+   "prev": 1.0731,
+   "chg": -0.0046,
+   "pct": -0.43,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-18T22:30:00Z",
+   "ts": "2026-12-21T00:03:25.609146Z",
    "open": 1.0669,
    "lo": 1.0669,
-   "hi": 1.0683,
+   "hi": 1.0685,
    "h": [
-    1.096972,
     1.097153,
     1.09081,
     1.096227,
@@ -582,22 +578,21 @@
     1.075963,
     1.067168,
     1.073065,
-    1.06735
+    1.06849
    ]
   },
   "USDJPY": {
-   "p": 161.779,
-   "prev": 162.144,
-   "chg": -0.365,
-   "pct": -0.23,
-   "st": "EOD",
+   "p": 161.707,
+   "prev": 161.496,
+   "chg": 0.211,
+   "pct": 0.13,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-18T22:00:00Z",
+   "ts": "2026-12-21T00:03:25.609146Z",
    "open": 161.697,
    "lo": 161.476,
    "hi": 161.79,
    "h": [
-    159.71,
     158.93,
     159.01,
     159.26,
@@ -618,22 +613,21 @@
     161.79,
     162.14,
     161.5,
-    161.78
+    161.71
    ]
   },
   "GBPUSD": {
-   "p": 1.277,
-   "prev": 1.276,
-   "chg": 0.001,
-   "pct": 0.08,
-   "st": "EOD",
+   "p": 1.2782,
+   "prev": 1.2792,
+   "chg": -0.001,
+   "pct": -0.08,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-18T22:30:00Z",
+   "ts": "2026-12-21T00:03:25.609146Z",
    "open": 1.2772,
    "lo": 1.2768,
-   "hi": 1.2783,
+   "hi": 1.2784,
    "h": [
-    1.308644,
     1.309466,
     1.303475,
     1.311183,
@@ -654,20 +648,20 @@
     1.28406,
     1.276047,
     1.27923,
-    1.277221
+    1.278233
    ]
   },
   "DXY": {
-   "p": 106.399,
-   "prev": 106.29,
-   "chg": 0.109,
-   "pct": 0.1,
+   "p": 106.332,
+   "prev": 106.332,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-20T23:15:00Z",
+   "ts": "2026-12-21T00:00:00Z",
    "open": 106.441,
-   "lo": 106.381,
-   "hi": 106.417,
+   "lo": 106.323,
+   "hi": 106.418,
    "h": [
     103.81,
     104.32,
@@ -689,21 +683,21 @@
     106.62,
     106.05,
     106.29,
-    106.4
+    106.33
    ]
   },
   "XAU": {
-   "p": 3686.6001,
-   "prev": 3677.8999,
-   "chg": 8.7002,
-   "pct": 0.24,
+   "p": 3693.0,
+   "prev": 3693.0,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-20T23:15:00Z",
+   "ts": "2026-12-21T00:00:00Z",
    "open": 3677.8999,
    "lo": 3674.2,
-   "hi": 3686.8999,
-   "vol": 1456,
+   "hi": 3693.3999,
+   "vol": 2496,
    "h": [
     3515.4,
     3651.4,
@@ -725,21 +719,21 @@
     3638.8,
     3734.6,
     3677.9,
-    3686.6
+    3693.0
    ]
   },
   "CL": {
-   "p": 81.0,
-   "prev": 81.25,
-   "chg": -0.25,
-   "pct": -0.31,
+   "p": 81.11,
+   "prev": 81.11,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-20T23:15:00Z",
+   "ts": "2026-12-21T00:00:00Z",
    "open": 81.26,
    "lo": 80.91,
    "hi": 81.26,
-   "vol": 750,
+   "vol": 1517,
    "h": [
     83.98,
     80.17,
@@ -761,21 +755,21 @@
     78.34,
     81.51,
     81.25,
-    81.0
+    81.11
    ]
   },
   "BRENT": {
-   "p": 88.13,
-   "prev": 90.02,
-   "chg": -1.89,
-   "pct": -2.1,
+   "p": 88.29,
+   "prev": 88.29,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-20T23:15:00Z",
+   "ts": "2026-12-21T00:00:00Z",
    "open": 88.43,
-   "lo": 88.09,
+   "lo": 88.08,
    "hi": 88.5,
-   "vol": 95,
+   "vol": 183,
    "h": [
     92.57,
     89.37,
@@ -797,21 +791,21 @@
     86.18,
     89.66,
     90.02,
-    88.13
+    88.29
    ]
   },
   "BTC": {
-   "p": 46286.4297,
+   "p": 46424.1602,
    "prev": 47046.8398,
-   "chg": -760.4102,
-   "pct": -1.62,
+   "chg": -622.6797,
+   "pct": -1.32,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-20T23:23:24.142453Z",
+   "ts": "2026-12-21T00:03:25.609146Z",
    "open": 47038.0664,
    "lo": 45879.4375,
    "hi": 47361.457,
-   "vol": 16021921792,
+   "vol": 16201157632,
    "h": [
     59959.48,
     59535.66,
@@ -834,7 +828,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46286.43
+    46433.55
    ]
   }
  },
@@ -2211,6 +2205,62 @@
  ],
  "news": [
   {
+   "h": "Le directeur comptable de NetApp cède des actions pour 437.607$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:47:00Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-comptable-de-netapp-cede-des-actions-pour-437607-93CH-3742358"
+  },
+  {
+   "h": "Le directeur de Strategy vend des actions pour 58.287$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:46:51Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-strategy-vend-des-actions-pour-58287-93CH-3742357"
+  },
+  {
+   "h": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "w": "There are meaningless technical indicators, and there are meaningful ones.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-20T23:45:53Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
+  },
+  {
+   "h": "OpenAI suspend un modèle d’IA après que des agents développent leurs propres objectifs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:42:40Z",
+   "url": "https://fr.investing.com/news/stock-market-news/openai-suspend-un-modele-dia-apres-que-des-agents-developpent-leurs-propres-objectifs-3742355"
+  },
+  {
+   "h": "Le directeur financier d’Ollie’s Bargain Outlet cède des actions pour 524.800$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:32:21Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dollies-bargain-outlet-cede-des-actions-pour-524800-93CH-3742354"
+  },
+  {
+   "h": "Un administrateur de Triumph Financial achète pour 1,5 million $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:31:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-triumph-financial-achete-pour-15-million--dactions-93CH-3742353"
+  },
+  {
+   "h": "Un dirigeant d’Atlanta Braves Holdings cède des actions pour 253.676$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-20T23:16:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-datlanta-braves-holdings-cede-des-actions-pour-253676-93CH-3742352"
+  },
+  {
    "h": "Le PDG d’Atlanta Braves Holdings cède des actions pour 331.486$",
    "w": "",
    "syms": [],
@@ -2243,44 +2293,12 @@
    "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dollar-general-cede-des-actions-pour-628952-93CH-3742348"
   },
   {
-   "h": "Le directeur financier d’Atlanta Braves Holdings vend des actions pour 194.030$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:46:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-datlanta-braves-holdings-vend-des-actions-pour-194030-93CH-3742347"
-  },
-  {
    "h": "SpaceX aborts Starship test flight due to fuel leak",
    "w": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-20T22:39:30Z",
    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
-  },
-  {
-   "h": "Le directeur de Vivmark Residential Neithercut cède pour 6,67M$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:32:24Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-vivmark-residential-neithercut-cede-pour-667m-dactions-93CH-3742346"
-  },
-  {
-   "h": "Une directrice de Pagaya vend des actions pour 108.025$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:31:48Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-de-pagaya-vend-des-actions-pour-108025-93CH-3742345"
-  },
-  {
-   "h": "Le directeur financier de Pagaya vend des actions d’une valeur de 8.904$ pour couvrir ses impôts",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:16:53Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-pagaya-vend-des-actions-dune-valeur-de-8904-pour-couvrir-ses-impots-93CH-3742344"
   },
   {
    "h": "FirstFT: OpenAI faces harsher demands from lenders",
@@ -2291,28 +2309,12 @@
    "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1"
   },
   {
-   "h": "L’épargne-retraite américaine manque de diversification, selon Apollo",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T20:48:15Z",
-   "url": "https://fr.investing.com/news/economy-news/lepargneretraite-americaine-manque-de-diversification-selon-apollo-3742338"
-  },
-  {
    "h": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
    "w": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-20T20:30:37Z",
    "url": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Perspectives internet 2027 : thèmes clés et actions à surveiller",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T20:19:41Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/perspectives-internet-2027--themes-cles-et-actions-a-surveiller-3742337"
   },
   {
    "h": "Burnham orders inquiry to find source of briefing against King Charles",
@@ -2379,6 +2381,30 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-20T18:15:01Z",
    "url": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The kingmaker, the upstart and Japan's first female leader",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T18:03:25.609146Z",
+   "url": "https://asia.nikkei.com/opinion/the-kingmaker-the-upstart-and-japan-s-first-female-leader"
+  },
+  {
+   "h": "A slow cruise up the Mekong through Laos",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T18:03:25.609146Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/a-slow-cruise-up-the-mekong-through-laos"
+  },
+  {
+   "h": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T18:03:25.609146Z",
+   "url": "https://asia.nikkei.com/business/markets/ipo/number-of-emerging-firms-on-tokyo-bourse-to-fall-for-1st-time-in-jpx-era"
   },
   {
    "h": "China’s AI industry is in a dark mood",
@@ -2487,14 +2513,6 @@
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
   },
   {
-   "h": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-   "w": "When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-20T16:30:02Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html"
-  },
-  {
    "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
    "w": "",
    "syms": [],
@@ -2541,34 +2559,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-20T15:30:08Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/20/crise-du-logement-la-mediocrite-architecturale-est-le-fruit-d-un-systeme-ou-chacun-se-defausse-sur-l-autre_6823760_3232.html"
-  },
-  {
-   "h": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T15:19:33.735532Z",
-   "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner"
-  },
-  {
-   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T15:19:33.735532Z",
-   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
-  },
-  {
-   "h": "Kashmir's iconic chinar trees threatened by development boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T15:19:33.735532Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
   },
   {
    "h": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
