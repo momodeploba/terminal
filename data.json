@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:03:25.609146Z",
+ "generated_at": "2026-12-21T01:30:05.136975Z",
  "quotes": {
   "NVDA": {
    "p": 141.22,
@@ -254,17 +254,16 @@
    ]
   },
   "N225": {
-   "p": 60482.3516,
-   "prev": 59765.9609,
-   "chg": 716.3906,
-   "pct": 1.2,
-   "st": "EOD",
+   "p": 61034.9219,
+   "prev": 60482.3516,
+   "chg": 552.5703,
+   "pct": 0.91,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-18T06:30:00Z",
-   "open": 60168.1289,
-   "lo": 60168.1289,
-   "hi": 60915.4414,
-   "vol": 253300000,
+   "ts": "2026-12-21T01:30:00Z",
+   "open": 61055.4609,
+   "lo": 60858.9414,
+   "hi": 61424.6719,
    "h": [
     58644.63,
     57011.62,
@@ -284,7 +283,8 @@
     58198.21,
     58033.11,
     59765.96,
-    60482.35
+    60482.35,
+    61034.92
    ]
   },
   "HSI": {
@@ -300,8 +300,6 @@
    "hi": 22194.4199,
    "vol": 3224800000,
    "h": [
-    22841.62,
-    22410.8,
     22383.74,
     22219.65,
     21966.01,
@@ -337,8 +335,6 @@
    "hi": 3641.2371,
    "vol": 423000,
    "h": [
-    3577.62,
-    3533.79,
     3538.95,
     3548.37,
     3476.47,
@@ -362,20 +358,17 @@
    ]
   },
   "STI": {
-   "p": 4705.4302,
-   "prev": 4687.8501,
-   "chg": 17.5801,
-   "pct": 0.38,
-   "st": "EOD",
+   "p": 4720.8198,
+   "prev": 4705.4302,
+   "chg": 15.3896,
+   "pct": 0.33,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STI)",
-   "ts": "2026-12-18T09:00:00Z",
-   "open": 4715.9502,
-   "lo": 4704.5898,
-   "hi": 4728.6899,
-   "vol": 470259800,
+   "ts": "2026-12-21T01:30:00Z",
+   "open": 4724.98,
+   "lo": 4701.9302,
+   "hi": 4730.0898,
    "h": [
-    5079.49,
-    4975.17,
     4953.81,
     4958.87,
     4930.83,
@@ -395,7 +388,8 @@
     4759.52,
     4754.8,
     4687.85,
-    4705.43
+    4705.43,
+    4720.79
    ]
   },
   "UKX": {
@@ -547,16 +541,16 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0685,
+   "p": 1.0691,
    "prev": 1.0731,
-   "chg": -0.0046,
-   "pct": -0.43,
+   "chg": -0.004,
+   "pct": -0.37,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-21T00:03:25.609146Z",
+   "ts": "2026-12-21T01:30:00Z",
    "open": 1.0669,
    "lo": 1.0669,
-   "hi": 1.0685,
+   "hi": 1.0694,
    "h": [
     1.097153,
     1.09081,
@@ -578,17 +572,17 @@
     1.075963,
     1.067168,
     1.073065,
-    1.06849
+    1.069061
    ]
   },
   "USDJPY": {
-   "p": 161.707,
+   "p": 161.651,
    "prev": 161.496,
-   "chg": 0.211,
-   "pct": 0.13,
+   "chg": 0.155,
+   "pct": 0.1,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-21T00:03:25.609146Z",
+   "ts": "2026-12-21T01:30:05.136975Z",
    "open": 161.697,
    "lo": 161.476,
    "hi": 161.79,
@@ -613,20 +607,20 @@
     161.79,
     162.14,
     161.5,
-    161.71
+    161.65
    ]
   },
   "GBPUSD": {
-   "p": 1.2782,
+   "p": 1.2787,
    "prev": 1.2792,
-   "chg": -0.001,
-   "pct": -0.08,
+   "chg": -0.0005,
+   "pct": -0.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-21T00:03:25.609146Z",
+   "ts": "2026-12-21T01:30:00Z",
    "open": 1.2772,
    "lo": 1.2768,
-   "hi": 1.2784,
+   "hi": 1.2794,
    "h": [
     1.309466,
     1.303475,
@@ -648,19 +642,19 @@
     1.28406,
     1.276047,
     1.27923,
-    1.278233
+    1.278707
    ]
   },
   "DXY": {
-   "p": 106.332,
-   "prev": 106.332,
-   "chg": 0.0,
-   "pct": 0.0,
+   "p": 106.264,
+   "prev": 106.265,
+   "chg": -0.001,
+   "pct": -0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-21T00:00:00Z",
+   "ts": "2026-12-21T01:30:00Z",
    "open": 106.441,
-   "lo": 106.323,
+   "lo": 106.228,
    "hi": 106.418,
    "h": [
     103.81,
@@ -683,7 +677,7 @@
     106.62,
     106.05,
     106.29,
-    106.33
+    106.26
    ]
   },
   "XAU": {
@@ -691,8 +685,8 @@
    "prev": 3693.0,
    "chg": 0.0,
    "pct": 0.0,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (GC=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
    "ts": "2026-12-21T00:00:00Z",
    "open": 3677.8999,
    "lo": 3674.2,
@@ -723,17 +717,17 @@
    ]
   },
   "CL": {
-   "p": 81.11,
-   "prev": 81.11,
+   "p": 81.07,
+   "prev": 81.07,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-21T00:00:00Z",
+   "ts": "2026-12-21T01:30:00Z",
    "open": 81.26,
-   "lo": 80.91,
-   "hi": 81.26,
-   "vol": 1517,
+   "lo": 80.77,
+   "hi": 81.29,
+   "vol": 4857,
    "h": [
     83.98,
     80.17,
@@ -755,21 +749,21 @@
     78.34,
     81.51,
     81.25,
-    81.11
+    81.07
    ]
   },
   "BRENT": {
-   "p": 88.29,
-   "prev": 88.29,
+   "p": 88.12,
+   "prev": 88.12,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-21T00:00:00Z",
+   "ts": "2026-12-21T01:30:00Z",
    "open": 88.43,
-   "lo": 88.08,
+   "lo": 87.86,
    "hi": 88.5,
-   "vol": 183,
+   "vol": 887,
    "h": [
     92.57,
     89.37,
@@ -791,21 +785,21 @@
     86.18,
     89.66,
     90.02,
-    88.29
+    88.12
    ]
   },
   "BTC": {
-   "p": 46424.1602,
+   "p": 45922.2891,
    "prev": 47046.8398,
-   "chg": -622.6797,
-   "pct": -1.32,
+   "chg": -1124.5508,
+   "pct": -2.39,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-21T00:03:25.609146Z",
-   "open": 47038.0664,
-   "lo": 45879.4375,
-   "hi": 47361.457,
-   "vol": 16201157632,
+   "ts": "2026-12-21T01:30:05.136975Z",
+   "open": 46405.5391,
+   "lo": 45795.4453,
+   "hi": 46405.5391,
+   "vol": 16879458304,
    "h": [
     59959.48,
     59535.66,
@@ -828,7 +822,7 @@
     44772.54,
     45702.83,
     47046.84,
-    46433.55
+    45922.29
    ]
   }
  },
@@ -1326,7 +1320,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 0.0,
+   "w52lo": 109300.0,
    "w52hi": 374500.0,
    "evEbitda": 3.007,
    "earnTs": 1793167200,
@@ -1425,14 +1419,14 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "ccy": "KRW",
-   "mcap": 863837309894656,
-   "fpe": 2.3001,
+   "mcap": 854670037745664,
+   "fpe": 2.2757,
    "revTTM": 269337164251136,
    "netIncome": 188904590278656,
    "shares": 705173324,
    "beta": 2.485,
    "div": 22625.0,
-   "divYield": 1.847,
+   "divYield": 1.867,
    "target": 2719844.8,
    "targetHi": 4300000.0,
    "targetLo": 1350000.0,
@@ -1447,7 +1441,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 0.0,
+   "w52lo": 567000.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.586,
    "earnTs": 1793080800,
@@ -2205,20 +2199,92 @@
  ],
  "news": [
   {
-   "h": "Le directeur comptable de NetApp cède des actions pour 437.607$",
-   "w": "",
+   "h": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
+   "w": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:47:00Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-comptable-de-netapp-cede-des-actions-pour-437607-93CH-3742358"
+   "src": "CNBC — Markets",
+   "ts": "2026-12-21T01:20:40Z",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
   },
   {
-   "h": "Le directeur de Strategy vend des actions pour 58.287$",
+   "h": "La Chine maintient ses taux préférentiels inchangés pour le 19e mois consécutif",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-20T23:46:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-strategy-vend-des-actions-pour-58287-93CH-3742357"
+   "ts": "2026-12-21T01:20:21Z",
+   "url": "https://fr.investing.com/news/economic-indicators/la-chine-maintient-ses-taux-preferentiels-inchanges-pour-le-19e-mois-consecutif-3742374"
+  },
+  {
+   "h": "Un dirigeant de Fluent achète pour 10.485$ d’actions de la société",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T01:16:52Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-fluent-achete-pour-10485-dactions-de-la-societe-93CH-3742373"
+  },
+  {
+   "h": "Un dirigeant d’OrthoPediatrics vend des actions pour 163.900$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T01:16:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-dorthopediatrics-vend-des-actions-pour-163900-93CH-3742372"
+  },
+  {
+   "h": "Le PDG d’Odyssey Marine, Mark Justh, achète des actions pour 124.773$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T01:01:40Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dodyssey-marine-mark-justh-achete-des-actions-pour-124773-93CH-3742370"
+  },
+  {
+   "h": "L’or progresse alors que les traders attendent les données sur l’inflation américaine",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:58:26Z",
+   "url": "https://fr.investing.com/news/commodities-news/lor-progresse-alors-que-les-traders-attendent-les-donnees-sur-linflation-americaine-3742368"
+  },
+  {
+   "h": "Le PDG de Roblox, David Baszucki, cède des actions pour 4,89 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:47:04Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-roblox-david-baszucki-cede-des-actions-pour-489-millions--93CH-3742367"
+  },
+  {
+   "h": "Un dirigeant de LiveWire Group vend des actions pour 5.544$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:32:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-livewire-group-vend-des-actions-pour-5544-93CH-3742366"
+  },
+  {
+   "h": "Un directeur de CrossAmerica Partners achète pour 95.250$ d’unités",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:31:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-crossamerica-partners-achete-pour-95250-dunites-93CH-3742365"
+  },
+  {
+   "h": "Les futures de Wall St stables alors que les investisseurs évaluent l’IA et la Fed",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:28:12Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-futures-de-wall-st-stables-alors-que-les-investisseurs-evaluent-lia-et-la-fed-3742363"
+  },
+  {
+   "h": "Un dirigeant d’AMD cède des actions pour 3,17 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-21T00:16:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-damd-cede-des-actions-pour-317-millions--93CH-3742362"
   },
   {
    "h": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
@@ -2227,70 +2293,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T23:45:53Z",
    "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html"
-  },
-  {
-   "h": "OpenAI suspend un modèle d’IA après que des agents développent leurs propres objectifs",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:42:40Z",
-   "url": "https://fr.investing.com/news/stock-market-news/openai-suspend-un-modele-dia-apres-que-des-agents-developpent-leurs-propres-objectifs-3742355"
-  },
-  {
-   "h": "Le directeur financier d’Ollie’s Bargain Outlet cède des actions pour 524.800$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:32:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dollies-bargain-outlet-cede-des-actions-pour-524800-93CH-3742354"
-  },
-  {
-   "h": "Un administrateur de Triumph Financial achète pour 1,5 million $ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:31:54Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-triumph-financial-achete-pour-15-million--dactions-93CH-3742353"
-  },
-  {
-   "h": "Un dirigeant d’Atlanta Braves Holdings cède des actions pour 253.676$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:16:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-datlanta-braves-holdings-cede-des-actions-pour-253676-93CH-3742352"
-  },
-  {
-   "h": "Le PDG d’Atlanta Braves Holdings cède des actions pour 331.486$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:02:32Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-datlanta-braves-holdings-cede-des-actions-pour-331486-93CH-3742351"
-  },
-  {
-   "h": "Un dirigeant d’Atlanta Braves Holdings cède des actions pour 47.602$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T23:02:19Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-datlanta-braves-holdings-cede-des-actions-pour-47602-93CH-3742350"
-  },
-  {
-   "h": "Le directeur de Robinhood, Meyer Malka, acquiert pour 14,9M$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:47:21Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-de-robinhood-meyer-malka-acquiert-pour-149m-dactions-93CH-3742349"
-  },
-  {
-   "h": "Un dirigeant de Dollar General cède des actions pour 628.952$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-20T22:47:18Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-dollar-general-cede-des-actions-pour-628952-93CH-3742348"
   },
   {
    "h": "SpaceX aborts Starship test flight due to fuel leak",
@@ -2349,6 +2351,34 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-20T19:30:58Z",
    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+  },
+  {
+   "h": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T19:30:05.136975Z",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/japan-s-yen-intervention-makes-mrs.-watanabe-an-unlikely-winner"
+  },
+  {
+   "h": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T19:30:05.136975Z",
+   "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
+  },
+  {
+   "h": "Kashmir's iconic chinar trees threatened by development boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-20T19:30:05.136975Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/kashmir-s-iconic-chinar-trees-threatened-by-development-boom"
   },
   {
    "h": "Spanish corporate chiefs face uncertain future under new PM",
@@ -2511,30 +2541,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-20T16:45:00Z",
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T16:02:23.396044Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-bts-mania-sweeps-bangkok-and-kuala-lumpur"
-  },
-  {
-   "h": "Sri Lanka's Colombo is turning into Asia's newest Chinatown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T16:02:23.396044Z",
-   "url": "https://asia.nikkei.com/spotlight/society/sri-lanka-s-colombo-is-turning-into-asia-s-newest-chinatown"
-  },
-  {
-   "h": "Bali must put limits on its tourism boom",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-20T16:02:23.396044Z",
-   "url": "https://asia.nikkei.com/opinion/bali-must-put-limits-on-its-tourism-boom"
   },
   {
    "h": "There are two affordability crises",
@@ -2759,14 +2765,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-19T16:00:12Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html"
-  },
-  {
-   "h": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "w": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-19T14:59:19Z",
-   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
   },
   {
    "h": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
