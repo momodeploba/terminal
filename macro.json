@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:28:03.516179Z",
+ "generated_at": "2026-12-21T04:26:12.393039Z",
  "eco": {
   "prints": [
    {
@@ -110,16 +110,6 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
-   },
-   {
-    "k": "Unemployment rate (euro area)",
-    "v": 6.6,
-    "prev": 6.6,
-    "fmt": "%",
-    "ts": "2026-10-01",
-    "freq": "M",
-    "src": "BCE LFSI",
-    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -322,25 +312,25 @@
    {
     "d": "2027-07-28",
     "pre": 4.693,
-    "post": 4.71,
-    "move_bp": 1.7,
+    "post": 4.705,
+    "move_bp": 1.2,
     "p_cut": 0,
-    "p_hike": 7
+    "p_hike": 5
    },
    {
     "d": "2027-09-15",
-    "pre": 4.71,
-    "post": 4.71,
-    "move_bp": 0.0,
+    "pre": 4.705,
+    "post": 4.715,
+    "move_bp": 1.0,
     "p_cut": 0,
-    "p_hike": 0
+    "p_hike": 4
    },
    {
     "d": "2027-10-27",
-    "pre": 4.71,
+    "pre": 4.715,
     "post": 4.685,
-    "move_bp": -2.5,
-    "p_cut": 10,
+    "move_bp": -3.0,
+    "p_cut": 12,
     "p_hike": 0
    },
    {
@@ -387,14 +377,14 @@
     },
     {
      "t": "2A",
-     "y": 4.811,
+     "y": 4.809,
      "y1m": 4.63,
      "ts": "2026-12-20",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.811,
+     "y": 4.809,
      "y1m": 4.65,
      "ts": "2026-12-20",
      "live": true
@@ -408,7 +398,7 @@
     },
     {
      "t": "7A",
-     "y": 4.885,
+     "y": 4.883,
      "y1m": 4.8,
      "ts": "2026-12-20",
      "live": true
@@ -429,7 +419,7 @@
     },
     {
      "t": "30A",
-     "y": 5.378,
+     "y": 5.379,
      "y1m": 5.31,
      "ts": "2026-12-20",
      "live": true
