@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:38:42.477979Z",
+ "generated_at": "2026-12-21T11:26:41.822940Z",
  "eco": {
   "prints": [
    {
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -63,7 +63,7 @@
     "prev": 195000.0,
     "fmt": "n",
     "ts": "2026-12-12",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,7 +85,7 @@
     "prev": 0.29,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -96,7 +96,7 @@
     "prev": 48.0,
     "fmt": "n",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-20",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
@@ -273,7 +273,7 @@
     }
    ],
    "feeds": {
-    "semaine en cours": "ok (json, 49 événements)",
+    "semaine en cours": "ok (json, 50 événements)",
     "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
    },
    "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
@@ -314,33 +314,33 @@
    {
     "d": "2027-06-09",
     "pre": 4.605,
-    "post": 4.684,
-    "move_bp": 7.9,
+    "post": 4.691,
+    "move_bp": 8.6,
     "p_cut": 0,
-    "p_hike": 31
+    "p_hike": 34
    },
    {
     "d": "2027-07-28",
-    "pre": 4.684,
+    "pre": 4.691,
     "post": 4.715,
-    "move_bp": 3.1,
+    "move_bp": 2.4,
     "p_cut": 0,
-    "p_hike": 13
+    "p_hike": 10
    },
    {
     "d": "2027-09-15",
     "pre": 4.715,
-    "post": 4.725,
-    "move_bp": 1.0,
+    "post": 4.715,
+    "move_bp": 0.0,
     "p_cut": 0,
-    "p_hike": 4
+    "p_hike": 0
    },
    {
     "d": "2027-10-27",
-    "pre": 4.725,
+    "pre": 4.715,
     "post": 4.69,
-    "move_bp": -3.5,
-    "p_cut": 14,
+    "move_bp": -2.5,
+    "p_cut": 10,
     "p_hike": 0
    },
    {
@@ -359,7 +359,7 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.214,
+     "y": 4.216,
      "y1m": 4.19,
      "ts": "2026-12-21",
      "live": true
@@ -387,28 +387,28 @@
     },
     {
      "t": "2A",
-     "y": 4.82,
+     "y": 4.822,
      "y1m": 4.63,
      "ts": "2026-12-21",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.822,
+     "y": 4.825,
      "y1m": 4.65,
      "ts": "2026-12-21",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.833,
+     "y": 4.835,
      "y1m": 4.71,
      "ts": "2026-12-21",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.901,
+     "y": 4.902,
      "y1m": 4.8,
      "ts": "2026-12-21",
      "live": true
@@ -422,14 +422,14 @@
     },
     {
      "t": "20A",
-     "y": 5.428,
+     "y": 5.43,
      "y1m": 5.34,
      "ts": "2026-12-21",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.395,
+     "y": 5.397,
      "y1m": 5.31,
      "ts": "2026-12-21",
      "live": true
@@ -441,99 +441,99 @@
    "pts": [
     {
      "t": "3M",
-     "y": 2.802,
-     "y1m": 2.641,
-     "ts": "2026-12-17"
+     "y": 2.775,
+     "y1m": 2.653,
+     "ts": "2026-12-18"
     },
     {
      "t": "6M",
-     "y": 2.888,
-     "y1m": 2.785,
-     "ts": "2026-12-17"
+     "y": 2.867,
+     "y1m": 2.805,
+     "ts": "2026-12-18"
     },
     {
      "t": "1A",
-     "y": 2.967,
-     "y1m": 2.956,
-     "ts": "2026-12-17"
+     "y": 2.955,
+     "y1m": 2.987,
+     "ts": "2026-12-18"
     },
     {
      "t": "2A",
      "y": 2.969,
-     "y1m": 3.072,
-     "ts": "2026-12-17"
+     "y1m": 3.109,
+     "ts": "2026-12-18"
     },
     {
      "t": "3A",
-     "y": 2.94,
-     "y1m": 3.095,
-     "ts": "2026-12-17"
+     "y": 2.947,
+     "y1m": 3.131,
+     "ts": "2026-12-18"
     },
     {
      "t": "4A",
-     "y": 2.936,
-     "y1m": 3.115,
-     "ts": "2026-12-17"
+     "y": 2.946,
+     "y1m": 3.145,
+     "ts": "2026-12-18"
     },
     {
      "t": "5A",
-     "y": 2.958,
-     "y1m": 3.148,
-     "ts": "2026-12-17"
+     "y": 2.971,
+     "y1m": 3.174,
+     "ts": "2026-12-18"
     },
     {
      "t": "6A",
-     "y": 2.998,
-     "y1m": 3.194,
-     "ts": "2026-12-17"
+     "y": 3.014,
+     "y1m": 3.215,
+     "ts": "2026-12-18"
     },
     {
      "t": "7A",
-     "y": 3.049,
-     "y1m": 3.247,
-     "ts": "2026-12-17"
+     "y": 3.066,
+     "y1m": 3.265,
+     "ts": "2026-12-18"
     },
     {
      "t": "8A",
-     "y": 3.104,
-     "y1m": 3.303,
-     "ts": "2026-12-17"
+     "y": 3.123,
+     "y1m": 3.318,
+     "ts": "2026-12-18"
     },
     {
      "t": "9A",
-     "y": 3.16,
-     "y1m": 3.358,
-     "ts": "2026-12-17"
+     "y": 3.18,
+     "y1m": 3.371,
+     "ts": "2026-12-18"
     },
     {
      "t": "10A",
-     "y": 3.214,
-     "y1m": 3.412,
-     "ts": "2026-12-17"
+     "y": 3.235,
+     "y1m": 3.422,
+     "ts": "2026-12-18"
     },
     {
      "t": "15A",
-     "y": 3.435,
-     "y1m": 3.613,
-     "ts": "2026-12-17"
+     "y": 3.459,
+     "y1m": 3.618,
+     "ts": "2026-12-18"
     },
     {
      "t": "20A",
-     "y": 3.56,
-     "y1m": 3.705,
-     "ts": "2026-12-17"
+     "y": 3.583,
+     "y1m": 3.708,
+     "ts": "2026-12-18"
     },
     {
      "t": "25A",
-     "y": 3.608,
+     "y": 3.628,
      "y1m": 3.716,
-     "ts": "2026-12-17"
+     "ts": "2026-12-18"
     },
     {
      "t": "30A",
-     "y": 3.602,
+     "y": 3.617,
      "y1m": 3.672,
-     "ts": "2026-12-17"
+     "ts": "2026-12-18"
     }
    ],
    "src": "ECB — euro area AAA government bond curve (zero-coupon yields)"
