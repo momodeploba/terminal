@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:30:36.269220Z",
+ "generated_at": "2026-12-22T22:11:23.827963Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.14,
     "fmt": "%",
     "ts": "2026-10-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -63,7 +63,7 @@
     "prev": 195000.0,
     "fmt": "n",
     "ts": "2026-12-12",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -85,7 +85,7 @@
     "prev": 0.29,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -96,7 +96,7 @@
     "prev": 48.0,
     "fmt": "n",
     "ts": "2026-11-01",
-    "pub": "2026-12-21",
+    "pub": "2026-12-22",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
@@ -184,7 +184,7 @@
   "consensus": {
    "rows": [
     {
-     "ts": "2026-12-22T20:00:00Z",
+     "ts": "2026-12-22T15:00:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "CB Consumer Confidence",
@@ -197,7 +197,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-23T18:30:00Z",
+     "ts": "2026-12-23T13:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Core PCE Price Index m/m",
@@ -210,7 +210,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-23T18:30:00Z",
+     "ts": "2026-12-23T13:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Final GDP q/q",
@@ -223,7 +223,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-23T18:30:00Z",
+     "ts": "2026-12-23T13:30:00Z",
      "ctry": "US",
      "cur": "USD",
      "ev": "Final GDP Price Index q/q",
@@ -236,7 +236,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-24T06:05:00Z",
+     "ts": "2026-12-24T01:05:00Z",
      "ctry": "Japan",
      "cur": "JPY",
      "ev": "BOJ Gov Ueda Speaks",
@@ -249,7 +249,7 @@
      "surp": null
     },
     {
-     "ts": "2026-12-25T04:30:00Z",
+     "ts": "2026-12-24T23:30:00Z",
      "ctry": "Japan",
      "cur": "JPY",
      "ev": "Tokyo Core CPI y/y",
@@ -263,7 +263,7 @@
     }
    ],
    "feeds": {
-    "semaine en cours": "ok (xml, 51 événements)",
+    "semaine en cours": "ok (json, 51 événements)",
     "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
    },
    "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
@@ -384,14 +384,14 @@
     },
     {
      "t": "3A",
-     "y": 4.852,
+     "y": 4.851,
      "y1m": 4.65,
      "ts": "2026-12-22",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.862,
+     "y": 4.86,
      "y1m": 4.71,
      "ts": "2026-12-22",
      "live": true
@@ -604,18 +604,18 @@
   },
   {
    "k": "2s10s slope",
-   "v": 16.0,
-   "prev": 17.0,
+   "v": 17.0,
+   "prev": 16.0,
    "fmt": "pb",
-   "ts": "2026-12-21",
+   "ts": "2026-12-22",
    "src": "FRED T10Y2Y"
   },
   {
    "k": "3m10y slope",
    "v": 57.0,
-   "prev": 56.0,
+   "prev": 57.0,
    "fmt": "pb",
-   "ts": "2026-12-21",
+   "ts": "2026-12-22",
    "src": "FRED T10Y3M"
   },
   {
