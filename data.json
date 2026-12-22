@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:10:28.242435Z",
+ "generated_at": "2026-12-22T11:51:36.347939Z",
  "quotes": {
   "NVDA": {
    "p": 141.44,
@@ -212,13 +212,13 @@
    ]
   },
   "VIX": {
-   "p": 17.68,
+   "p": 17.73,
    "prev": 17.0,
-   "chg": 0.68,
-   "pct": 4.0,
+   "chg": 0.73,
+   "pct": 4.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-22T11:00:00Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 17.5,
    "lo": 17.46,
    "hi": 17.81,
@@ -244,7 +244,7 @@
     20.38,
     17.39,
     17.0,
-    17.68
+    17.73
    ]
   },
   "N225": {
@@ -323,8 +323,8 @@
    "prev": 3624.261,
    "chg": -21.2036,
    "pct": -0.59,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (000001.SS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
    "ts": "2026-12-22T07:00:00Z",
    "open": 3620.3909,
    "lo": 3595.259,
@@ -392,13 +392,13 @@
    ]
   },
   "UKX": {
-   "p": 10794.7002,
+   "p": 10777.54,
    "prev": 10753.5,
-   "chg": 41.2002,
-   "pct": 0.38,
+   "chg": 24.04,
+   "pct": 0.22,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FTSE)",
-   "ts": "2026-12-22T11:00:00Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 10754.0195,
    "lo": 10753.7402,
    "hi": 10820.7803,
@@ -424,19 +424,19 @@
     10596.3,
     10684.8,
     10753.5,
-    10794.7
+    10777.54
    ]
   },
   "DAX": {
-   "p": 26004.5801,
+   "p": 25957.2598,
    "prev": 25786.9707,
-   "chg": 217.6094,
-   "pct": 0.84,
+   "chg": 170.2891,
+   "pct": 0.66,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
-   "ts": "2026-12-22T11:00:00Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 25971.2793,
-   "lo": 25961.1309,
+   "lo": 25957.2598,
    "hi": 26069.0,
    "h": [
     25337.27,
@@ -460,19 +460,19 @@
     25175.51,
     25464.88,
     25786.97,
-    26004.52
+    25957.26
    ]
   },
   "CAC": {
-   "p": 8289.4199,
+   "p": 8275.6602,
    "prev": 8221.5596,
-   "chg": 67.8604,
-   "pct": 0.83,
+   "chg": 54.1006,
+   "pct": 0.66,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FCHI)",
-   "ts": "2026-12-22T11:00:00Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 8283.54,
-   "lo": 8279.3301,
+   "lo": 8275.6602,
    "hi": 8315.7998,
    "h": [
     8044.84,
@@ -496,19 +496,19 @@
     8074.45,
     8154.31,
     8221.56,
-    8289.42
+    8275.66
    ]
   },
   "SX5E": {
-   "p": 6187.73,
+   "p": 6173.5898,
    "prev": 6160.2598,
-   "chg": 27.4702,
-   "pct": 0.45,
+   "chg": 13.3301,
+   "pct": 0.22,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-22T11:00:00Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 6180.6099,
-   "lo": 6178.4702,
+   "lo": 6173.5898,
    "hi": 6203.8101,
    "h": [
     6074.47,
@@ -532,17 +532,17 @@
     6051.28,
     6120.59,
     6160.26,
-    6187.73
+    6173.59
    ]
   },
   "EURUSD": {
-   "p": 1.0699,
+   "p": 1.0701,
    "prev": 1.0681,
-   "chg": 0.0018,
-   "pct": 0.17,
+   "chg": 0.002,
+   "pct": 0.19,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:51:36.347939Z",
    "open": 1.0708,
    "lo": 1.0678,
    "hi": 1.0722,
@@ -568,17 +568,17 @@
     1.067168,
     1.073065,
     1.068057,
-    1.069862
+    1.070091
    ]
   },
   "USDJPY": {
-   "p": 161.579,
+   "p": 161.662,
    "prev": 161.691,
-   "chg": -0.112,
-   "pct": -0.07,
+   "chg": -0.029,
+   "pct": -0.02,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:51:36.347939Z",
    "open": 161.653,
    "lo": 161.358,
    "hi": 161.803,
@@ -604,20 +604,20 @@
     162.14,
     161.5,
     161.69,
-    161.58
+    161.66
    ]
   },
   "GBPUSD": {
-   "p": 1.2778,
+   "p": 1.2791,
    "prev": 1.2783,
-   "chg": -0.0005,
-   "pct": -0.04,
+   "chg": 0.0007,
+   "pct": 0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:51:36.347939Z",
    "open": 1.2774,
    "lo": 1.2744,
-   "hi": 1.2789,
+   "hi": 1.2791,
    "h": [
     1.309466,
     1.303475,
@@ -640,17 +640,17 @@
     1.276047,
     1.27923,
     1.278347,
-    1.277841
+    1.27905
    ]
   },
   "DXY": {
-   "p": 106.125,
+   "p": 106.172,
    "prev": 106.16,
-   "chg": -0.035,
-   "pct": -0.03,
+   "chg": 0.012,
+   "pct": 0.01,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 106.182,
    "lo": 106.003,
    "hi": 106.351,
@@ -675,21 +675,21 @@
     106.05,
     106.29,
     106.16,
-    106.12
+    106.17
    ]
   },
   "XAU": {
-   "p": 3605.8999,
+   "p": 3602.8,
    "prev": 3635.8999,
-   "chg": -30.0,
-   "pct": -0.83,
+   "chg": -33.0999,
+   "pct": -0.91,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 3635.6001,
-   "lo": 3598.6001,
+   "lo": 3598.1001,
    "hi": 3646.3999,
-   "vol": 40936,
+   "vol": 42383,
    "h": [
     3651.4,
     3561.9,
@@ -711,21 +711,21 @@
     3734.6,
     3677.9,
     3635.9,
-    3606.2
+    3602.8
    ]
   },
   "CL": {
-   "p": 82.7,
+   "p": 82.76,
    "prev": 81.94,
-   "chg": 0.76,
-   "pct": 0.93,
+   "chg": 0.82,
+   "pct": 1.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:45:00Z",
    "open": 81.79,
    "lo": 81.18,
    "hi": 82.84,
-   "vol": 33940,
+   "vol": 36159,
    "h": [
     80.17,
     82.05,
@@ -747,21 +747,21 @@
     81.51,
     81.25,
     81.94,
-    82.7
+    82.76
    ]
   },
   "BRENT": {
-   "p": 89.72,
+   "p": 89.75,
    "prev": 90.61,
-   "chg": -0.89,
-   "pct": -0.98,
+   "chg": -0.86,
+   "pct": -0.95,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-22T11:10:28.242435Z",
-   "open": 88.43,
+   "ts": "2026-12-22T11:45:00Z",
+   "open": 88.57,
    "lo": 88.13,
    "hi": 89.78,
-   "vol": 5853,
+   "vol": 6168,
    "h": [
     89.37,
     91.4,
@@ -783,21 +783,21 @@
     89.66,
     90.02,
     90.61,
-    89.72
+    89.75
    ]
   },
   "BTC": {
-   "p": 45557.2891,
+   "p": 45401.3516,
    "prev": 44984.3203,
-   "chg": 572.9688,
-   "pct": 1.27,
+   "chg": 417.0312,
+   "pct": 0.93,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-22T11:10:28.242435Z",
+   "ts": "2026-12-22T11:51:36.347939Z",
    "open": 44983.7148,
    "lo": 44684.3516,
    "hi": 45836.3828,
-   "vol": 22881261568,
+   "vol": 22348832768,
    "h": [
     59621.58,
     58867.99,
@@ -820,7 +820,7 @@
     47046.84,
     46406.33,
     44984.32,
-    45557.29
+    45409.29
    ]
   }
  },
@@ -921,9 +921,9 @@
    "ccy": "USD",
    "mcap": 3406840987648,
    "pe": 23.9436,
-   "fpe": 18.9541,
+   "fpe": 18.9353,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -1072,7 +1072,7 @@
    "cash": 4016968302592,
    "debt": 1069741834240,
    "fcf": 1042594725888,
-   "w52lo": 291.21,
+   "w52lo": 292.2,
    "w52hi": 487.47,
    "evEbitda": 3.32,
    "earnTs": 1792067400,
@@ -1091,9 +1091,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2061198163968,
-   "fpe": 55.3434,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 45.5952,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1117,7 +1117,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 632.3751
+   "pe_ns": 659.8696
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1213,9 +1213,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1547662917632,
-   "fpe": 180.8507,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 181.7515,
+   "eps": 0.95,
+   "feps": 2.1543,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1236,14 +1236,14 @@
    "debt": 16444999680,
    "fcf": 5210999808,
    "w52lo": 297.38,
-   "w52hi": 498.83,
+   "w52hi": 491.97,
    "evEbitda": 148.539,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 435.0445
+   "pe_ns": 412.1474
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1318,7 +1318,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 109300.0,
+   "w52lo": 110400.0,
    "w52hi": 374500.0,
    "evEbitda": 3.159,
    "earnTs": 1793167200,
@@ -1438,7 +1438,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 567000.0,
+   "w52lo": 581000.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.658,
    "earnTs": 1793080800,
@@ -1480,7 +1480,7 @@
    "cash": 74913996800,
    "debt": 4744000000,
    "fcf": 47328374784,
-   "w52lo": 268.29,
+   "w52lo": 272.32,
    "w52hi": 1255.0,
    "evEbitda": 5.353,
    "earnTs": 1797541200,
@@ -1499,10 +1499,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 963361112064,
-   "pe": 46.2586,
-   "fpe": 37.7044,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 44.0797,
+   "fpe": 37.6855,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1534,7 +1534,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1585,9 +1585,9 @@
    "ccy": "USD",
    "mcap": 835708846080,
    "pe": 107.8932,
-   "fpe": 28.6237,
+   "fpe": 28.6798,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1624,10 +1624,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 806682230784,
-   "pe": 35.1218,
-   "fpe": 25.256,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.755,
+   "fpe": 25.2294,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1693,7 +1693,7 @@
    "cash": 12152999936,
    "debt": 34250000384,
    "fcf": 28318750720,
-   "w52lo": 117.34,
+   "w52lo": 118.27,
    "w52hi": 188.5,
    "evEbitda": 8.527,
    "earnTs": 1793363400,
@@ -1755,9 +1755,9 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
-   "mcap": 485009686528,
-   "pe": 35.9748,
-   "fpe": 22.0843,
+   "mcap": 482465939456,
+   "pe": 35.7862,
+   "fpe": 21.9685,
    "eps": 34.98,
    "feps": 56.9816,
    "revTTM": 39473500160,
@@ -1765,7 +1765,7 @@
    "shares": 385417742,
    "beta": 1.367,
    "div": 7.52,
-   "divYield": 0.598,
+   "divYield": 0.601,
    "target": 1989.3334,
    "targetHi": 2500.0,
    "targetLo": 1288.0,
@@ -1781,7 +1781,7 @@
    "cash": 12735099904,
    "debt": 1963000064,
    "fcf": 10374124544,
-   "w52lo": 893.2,
+   "w52lo": 894.9,
    "w52hi": 1741.0,
    "evEbitda": 30.004,
    "earnTs": 1801044000,
@@ -1843,10 +1843,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 507889156096,
-   "pe": 49.3694,
-   "fpe": 17.7106,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 49.2847,
+   "fpe": 17.6985,
+   "eps": 5.83,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1886,9 +1886,9 @@
    "ccy": "USD",
    "mcap": 398621605888,
    "pe": 14.9993,
-   "fpe": 12.5694,
+   "fpe": 12.3834,
    "eps": 13.62,
-   "feps": 16.2529,
+   "feps": 16.497,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
    "shares": 1951253686,
@@ -1910,7 +1910,7 @@
    "cash": 12803999744,
    "debt": 33533999104,
    "fcf": 26048374784,
-   "w52lo": 148.7,
+   "w52lo": 149.65,
    "w52hi": 236.48,
    "evEbitda": 7.316,
    "earnTs": 1793363400,
@@ -1929,9 +1929,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 457334980608,
-   "pe": 46.0483,
+   "pe": 47.0146,
    "fpe": 41.1167,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1964,7 +1964,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1973,10 +1973,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 498862358528,
-   "pe": 136.2105,
-   "fpe": 80.6812,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 138.953,
+   "fpe": 81.3549,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2100,7 +2100,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 13155901440,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2143,13 +2143,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.5944,
-   "shares": 572600000,
-   "divYield": 2.601,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2201,6 +2196,106 @@
  ],
  "news": [
   {
+   "h": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "w": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "BBC — Business",
+   "ts": "2026-12-22T11:42:30Z",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique »",
+   "w": "Le Congrès américain a adopté, lundi 21 décembre, un projet de loi visant à limiter les exportations de semi-conducteurs afin de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des États-Unis des restrictions similaires.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-22T11:38:30Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html"
+  },
+  {
+   "h": "Raymond James abaisse la note de Chubb et réduit son objectif à 400$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:35:56Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/raymond-james-abaisse-la-note-de-chubb-et-reduit-son-objectif-a-400-93CH-3743985"
+  },
+  {
+   "h": "Le guide de BofA pour le rallye de Noël 2026 : signaux et niveaux du S&P 500 à surveiller",
+   "w": "",
+   "syms": [
+    "SPX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:35:44Z",
+   "url": "https://fr.investing.com/news/stock-market-news/le-guide-de-bofa-pour-le-rallye-de-noel-2026--signaux-et-niveaux-du-sp-500-a-surveiller-3743986"
+  },
+  {
+   "h": "International Paper finalise sa radiation de la Bourse de Londres",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:28:20Z",
+   "url": "https://fr.investing.com/news/sec-filings/international-paper-finalise-sa-radiation-de-la-bourse-de-londres-93CH-3743974"
+  },
+  {
+   "h": "Pourquoi l’action FMC chute-t-elle aujourd’hui ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:25:25Z",
+   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-fmc-chutetelle-aujourdhui--93CH-3743973"
+  },
+  {
+   "h": "Paradium.AI publie les résultats de son assemblée annuelle et les élections des administrateurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:24:49Z",
+   "url": "https://fr.investing.com/news/sec-filings/paradiumai-publie-les-resultats-de-son-assemblee-annuelle-et-les-elections-des-administrateurs-93CH-3743972"
+  },
+  {
+   "h": "IonQ dépose un supplément de prospectus pour la revente de 3,45 millions d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:21:06Z",
+   "url": "https://fr.investing.com/news/sec-filings/ionq-depose-un-supplement-de-prospectus-pour-la-revente-de-345-millions-dactions-93CH-3743967"
+  },
+  {
+   "h": "Omeros rachète jusqu’à 7,5 millions $ d’obligations convertibles",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:17:17Z",
+   "url": "https://fr.investing.com/news/sec-filings/omeros-rachete-jusqua-75-millions--dobligations-convertibles-93CH-3743966"
+  },
+  {
+   "h": "BTIG initie une couverture de Xilio Therapeutics avec un objectif de 17,00$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:13:43Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/btig-initie-une-couverture-de-xilio-therapeutics-avec-un-objectif-de-1700-93CH-3743963"
+  },
+  {
+   "h": "News Corp fait le point sur son programme de rachat d’actions d’1 milliard $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:13:37Z",
+   "url": "https://fr.investing.com/news/sec-filings/news-corp-fait-le-point-sur-son-programme-de-rachat-dactions-d1-milliard--93CH-3743962"
+  },
+  {
+   "h": "Deutsche Bank affiche un rendement de 67 % grâce au signal de Juste Valeur d’InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T11:12:29Z",
+   "url": "https://fr.investing.com/news/investment-ideas/deutsche-bank-affiche-un-rendement-de-67--grace-au-signal-de-juste-valeur-dinvestingpro-93CH-3743960"
+  },
+  {
    "h": "Chip stocks fall after House passes bill tightening AI export controls",
    "w": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
    "syms": [],
@@ -2219,6 +2314,22 @@
    "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories"
   },
   {
+   "h": "European bank stocks set for worst year since 2022",
+   "w": "Concerns over rising public debt and AI cyber risk weigh on sector",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-22T11:00:03Z",
+   "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Trump’s ‘most consequential accomplishment’: a new US judicial order",
+   "w": "The president has installed more than 300 federal judges, many of whom will be on the bench for decades",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-22T11:00:03Z",
+   "url": "https://www.ft.com/content/28fdcd65-953c-4b02-83a1-b09dff576dea?syn-25a6b1a6=1"
+  },
+  {
    "h": "Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire.",
    "w": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export restriction laws, though analysts say China may wait before retaliating.",
    "syms": [
@@ -2229,27 +2340,9 @@
    "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
   },
   {
-   "h": "Le PDG de Beta Bionics, Sean Saint, cède des actions pour 124.355$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:46:51Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-beta-bionics-sean-saint-cede-des-actions-pour-124355-93CH-3743902"
-  },
-  {
-   "h": "Le président d’Ambiq Micro, Sean Chen, cède 1,5 M$ d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:46:50Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-president-dambiq-micro-sean-chen-cede-15-m-dactions-93CH-3743901"
-  },
-  {
    "h": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
-   "w": "Also in today’s newsletter: euro depreciation and self-improving AI",
-   "syms": [
-    "EURUSD"
-   ],
+   "w": "Also in today’s newsletter: self-improving AI",
+   "syms": [],
    "src": "Financial Times — Global economy",
    "ts": "2026-12-22T10:46:15Z",
    "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1"
@@ -2258,17 +2351,9 @@
    "h": "Chip stocks fall on US export curbs",
    "w": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
    "syms": [],
-   "src": "Financial Times — Global economy",
+   "src": "Financial Times — Markets",
    "ts": "2026-12-22T10:43:10Z",
    "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Intel sécurise des engagements d’achat en Chine pour ses puces IA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:33:05Z",
-   "url": "https://fr.investing.com/news/stock-market-news/intel-securise-des-engagements-dachat-en-chine-pour-ses-puces-ia-3743899"
   },
   {
    "h": "UK government borrows less than expected in November",
@@ -2287,22 +2372,6 @@
    "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1"
   },
   {
-   "h": "Les marchés européens progressent malgré la chute d’ASML",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:25:23Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-marches-europeens-progressent-malgre-la-chute-dasml-3743895"
-  },
-  {
-   "h": "La livre sterling progresse avant les données d’inflation américaines",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:24:09Z",
-   "url": "https://fr.investing.com/news/forex-news/la-livre-sterling-progresse-avant-les-donnees-dinflation-americaines-3743894"
-  },
-  {
    "h": "Italy’s left agrees platform to challenge Meloni",
    "w": "Agreement to present united front against PM in next year’s election marks breakthrough for fragmented opposition",
    "syms": [],
@@ -2317,14 +2386,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-22T10:18:00Z",
    "url": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Tami Rosen, directrice de Pagaya Technologies, cède des actions pour 131.800$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:16:29Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/tami-rosen-directrice-de-pagaya-technologies-cede-des-actions-pour-131800-93CH-3743892"
   },
   {
    "h": "My friend of 35 years is obsessed with other people’s mortgages and house values. Is it time to end the friendship?",
@@ -2373,40 +2434,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-22T10:05:00Z",
    "url": "https://www.marketwatch.com/story/the-537-million-personal-real-estate-portfolio-of-mark-zuckerberg-and-priscilla-chan-490bd6ee?mod=mw_rss_topstories"
-  },
-  {
-   "h": "CIGL retrouve sa conformité au prix minimum d’offre sur le NASDAQ",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:04:57Z",
-   "url": "https://fr.investing.com/news/company-news/cigl-retrouve-sa-conformite-au-prix-minimum-doffre-sur-le-nasdaq-93CH-3743891"
-  },
-  {
-   "h": "Morgan Stanley dégrade AU Optronics à « Sous-pondérer » en raison de perspectives faibles",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:04:36Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/morgan-stanley-degrade-au-optronics-a--sousponderer--en-raison-de-perspectives-faibles-93CH-3743890"
-  },
-  {
-   "h": "Le directeur RH de Casey’s General Stores vend des actions pour 1,57 million $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:02:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-rh-de-caseys-general-stores-vend-des-actions-pour-157-million--93CH-3743887"
-  },
-  {
-   "h": "Un administrateur de Mercury Systems vend des actions pour 26.371$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T10:02:12Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-mercury-systems-vend-des-actions-pour-26371-93CH-3743886"
   },
   {
    "h": "‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase",
@@ -2517,38 +2544,36 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/22/le-crash-industriel-de-bollore-dans-les-bus-electriques-c-est-un-choc-dans-l-histoire-du-groupe_6824472_3234.html"
   },
   {
-   "h": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "w": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "BBC — Business",
-   "ts": "2026-12-22T06:54:51Z",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "The sell-off in bank stocks",
-   "w": "Plus, more on the chip-dollar",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-22T06:30:03Z",
-   "url": "https://www.ft.com/content/2ce42294-ed17-47d3-8ca2-0f1abd4f2c45?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Best of FT Alphaville’s 2026",
-   "w": "Come all ye faithful",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-22T06:00:03Z",
-   "url": "https://www.ft.com/content/b4288dd8-068e-4fd8-81e8-8454514d7d6f"
-  },
-  {
    "h": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
    "w": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-22T05:53:00Z",
    "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+  },
+  {
+   "h": "Asian tech stocks slump as US passes AI chip export control bill",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T05:51:36.347939Z",
+   "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+  },
+  {
+   "h": "Sony abandons offer for lens maker Tamron in strategy rethink",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T05:51:36.347939Z",
+   "url": "https://asia.nikkei.com/business/business-deals/sony-abandons-offer-for-lens-maker-tamron-in-strategy-rethink"
+  },
+  {
+   "h": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T05:51:36.347939Z",
+   "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales"
   },
   {
    "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2655,14 +2680,6 @@
    "url": "https://asia.nikkei.com/business/energy/thailand-energy-major-banpu-aims-to-meet-solar-demand-from-industrial-parks"
   },
   {
-   "h": "US Congress passes sweeping controls on chip exports to China",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T03:34:03.899800Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
-  },
-  {
    "h": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
    "w": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
    "syms": [],
@@ -2687,28 +2704,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "w": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+   "h": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+   "w": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-22T02:53:49Z",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html"
-  },
-  {
-   "h": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T02:44:33.246358Z",
-   "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2"
-  },
-  {
-   "h": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T02:44:33.246358Z",
-   "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business"
+   "ts": "2026-12-22T02:48:32Z",
+   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
   },
   {
    "h": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2831,14 +2832,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-21T17:00:02Z",
    "url": "https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html"
-  },
-  {
-   "h": "Automobile : les pays de l’UE échouent à se mettre d’accord sur une définition du « made in Europe »",
-   "w": "Les discussions sur l’avenir de l’industrie automobile européenne se heurtent à des désaccords persistants, repoussant toute décision majeure à 2027.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-21T14:54:09Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/21/automobile-les-pays-de-l-ue-echouent-a-se-mettre-d-accord-sur-une-definition-du-made-in-europe_6824093_3234.html"
   },
   {
    "h": "How private credit toughed out its annus horribilis",
