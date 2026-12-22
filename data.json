@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T22:09:51.601585Z",
+ "generated_at": "2026-12-22T22:45:14.861716Z",
  "quotes": {
   "NVDA": {
-   "p": 134.91,
+   "p": 134.93,
    "prev": 141.44,
-   "chg": -6.53,
-   "pct": -4.62,
-   "st": "DELAYED_15M",
+   "chg": -6.51,
+   "pct": -4.6,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (NVDA)",
    "ts": "2026-12-22T21:00:00Z",
    "open": 134.91,
@@ -38,14 +38,14 @@
    ]
   },
   "ASTS": {
-   "p": 30.13,
+   "p": 30.12,
    "prev": 32.83,
-   "chg": -2.7,
-   "pct": -8.22,
-   "st": "DELAYED_15M",
+   "chg": -2.71,
+   "pct": -8.25,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-22T21:00:00Z",
-   "open": 32.56,
+   "open": 32.54,
    "lo": 29.79,
    "hi": 32.955,
    "vol": 19302513,
@@ -74,11 +74,11 @@
    ]
   },
   "SPX": {
-   "p": 7315.8799,
+   "p": 7318.0698,
    "prev": 7349.1602,
-   "chg": -33.2803,
-   "pct": -0.45,
-   "st": "DELAYED_15M",
+   "chg": -31.0903,
+   "pct": -0.42,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GSPC)",
    "ts": "2026-12-22T21:00:00Z",
    "open": 7313.6802,
@@ -110,17 +110,17 @@
    ]
   },
   "NDX": {
-   "p": 27520.668,
+   "p": 27528.2559,
    "prev": 27897.9199,
-   "chg": -377.252,
-   "pct": -1.35,
-   "st": "DELAYED_15M",
+   "chg": -369.6641,
+   "pct": -1.33,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-22T21:00:00Z",
    "open": 27504.8418,
    "lo": 27290.3809,
    "hi": 27551.2227,
-   "vol": 1451355000,
+   "vol": 1468391000,
    "h": [
     26746.1,
     26214.17,
@@ -146,11 +146,11 @@
    ]
   },
   "DJI": {
-   "p": 49769.9297,
+   "p": 49781.2305,
    "prev": 49799.8281,
-   "chg": -29.8984,
-   "pct": -0.06,
-   "st": "DELAYED_15M",
+   "chg": -18.5977,
+   "pct": -0.04,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
    "ts": "2026-12-22T21:00:00Z",
    "open": 49787.2891,
@@ -182,11 +182,11 @@
    ]
   },
   "RUT": {
-   "p": 2676.7419,
+   "p": 2676.8665,
    "prev": 2695.6599,
-   "chg": -18.918,
+   "chg": -18.7935,
    "pct": -0.7,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-22T21:00:00Z",
    "open": 2692.1262,
@@ -217,11 +217,11 @@
    ]
   },
   "VIX": {
-   "p": 17.36,
+   "p": 17.35,
    "prev": 17.0,
-   "chg": 0.36,
-   "pct": 2.12,
-   "st": "DELAYED_15M",
+   "chg": 0.35,
+   "pct": 2.06,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-22T21:15:00Z",
    "open": 17.5,
@@ -537,13 +537,13 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0705,
+   "p": 1.0704,
    "prev": 1.0681,
-   "chg": 0.0025,
-   "pct": 0.23,
+   "chg": 0.0024,
+   "pct": 0.22,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-22T22:09:51.601585Z",
+   "ts": "2026-12-22T22:45:14.861716Z",
    "open": 1.0708,
    "lo": 1.0678,
    "hi": 1.0722,
@@ -569,17 +569,17 @@
     1.067168,
     1.073065,
     1.068057,
-    1.070549
+    1.070435
    ]
   },
   "USDJPY": {
-   "p": 161.6,
+   "p": 161.614,
    "prev": 161.691,
-   "chg": -0.091,
-   "pct": -0.06,
+   "chg": -0.077,
+   "pct": -0.05,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-22T22:09:51.601585Z",
+   "ts": "2026-12-22T22:45:14.861716Z",
    "open": 161.653,
    "lo": 161.358,
    "hi": 161.803,
@@ -605,17 +605,17 @@
     162.14,
     161.5,
     161.69,
-    161.6
+    161.61
    ]
   },
   "GBPUSD": {
-   "p": 1.2788,
+   "p": 1.2791,
    "prev": 1.2783,
-   "chg": 0.0005,
-   "pct": 0.04,
+   "chg": 0.0007,
+   "pct": 0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-22T22:09:51.601585Z",
+   "ts": "2026-12-22T22:45:14.861716Z",
    "open": 1.2774,
    "lo": 1.2744,
    "hi": 1.2812,
@@ -641,17 +641,17 @@
     1.276047,
     1.27923,
     1.278347,
-    1.278805
+    1.279067
    ]
   },
   "DXY": {
-   "p": 106.127,
+   "p": 106.131,
    "prev": 106.16,
-   "chg": -0.033,
+   "chg": -0.029,
    "pct": -0.03,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-22T22:00:00Z",
+   "ts": "2026-12-22T22:45:00Z",
    "open": 106.182,
    "lo": 106.003,
    "hi": 106.351,
@@ -680,17 +680,17 @@
    ]
   },
   "XAU": {
-   "p": 3616.5,
+   "p": 3615.8,
    "prev": 3635.8999,
-   "chg": -19.3999,
-   "pct": -0.53,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
-   "ts": "2026-12-22T21:29:30.290501Z",
+   "chg": -20.0999,
+   "pct": -0.55,
+   "st": "DELAYED_15M",
+   "src": "Yahoo Finance via yfinance (GC=F)",
+   "ts": "2026-12-22T22:00:00Z",
    "open": 3635.6001,
    "lo": 3583.8999,
    "hi": 3646.3999,
-   "vol": 100718,
+   "vol": 101740,
    "h": [
     3651.4,
     3561.9,
@@ -712,7 +712,7 @@
     3734.6,
     3677.9,
     3635.9,
-    3616.5
+    3615.8
    ]
   },
   "CL": {
@@ -726,7 +726,7 @@
    "open": 81.79,
    "lo": 81.18,
    "hi": 85.08,
-   "vol": 194021,
+   "vol": 194022,
    "h": [
     80.17,
     82.05,
@@ -756,8 +756,8 @@
    "prev": 90.61,
    "chg": 0.91,
    "pct": 1.0,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (BZ=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (BZ=F) — last update failed",
    "ts": "2026-12-22T22:00:00Z",
    "open": 88.57,
    "lo": 88.13,
@@ -788,17 +788,17 @@
    ]
   },
   "BTC": {
-   "p": 48294.9102,
+   "p": 48415.8594,
    "prev": 44984.3203,
-   "chg": 3310.5898,
-   "pct": 7.36,
+   "chg": 3431.5391,
+   "pct": 7.63,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-22T22:09:51.601585Z",
+   "ts": "2026-12-22T22:45:14.861716Z",
    "open": 44983.7148,
    "lo": 44684.3516,
-   "hi": 48247.8359,
-   "vol": 26634764288,
+   "hi": 49254.2773,
+   "vol": 28708261888,
    "h": [
     59621.58,
     58867.99,
@@ -821,7 +821,7 @@
     47046.84,
     46406.33,
     44984.32,
-    48294.91
+    48415.86
    ]
   }
  },
@@ -2197,52 +2197,110 @@
  ],
  "news": [
   {
+   "h": "Eloro Resources porte sa participation dans Cartier Silver à 15,34%",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:41:09Z",
+   "url": "https://fr.investing.com/news/company-news/eloro-resources-porte-sa-participation-dans-cartier-silver-a-1534-93CH-3744760"
+  },
+  {
+   "h": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "w": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-22T22:38:03Z",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "h": "Les actionnaires d’Ambow Education élisent des administrateurs lors de l’assemblée annuelle",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:36:15Z",
+   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-dambow-education-elisent-des-administrateurs-lors-de-lassemblee-annuelle-93CH-3744757"
+  },
+  {
+   "h": "Les actions crypto s’envolent avec Bitcoin après une recherche d’Anthropic sur l’informatique quantique",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:34:22Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-actions-crypto-senvolent-avec-bitcoin-apres-une-recherche-danthropic-sur-linformatique-quantique-3744759"
+  },
+  {
+   "h": "Cartier Silver finalise l’acquisition d’un projet lithium en Bolivie",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:33:26Z",
+   "url": "https://fr.investing.com/news/company-news/cartier-silver-finalise-lacquisition-dun-projet-lithium-en-bolivie-93CH-3744756"
+  },
+  {
+   "h": "KLX Energy Services reçoit une offre de rachat non sollicitée de Steel Partners",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:32:35Z",
+   "url": "https://fr.investing.com/news/sec-filings/klx-energy-services-recoit-une-offre-de-rachat-non-sollicitee-de-steel-partners-93CH-3744755"
+  },
+  {
+   "h": "Un dirigeant d’eBay vend pour 3,6 millions $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:32:05Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-debay-vend-pour-36-millions--dactions-93CH-3744754"
+  },
+  {
+   "h": "Le directeur juridique de Nerdy vend des actions pour 10.237$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:31:55Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-juridique-de-nerdy-vend-des-actions-pour-10237-93CH-3744753"
+  },
+  {
+   "h": "La directrice juridique de Cullinan Therapeutics cède des actions pour 44.000$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:31:53Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-juridique-de-cullinan-therapeutics-cede-des-actions-pour-44000-93CH-3744752"
+  },
+  {
+   "h": "Un dirigeant de Cullinan Therapeutics cède des actions pour 58.103$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:31:49Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-cullinan-therapeutics-cede-des-actions-pour-58103-93CH-3744751"
+  },
+  {
+   "h": "Un dirigeant de Cullinan Therapeutics cède des actions pour 44.465$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T22:31:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-cullinan-therapeutics-cede-des-actions-pour-44465-93CH-3744750"
+  },
+  {
+   "h": "Chip stocks fall on US export curbs",
+   "w": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-22T22:22:26Z",
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+  },
+  {
    "h": "Meloni seeks to woo voters with pre-election tax cuts",
    "w": "Lower house of Italy’s parliament approves 2027 budget that offers some help to struggling households",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-22T22:07:56Z",
    "url": "https://www.ft.com/content/64d149a4-9903-4c2e-8a02-4d039f3d6792?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Global Interactive Technologies élit ses administrateurs et approuve son plan d’actions lors de son assemblée annuelle",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:59:07Z",
-   "url": "https://fr.investing.com/news/sec-filings/global-interactive-technologies-elit-ses-administrateurs-et-approuve-son-plan-dactions-lors-de-son-assemblee-annuelle-93CH-3744720"
-  },
-  {
-   "h": "L’action KB Home chute de 4% après des résultats trimestriels décevants",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:57:22Z",
-   "url": "https://fr.investing.com/news/earnings/laction-kb-home-chute-de-4-apres-des-resultats-trimestriels-decevants-3744719"
-  },
-  {
-   "h": "Bridgewater Bancshares approuve un programme de rachat d’actions de 30 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:57:11Z",
-   "url": "https://fr.investing.com/news/company-news/bridgewater-bancshares-approuve-un-programme-de-rachat-dactions-de-30-millions--93CH-3744717"
-  },
-  {
-   "h": "Genasys élargit son conseil d’administration dans un accord avec Nicoya",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:57:07Z",
-   "url": "https://fr.investing.com/news/company-news/genasys-elargit-son-conseil-dadministration-dans-un-accord-avec-nicoya-93CH-3744716"
-  },
-  {
-   "h": "Future FinTech modifie son accord de règlement avec FT Global Capital",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:55:13Z",
-   "url": "https://fr.investing.com/news/sec-filings/future-fintech-modifie-son-accord-de-reglement-avec-ft-global-capital-93CH-3744715"
   },
   {
    "h": "Eisenkot seeks reset with Trump at Mar-a-Lago meeting",
@@ -2253,14 +2311,6 @@
    "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
   },
   {
-   "h": "Les actionnaires de Tron Inc. élisent les administrateurs lors de l’assemblée annuelle",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:52:04Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-tron-inc-elisent-les-administrateurs-lors-de-lassemblee-annuelle-93CH-3744714"
-  },
-  {
    "h": "Northern Ireland nears budget deal after stand-off with London",
    "w": "UK government says all four Stormont executive parties back offer of £1.5bn over three years",
    "syms": [],
@@ -2269,52 +2319,12 @@
    "url": "https://www.ft.com/content/49e6962e-3fe0-4744-ab06-924bca5e447d?syn-25a6b1a6=1"
   },
   {
-   "h": "Les actionnaires de PDS Biotechnologie approuvent le regroupement d’actions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:47:51Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-pds-biotechnologie-approuvent-le-regroupement-dactions-93CH-3744713"
-  },
-  {
-   "h": "Un dirigeant de Wayfair cède des actions pour 3,91 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:47:35Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-wayfair-cede-des-actions-pour-391-millions--93CH-3744712"
-  },
-  {
-   "h": "Un vice-président de TAT Technologies cède des actions pour 223.299$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:46:52Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-vicepresident-de-tat-technologies-cede-des-actions-pour-223299-93CH-3744711"
-  },
-  {
-   "h": "Un directeur d’Access Newswire achète pour 6.213$ d’actions ordinaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T21:46:49Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-daccess-newswire-achete-pour-6213-dactions-ordinaires-93CH-3744710"
-  },
-  {
    "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-22T21:45:00Z",
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Chip stocks fall on US export curbs",
-   "w": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-22T21:39:11Z",
-   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
   },
   {
    "h": "FirstFT: Anthropic’s guardrails insufficient to stop ‘rogue’ AI agents, study finds",
@@ -2357,16 +2367,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-22T21:18:00Z",
    "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "w": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-22T21:06:10Z",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2593,6 +2593,30 @@
    "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html"
   },
   {
+   "h": "Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T16:45:14.861716Z",
+   "url": "https://asia.nikkei.com/business/markets/property/hong-kong-activist-investor-oasis-makes-simultaneous-bids-for-3-japan-reits"
+  },
+  {
+   "h": "Palau president supports Japan defense buildup as 'peace through strength'",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T16:45:14.861716Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/palau-president-supports-japan-defense-buildup-as-peace-through-strength"
+  },
+  {
+   "h": "Asian tech stocks slump as US passes AI chip export control bill",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T16:45:14.861716Z",
+   "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
+  },
+  {
    "h": "Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027",
    "w": "Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent. Le constructeur automobile négocie en parallèle avec le chinois Dongfeng, qui produira ses voitures à Rennes dès 2028.",
    "syms": [],
@@ -2697,36 +2721,12 @@
    "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2"
   },
   {
-   "h": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T14:58:17.696759Z",
-   "url": "https://asia.nikkei.com/opinion/tower-for-trade-deal-vietnam-takes-advantage-of-trump-s-private-business"
-  },
-  {
    "h": "China and EU criticise US move to restrict AI chip exports",
    "w": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-22T14:38:28Z",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Japan's new security policy aims to sustain society through long crisis",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T14:12:39.684577Z",
-   "url": "https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis"
-  },
-  {
-   "h": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T14:12:39.684577Z",
-   "url": "https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift"
   },
   {
    "h": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques",
