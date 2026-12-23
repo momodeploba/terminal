@@ -750,6 +750,19 @@ let LIVE = null;
    n'utiliser que le catalogue préchargé. Exemple :
    const WORKER_URL = 'https://terminal-relais.tonpseudo.workers.dev'; */
 const WORKER_URL = 'https://terminal-relais.maurice-guillemot29.workers.dev';
+/* Mesure d'audience maison : un signal anonyme (onglets ouverts, durée) envoyé au relais Cloudflare, sans cookie ni adresse IP.
+   Ouvrir le site une fois avec ?notrack pour ne plus compter ses propres visites dans ce navigateur (?track pour annuler). */
+const trackHit=(()=>{ try{
+  const q=new URLSearchParams(location.search);
+  if(q.has('notrack')) localStorage.setItem('terminal.notrack','1');
+  if(q.has('track')) localStorage.removeItem('terminal.notrack');
+  if(localStorage.getItem('terminal.notrack')||/^(localhost|127\.)/.test(location.hostname)) return ()=>{};
+  let sid=sessionStorage.getItem('terminal.sid'); if(!sid){ sid=Math.random().toString(36).slice(2,12); sessionStorage.setItem('terminal.sid',sid); }
+  const r=(q.get('r')||'').slice(0,24), t0=Date.now();
+  const send=(e,v,d)=>{ try{ navigator.sendBeacon(WORKER_URL+'/hit', JSON.stringify({s:sid,e,v,r,d})); }catch(x){} };
+  document.addEventListener('visibilitychange',()=>{ if(document.hidden) send('leave','',Math.round((Date.now()-t0)/1000)); });
+  return send;
+}catch(e){ return ()=>{}; } })();
 /* Recherche tolérante aux fautes de frappe.
    1. Yahoo d'abord (nom ou ticker exact : "lvmh", "coreweave", "AAPL").
    2. Si rien : on réessaie avec le début du mot ("corewave" → "corew" → CoreWeave).
@@ -1188,7 +1201,7 @@ const ABOUT={name:'Maurice', school:'ESSEC Business School', role:'Master in Fin
 function aboutBanner(){ return `<div class="pnl" style="margin-bottom:9px;border-left:2px solid #4d8fd6"><div style="display:flex;align-items:center;gap:14px;padding:9px 12px;flex-wrap:wrap">
 <div style="font-weight:700;letter-spacing:2px;font-size:11px">MAURICE TERMINAL</div>
 <div style="color:var(--txt2);font-size:11px">Personal project designed and built by <b style="color:var(--txt)">${esc(ABOUT.name)}</b>, ${esc(ABOUT.role)} at <b style="color:var(--txt)">${esc(ABOUT.school)}</b> (${esc(ABOUT.campus)}).</div>
-<div style="margin-left:auto;color:var(--txt3);font-size:10px">© 2026 Maurice Guillemot · All rights reserved · Free public data, for educational use</div></div></div>`; }
+<div style="margin-left:auto;color:var(--txt3);font-size:10px">© 2026 Maurice Guillemot · All rights reserved · Free public data, for educational use · Anonymous visit statistics (city, network, device; no IP, no cookies)</div></div></div>`; }
 async function viewMarkets(){
 const el = document.getElementById('v-mkt');
 const T = (h,caption) => `<table><caption class="sr-only">${esc(caption)}</caption><thead><tr><th scope="col">Security</th><th scope="col">Last</th><th scope="col">Chg</th><th scope="col">Volume</th><th scope="col">Age</th></tr></thead><tbody>${h}</tbody></table>`;
@@ -4332,7 +4345,7 @@ el.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>MILLENNIUM — EM D
 ${story}
 <div id="emsub"></div>
 <div class="note" data-keep="1" style="opacity:.75">${esc(EMD.disclaimer)} Notes you add stay in this browser; the analysis is rule-based and runs locally, no note is sent to an external AI.</div>`;
-el.querySelectorAll('[data-emsub]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emsub; viewEM(); });
+el.querySelectorAll('[data-emsub]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emsub; trackHit('view','millennium/'+EM_SUB); viewEM(); });
 el.querySelectorAll('[data-emgo]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emgo; if(b.dataset.emccy) EM_CCY=b.dataset.emccy; viewEM(); });
 const box=document.getElementById('emsub');
 ({today:emToday,daily:emDaily,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
@@ -4519,7 +4532,7 @@ const b=document.createElement('span'); b.className='bn'; b.textContent=n+')'; (
 const pinPage=()=>{ if(window.scrollY||document.documentElement.scrollTop||document.body.scrollTop){ window.scrollTo(0,0); document.documentElement.scrollTop=0; document.body.scrollTop=0; } };
 window.addEventListener('scroll',pinPage,{passive:true}); document.body.addEventListener('scroll',pinPage,{passive:true});
 async function go(v){
-S.view=v; pinPage();
+S.view=v; pinPage(); trackHit('view', v==='em'?'millennium':v);
 document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on', e.id==='v-'+v));
 document.querySelectorAll('.navbtn').forEach(b=>{
 const active=b.dataset.v===v;
