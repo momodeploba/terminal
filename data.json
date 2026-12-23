@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:19:45.186632Z",
+ "generated_at": "2026-12-22T23:54:11.025846Z",
  "quotes": {
   "NVDA": {
    "p": 134.93,
@@ -221,8 +221,8 @@
    "prev": 17.0,
    "chg": 0.35,
    "pct": 2.06,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^VIX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-22T21:15:00Z",
    "open": 17.5,
    "lo": 17.08,
@@ -535,13 +535,13 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0707,
+   "p": 1.0705,
    "prev": 1.0681,
-   "chg": 0.0026,
-   "pct": 0.24,
+   "chg": 0.0025,
+   "pct": 0.23,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-22T23:19:45.186632Z",
+   "ts": "2026-12-22T23:54:11.025846Z",
    "open": 1.0704,
    "lo": 1.0703,
    "hi": 1.0707,
@@ -567,17 +567,17 @@
     1.067168,
     1.073065,
     1.068057,
-    1.070664
+    1.070549
    ]
   },
   "USDJPY": {
-   "p": 161.618,
+   "p": 161.632,
    "prev": 161.691,
-   "chg": -0.073,
-   "pct": -0.05,
+   "chg": -0.059,
+   "pct": -0.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-22T23:19:45.186632Z",
+   "ts": "2026-12-22T23:54:11.025846Z",
    "open": 161.591,
    "lo": 161.577,
    "hi": 161.655,
@@ -603,7 +603,7 @@
     162.14,
     161.5,
     161.69,
-    161.62
+    161.63
    ]
   },
   "GBPUSD": {
@@ -611,8 +611,8 @@
    "prev": 1.2783,
    "chg": 0.0014,
    "pct": 0.11,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
    "ts": "2026-12-22T23:19:45.186632Z",
    "open": 1.2789,
    "lo": 1.2788,
@@ -678,17 +678,17 @@
    ]
   },
   "XAU": {
-   "p": 3619.3,
+   "p": 3618.7,
    "prev": 3635.8999,
-   "chg": -16.5999,
-   "pct": -0.46,
+   "chg": -17.2,
+   "pct": -0.47,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-22T23:15:00Z",
+   "ts": "2026-12-22T23:45:00Z",
    "open": 3616.1001,
    "lo": 3615.5,
-   "hi": 3621.0,
-   "vol": 294,
+   "hi": 3622.6001,
+   "vol": 1288,
    "h": [
     3651.4,
     3561.9,
@@ -710,21 +710,21 @@
     3734.6,
     3677.9,
     3635.9,
-    3619.5
+    3618.7
    ]
   },
   "CL": {
-   "p": 84.33,
+   "p": 84.34,
    "prev": 81.94,
-   "chg": 2.39,
-   "pct": 2.92,
+   "chg": 2.4,
+   "pct": 2.93,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-22T23:15:00Z",
+   "ts": "2026-12-22T23:45:00Z",
    "open": 84.38,
-   "lo": 84.3,
+   "lo": 84.25,
    "hi": 84.49,
-   "vol": 358,
+   "vol": 964,
    "h": [
     80.17,
     82.05,
@@ -746,21 +746,21 @@
     81.51,
     81.25,
     81.94,
-    84.33
+    84.34
    ]
   },
   "BRENT": {
-   "p": 91.45,
+   "p": 91.32,
    "prev": 90.61,
-   "chg": 0.84,
-   "pct": 0.93,
+   "chg": 0.71,
+   "pct": 0.78,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-22T23:15:00Z",
+   "ts": "2026-12-22T23:45:00Z",
    "open": 91.45,
-   "lo": 91.31,
+   "lo": 91.26,
    "hi": 91.48,
-   "vol": 56,
+   "vol": 137,
    "h": [
     89.37,
     91.4,
@@ -782,21 +782,21 @@
     89.66,
     90.02,
     90.61,
-    91.45
+    91.32
    ]
   },
   "BTC": {
-   "p": 48374.3984,
+   "p": 48037.6211,
    "prev": 44984.3203,
-   "chg": 3390.0781,
-   "pct": 7.54,
+   "chg": 3053.3008,
+   "pct": 6.79,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-22T23:19:45.186632Z",
+   "ts": "2026-12-22T23:54:11.025846Z",
    "open": 44983.7148,
    "lo": 44684.3516,
    "hi": 49254.2773,
-   "vol": 29857759232,
+   "vol": 30487824384,
    "h": [
     59621.58,
     58867.99,
@@ -819,7 +819,7 @@
     47046.84,
     46406.33,
     44984.32,
-    48374.4
+    48037.62
    ]
   }
  },
@@ -858,7 +858,7 @@
    "fcf": 105658376192,
    "w52lo": 243.42,
    "w52hi": 360.83,
-   "evEbitda": 29.203,
+   "evEbitda": 29.163,
    "earnTs": 1793653200,
    "earnStart": 1801170000,
    "earnEnd": 1801170000,
@@ -990,7 +990,7 @@
    "fcf": -1162499968,
    "w52lo": 259.0,
    "w52hi": 408.61,
-   "evEbitda": 18.707,
+   "evEbitda": 18.691,
    "earnTs": 1793217600,
    "earnStart": 1801688400,
    "earnEnd": 1801688400,
@@ -1032,7 +1032,7 @@
    "fcf": -34731749376,
    "w52lo": 196.0,
    "w52hi": 287.2,
-   "evEbitda": 16.907,
+   "evEbitda": 17.095,
    "earnTs": 1793304000,
    "earnStart": 1801774800,
    "earnEnd": 1801774800,
@@ -1195,7 +1195,7 @@
    "fcf": 16848499712,
    "w52lo": 520.26,
    "w52hi": 779.82,
-   "evEbitda": 16.174,
+   "evEbitda": 16.384,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1236,7 +1236,7 @@
    "fcf": 5210999808,
    "w52lo": 297.38,
    "w52hi": 491.97,
-   "evEbitda": 148.539,
+   "evEbitda": 148.779,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1608,7 +1608,7 @@
    "fcf": 7357125120,
    "w52lo": 188.22,
    "w52hi": 658.52,
-   "evEbitda": 73.731,
+   "evEbitda": 69.418,
    "earnTs": 1793739600,
    "earnStart": 1801602000,
    "earnEnd": 1801602000,
@@ -1650,7 +1650,7 @@
    "fcf": 20983375872,
    "w52lo": 293.89,
    "w52hi": 442.23,
-   "evEbitda": 25.184,
+   "evEbitda": 25.531,
    "earnTs": 1793131200,
    "earnStart": 1800997200,
    "earnEnd": 1800997200,
@@ -1955,7 +1955,7 @@
    "fcf": 19721000960,
    "w52lo": 846.8,
    "w52hi": 1123.67,
-   "evEbitda": 30.703,
+   "evEbitda": 31.23,
    "earnTs": 1804194000,
    "earnStart": 1804194000,
    "earnEnd": 1804194000,
@@ -2038,7 +2038,7 @@
    "fcf": 10410250240,
    "w52lo": 72.8,
    "w52hi": 132.36,
-   "evEbitda": 25.8,
+   "evEbitda": 25.633,
    "earnTs": 1802293200,
    "earnStart": 1802293200,
    "earnEnd": 1802293200,
@@ -2121,7 +2121,7 @@
    "fcf": -1892670592,
    "w52lo": 21.742,
    "w52hi": 133.86,
-   "evEbitda": -24.078,
+   "evEbitda": -22.391,
    "earnTs": 1794258000,
    "earnStart": 1803934800,
    "earnEnd": 1803934800,
@@ -2195,6 +2195,104 @@
  ],
  "news": [
   {
+   "h": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "w": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-22T23:45:21Z",
+   "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html"
+  },
+  {
+   "h": "Wingstop accueille Monique Matheson au conseil et annonce un départ",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:39:16Z",
+   "url": "https://fr.investing.com/news/sec-filings/wingstop-accueille-monique-matheson-au-conseil-et-annonce-un-depart-93CH-3744813"
+  },
+  {
+   "h": "Un administrateur de SS&C Technologies vend pour 4,03 millions $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:35:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-ssc-technologies-vend-pour-403-millions--dactions-93CH-3744812"
+  },
+  {
+   "h": "Un dirigeant de Clover Health vend des actions ordinaires pour 54.300$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:35:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-clover-health-vend-des-actions-ordinaires-pour-54300-93CH-3744811"
+  },
+  {
+   "h": "Le directeur financier de Clover Health vend des actions pour 139.621$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:35:40Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-clover-health-vend-des-actions-pour-139621-93CH-3744810"
+  },
+  {
+   "h": "Advanced Flower Capital porte sa ligne de crédit à 50 millions $ avec TCGSL LLC",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:35:06Z",
+   "url": "https://fr.investing.com/news/sec-filings/advanced-flower-capital-porte-sa-ligne-de-credit-a-50-millions--avec-tcgsl-llc-93CH-3744809"
+  },
+  {
+   "h": "Un administrateur de Fair Isaac cède des actions pour 2,02 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:31:48Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-administrateur-de-fair-isaac-cede-des-actions-pour-202-m-93CH-3744808"
+  },
+  {
+   "h": "Le PDG de Jushi Holdings achète des actions ordinaires pour 175.708$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:31:45Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-jushi-holdings-achete-des-actions-ordinaires-pour-175708-93CH-3744806"
+  },
+  {
+   "h": "Le PDG de Grid Dynamics cède des actions pour 630.400$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:31:45Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-grid-dynamics-cede-des-actions-pour-630400-93CH-3744807"
+  },
+  {
+   "h": "Le directeur financier de Jushi Holdings achète pour 26.000$ d’actions ordinaires",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:31:41Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-de-jushi-holdings-achete-pour-26000-dactions-ordinaires-93CH-3744805"
+  },
+  {
+   "h": "Un dirigeant de Mercury Systems cède des actions pour 89.110$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-22T23:31:39Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-mercury-systems-cede-des-actions-pour-89110-93CH-3744804"
+  },
+  {
+   "h": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "w": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-22T23:24:32Z",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
+  },
+  {
    "h": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
    "w": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
    "syms": [],
@@ -2203,92 +2301,12 @@
    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html"
   },
   {
-   "h": "Le conseiller juridique de Globalstar cède des actions pour 34.870$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T23:01:44Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-conseiller-juridique-de-globalstar-cede-des-actions-pour-34870-93CH-3744776"
-  },
-  {
-   "h": "Virtu Financial annonce le départ de son co-président Brett Fairclough",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T23:01:44Z",
-   "url": "https://fr.investing.com/news/sec-filings/virtu-financial-annonce-le-depart-de-son-copresident-brett-fairclough-93CH-3744777"
-  },
-  {
-   "h": "Le directeur des ressources humaines de Dollar Tree vend des actions pour 458.323$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T23:01:37Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-ressources-humaines-de-dollar-tree-vend-des-actions-pour-458323-93CH-3744775"
-  },
-  {
-   "h": "Massimo Group nomme HCL, PLLC comme nouveau commissaire aux comptes",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:57:31Z",
-   "url": "https://fr.investing.com/news/sec-filings/massimo-group-nomme-hcl-pllc-comme-nouveau-commissaire-aux-comptes-93CH-3744774"
-  },
-  {
-   "h": "Arcutis Biotherapeutics intente une nouvelle action en justice pour brevets sur les génériques de Zoryve",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:53:50Z",
-   "url": "https://fr.investing.com/news/sec-filings/arcutis-biotherapeutics-intente-une-nouvelle-action-en-justice-pour-brevets-sur-les-generiques-de-zoryve-93CH-3744773"
-  },
-  {
    "h": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
    "w": "US president’s comments raise questions about plan to end $3.8bn annual subsidy by the end of the year",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-22T22:53:27Z",
    "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Lee Enterprises conclut des accords pour fournir des services aux entités médias Hoffmann",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:49:27Z",
-   "url": "https://fr.investing.com/news/sec-filings/lee-enterprises-conclut-des-accords-pour-fournir-des-services-aux-entites-medias-hoffmann-93CH-3744772"
-  },
-  {
-   "h": "Zedcor obtient une facilité de crédit syndiquée de 200 M$ avec de grandes banques",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:49:16Z",
-   "url": "https://fr.investing.com/news/company-news/zedcor-obtient-une-facilite-de-credit-syndiquee-de-200-m-avec-de-grandes-banques-93CH-3744770"
-  },
-  {
-   "h": "Le PDG de Beta Technologies vend des actions pour 702.021$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:47:28Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-beta-technologies-vend-des-actions-pour-702021-93CH-3744769"
-  },
-  {
-   "h": "Le président de Northwest Natural vend des actions pour environ 19$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:47:06Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-president-de-northwest-natural-vend-des-actions-pour-environ-19-93CH-3744768"
-  },
-  {
-   "h": "La conseillère juridique de Vistra cède des actions pour 30.001$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-22T22:46:46Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/la-conseillere-juridique-de-vistra-cede-des-actions-pour-30001-93CH-3744767"
   },
   {
    "h": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
@@ -2409,16 +2427,6 @@
    "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories"
   },
   {
-   "h": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-   "w": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-22T20:56:26Z",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
-  },
-  {
    "h": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
    "w": "Cette double récupération pourrait permettre à l’entreprise d’Elon Musk de réduire les coûts de ses lancements et d’en augmenter la fréquence, à condition que les deux étages puissent être remis en état et réutilisés rapidement.",
    "syms": [],
@@ -2469,14 +2477,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-22T20:17:23Z",
    "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html"
-  },
-  {
-   "h": "Starbucks is once again betting on its social media buzz to draw consumers in",
-   "w": "The coffee giant wants to capitalize on this year's viral drinks, making three of them available for limited time only.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-22T20:15:02Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html"
   },
   {
    "h": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
@@ -2557,6 +2557,30 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-22T18:00:01Z",
    "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1"
+  },
+  {
+   "h": "7-Eleven's Japanese owner bets big on North American turnaround",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T17:54:11.025846Z",
+   "url": "https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround"
+  },
+  {
+   "h": "Honda's GM projects wind down as need for new alliances grows",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T17:54:11.025846Z",
+   "url": "https://asia.nikkei.com/business/automobiles/honda-s-gm-projects-wind-down-as-need-for-new-alliances-grows"
+  },
+  {
+   "h": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-22T17:54:11.025846Z",
+   "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2"
   },
   {
    "h": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
@@ -2677,30 +2701,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-22T15:42:27Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html"
-  },
-  {
-   "h": "Pokemon's battle in India: 'Gotta catch' more than just superfans",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T15:29:30.290501Z",
-   "url": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans"
-  },
-  {
-   "h": "South Korean shipbuilders HD Hyundai, Hanwha chase US military deals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T15:29:30.290501Z",
-   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/south-korean-shipbuilders-hd-hyundai-hanwha-chase-us-military-deals"
-  },
-  {
-   "h": "Japan to launch satellite to monitor Chinese, Russian 'killer satellites'",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-22T15:29:30.290501Z",
-   "url": "https://asia.nikkei.com/politics/defense/japan-to-launch-satellite-to-monitor-chinese-russian-killer-satellites"
   },
   {
    "h": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
