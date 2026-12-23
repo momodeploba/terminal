@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:26:07.759025Z",
+ "generated_at": "2026-12-23T11:11:56.020201Z",
  "quotes": {
   "NVDA": {
    "p": 134.91,
@@ -211,13 +211,13 @@
    ]
   },
   "VIX": {
-   "p": 17.26,
+   "p": 17.22,
    "prev": 17.0,
-   "chg": 0.26,
-   "pct": 1.53,
+   "chg": 0.22,
+   "pct": 1.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-23T10:15:00Z",
+   "ts": "2026-12-23T11:00:00Z",
    "open": 17.26,
    "lo": 17.15,
    "hi": 17.38,
@@ -243,7 +243,7 @@
     20.38,
     17.39,
     17.0,
-    17.26
+    17.22
    ]
   },
   "N225": {
@@ -251,8 +251,8 @@
    "prev": 61438.7617,
    "chg": -1242.1328,
    "pct": -2.02,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^N225)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
    "ts": "2026-12-23T06:30:00Z",
    "open": 60842.4883,
    "lo": 60182.4609,
@@ -355,11 +355,11 @@
    ]
   },
   "STI": {
-   "p": 4797.96,
+   "p": 4806.1201,
    "prev": 4774.3901,
-   "chg": 23.5698,
-   "pct": 0.49,
-   "st": "DELAYED_15M",
+   "chg": 31.73,
+   "pct": 0.66,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-23T09:00:00Z",
    "open": 4787.3701,
@@ -391,16 +391,16 @@
    ]
   },
   "UKX": {
-   "p": 10871.3203,
+   "p": 10876.5801,
    "prev": 10753.5,
-   "chg": 117.8203,
-   "pct": 1.1,
+   "chg": 123.0801,
+   "pct": 1.14,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FTSE)",
-   "ts": "2026-12-23T10:15:00Z",
+   "ts": "2026-12-23T11:00:00Z",
    "open": 10802.9404,
    "lo": 10802.9404,
-   "hi": 10871.6602,
+   "hi": 10876.9297,
    "h": [
     10480.8,
     10467.1,
@@ -423,20 +423,20 @@
     10596.3,
     10684.8,
     10753.5,
-    10871.32
+    10876.59
    ]
   },
   "DAX": {
-   "p": 26277.6602,
+   "p": 26278.5996,
    "prev": 25786.9707,
-   "chg": 490.6895,
-   "pct": 1.9,
+   "chg": 491.6289,
+   "pct": 1.91,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
-   "ts": "2026-12-23T10:15:00Z",
+   "ts": "2026-12-23T11:00:00Z",
    "open": 26165.75,
    "lo": 26116.0098,
-   "hi": 26282.2695,
+   "hi": 26295.6191,
    "h": [
     25337.27,
     25017.81,
@@ -459,20 +459,20 @@
     25175.51,
     25464.88,
     25786.97,
-    26276.39
+    26278.73
    ]
   },
   "CAC": {
-   "p": 8337.7197,
+   "p": 8344.0098,
    "prev": 8221.5596,
-   "chg": 116.1602,
-   "pct": 1.41,
+   "chg": 122.4502,
+   "pct": 1.49,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FCHI)",
-   "ts": "2026-12-23T10:15:00Z",
+   "ts": "2026-12-23T11:00:00Z",
    "open": 8323.0898,
    "lo": 8303.0801,
-   "hi": 8340.5498,
+   "hi": 8345.1396,
    "h": [
     8044.84,
     8040.49,
@@ -495,20 +495,20 @@
     8074.45,
     8154.31,
     8221.56,
-    8337.72
+    8344.01
    ]
   },
   "SX5E": {
-   "p": 6233.2998,
+   "p": 6235.04,
    "prev": 6160.2598,
-   "chg": 73.04,
-   "pct": 1.19,
+   "chg": 74.7803,
+   "pct": 1.21,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-23T10:15:00Z",
+   "ts": "2026-12-23T11:00:00Z",
    "open": 6187.5298,
    "lo": 6187.5298,
-   "hi": 6235.1499,
+   "hi": 6236.8901,
    "h": [
     6074.47,
     6003.76,
@@ -531,17 +531,17 @@
     6051.28,
     6120.59,
     6160.26,
-    6233.3
+    6235.04
    ]
   },
   "EURUSD": {
-   "p": 1.0691,
+   "p": 1.0687,
    "prev": 1.0707,
-   "chg": -0.0016,
-   "pct": -0.15,
+   "chg": -0.0019,
+   "pct": -0.18,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 1.0704,
    "lo": 1.0675,
    "hi": 1.0707,
@@ -567,17 +567,17 @@
     1.073065,
     1.068057,
     1.070664,
-    1.069061
+    1.068719
    ]
   },
   "USDJPY": {
-   "p": 161.768,
+   "p": 161.729,
    "prev": 161.692,
-   "chg": 0.076,
-   "pct": 0.05,
+   "chg": 0.037,
+   "pct": 0.02,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 161.591,
    "lo": 161.502,
    "hi": 161.806,
@@ -603,17 +603,17 @@
     161.5,
     161.69,
     161.69,
-    161.76
+    161.73
    ]
   },
   "GBPUSD": {
-   "p": 1.277,
+   "p": 1.2762,
    "prev": 1.2778,
-   "chg": -0.0008,
-   "pct": -0.07,
+   "chg": -0.0016,
+   "pct": -0.13,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 1.2789,
    "lo": 1.2754,
    "hi": 1.2798,
@@ -639,17 +639,17 @@
     1.27923,
     1.278347,
     1.27781,
-    1.276976
+    1.27621
    ]
   },
   "DXY": {
-   "p": 106.233,
+   "p": 106.261,
    "prev": 106.16,
-   "chg": 0.073,
-   "pct": 0.07,
+   "chg": 0.101,
+   "pct": 0.1,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 106.129,
    "lo": 106.096,
    "hi": 106.388,
@@ -674,7 +674,7 @@
     106.05,
     106.29,
     106.16,
-    106.23
+    106.26
    ]
   },
   "XAU": {
@@ -684,11 +684,11 @@
    "pct": 0.41,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 3616.1001,
    "lo": 3596.5,
    "hi": 3628.6001,
-   "vol": 27597,
+   "vol": 29220,
    "h": [
     3651.4,
     3561.9,
@@ -715,17 +715,17 @@
    ]
   },
   "CL": {
-   "p": 81.47,
+   "p": 81.64,
    "prev": 84.34,
-   "chg": -2.87,
-   "pct": -3.4,
+   "chg": -2.7,
+   "pct": -3.2,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 84.38,
-   "lo": 81.45,
+   "lo": 81.34,
    "hi": 84.49,
-   "vol": 36896,
+   "vol": 43959,
    "h": [
     80.17,
     82.05,
@@ -748,21 +748,21 @@
     81.25,
     81.94,
     84.34,
-    81.47
+    81.64
    ]
   },
   "BRENT": {
-   "p": 88.4,
+   "p": 88.49,
    "prev": 93.9,
-   "chg": -5.5,
-   "pct": -5.86,
+   "chg": -5.41,
+   "pct": -5.76,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 91.45,
-   "lo": 88.29,
+   "lo": 88.26,
    "hi": 91.48,
-   "vol": 6496,
+   "vol": 7433,
    "h": [
     89.37,
     91.4,
@@ -785,21 +785,21 @@
     90.02,
     90.61,
     93.9,
-    88.4
+    88.49
    ]
   },
   "BTC": {
-   "p": 47193.5195,
+   "p": 47191.3984,
    "prev": 47983.5195,
-   "chg": -790.0,
+   "chg": -792.1211,
    "pct": -1.65,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-23T10:26:07.759025Z",
+   "ts": "2026-12-23T11:11:56.020201Z",
    "open": 47973.5117,
    "lo": 46731.7383,
    "hi": 47973.5117,
-   "vol": 30595104768,
+   "vol": 30611656704,
    "h": [
     58867.99,
     52760.89,
@@ -822,7 +822,7 @@
     46406.33,
     44984.32,
     47983.52,
-    47193.52
+    47191.4
    ]
   }
  },
@@ -834,9 +834,9 @@
    "industry": "Consumer Electronics",
    "ccy": "USD",
    "mcap": 4963321774080,
-   "pe": 38.0334,
+   "pe": 38.0758,
    "fpe": 32.3032,
-   "eps": 8.98,
+   "eps": 8.97,
    "feps": 10.5729,
    "revTTM": 478833999872,
    "netIncome": 132175003648,
@@ -932,7 +932,7 @@
    "beta": 1.057,
    "div": 3.92,
    "divYield": 0.854,
-   "target": 634.1395,
+   "target": 635.3247,
    "targetHi": 870.0,
    "targetLo": 440.0,
    "rating": "Strong buy",
@@ -1127,9 +1127,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6352488366080,
-   "pe": 14.1183,
-   "fpe": 15.7246,
+   "mcap": 6342812106752,
+   "pe": 14.0968,
+   "fpe": 15.7006,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1137,7 +1137,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.179,
+   "divYield": 5.187,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -2198,6 +2198,104 @@
  ],
  "news": [
   {
+   "h": "Cyberoo : le titre chute après une perte au S1 2026 et une hausse de la dette",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:59:19Z",
+   "url": "https://fr.investing.com/news/transcripts/cyberoo--le-titre-chute-apres-une-perte-au-s1-2026-et-une-hausse-de-la-dette-93CH-3745081"
+  },
+  {
+   "h": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+   "w": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and chief executive of Japan’s SoftBank, Masayoshi San.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-23T10:58:00Z",
+   "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "w": "",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-23T10:53:00Z",
+   "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "L’inflation en Belgique pour décembre 2026 atteint 5,15%",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:52:32Z",
+   "url": "https://fr.investing.com/news/stock-market-news/linflation-en-belgique-pour-decembre-2026-atteint-515-93CH-3745072"
+  },
+  {
+   "h": "Raymond James voit une amélioration des prix dans l’aviation européenne et privilégie cette action",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:43:57Z",
+   "url": "https://fr.investing.com/news/stock-market-news/raymond-james-voit-une-amelioration-des-prix-dans-le-secteur-aerien-europeen-3745068"
+  },
+  {
+   "h": "Trump estime que la loi sur les puces pourrait provoquer une guerre commerciale",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:42:00Z",
+   "url": "https://fr.investing.com/news/economy-news/trump-estime-que-la-loi-sur-les-puces-pourrait-provoquer-une-guerre-commerciale-3745071"
+  },
+  {
+   "h": "Pet owners given more information on vet costs as reforms kick in",
+   "w": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-23T10:39:00Z",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+   "w": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-23T10:38:42Z",
+   "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Pourquoi le titre KB Home chute-t-il aujourd’hui ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:25:47Z",
+   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-le-titre-kb-home-chutetil-aujourdhui--93CH-3745066"
+  },
+  {
+   "h": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+   "w": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très populaire.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-23T10:23:50Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html"
+  },
+  {
+   "h": "Les actions européennes progressent grâce à la baisse des prix du pétrole",
+   "w": "",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-23T10:21:56Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-actions-europeennes-progressent-grace-a-la-baisse-des-prix-du-petrole-3745065"
+  },
+  {
+   "h": "MoD admits review of fake C4 purchases excluded most contracts",
+   "w": "Top official says he never intended to give MPs ‘an incomplete picture’ after dismissing FT findings as inaccurate",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-23T10:18:39Z",
+   "url": "https://www.ft.com/content/e48c07b2-cc9e-49f2-8351-312f2fe1ba2f?syn-25a6b1a6=1"
+  },
+  {
    "h": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "w": "“I have no other income beyond Social Security, which I started receiving at 62.”",
    "syms": [],
@@ -2296,54 +2394,6 @@
    "url": "https://fr.investing.com/news/stock-market-news/pourquoi-le-titre-harbour-energy-reculetil-aujourdhui--93CH-3745050"
   },
   {
-   "h": "Pourquoi l’action Freenet est-elle en hausse aujourd’hui ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T09:02:27Z",
-   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-freenet-estelle-en-hausse-aujourdhui--93CH-3745049"
-  },
-  {
-   "h": "Pourquoi l’action Prosus est-elle en hausse aujourd’hui ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T09:00:56Z",
-   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-prosus-estelle-en-hausse-aujourdhui--93CH-3745047"
-  },
-  {
-   "h": "Pourquoi l’action Alstom est-elle en hausse aujourd’hui ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T08:59:40Z",
-   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-alstom-estelle-en-hausse-aujourdhui--93CH-3745043"
-  },
-  {
-   "h": "Trump sur les contrôles des exportations de puces ; données PCE à venir",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T08:58:23Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-sur-les-controles-des-exportations-de-puces--donnees-pce-a-venir-3745044"
-  },
-  {
-   "h": "La note de Hub Group abaissée par Raymond James en raison d’incertitudes comptables",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T08:56:08Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-note-de-hub-group-abaissee-par-raymond-james-en-raison-dincertitudes-comptables-93CH-3745040"
-  },
-  {
-   "h": "La Chine envisage d’interdire les exportations de terres rares en représailles aux États-Unis",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-23T08:55:12Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-envisage-dinterdire-les-exportations-de-terres-rares-en-represailles-aux-etatsunis-3745042"
-  },
-  {
    "h": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
    "w": "The chip giant has been given the nickname the \"central bank of AI.\"",
    "syms": [
@@ -2378,14 +2428,6 @@
    "url": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1"
   },
   {
-   "h": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
-   "w": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-23T05:31:29Z",
-   "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1"
-  },
-  {
    "h": "Bank of England to raise rates in February and then pause in a central scenario",
    "w": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
    "syms": [
@@ -2394,6 +2436,30 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-23T05:30:02Z",
    "url": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a"
+  },
+  {
+   "h": "Cyberattacks disrupt Bangladesh banks amid digital finance boom",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-23T05:11:56.020201Z",
+   "url": "https://asia.nikkei.com/spotlight/cybersecurity/cyberattacks-disrupt-bangladesh-banks-amid-digital-finance-boom"
+  },
+  {
+   "h": "7-Eleven's Japanese owner bets big on North American turnaround",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-23T05:11:56.020201Z",
+   "url": "https://asia.nikkei.com/business/retail/7-eleven-s-japanese-owner-bets-big-on-north-american-turnaround"
+  },
+  {
+   "h": "Japan's new security policy aims to sustain society through long crisis",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-23T05:11:56.020201Z",
+   "url": "https://asia.nikkei.com/opinion/japan-s-new-security-policy-aims-to-sustain-society-through-long-crisis"
   },
   {
    "h": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
@@ -2450,14 +2516,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-23T05:00:13Z",
    "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The growing prospect of a united Ireland",
-   "w": "Polls show there is increasing support for reunification, but unionists fear a future outside the UK",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-23T05:00:13Z",
-   "url": "https://www.ft.com/content/832413b2-a53e-473d-9bb4-7c2a3516e61a?syn-25a6b1a6=1"
   },
   {
    "h": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
@@ -2564,30 +2622,6 @@
    "url": "https://asia.nikkei.com/business/markets/wealth-management/singapore-s-dbs-targets-china-philippines-in-wealth-management-push"
   },
   {
-   "h": "South Korean government says central bank to leave Seoul",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-23T02:49:34.310793Z",
-   "url": "https://asia.nikkei.com/economy/central-banks/south-korean-government-says-central-bank-to-leave-seoul"
-  },
-  {
-   "h": "Pokemon's battle in India: 'Gotta catch' more than just superfans",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-23T02:49:34.310793Z",
-   "url": "https://asia.nikkei.com/business/business-asia/pokemon-s-battle-in-india-gotta-catch-more-than-just-superfans"
-  },
-  {
-   "h": "China fines Japanese rare-earth companies over export violations",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-23T01:58:30.228843Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/japan-china-tensions/china-fines-japanese-rare-earth-companies-over-export-violations"
-  },
-  {
    "h": "Is it fair to ask a family member for a loan right before Christmas?",
    "w": "“I participate in a 12-step program and enabling is something we don’t do.”",
    "syms": [],
@@ -2618,6 +2652,16 @@
    "src": "MarketWatch",
    "ts": "2026-12-23T00:10:00Z",
    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "w": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "syms": [
+    "BTC"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-23T00:08:53Z",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
   },
   {
    "h": "Why TV prices are beating inflation",
@@ -2662,30 +2706,12 @@
    "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
   },
   {
-   "h": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-   "w": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-22T22:45:00Z",
-   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories"
-  },
-  {
    "h": "Trump leaves open whether he’ll sign AI chip export control bill",
    "w": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-22T22:38:03Z",
    "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-  },
-  {
-   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-22T21:45:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
   },
   {
    "h": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
@@ -2710,14 +2736,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-22T20:35:59Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/22/grand-paris-express-la-mise-en-service-de-la-ligne-18-desormais-esperee-au-premier-trimestre-de-l-annee-2027_6824566_3234.html"
-  },
-  {
-   "h": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "w": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-22T18:44:50Z",
-   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
   },
   {
    "h": "Après l’affaire Nvidia, les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
@@ -2786,14 +2804,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html"
   },
   {
-   "h": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
-   "w": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore pouvoir pérenniser des acteurs locaux technologiquement crédibles, comme Mistral AI.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-22T14:00:08Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html"
-  },
-  {
    "h": "Roblox sued for 'empty promises' over child safety",
    "w": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
    "syms": [],
@@ -2840,14 +2850,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-22T02:55:57Z",
    "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "w": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-22T00:01:13Z",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
