@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:16:46.100015Z",
+ "generated_at": "2026-12-23T17:04:58.640031Z",
  "eco": {
   "prints": [
    {
@@ -110,6 +110,16 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -274,57 +284,57 @@
    {
     "d": "2027-01-27",
     "pre": 4.14,
-    "post": 4.35,
-    "move_bp": 21.0,
+    "post": 4.355,
+    "move_bp": 21.5,
     "p_cut": 0,
-    "p_hike": 84
+    "p_hike": 86
    },
    {
     "d": "2027-03-17",
-    "pre": 4.35,
-    "post": 4.538,
-    "move_bp": 18.8,
+    "pre": 4.355,
+    "post": 4.554,
+    "move_bp": 19.9,
     "p_cut": 0,
-    "p_hike": 75
+    "p_hike": 80
    },
    {
     "d": "2027-04-28",
-    "pre": 4.538,
-    "post": 4.63,
-    "move_bp": 9.2,
+    "pre": 4.554,
+    "post": 4.635,
+    "move_bp": 8.1,
     "p_cut": 0,
-    "p_hike": 37
+    "p_hike": 32
    },
    {
     "d": "2027-06-09",
-    "pre": 4.63,
-    "post": 4.73,
+    "pre": 4.635,
+    "post": 4.735,
     "move_bp": 10.0,
     "p_cut": 0,
     "p_hike": 40
    },
    {
     "d": "2027-07-28",
-    "pre": 4.73,
-    "post": 4.76,
+    "pre": 4.735,
+    "post": 4.765,
     "move_bp": 3.0,
     "p_cut": 0,
     "p_hike": 12
    },
    {
     "d": "2027-09-15",
-    "pre": 4.76,
-    "post": 4.77,
-    "move_bp": 1.0,
+    "pre": 4.765,
+    "post": 4.765,
+    "move_bp": 0.0,
     "p_cut": 0,
-    "p_hike": 4
+    "p_hike": 0
    },
    {
     "d": "2027-10-27",
-    "pre": 4.77,
+    "pre": 4.765,
     "post": 4.745,
-    "move_bp": -2.5,
-    "p_cut": 10,
+    "move_bp": -2.0,
+    "p_cut": 8,
     "p_hike": 0
    },
    {
@@ -357,42 +367,42 @@
     },
     {
      "t": "6M",
-     "y": 4.674,
+     "y": 4.671,
      "y1m": 4.45,
      "ts": "2026-12-23",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.757,
+     "y": 4.754,
      "y1m": 4.57,
      "ts": "2026-12-23",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.872,
+     "y": 4.863,
      "y1m": 4.63,
      "ts": "2026-12-23",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.872,
+     "y": 4.865,
      "y1m": 4.69,
      "ts": "2026-12-23",
      "live": true
     },
     {
      "t": "5A",
-     "y": 4.876,
+     "y": 4.875,
      "y1m": 4.74,
      "ts": "2026-12-23",
      "live": true
     },
     {
      "t": "7A",
-     "y": 4.94,
+     "y": 4.938,
      "y1m": 4.81,
      "ts": "2026-12-23",
      "live": true
@@ -413,7 +423,7 @@
     },
     {
      "t": "30A",
-     "y": 5.429,
+     "y": 5.431,
      "y1m": 5.29,
      "ts": "2026-12-23",
      "live": true
