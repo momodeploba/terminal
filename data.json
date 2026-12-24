@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:17:20.133840Z",
+ "generated_at": "2026-12-24T20:57:55.699300Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -120,7 +120,7 @@
    "open": 27945.748,
    "lo": 27938.3379,
    "hi": 28118.4531,
-   "vol": 718072392,
+   "vol": 719327712,
    "h": [
     26046.9,
     26726.39,
@@ -370,7 +370,7 @@
    "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-24T04:00:00Z",
    "open": 4823.5698,
-   "lo": 4807.6201,
+   "lo": 4807.5698,
    "hi": 4838.23,
    "h": [
     4958.87,
@@ -549,7 +549,7 @@
    "pct": 0.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-24T20:17:20.133840Z",
+   "ts": "2026-12-24T20:57:55.699300Z",
    "open": 1.0679,
    "lo": 1.0676,
    "hi": 1.0719,
@@ -579,13 +579,13 @@
    ]
   },
   "USDJPY": {
-   "p": 161.921,
+   "p": 161.907,
    "prev": 161.609,
-   "chg": 0.312,
-   "pct": 0.19,
+   "chg": 0.298,
+   "pct": 0.18,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-24T20:17:20.133840Z",
+   "ts": "2026-12-24T20:57:55.699300Z",
    "open": 161.767,
    "lo": 161.705,
    "hi": 162.034,
@@ -611,17 +611,17 @@
     161.69,
     161.69,
     161.61,
-    161.92
+    161.91
    ]
   },
   "GBPUSD": {
-   "p": 1.2792,
+   "p": 1.279,
    "prev": 1.2798,
-   "chg": -0.0006,
-   "pct": -0.04,
+   "chg": -0.0007,
+   "pct": -0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-24T20:17:20.133840Z",
+   "ts": "2026-12-24T20:57:55.699300Z",
    "open": 1.2758,
    "lo": 1.2749,
    "hi": 1.2823,
@@ -647,7 +647,7 @@
     1.278347,
     1.27781,
     1.279771,
-    1.279198
+    1.279034
    ]
   },
   "DXY": {
@@ -732,7 +732,7 @@
    "open": 81.18,
    "lo": 80.24,
    "hi": 81.43,
-   "vol": 81784,
+   "vol": 81783,
    "h": [
     83.68,
     83.08,
@@ -794,17 +794,17 @@
    ]
   },
   "BTC": {
-   "p": 48183.7812,
+   "p": 48563.1797,
    "prev": 46998.7852,
-   "chg": 1184.9961,
-   "pct": 2.52,
+   "chg": 1564.3945,
+   "pct": 3.33,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-24T20:17:20.133840Z",
+   "ts": "2026-12-24T20:57:55.699300Z",
    "open": 47000.4688,
    "lo": 46905.8398,
    "hi": 49840.7656,
-   "vol": 31658543104,
+   "vol": 31938406400,
    "h": [
     52760.89,
     45358.29,
@@ -827,7 +827,7 @@
     44984.32,
     47983.52,
     46998.79,
-    48183.78
+    48563.18
    ]
   }
  },
@@ -928,9 +928,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2792,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -971,10 +971,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
-   "fpe": 18.9385,
-   "eps": 19.13,
-   "feps": 15.4664,
+   "pe": 15.1531,
+   "fpe": 19.0221,
+   "eps": 19.33,
+   "feps": 15.3984,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1015,9 +1015,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2965070413824,
-   "pe": 22.1673,
+   "pe": 22.2032,
    "fpe": 25.0847,
-   "eps": 12.37,
+   "eps": 12.35,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -1098,9 +1098,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1124,7 +1124,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1220,9 +1220,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1250,7 +1250,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1506,10 +1506,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.4182,
-   "fpe": 38.6496,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1541,7 +1541,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1592,9 +1592,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.3257,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1631,10 +1631,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1763,10 +1763,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 490174283776,
-   "pe": 36.3579,
-   "fpe": 22.3195,
-   "eps": 34.98,
-   "feps": 56.9816,
+   "pe": 36.5986,
+   "fpe": 22.3018,
+   "eps": 34.75,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1850,10 +1850,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1892,9 +1892,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1936,9 +1936,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1971,7 +1971,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1980,10 +1980,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2107,7 +2107,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11152260096,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2150,13 +2150,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2207,6 +2202,14 @@
   }
  ],
  "news": [
+  {
+   "h": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "w": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-24T20:30:00Z",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
+  },
   {
    "h": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
    "w": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.",
@@ -2290,7 +2293,7 @@
    "url": "https://fr.investing.com/news/company-news/canstar-resources-cloture-une-offre-dactions-accreditives-de-52362504-c-93CH-3746170"
   },
   {
-   "h": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+   "h": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
    "w": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
    "syms": [],
    "src": "MarketWatch",
@@ -2372,14 +2375,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-24T17:59:00Z",
    "url": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-   "w": "Rates have been stuck in a narrow range and above 7% for several months.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T17:53:00Z",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories"
   },
   {
    "h": "Ford annule ses conseils de rappel et avertit d’un risque de fuite d’échappement en conduite",
@@ -2480,6 +2475,32 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T15:14:50Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
+  },
+  {
+   "h": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T14:57:55.699300Z",
+   "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up"
+  },
+  {
+   "h": "Mizuho Securities to expand access for US-listed stocks in Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T14:57:55.699300Z",
+   "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan"
+  },
+  {
+   "h": "Introducing The Nikkei Asia Podcast",
+   "w": "",
+   "syms": [
+    "N225"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T14:57:55.699300Z",
+   "url": "https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast"
   },
   {
    "h": "US and China agree to extend trade truce by six months",
@@ -2664,36 +2685,12 @@
    "url": "https://asia.nikkei.com/business/business-deals/japan-post-insurance-to-raise-daiwa-asset-manager-stake-to-35"
   },
   {
-   "h": "India scores 3 trade deals with US, EU and Canada, but what's in store now?",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T12:50:40.661522Z",
-   "url": "https://asia.nikkei.com/economy/trade/india-scores-3-trade-deals-with-us-eu-and-canada-but-what-s-in-store-now"
-  },
-  {
    "h": "Winemaker Dermot Sugrue: ‘We need to get better at selling English wine’",
    "w": "The vineyard owner on making Sussex fizz to rival the best champagne — and what he thinks about ‘newbies’ piling into the industry",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-24T12:30:07Z",
    "url": "https://www.ft.com/content/e20e0cdf-cf60-4051-838c-ab021cd88c86"
-  },
-  {
-   "h": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T12:03:54.329468Z",
-   "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
-  },
-  {
-   "h": "Thai delivery riders demand minimum pay rate as fuel costs soar",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T12:03:54.329468Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar"
   },
   {
    "h": "Quatre patrons de club demandent au collège de Ligue 1 de réexaminer l’attribution des droits TV du championnat à BeIN Sports",
