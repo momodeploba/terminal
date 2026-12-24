@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:14:48.066874Z",
+ "generated_at": "2026-12-24T04:23:18.322863Z",
  "quotes": {
   "NVDA": {
    "p": 140.81,
@@ -46,7 +46,7 @@
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-23T21:00:00Z",
    "open": 29.875,
-   "lo": 28.395,
+   "lo": 28.39,
    "hi": 31.1313,
    "vol": 16931795,
    "h": [
@@ -252,13 +252,13 @@
    ]
   },
   "N225": {
-   "p": 60562.1797,
+   "p": 60522.2617,
    "prev": 60196.6289,
-   "chg": 365.5508,
-   "pct": 0.61,
+   "chg": 325.6328,
+   "pct": 0.54,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-24T04:00:00Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 60687.25,
    "lo": 60390.5781,
    "hi": 61036.0195,
@@ -284,17 +284,17 @@
     61438.76,
     61013.6,
     60196.63,
-    60562.18
+    60522.26
    ]
   },
   "HSI": {
-   "p": 22671.5605,
+   "p": 22674.8809,
    "prev": 22593.4902,
-   "chg": 78.0703,
-   "pct": 0.35,
+   "chg": 81.3906,
+   "pct": 0.36,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^HSI)",
-   "ts": "2026-12-24T04:00:00Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 22512.2891,
    "lo": 22512.2891,
    "hi": 22681.7402,
@@ -320,23 +320,22 @@
     22214.8,
     22230.68,
     22593.49,
-    22677.2
+    22674.88
    ]
   },
   "SHCOMP": {
-   "p": 3578.627,
-   "prev": 3603.0569,
-   "chg": -24.4299,
-   "pct": -0.68,
-   "st": "EOD",
+   "p": 3574.9297,
+   "prev": 3578.627,
+   "chg": -3.6973,
+   "pct": -0.1,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (000001.SS)",
-   "ts": "2026-12-23T07:00:00Z",
-   "open": 3592.7451,
-   "lo": 3568.3669,
-   "hi": 3606.9099,
-   "vol": 395500,
+   "ts": "2026-12-24T03:45:00Z",
+   "open": 3578.3489,
+   "lo": 3568.0854,
+   "hi": 3586.2715,
+   "vol": 2781581520,
    "h": [
-    3548.37,
     3476.47,
     3476.88,
     3606.49,
@@ -357,19 +356,20 @@
     3619.74,
     3624.26,
     3603.06,
-    3578.63
+    3578.63,
+    3574.93
    ]
   },
   "STI": {
-   "p": 4813.21,
+   "p": 4812.7998,
    "prev": 4806.1201,
-   "chg": 7.0898,
-   "pct": 0.15,
+   "chg": 6.6797,
+   "pct": 0.14,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-24T04:00:00Z",
    "open": 4823.5698,
-   "lo": 4807.5698,
+   "lo": 4807.6201,
    "hi": 4838.23,
    "h": [
     4930.83,
@@ -393,7 +393,7 @@
     4774.39,
     4784.02,
     4806.12,
-    4812.74
+    4813.76
    ]
   },
   "UKX": {
@@ -551,7 +551,7 @@
    "pct": -0.12,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:23:18.322863Z",
    "open": 1.0679,
    "lo": 1.0676,
    "hi": 1.0697,
@@ -581,13 +581,13 @@
    ]
   },
   "USDJPY": {
-   "p": 161.781,
+   "p": 161.814,
    "prev": 161.609,
-   "chg": 0.172,
-   "pct": 0.11,
+   "chg": 0.205,
+   "pct": 0.13,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:23:18.322863Z",
    "open": 161.767,
    "lo": 161.705,
    "hi": 161.862,
@@ -613,7 +613,7 @@
     161.69,
     161.69,
     161.61,
-    161.79
+    161.81
    ]
   },
   "GBPUSD": {
@@ -623,7 +623,7 @@
    "pct": -0.18,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:23:18.322863Z",
    "open": 1.2758,
    "lo": 1.2749,
    "hi": 1.278,
@@ -649,17 +649,17 @@
     1.278347,
     1.27781,
     1.279771,
-    1.277465
+    1.277514
    ]
   },
   "DXY": {
-   "p": 106.237,
-   "prev": 106.237,
+   "p": 106.222,
+   "prev": 106.222,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 106.326,
    "lo": 106.171,
    "hi": 106.347,
@@ -685,21 +685,21 @@
     106.29,
     106.16,
     106.11,
-    106.24
+    106.22
    ]
   },
   "XAU": {
-   "p": 3648.0,
-   "prev": 3648.0,
+   "p": 3651.2,
+   "prev": 3651.2,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 3641.6001,
    "lo": 3621.3999,
-   "hi": 3652.8999,
-   "vol": 13909,
+   "hi": 3653.1001,
+   "vol": 14106,
    "h": [
     3651.4,
     3561.9,
@@ -722,21 +722,21 @@
     3677.9,
     3635.9,
     3607.3,
-    3648.0
+    3651.2
    ]
   },
   "CL": {
-   "p": 80.98,
-   "prev": 80.98,
+   "p": 80.93,
+   "prev": 80.93,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 81.18,
    "lo": 80.88,
    "hi": 81.43,
-   "vol": 6303,
+   "vol": 6592,
    "h": [
     80.17,
     82.05,
@@ -759,21 +759,21 @@
     81.25,
     81.94,
     84.34,
-    80.98
+    80.93
    ]
   },
   "BRENT": {
-   "p": 87.98,
-   "prev": 87.98,
+   "p": 87.92,
+   "prev": 87.92,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:15:00Z",
    "open": 88.24,
    "lo": 87.88,
    "hi": 88.51,
-   "vol": 1151,
+   "vol": 1229,
    "h": [
     89.37,
     91.4,
@@ -796,21 +796,21 @@
     90.02,
     90.61,
     93.9,
-    87.98
+    87.92
    ]
   },
   "BTC": {
-   "p": 47160.3398,
+   "p": 47144.8086,
    "prev": 47983.5195,
-   "chg": -823.1797,
-   "pct": -1.72,
+   "chg": -838.7109,
+   "pct": -1.75,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-24T04:14:48.066874Z",
+   "ts": "2026-12-24T04:23:18.322863Z",
    "open": 47000.4688,
    "lo": 46905.8398,
    "hi": 47196.9258,
-   "vol": 19855783936,
+   "vol": 19704709120,
    "h": [
     58867.99,
     52760.89,
@@ -833,7 +833,7 @@
     46406.33,
     44984.32,
     47983.52,
-    47160.34
+    47144.81
    ]
   }
  },
@@ -934,9 +934,9 @@
    "ccy": "USD",
    "mcap": 3417608814592,
    "pe": 24.0193,
-   "fpe": 18.9951,
+   "fpe": 19.014,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2038,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -977,10 +977,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3558129532928,
-   "pe": 14.9726,
-   "fpe": 18.7955,
-   "eps": 19.33,
-   "feps": 15.3984,
+   "pe": 15.1291,
+   "fpe": 18.7128,
+   "eps": 19.13,
+   "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1104,9 +1104,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2103842701312,
-   "fpe": 46.5385,
-   "eps": 0.23,
-   "feps": 3.3286,
+   "fpe": 56.4885,
+   "eps": 0.24,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1130,7 +1130,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 673.5217
+   "pe_ns": 645.4584
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1226,9 +1226,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1557465661440,
-   "fpe": 182.3905,
-   "eps": 0.91,
-   "feps": 2.1603,
+   "fpe": 181.9962,
+   "eps": 0.9,
+   "feps": 2.165,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1256,7 +1256,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 432.989
+   "pe_ns": 437.8
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1308,14 +1308,14 @@
    "sector": "Technology",
    "industry": "Consumer Electronics",
    "ccy": "KRW",
-   "mcap": 1194938687553536,
-   "fpe": 2.4393,
+   "mcap": 1192985014304768,
+   "fpe": 2.4353,
    "revTTM": 594463470649344,
    "netIncome": 189253556371456,
    "shares": 5709556199,
    "beta": 1.617,
    "div": 18404.0,
-   "divYield": 10.029,
+   "divYield": 10.046,
    "target": 422388.88,
    "targetHi": 690000.0,
    "targetLo": 213000.0,
@@ -1429,14 +1429,14 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "ccy": "KRW",
-   "mcap": 831046778093568,
-   "fpe": 2.2128,
+   "mcap": 830694188122112,
+   "fpe": 2.2118,
    "revTTM": 269337164251136,
    "netIncome": 188904590278656,
    "shares": 705173324,
    "beta": 2.485,
    "div": 22625.0,
-   "divYield": 1.92,
+   "divYield": 1.921,
    "target": 2719844.8,
    "targetHi": 4300000.0,
    "targetLo": 1350000.0,
@@ -1512,10 +1512,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 976743301120,
-   "pe": 44.692,
-   "fpe": 38.209,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 46.9011,
+   "fpe": 38.2281,
+   "eps": 2.63,
+   "feps": 3.2267,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1547,7 +1547,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1598,9 +1598,9 @@
    "ccy": "USD",
    "mcap": 807043072000,
    "pe": 104.1923,
-   "fpe": 27.696,
+   "fpe": 27.6419,
    "eps": 4.68,
-   "feps": 17.6061,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1637,10 +1637,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 821708521472,
-   "pe": 35.4024,
-   "fpe": 25.6993,
-   "eps": 12.45,
-   "feps": 17.1506,
+   "pe": 35.776,
+   "fpe": 25.7264,
+   "eps": 12.32,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1857,9 +1857,9 @@
    "ccy": "USD",
    "mcap": 513916731392,
    "pe": 49.9553,
-   "fpe": 17.9086,
+   "fpe": 17.9208,
    "eps": 5.82,
-   "feps": 16.2347,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1898,9 +1898,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 406836379648,
-   "pe": 15.0108,
+   "pe": 15.3084,
    "fpe": 12.8285,
-   "eps": 13.89,
+   "eps": 13.62,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1942,9 +1942,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 464439738368,
-   "pe": 47.745,
+   "pe": 46.7636,
    "fpe": 41.7554,
-   "eps": 21.92,
+   "eps": 22.38,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1977,7 +1977,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 4.24
+   "trailDiv": 5.71
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1986,10 +1986,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 500765884416,
-   "pe": 139.4832,
-   "fpe": 81.6653,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 136.7303,
+   "fpe": 80.989,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2113,7 +2113,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11444791296,
-   "eps": -2.12,
+   "eps": -2.3,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2156,8 +2156,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.6582,
+   "shares": 572600000,
+   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2445,19 +2450,11 @@
    "url": "https://www.ft.com/content/0a01cdfd-44d9-4841-9140-1c01a1ed4847?syn-25a6b1a6=1"
   },
   {
-   "h": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-   "w": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-23T22:19:53Z",
-   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
-  },
-  {
    "h": "Hong Kong airport lounge operator eyes demand beyond just flights in Asia",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
-   "ts": "2026-12-23T22:14:48.066874Z",
+   "ts": "2026-12-23T22:23:18.322863Z",
    "url": "https://asia.nikkei.com/business/travel-leisure/hong-kong-airport-lounge-operator-eyes-demand-beyond-just-flights-in-asia"
   },
   {
@@ -2465,7 +2462,7 @@
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
-   "ts": "2026-12-23T22:14:48.066874Z",
+   "ts": "2026-12-23T22:23:18.322863Z",
    "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
   },
   {
@@ -2473,8 +2470,16 @@
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
-   "ts": "2026-12-23T22:14:48.066874Z",
+   "ts": "2026-12-23T22:23:18.322863Z",
    "url": "https://asia.nikkei.com/politics/ukraine-war/southeast-asians-lured-into-russia-s-ukraine-war-by-fake-job-offers"
+  },
+  {
+   "h": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "w": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-23T22:19:53Z",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
   },
   {
    "h": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
