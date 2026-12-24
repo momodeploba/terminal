@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:37:32.787503Z",
+ "generated_at": "2026-12-24T20:18:25.089022Z",
  "eco": {
   "prints": [
    {
@@ -8,7 +8,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED CPIAUCSL",
     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
@@ -19,7 +19,7 @@
     "prev": null,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED CPILFESL",
     "url": "https://fred.stlouisfed.org/series/CPILFESL"
@@ -30,7 +30,7 @@
     "prev": 3.32,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED PCEPILFE",
     "url": "https://fred.stlouisfed.org/series/PCEPILFE"
@@ -41,7 +41,7 @@
     "prev": 144.0,
     "fmt": "k",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED PAYEMS",
     "url": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -52,7 +52,7 @@
     "prev": 4.1,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED UNRATE",
     "url": "https://fred.stlouisfed.org/series/UNRATE"
@@ -74,7 +74,7 @@
     "prev": 2.2,
     "fmt": "%",
     "ts": "2026-07-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "Q",
     "src": "FRED A191RL1Q225SBEA",
     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA"
@@ -85,7 +85,7 @@
     "prev": 0.29,
     "fmt": "%",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED RSAFS",
     "url": "https://fred.stlouisfed.org/series/RSAFS"
@@ -96,20 +96,20 @@
     "prev": 48.0,
     "fmt": "n",
     "ts": "2026-11-01",
-    "pub": "2026-12-24",
+    "pub": "2026-12-23",
     "freq": "M",
     "src": "FRED UMCSENT",
     "url": "https://fred.stlouisfed.org/series/UMCSENT"
    },
    {
     "k": "HICP inflation (euro area, y/y)",
-    "v": 2.0,
-    "prev": 2.1,
+    "v": 3.6,
+    "prev": 4.0,
     "fmt": "%",
-    "ts": "2025-12-01",
+    "ts": "2026-11-01",
     "freq": "M",
-    "src": "Eurostat prc_hicp_manr",
-    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table"
+    "src": "Eurostat prc_hicp_minr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
    },
    {
     "k": "Unemployment rate (euro area)",
