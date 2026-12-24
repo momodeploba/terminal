@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:48:02.498921Z",
+ "generated_at": "2026-12-24T23:25:31.384963Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -482,6 +482,7 @@
    "lo": 8368.0498,
    "hi": 8388.8398,
    "h": [
+    8040.49,
     7980.57,
     8108.74,
     8156.09,
@@ -502,18 +503,17 @@
     8154.31,
     8221.56,
     8267.09,
-    8355.68,
-    8382.2
+    8355.68
    ]
   },
   "SX5E": {
-   "p": 6257.1899,
-   "prev": 6241.5,
-   "chg": 15.6899,
-   "pct": 0.25,
+   "p": 6241.8198,
+   "prev": 6173.0298,
+   "chg": 68.79,
+   "pct": 1.11,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-24T16:45:00Z",
+   "ts": "2026-12-23T16:30:00Z",
    "h": [
     5894.46,
     6014.74,
@@ -576,16 +576,16 @@
    ]
   },
   "USDJPY": {
-   "p": 161.954,
+   "p": 161.938,
    "prev": 161.609,
-   "chg": 0.345,
-   "pct": 0.21,
+   "chg": 0.329,
+   "pct": 0.2,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-24T22:00:00Z",
-   "open": 161.767,
-   "lo": 161.705,
-   "hi": 162.034,
+   "ts": "2026-12-24T23:25:31.384963Z",
+   "open": 161.934,
+   "lo": 161.906,
+   "hi": 161.976,
    "h": [
     159.26,
     159.21,
@@ -608,7 +608,7 @@
     161.69,
     161.69,
     161.61,
-    161.95
+    161.94
    ]
   },
   "GBPUSD": {
@@ -791,17 +791,17 @@
    ]
   },
   "BTC": {
-   "p": 48853.0898,
+   "p": 49061.6719,
    "prev": 46998.7852,
-   "chg": 1854.3047,
-   "pct": 3.95,
+   "chg": 2062.8867,
+   "pct": 4.39,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-24T22:48:02.498921Z",
+   "ts": "2026-12-24T23:25:31.384963Z",
    "open": 47000.4688,
    "lo": 46905.8398,
    "hi": 49840.7656,
-   "vol": 33001342976,
+   "vol": 33393053696,
    "h": [
     52760.89,
     45358.29,
@@ -824,7 +824,7 @@
     44984.32,
     47983.52,
     46998.79,
-    48853.09
+    49061.67
    ]
   }
  },
@@ -2206,7 +2206,7 @@
     "BTC"
    ],
    "src": "CNBC — Markets",
-   "ts": "2026-12-24T22:37:03Z",
+   "ts": "2026-12-24T23:09:22Z",
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
   },
   {
@@ -2232,6 +2232,14 @@
    "src": "MarketWatch",
    "ts": "2026-12-24T22:15:00Z",
    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Trump set to impose export controls on AI chips to China",
+   "w": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-24T22:09:34Z",
+   "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
   },
   {
    "h": "Western Gold clôture sa première tranche et lève 1,56 M CAD$",
@@ -2424,20 +2432,48 @@
    "url": "https://fr.investing.com/news/stock-market-news/orange-et-morrison-signent-les-accords-definitifs-pour-leur-coentreprise-de-centres-de-donnees-en-france-3746157"
   },
   {
+   "h": "Japan's oil stockpiling deals are a building block for Asia energy security",
+   "w": "",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T17:25:31.384963Z",
+   "url": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security"
+  },
+  {
+   "h": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T17:25:31.384963Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china"
+  },
+  {
+   "h": "AI anxiety adds edge to South Korean student protests against judge impeachment",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T17:25:31.384963Z",
+   "url": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korean-student-protests-against-judge-impeachment"
+  },
+  {
+   "h": "Introducing The Nikkei Asia Podcast",
+   "w": "",
+   "syms": [
+    "N225"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T17:25:31.384963Z",
+   "url": "https://asia.nikkei.com/spotlight/podcasts/the-nikkei-asia-podcast/introducing-the-nikkei-asia-podcast"
+  },
+  {
    "h": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
    "ts": "2026-12-24T16:48:02.498921Z",
    "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
-  },
-  {
-   "h": "AI anxiety adds edge to South Korea's student protest against judge impeachment",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T16:48:02.498921Z",
-   "url": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korea-s-student-protest-against-judge-impeachment"
   },
   {
    "h": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
@@ -2540,14 +2576,6 @@
    "url": "https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria"
   },
   {
-   "h": "Thai delivery riders demand minimum pay rate as fuel costs soar",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T15:29:56.645325Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar"
-  },
-  {
    "h": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "w": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
    "syms": [
@@ -2564,22 +2592,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T15:14:50Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
-  },
-  {
-   "h": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T14:57:55.699300Z",
-   "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up"
-  },
-  {
-   "h": "Mizuho Securities to expand access for US-listed stocks in Japan",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T14:57:55.699300Z",
-   "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan"
   },
   {
    "h": "US and China agree to extend trade truce by six months",
@@ -2768,14 +2780,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-24T06:07:06Z",
    "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1"
-  },
-  {
-   "h": "US and China agree 6-month extension to trade truce",
-   "w": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-24T05:28:15Z",
-   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1"
   },
   {
    "h": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
