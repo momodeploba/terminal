@@ -101,7 +101,7 @@ jobs:
       - name: Contrôle qualité — deuxième source (FRED, BCE, Stooq, Finnhub, news)
         id: checks
         continue-on-error: true
-        timeout-minutes: 3
+        timeout-minutes: 5
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}

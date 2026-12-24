@@ -62,13 +62,17 @@ def quotes_check() -> dict:
     except Exception as ex:
         log("Yahoo indisponible :", ex)
         return {}
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as ex:                 # FRED en parallèle ; Stooq à la suite (arrêt à la 1re panne)
+        fred = dict(zip([k for k, v in QUOTES.items() if v[1] == "FRED"],
+                        ex.map(lambda v: ss.fred_series(v[2]), [v for v in QUOTES.values() if v[1] == "FRED"])))
     out = {}
     for sym, (yt, src, sid, mode, tol) in QUOTES.items():
         try:
             y = data[yt]["Close"].dropna()
         except Exception:
             y = pd.Series(dtype=float)
-        o = ss.fred_series(sid) if src == "FRED" else ss.stooq(sid)
+        o = fred[sym] if src == "FRED" else ss.stooq(sid)
         r = ss.compare(y, o, tol, mode)
         r["source"] = f"{src} {sid}"
         out[sym] = r

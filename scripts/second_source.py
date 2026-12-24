@@ -30,7 +30,7 @@ ECB_FX = {"BRL": "BRL", "MXN": "MXN", "ZAR": "ZAR", "TRY": "TRY", "PLN": "PLN", 
 
 def _get(url: str, **kw) -> requests.Response | None:
     try:
-        r = requests.get(url, headers=UA, timeout=25, **kw)
+        r = requests.get(url, headers=UA, timeout=(5, 12), **kw)
         return r if r.ok else None
     except Exception:
         return None
@@ -109,9 +109,16 @@ def official_fx(days: int = 90) -> dict[str, tuple[str, pd.Series]]:
     return out
 
 
+_STOOQ_DOWN = False
+
+
 def stooq(symbol: str) -> pd.Series:
+    global _STOOQ_DOWN
+    if _STOOQ_DOWN:                      # une panne ou un blocage : on n'insiste pas pour les autres symboles
+        return pd.Series(dtype=float)
     r = _get("https://stooq.com/q/d/l/", params={"s": symbol, "i": "d"})
     if r is None or not r.text.startswith("Date"):
+        _STOOQ_DOWN = True
         return pd.Series(dtype=float)
     try:
         df = pd.read_csv(io.StringIO(r.text), parse_dates=["Date"])
