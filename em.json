@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:58:58+00:00",
+ "generated_at": "2026-12-24T19:42:39+00:00",
  "disclaimer": "Personal project, not affiliated with Millennium. Desk data (notes, banks, scores, procedures) is fictional. Market data is real but delayed.",
  "currencies": {
   "BRL": {
@@ -2477,7 +2477,7 @@
   ]
  },
  "market": {
-  "generated_at": "2026-12-24T18:58:58+00:00",
+  "generated_at": "2026-12-24T19:42:39+00:00",
   "source": "Yahoo Finance (delayed)",
   "fx": [
    {
@@ -2557,10 +2557,10 @@
    {
     "ccy": "MXN",
     "pair": "USDMXN",
-    "last": 19.8299,
-    "chg1d": -0.57,
-    "z": -0.93,
-    "chg1m": 1.98,
+    "last": 19.835,
+    "chg1d": -0.54,
+    "z": -0.89,
+    "chg1m": 2.0,
     "vol1m": 9.2,
     "vol_pct": 51,
     "level": "normal",
@@ -2625,18 +2625,18 @@
      20.1096,
      19.9415,
      19.9435,
-     19.8299
+     19.835
     ]
    },
    {
     "ccy": "COP",
     "pair": "USDCOP",
-    "last": 3387.46,
-    "chg1d": -2.72,
-    "z": -1.9,
-    "chg1m": -6.44,
-    "vol1m": 41.5,
-    "vol_pct": 91,
+    "last": 3391.21,
+    "chg1d": -2.62,
+    "z": -1.83,
+    "chg1m": -6.34,
+    "vol1m": 41.4,
+    "vol_pct": 90,
     "level": "high",
     "date": "2026-12-24",
     "spark": [
@@ -2699,7 +2699,7 @@
      3349.2576,
      3446.8401,
      3482.28,
-     3387.46
+     3391.21
     ]
    },
    {
@@ -2779,7 +2779,7 @@
    {
     "ccy": "ZAR",
     "pair": "USDZAR",
-    "last": 17.7076,
+    "last": 17.7069,
     "chg1d": -0.48,
     "z": -0.62,
     "chg1m": 0.95,
@@ -2847,15 +2847,15 @@
      17.7595,
      17.7105,
      17.7924,
-     17.7076
+     17.7069
     ]
    },
    {
     "ccy": "TRY",
     "pair": "USDTRY",
-    "last": 51.6136,
+    "last": 51.6141,
     "chg1d": 0.25,
-    "z": 2.47,
+    "z": 2.48,
     "chg1m": 1.87,
     "vol1m": 2.2,
     "vol_pct": 91,
@@ -2921,7 +2921,7 @@
      51.3191,
      51.4592,
      51.4857,
-     51.6136
+     51.6141
     ],
     "unconfirmed": false
    },
@@ -3002,10 +3002,10 @@
    {
     "ccy": "HUF",
     "pair": "USDHUF",
-    "last": 341.21,
-    "chg1d": -0.43,
-    "z": -0.58,
-    "chg1m": 1.36,
+    "last": 341.297,
+    "chg1d": -0.4,
+    "z": -0.55,
+    "chg1m": 1.39,
     "vol1m": 8.5,
     "vol_pct": 13,
     "level": "normal",
@@ -3070,16 +3070,16 @@
      342.13,
      340.866,
      342.677,
-     341.21
+     341.297
     ]
    },
    {
     "ccy": "ILS",
     "pair": "USDILS",
-    "last": 3.2961,
-    "chg1d": -1.23,
-    "z": -1.81,
-    "chg1m": -1.57,
+    "last": 3.2972,
+    "chg1d": -1.2,
+    "z": -1.76,
+    "chg1m": -1.54,
     "vol1m": 15.5,
     "vol_pct": 87,
     "level": "watch",
@@ -3144,7 +3144,7 @@
      3.3207,
      3.3149,
      3.3371,
-     3.2961
+     3.2972
     ]
    },
    {
@@ -3224,7 +3224,7 @@
    {
     "ccy": "KRW",
     "pair": "USDKRW",
-    "last": 1333.38,
+    "last": 1333.4,
     "chg1d": -0.22,
     "z": -0.33,
     "chg1m": -0.69,
@@ -3292,7 +3292,7 @@
      1342.4,
      1331.51,
      1336.33,
-     1333.38
+     1333.4
     ]
    },
    {
@@ -3372,10 +3372,10 @@
    {
     "ccy": "TWD",
     "pair": "USDTWD",
-    "last": 32.988,
+    "last": 32.989,
     "chg1d": -0.27,
-    "z": -0.91,
-    "chg1m": 0.2,
+    "z": -0.9,
+    "chg1m": 0.21,
     "vol1m": 5.0,
     "vol_pct": 62,
     "level": "normal",
@@ -3440,7 +3440,7 @@
      33.1038,
      33.0157,
      33.0779,
-     32.988
+     32.989
     ]
    },
    {
@@ -3523,7 +3523,7 @@
    "CNH strengthened 0.54% vs USD today, a 3.5-sigma move vs its 1-year history.",
    "TRY weakened 0.25% vs USD today, a 2.5-sigma move vs its 1-year history.",
    "1-month volatility in the top 15% of the past year for: COP, CLP, TRY, PLN, ILS, IDR. Expect wider spreads.",
-   "Largest 1-month move: COP gained 6.4% vs USD.",
+   "Largest 1-month move: COP gained 6.3% vs USD.",
    "7 of 14 EM currencies trade in a normal regime today."
   ]
  },

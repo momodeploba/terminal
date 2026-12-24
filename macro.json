@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:53:05.881338Z",
+ "generated_at": "2026-12-24T19:37:32.787503Z",
  "eco": {
   "prints": [
    {
@@ -103,13 +103,23 @@
    },
    {
     "k": "HICP inflation (euro area, y/y)",
-    "v": 3.6,
-    "prev": 4.0,
+    "v": 2.0,
+    "prev": 2.1,
     "fmt": "%",
-    "ts": "2026-11-01",
+    "ts": "2025-12-01",
     "freq": "M",
-    "src": "Eurostat prc_hicp_minr",
-    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+    "src": "Eurostat prc_hicp_manr",
+    "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_manr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [
@@ -337,7 +347,7 @@
    "pts": [
     {
      "t": "1M",
-     "y": 4.203,
+     "y": 4.206,
      "y1m": 4.21,
      "ts": "2026-12-24",
      "live": true
@@ -351,28 +361,28 @@
     },
     {
      "t": "6M",
-     "y": 4.669,
+     "y": 4.672,
      "y1m": 4.46,
      "ts": "2026-12-24",
      "live": true
     },
     {
      "t": "1A",
-     "y": 4.758,
+     "y": 4.761,
      "y1m": 4.59,
      "ts": "2026-12-24",
      "live": true
     },
     {
      "t": "2A",
-     "y": 4.853,
+     "y": 4.855,
      "y1m": 4.63,
      "ts": "2026-12-24",
      "live": true
     },
     {
      "t": "3A",
-     "y": 4.852,
+     "y": 4.851,
      "y1m": 4.67,
      "ts": "2026-12-24",
      "live": true
@@ -393,21 +403,21 @@
     },
     {
      "t": "10A",
-     "y": 5.03,
+     "y": 5.028,
      "y1m": 4.91,
      "ts": "2026-12-24",
      "live": true
     },
     {
      "t": "20A",
-     "y": 5.467,
+     "y": 5.465,
      "y1m": 5.33,
      "ts": "2026-12-24",
      "live": true
     },
     {
      "t": "30A",
-     "y": 5.433,
+     "y": 5.432,
      "y1m": 5.3,
      "ts": "2026-12-24",
      "live": true
@@ -608,10 +618,10 @@
   },
   {
    "k": "Fed reverse repo ($bn)",
-   "v": 1.415,
-   "prev": 0.262,
+   "v": 0.85,
+   "prev": 1.415,
    "fmt": "Md",
-   "ts": "2026-12-23",
+   "ts": "2026-12-24",
    "src": "FRED RRPONTSYD"
   },
   {
