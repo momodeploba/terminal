@@ -2533,6 +2533,56 @@ cv.style.cursor='crosshair';
 cv.onmousemove=ev=>{ const rr=cv.getBoundingClientRect(); drawSr(pts,{i:Math.round((ev.clientX-rr.left-pl)/(W-pl-6)*(pts.length-1)),y:ev.clientY-rr.top}); };
 cv.onmouseleave=()=>drawSr(pts);
 }
+/* ---- Convertisseur de devises dans la recherche : « eur sgd », « 38 eur to sgd », « eursgd »… ---- */
+const CONV={pair:null, rates:{}, amtA:1, amtB:null, last:'A'};
+const ISO_CCY=(()=>{ try{ return new Set(Intl.supportedValuesOf('currency')); }catch(e){ return new Set('USD EUR GBP JPY CHF CAD AUD NZD SGD HKD CNY CNH SEK NOK DKK PLN HUF CZK TRY ZAR MXN BRL COP CLP PEN ARS INR IDR KRW TWD THB MYR PHP VND ILS AED SAR QAR KWD EGP NGN KES MAD RUB'.split(' ')); } })();
+function parseConv(q){
+const t=(q||'').trim().replace(/[€]/g,' EUR ').replace(/[£]/g,' GBP ').replace(/\$/g,' USD ');
+let m=t.match(/^([\d\s.,]*\d)?\s*([a-z]{3})\s*(?:to|en|in|vers|into|->|→|=|\/|-)?\s*([a-z]{3})\s*$/i)||t.match(/^([\d\s.,]*\d)?\s*([a-z]{3})([a-z]{3})(?:=x)?\s*$/i);
+if(!m) return null;
+const a=m[2].toUpperCase(), b=m[3].toUpperCase(); if(!ISO_CCY.has(a)||!ISO_CCY.has(b)||a===b) return null;
+const amt=m[1]?parseFloat(m[1].replace(/\s/g,'').replace(',','.')):null;
+return {a,b,amt:isFinite(amt)?amt:null};
+}
+async function convRate(a,b){
+const k=a+b; if(CONV.rates[k]&&Date.now()-CONV.rates[k].at<5*60e3) return CONV.rates[k];
+const px=async sym=>{ const r=await fetch(WORKER_URL+'/chart?s='+encodeURIComponent(sym)+'&range=1d'); if(!r.ok) return null; const j=await r.json(); const m=j&&j.chart&&j.chart.result&&j.chart.result[0]&&j.chart.result[0].meta; return m&&m.regularMarketPrice?{p:m.regularMarketPrice,t:m.regularMarketTime}:null; };
+let x=await px(a+b+'=X'), rate=x&&x.p, t=x&&x.t, how=a+'/'+b;
+if(!rate){ const y=await px(b+a+'=X'); if(y){ rate=1/y.p; t=y.t; how='1 / '+b+'/'+a; } }
+if(!rate){ const u1=a==='USD'?{p:1,t:0}:await px(a+'USD=X'), u2=b==='USD'?{p:1,t:0}:await px(b+'=X'); if(u1&&u2){ rate=u1.p*u2.p; t=Math.max(u1.t,u2.t); how=a+'/USD × USD/'+b; } }
+if(!rate) throw new Error('no rate for '+a+'/'+b);
+return CONV.rates[k]={rate,t,how,at:Date.now()};
+}
+function ccyName(c){ try{ return new Intl.DisplayNames([LANG==='fr'?'fr':'en'],{type:'currency'}).of(c); }catch(e){ return c; } }
+async function renderConv(){
+const box=document.getElementById('srconv'); if(!box) return;
+const p=parseConv(SR.q);
+if(!p){ box.innerHTML=''; CONV.pair=null; return; }
+const key=p.a+p.b;
+if(CONV.pair!==key){ CONV.pair=key; CONV.amtA=p.amt!=null?p.amt:1; CONV.last='A'; }
+else if(p.amt!=null){ CONV.amtA=p.amt; CONV.last='A'; }
+if(!WORKER_URL){ box.innerHTML='<div class="pnl" style="margin-bottom:9px"><div class="note">Currency converter needs the Cloudflare relay.</div></div>'; return; }
+box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>CURRENCY CONVERTER<span class="rt">${esc(p.a)} ⇄ ${esc(p.b)}</span></h3><div class="note">Loading the rate…</div></div>`;
+let R; try{ R=await convRate(p.a,p.b); }catch(e){ if(CONV.pair===key) box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>CURRENCY CONVERTER</h3><div class="warn">No rate found for ${esc(p.a)}/${esc(p.b)}.</div></div>`; return; }
+if(CONV.pair!==key) return;
+const dec=v=>Math.abs(v)>=100?2:Math.abs(v)>=1?4:6, f=v=>v==null||!isFinite(v)?'':(+v).toFixed(dec(v)).replace(/\.?0+$/,'');
+const inp='background:var(--bg);border:1px solid var(--line);color:var(--txt);font-size:22px;padding:6px 8px;width:100%;font-variant-numeric:tabular-nums';
+box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>CURRENCY CONVERTER<span class="rt">type in either box</span></h3>
+<div style="display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end;padding:10px 9px">
+<label style="display:block"><span class="mut" style="font-size:11px">${esc(p.a)} · ${esc(ccyName(p.a))}</span><input id="cvA" inputmode="decimal" style="${inp}" aria-label="Amount in ${esc(p.a)}"></label>
+<button type="button" id="cvSw" class="btn" title="Swap the currencies" aria-label="Swap the currencies" style="height:42px">⇄</button>
+<label style="display:block"><span class="mut" style="font-size:11px">${esc(p.b)} · ${esc(ccyName(p.b))}</span><input id="cvB" inputmode="decimal" style="${inp}" aria-label="Amount in ${esc(p.b)}"></label></div>
+<div style="display:flex;gap:6px;flex-wrap:wrap;padding:0 9px 6px">${[1,10,100,1000,10000].map(v=>`<button type="button" class="chip" data-cv="${v}">${v.toLocaleString('en-US')} ${esc(p.a)}</button>`).join('')}</div>
+<div style="padding:2px 9px 10px;font-size:12px;color:var(--txt2)">1 ${esc(p.a)} = <b>${f(R.rate)}</b> ${esc(p.b)} · 1 ${esc(p.b)} = <b>${f(1/R.rate)}</b> ${esc(p.a)} · Yahoo Finance mid rate (${esc(R.how)})${R.t?', '+esc(new Date(R.t*1000).toLocaleString(LOC(),{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})):''}. Indicative only: a bank or a card applies its own spread.</div></div>`;
+const A=document.getElementById('cvA'), B=document.getElementById('cvB');
+const num=v=>parseFloat(String(v).replace(/\s/g,'').replace(',','.'));
+const sync=()=>{ if(CONV.last==='A'){ A.value!==String(CONV.amtA)&&document.activeElement!==A&&(A.value=f(CONV.amtA)); B.value=isFinite(CONV.amtA)?f(CONV.amtA*R.rate):''; } else { document.activeElement!==B&&(B.value=f(CONV.amtB)); A.value=isFinite(CONV.amtB)?f(CONV.amtB/R.rate):''; } };
+A.value=f(CONV.amtA); sync();
+A.oninput=()=>{ CONV.amtA=num(A.value); CONV.last='A'; B.value=isFinite(CONV.amtA)?f(CONV.amtA*R.rate):''; };
+B.oninput=()=>{ CONV.amtB=num(B.value); CONV.last='B'; A.value=isFinite(CONV.amtB)?f(CONV.amtB/R.rate):''; };
+box.querySelectorAll('[data-cv]').forEach(c=>c.onclick=()=>{ CONV.amtA=+c.dataset.cv; CONV.last='A'; A.value=f(CONV.amtA); B.value=f(CONV.amtA*R.rate); });
+document.getElementById('cvSw').onclick=()=>{ const amt=CONV.last==='A'?num(B.value):CONV.amtB; SR.q=p.b+' '+p.a; const q=document.getElementById('sq'); if(q) q.value=SR.q; CONV.pair=null; renderConv().then(()=>{ if(isFinite(amt)){ CONV.amtA=amt; const a2=document.getElementById('cvA'); if(a2){ a2.value=f(amt); a2.dispatchEvent(new Event('input')); } } }); renderLocal(); clearTimeout(SR.timer); SR.timer=setTimeout(remoteSearch,300); };
+}
 function viewSearch(){
 const el=document.getElementById('v-srch');
 const n=localItems().length;
@@ -2543,6 +2593,7 @@ el.innerHTML=`<div class="pnl" style="margin-bottom:9px"><div class="pbody">
 <div class="note" style="padding:8px 0 0">${UNIV?`Catalogue: <b>${n}</b> instruments, prices as of ${fmtDT(UNIV_TS)} (Yahoo Finance, updated every 10 min).`:`Full catalogue not generated yet: ${n} snapshot instruments available.`}
 ${WORKER_URL?' Global search active via the Cloudflare relay.':' Global search: Cloudflare relay not configured.'}</div>
 </div></div>
+<div id="srconv"></div>
 <div class="g g23">
 <div style="display:flex;flex-direction:column;gap:9px;min-width:0">
 <div class="pnl"><h3>Catalogue<span class="rt">snapshot</span></h3><div class="pbody flush" id="srloc"></div></div>
@@ -2551,10 +2602,10 @@ ${WORKER_URL?' Global search active via the Cloudflare relay.':' Global search: 
 <div class="pnl" id="srdet"><h3>Detail</h3><div class="pbody"><div class="note" style="padding:0">Click a security to open its full page (Security tab: chart, fundamentals, news). Policy rates are shown here.</div></div></div>
 </div>`;
 const inp=document.getElementById('sq');
-inp.oninput=e=>{ SR.q=e.target.value; renderLocal(); clearTimeout(SR.timer); SR.timer=setTimeout(remoteSearch,300); };
+inp.oninput=e=>{ SR.q=e.target.value; renderLocal(); clearTimeout(SR.timer); SR.timer=setTimeout(()=>{ remoteSearch(); renderConv(); },300); };
 el.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{ SR.cls=c.dataset.c;
 el.querySelectorAll('.chip').forEach(z=>{ z.classList.toggle('on',z===c); z.setAttribute('aria-pressed',z===c); }); renderLocal(); });
-renderLocal(); remoteSearch();
+renderLocal(); remoteSearch(); renderConv();
 if(SR.sel) showDetail(SR.sel);
 setTimeout(()=>inp.focus(),0);
 }
@@ -4529,7 +4580,7 @@ const qRow=(k,x)=>`<tr><td>${esc(k)}</td><td class="mut">${esc(x.source||'')}</t
 const qHead='<tr><th style="text-align:left">Series</th><th style="text-align:left">2nd source</th><th style="text-align:left">Day</th><th class="r">Yahoo</th><th class="r">2nd</th><th class="r">Gap</th><th></th></tr>';
 box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>TRACK RECORD<span class="rt">every idea scored 45+ is logged and graded on daily highs and lows</span></h3>
 <div class="statrow">${stat('LIVE IDEAS CLOSED',ls.n||0,`${T.open||0} still open`)}${stat('LIVE WIN RATE',sP(ls.win_rate),`avg ${sR(ls.avg_R)} per idea`,ls.avg_R>0?'pos':ls.avg_R<0?'neg':'')}${stat('BACKTEST IDEAS',bs.n||0,B.period?`${esc(B.period.start)} → ${esc(B.period.end)}`:'not run yet')}${stat('BACKTEST WIN RATE',sP(bs.win_rate),`avg ${sR(bs.avg_R)} · total ${bs.total_R!=null?(bs.total_R>0?'+':'')+bs.total_R+'R':'—'}`,bs.avg_R>0?'pos':bs.avg_R<0?'neg':'')}</div>
-<div class="note">${esc(T.rules||'Target hit first = won, stop hit first = lost, both on the same day = lost, neither within the horizon = expired at the close.')} A win at the target is worth +1.5R, a loss −1R: about 40% of wins is the break-even point.</div></div>
+<div style="padding:4px 9px 9px;font-size:11px;color:var(--txt2)">${esc(T.rules||'Target hit first = won, stop hit first = lost, both on the same day = lost, neither within the horizon = expired at the close.')} A win at the target is worth +1.5R, a loss −1R: about 40% of wins is the break-even point.</div></div>
 <div class="g g23">
 <div class="pnl"><h3>BACKTEST · CUMULATIVE RESULT<span class="rt">rules replayed day by day, only with data known at the time</span></h3><div style="padding:6px 9px">${svg}</div>
 <div style="padding:0 9px 9px">${bdTable('kind','Signal')}<div style="height:8px"></div>${bdTable('score','Score')}</div>

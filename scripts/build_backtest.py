@@ -155,10 +155,14 @@ def main():
     eligible = [g for g in grid if g["in_sample"].get("n", 0) >= 30]
     best = max(eligible, key=lambda g: g["in_sample"]["avg_R"]) if eligible else default
     b_oos, d_oos = best["out_of_sample"], default["out_of_sample"]
-    adopted = (best is not default and b_oos.get("n", 0) >= 20 and b_oos.get("avg_R", -9) > 0
+    adopted = (best is not default and best["in_sample"].get("avg_R", -9) > 0
+               and b_oos.get("n", 0) >= 20 and b_oos.get("avg_R", -9) > 0
                and b_oos.get("avg_R", -9) >= d_oos.get("avg_R", -9) + 0.05)
     if best is default:
         reason = "The default settings are already the best on the first half."
+    elif best["in_sample"].get("avg_R", -9) <= 0:
+        reason = ("No setting made money on the first half, so the defaults stay: a less bad setting is not a good one "
+                  "(protection against overfitting).")
     elif adopted:
         reason = (f"The best settings on the first half also beat the defaults on the second half "
                   f"({b_oos['avg_R']:+.2f}R vs {d_oos.get('avg_R', 0):+.2f}R per trade), so they are adopted.")

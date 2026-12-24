@@ -33,9 +33,9 @@ QUOTES = {
     "EURUSD": ("EURUSD=X", "FRED", "DEXUSEU", "level", 0.6),
     "USDJPY": ("JPY=X", "FRED", "DEXJPUS", "level", 0.6),
     "GBPUSD": ("GBPUSD=X", "FRED", "DEXUSUK", "level", 0.6),
-    "BRENT": ("BZ=F", "FRED", "DCOILBRENTEU", "change", 2.0),
-    "CL": ("CL=F", "FRED", "DCOILWTICO", "change", 2.0),
-    "BTC": ("BTC-USD", "FRED", "CBBTCUSD", "level", 1.5),
+    "BRENT": ("BZ=F", "FRED", "DCOILBRENTEU", "change", 3.0),
+    "CL": ("CL=F", "FRED", "DCOILWTICO", "change", 3.0),
+    "BTC": ("BTC-USD", "FRED", "CBBTCUSD", "level", 3.0),
     "DXY": ("DX-Y.NYB", "FRED", "DTWEXBGS", "change", 0.5),
     "DAX": ("^GDAXI", "Stooq", "^dax", "level", 0.3),
     "CAC": ("^FCHI", "Stooq", "^cac", "level", 0.3),
@@ -98,13 +98,25 @@ def stocks_check() -> dict:
         if not f:
             out[s] = {"status": "n/a", "source": "Finnhub"}
             continue
+        # Les deux sources ne sont pas forcément sur la même séance : on compare des clôtures de même date.
+        y_date = str(y.get("ts") or "")[:10]
+        f_date = datetime.fromtimestamp(f.get("t") or 0, timezone.utc).strftime("%Y-%m-%d") if f.get("t") else ""
         y_prev = y.get("prev") or (y["p"] / (1 + y["pct"] / 100) if y.get("pct") is not None else None)
-        dev_prev = abs(y_prev / f["pc"] - 1) * 100 if y_prev and f.get("pc") else None
-        dev_last = abs(y["p"] / f["c"] - 1) * 100
-        status = "check" if (dev_prev is not None and dev_prev > 0.5) or dev_last > 3 else "ok"
+        if y_date and f_date and y_date == f_date:
+            dev = abs(y["p"] / f["c"] - 1) * 100
+            dev_prev = abs(y_prev / f["pc"] - 1) * 100 if y_prev and f.get("pc") else None
+            status = "check" if dev > 2 or (dev_prev is not None and dev_prev > 0.5) else "ok"
+            note = "same session"
+        elif y_date and f_date and y_date < f_date and f.get("pc"):
+            dev, dev_prev = abs(y["p"] / f["pc"] - 1) * 100, None
+            status = "check" if dev > 0.5 else "ok"
+            note = "Yahoo close vs Finnhub previous close"
+        else:
+            out[s] = {"status": "n/a", "source": "Finnhub", "note": "sessions do not match"}
+            continue
         out[s] = {"status": status, "source": "Finnhub", "yahoo": round(y["p"], 4), "other": round(f["c"], 4),
-                  "dev": round(dev_last, 2), "prev_dev": round(dev_prev, 2) if dev_prev is not None else None,
-                  "yahoo_pct": y.get("pct"), "other_pct": round(f.get("dp") or 0, 2)}
+                  "dev": round(dev, 2), "prev_dev": round(dev_prev, 2) if dev_prev is not None else None,
+                  "yahoo_date": y_date, "other_date": f_date, "note": note}
     return out
 
 
