@@ -69,6 +69,13 @@ Le moteur est `scripts/build_em.py` (Python, par règles, sans IA externe). Les 
 - **Idées de trade** : entrée, stop (un mouvement normal sur l'horizon), objectif (1,5 × le risque), score. Un nouveau signal fort part une seule fois par e-mail (4 alertes par jour au maximum).
 - **E-mail (facultatif)** : secrets `GMAIL_USER`, `GMAIL_APP_PASSWORD` (mot de passe d'application Google) et `NEWSLETTER_TO`. Sans ces secrets, tout reste visible sur le site.
 
+### Track record, backtest et deuxième source
+
+- **Suivi en direct** (`track.json`, écrit par `build_daily.py`) : chaque idée notée 45+ est enregistrée puis notée sur les plus hauts et plus bas quotidiens. Objectif touché d'abord = gagnée, stop d'abord = perdue, les deux le même jour = perdue, rien avant l'horizon = expirée à la clôture. Résultat en R (multiples du risque). Pour une idée perdue, le robot cherche les titres « forts » sur le pays pendant sa durée de vie.
+- **Backtest et calibrage** (`backtest.json`, `scripts/build_backtest.py`, une fois par jour) : les règles sont rejouées sur ~2 ans avec les seules données connues à chaque date. 18 jeux de réglages sont comparés sur la première moitié ; un réglage n'est adopté que s'il bat aussi les réglages par défaut sur la seconde moitié (walk-forward, contre le surapprentissage). `build_daily.py` applique ensuite les réglages adoptés.
+- **Deuxième source** (`checks.json`, `scripts/build_checks.py` et `scripts/second_source.py`) : devises EM comparées aux cours officiels (BCE, FRED H.10, TRM colombien), indices / changes / pétrole / bitcoin à FRED, indices hors US et or à Stooq, actions à Finnhub, news confirmées par au moins deux sources. Un écart au-delà de la tolérance affiche « To check » sur le site et retire la devise des idées et alertes.
+- Onglet Millennium → **Track record** : bilan en direct et du backtest, courbe des R cumulés, répartition par signal et par score, calibrage, idées suivies, qualité des données.
+
 ## Licence
 
 © 2026 Maurice Guillemot. Tous droits réservés. Voir [LICENSE](LICENSE) : consultation autorisée, toute copie, réutilisation ou redistribution interdite sans accord écrit.

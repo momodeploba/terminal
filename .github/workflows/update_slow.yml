@@ -90,6 +90,14 @@ jobs:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
         run: python scripts/build_finnhub.py
 
+      - name: Backtest et calibrage des idées EM (une fois par jour)
+        id: backtest
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          BACKTEST_FORCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'true' }}
+        run: python scripts/build_backtest.py
+
       - name: Publier les fichiers
         if: always()
         env:
@@ -97,7 +105,7 @@ jobs:
         run: |
           git config user.name  "terminal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          FILES="fundamentals.json peers.json financials.json options.json economics.json sec.json worldbank.json figi.json finnhub.json"
+          FILES="fundamentals.json peers.json financials.json options.json economics.json sec.json worldbank.json figi.json finnhub.json backtest.json"
           # Seuls les fichiers produits par CE robot sont publiés : l'autre robot ne voit jamais
           # ses fichiers récents écrasés par une copie ancienne.
           mkdir -p "$RUNNER_TEMP/out"

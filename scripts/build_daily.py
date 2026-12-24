@@ -35,8 +35,26 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
+import second_source
+import track
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "daily.json"
+TRACK = ROOT / "track.json"          # suivi en direct des idées (ce script)
+BACKTEST = ROOT / "backtest.json"    # backtest et calibrage (scripts/build_backtest.py, une fois par jour)
+HL: dict = {}                        # plus hauts / plus bas quotidiens par devise, pour noter les idées
+DEFAULT_PARAMS = {"div_z": 2.0, "k": 1.0, "h": 10}
+
+
+def load_params() -> dict:
+    """Réglages des idées : ceux par défaut, sauf si le backtest a validé un meilleur jeu hors échantillon."""
+    try:
+        cal = json.loads(BACKTEST.read_text(encoding="utf-8")).get("calibration", {})
+        if cal.get("adopted") and cal.get("active"):
+            return DEFAULT_PARAMS | cal["active"]
+    except Exception:
+        pass
+    return dict(DEFAULT_PARAMS)
 NOW = datetime.now(timezone.utc)
 LON = ZoneInfo("Europe/London")
 NOW_LON = NOW.astimezone(LON)
@@ -105,6 +123,7 @@ def fake_prices(seed: dict):
             r[-3:] += 0.012              # cassure du range
         base = {"KRW": 1400, "IDR": 16300, "COP": 3900, "CLP": 940, "INR": 88, "HUF": 340}.get(c, 5)
         ccy[c] = pd.Series(base * np.exp(np.cumsum(r)), index=idx)
+        HL[c] = pd.DataFrame({"high": ccy[c] * 1.003, "low": ccy[c] * 0.997})
     return ccy, drv
 
 
@@ -135,6 +154,11 @@ def load_prices(seed: dict):
                 break
         if len(s) >= 250:
             ccy[c] = s[s > 0]
+            try:
+                hl = data[m["yahoo"]][["High", "Low"]].reindex(ccy[c].index)
+                HL[c] = pd.DataFrame({"high": hl["High"].fillna(ccy[c]), "low": hl["Low"].fillna(ccy[c])})
+            except Exception:
+                HL[c] = pd.DataFrame({"high": ccy[c], "low": ccy[c]})
     for k, t in DRIVERS.items():
         s = close(t)
         if len(s) >= 100:
@@ -292,7 +316,8 @@ def levels(st: dict, side: str, k_stop: float = 1.0, rr: float = 1.5, horizon: i
     sgn = 1 if side == "buy" else -1
     return {"entry": fmt_px(st["last"]), "stop": fmt_px(st["last"] - sgn * move),
             "target": fmt_px(st["last"] + sgn * rr * move), "rr": rr, "horizon": f"{horizon // 5}–{horizon // 5 + 1} weeks",
-            "risk_pct": round(move / st["last"] * 100, 2)}
+            "risk_pct": round(move / st["last"] * 100, 2),
+            "e": st["last"], "s": st["last"] - sgn * move, "tg": st["last"] + sgn * rr * move, "h": horizon}
 
 
 def upcoming(events: list[dict], holidays: list[dict], days: int = 7) -> list[dict]:
@@ -310,7 +335,9 @@ def upcoming(events: list[dict], holidays: list[dict], days: int = 7) -> list[di
     return sorted(out, key=lambda x: (x["date"], x["kind"] != "cb"))
 
 
-def build_ideas(stats: dict, divs: dict, reg: dict, cot: dict, cur: dict, events: list[dict], flags: dict) -> list[dict]:
+def build_ideas(stats: dict, divs: dict, reg: dict, cot: dict, cur: dict, events: list[dict], flags: dict,
+                p: dict | None = None) -> list[dict]:
+    p = p or DEFAULT_PARAMS
     ideas = []
     soon = {}
     for e in events:
@@ -324,13 +351,13 @@ def build_ideas(stats: dict, divs: dict, reg: dict, cot: dict, cur: dict, events
         cb = soon.get(c)
         # 1) Divergence devise / facteur → retour à la normale
         dv = divs.get(c)
-        if dv and abs(dv["z"]) >= 2 and abs(dv["rho"]) >= 0.25:
+        if dv and not flags.get(c) and abs(dv["z"]) >= p["div_z"] and abs(dv["rho"]) >= 0.25:
             side = "sell" if dv["z"] > 0 else "buy"      # z > 0 : USD/CCY trop haut par rapport au facteur
             against = (side == "sell" and trend_up) or (side == "buy" and trend_dn)
             score = min(abs(dv["z"]), 4) / 4 * 50 + abs(dv["rho"]) * 40 + (0 if against else 10) - (10 if cb else 0)
             ideas.append({"ccy": c, "kind": "divergence", "side": side, "pair": pair, "region": reg_name,
                           "score": round(score), "driver": CCY_DRIVER[c], "div": dv, "cb": cb,
-                          "trade": levels(st, side), "against_trend": against})
+                          "trade": levels(st, side, k_stop=p["k"], horizon=p["h"]), "against_trend": against})
         # 2) Cassure de range → suivi de tendance
         if not flags.get(c) and c != "TRY":      # la livre turque glisse en continu : une cassure n'y veut rien dire
             up = st["last"] > st["hi63"]
@@ -346,12 +373,101 @@ def build_ideas(stats: dict, divs: dict, reg: dict, cot: dict, cur: dict, events
                     score += 10       # positionnement encombré dans l'autre sens : le débouclage nourrit la cassure
                 ideas.append({"ccy": c, "kind": "breakout", "side": side, "pair": pair, "region": reg_name,
                               "score": round(score), "big": big, "aligned": aligned, "cb": cb,
-                              "trade": levels(st, side, k_stop=1.2)})
+                              "trade": levels(st, side, k_stop=1.2 * p["k"], horizon=p["h"])})
     ideas.sort(key=lambda i: -i["score"])
     best = {}
     for i in ideas:                      # une seule idée par devise (la meilleure)
         best.setdefault(i["ccy"], i)
     return list(best.values())
+
+
+# ─────────────────────────── Deuxième source et suivi ───────────────────────
+
+def fx_official_check(ccy_px: dict) -> dict:
+    """Compare les cours Yahoo aux cours officiels (BCE, FRED H.10, TRM colombien) sur les jours communs.
+    Tolérance 1,5 % : les sources ne relèvent pas le cours à la même heure (14h15 à Francfort, midi à New York, clôture Yahoo)."""
+    if FAKE:
+        off = {c: ("Fake official", s.iloc[-60:] * (1.03 if c == "IDR" else 1.001)) for c, s in ccy_px.items() if c != "CLP"}
+    else:
+        try:
+            off = second_source.official_fx(90)
+        except Exception as ex:
+            log("sources officielles indisponibles :", ex)
+            off = {}
+    out = {}
+    for c, s in ccy_px.items():
+        if c not in off:
+            out[c] = {"status": "n/a", "source": "no free official source"}
+            continue
+        name, o = off[c]
+        r = second_source.compare(s, o, 1.5)
+        r["source"] = name
+        out[c] = r
+    bad = [c for c, r in out.items() if r["status"] == "check"]
+    log(f"contrôle officiel FX : {sum(r['status'] != 'n/a' for r in out.values())} devises comparées, à vérifier : {bad or 'aucune'}")
+    return out
+
+
+def news_check(ccy: str, d0: str, d1: str) -> dict:
+    """Titres « forts » sur le pays pendant la vie d'une idée perdue (Google News, dates incluses)."""
+    if FAKE:
+        return {"count": 0, "items": []}
+    import feedparser
+    end = (date.fromisoformat(d1) + timedelta(days=1)).isoformat()
+    q = (f'"{COUNTRY[ccy]}" (intervention OR "central bank" OR election OR downgrade OR sanctions OR tariff '
+         f'OR crisis OR protest OR resigns) after:{d0} before:{end}')
+    try:
+        feed = feedparser.parse(f"https://news.google.com/rss/search?q={quote_plus(q)}&hl=en-GB&gl=GB&ceid=GB:en")
+    except Exception:
+        return {"count": 0, "items": []}
+    items = []
+    for e in feed.entries[:3]:
+        src = e.get("source", {}).get("title", "") if isinstance(e.get("source"), dict) else ""
+        items.append({"title": e.get("title", ""), "link": e.get("link", ""), "source": src})
+    return {"count": len(feed.entries), "items": items}
+
+
+def update_track(ideas: list[dict], ccy_px: dict, params: dict) -> dict:
+    """Enregistre chaque nouvelle idée (score ≥ 45) et note les idées ouvertes à chaque passage."""
+    try:
+        tr = json.loads(TRACK.read_text(encoding="utf-8"))
+    except Exception:
+        tr = {}
+    items = tr.get("ideas", [])
+    known = {t["id"] for t in items}
+    open_keys = {(t["ccy"], t["kind"]) for t in items if t.get("status") == "open"}
+    for i in ideas:
+        c, t = i["ccy"], i["trade"]
+        if i["score"] < 45 or (c, i["kind"]) in open_keys or c not in ccy_px:
+            continue
+        d = ccy_px[c].index[-1].strftime("%Y-%m-%d")
+        tid = f"{d}-{c}-{i['kind']}"
+        if tid in known:
+            continue
+        items.append({"id": tid, "date": d, "created": NOW.isoformat(timespec="seconds"), "ccy": c, "kind": i["kind"],
+                      "side": i["side"], "pair": i["pair"], "score": i["score"], "title": idea_title(i),
+                      "entry": round(t["e"], 6), "stop": round(t["s"], 6), "target": round(t["tg"], 6),
+                      "horizon": t["h"], "params": params, "status": "open"})
+        open_keys.add((c, i["kind"]))
+    for t in items:
+        if t.get("status") != "open" or t["ccy"] not in ccy_px:
+            continue
+        s = ccy_px[t["ccy"]]
+        hl = HL.get(t["ccy"], pd.DataFrame({"high": s, "low": s}))
+        t.update(track.evaluate(t["side"], t["entry"], t["stop"], t["target"], pd.Timestamp(t["date"]), t["horizon"],
+                                hl["high"], hl["low"], s))
+        if t["status"] == "lost" and "news" not in t:
+            t["news"] = news_check(t["ccy"], t["date"], t["exit_date"])
+    items = items[-400:]
+    closed = [t for t in items if t.get("status") in ("won", "lost", "expired")]
+    out = {"generated_at": NOW.isoformat(timespec="seconds"), "params": params,
+           "rules": "Entry at the close of the signal day; target hit first = won, stop hit first = lost, both on the "
+                    "same day = lost, neither within the horizon = expired at the close. R = result / risk.",
+           "summary": track.summary(items), "open": sum(t.get("status") == "open" for t in items),
+           "breakdown": track.breakdown(closed), "ideas": items}
+    TRACK.write_text(json.dumps(out, ensure_ascii=False, default=float), encoding="utf-8")
+    log(f"track.json : {len(items)} idées suivies, {out['open']} ouvertes, bilan {out['summary']}")
+    return out
 
 
 # ─────────────────────────────── Rédaction ──────────────────────────────────
@@ -720,7 +836,16 @@ def main():
         log("COT indisponible :", ex)
         cot = prev.get("cot", {})
     horizon = upcoming(events, em.get("holidays", []))
-    ideas = build_ideas(stats, divs, reg, cot, cur, horizon, flags)
+    fx_check = fx_official_check(ccy_px)
+    for c, r in fx_check.items():
+        if r.get("status") == "check":
+            flags[c] = True               # écart avec la source officielle : pas d'idée ni d'alerte sur cette devise
+    params = load_params()
+    ideas = build_ideas(stats, divs, reg, cot, cur, horizon, flags, params)
+    try:
+        update_track(ideas, ccy_px, params)
+    except Exception as ex:
+        log("suivi des idées en échec :", type(ex).__name__, ex)
     alerts = build_alerts(ideas, reg, stats, cot, flags)
 
     # ── Alertes : envoi des NOUVEAUX signaux forts (une fois par signal, plafond quotidien) ──
@@ -784,7 +909,7 @@ def main():
     out = {"generated_at": NOW.isoformat(timespec="seconds"), "regime": reg,
            "ideas": [slim(i) | {"title": idea_title(i), "text": idea_story(i, stats[i["ccy"]]),
                                  "short": idea_short(i, stats[i["ccy"]])} for i in ideas],
-           "alerts": history, "cot": cot,
+           "alerts": history, "cot": cot, "fx_check": fx_check, "params": params,
            "signals": {c: {"z": round(st["z"], 2), "em1d": round(st["em1d"], 2), "em1w": round(st["em1w"], 2),
                            "em1m": round(st["em1m"], 2), "vol_pct": round(st["vol_pct"]),
                            "div_z": round(divs[c]["z"], 2) if c in divs else None,

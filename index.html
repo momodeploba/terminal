@@ -94,6 +94,8 @@ vertical-align:middle;margin-left:5px;font-weight:600;white-space:nowrap}
 .st-INDICATIVE{color:var(--hot);border-color:#6b4a15;background:#241a08}
 .st-SIMULATED{color:#bb98e6;border-color:#4a3268;background:#1a1226}
 .st-STALE{color:var(--neg);border-color:#5c2020;background:#240d0d}
+.st-CHECK{color:#f0b429;border-color:#5c4a14;background:#241c06}
+.tbl td,.tbl th{text-align:left}.tbl td.r,.tbl th.r{text-align:right}
 .st-AGED{color:var(--hot);border-color:#6b4a15;background:#241a08}
 .na{color:var(--txt3);font-style:italic}
 
@@ -408,11 +410,11 @@ et non déclaratif.
 ═══════════════════════════════════════════════════════════════════════*/
 const STATUS = {
 REALTIME:'REALTIME', DELAYED_15M:'DELAYED_15M', EOD:'EOD',
-SNAPSHOT:'SNAPSHOT', INDICATIVE:'INDICATIVE', SIMULATED:'SIMULATED', STALE:'STALE', AGED:'AGED'
+SNAPSHOT:'SNAPSHOT', INDICATIVE:'INDICATIVE', SIMULATED:'SIMULATED', STALE:'STALE', AGED:'AGED', CHECK:'CHECK'
 };
 const STATUS_LABEL = {
 REALTIME:'Real time', DELAYED_15M:'Delayed 15 min', EOD:'Close',
-SNAPSHOT:'Snapshot', INDICATIVE:'Indicative', SIMULATED:'Simulated', STALE:'Stale', AGED:'Old reading'
+SNAPSHOT:'Snapshot', INDICATIVE:'Indicative', SIMULATED:'Simulated', STALE:'Stale', AGED:'Old reading', CHECK:'To check: 2nd source differs'
 };
 
 function dp(value, {ts, source, status, currency='USD', unit=null}={}){
@@ -867,6 +869,7 @@ const d = await r.json();
 if(LIVE && LIVE.generated_at===d.generated_at) return false;
 for(const [sym,q] of Object.entries(d.quotes||{})){ const o=SNAPSHOT.quotes[sym]; // ne remplace pas un cours direct plus récent
 if(o&&o.ts&&q.ts&&/direct/.test(o.src||'')&&Date.parse(o.ts)>Date.parse(q.ts)){ if(q.h) o.h=[...q.h.slice(0,-1),o.p]; continue; } SNAPSHOT.quotes[sym] = q; }
+try{ const rc=await fetch('checks.json?t='+Date.now(),{cache:'no-store'}); if(rc.ok){ CHECKS=await rc.json(); for(const [sym,x] of Object.entries(CHECKS.quotes||{})) if(x.status==='check'&&SNAPSHOT.quotes[sym]) SNAPSHOT.quotes[sym].st='CHECK'; } }catch(e){}
 for(const [sym,f] of Object.entries(d.fundamentals||{})){
 SNAPSHOT.fundamentals[sym] = Object.assign(SNAPSHOT.fundamentals[sym]||{}, f, {src:'Yahoo Finance via yfinance', ts:d.generated_at});
 }
@@ -4263,6 +4266,7 @@ garder la trace des échanges avec les PMs et orienter vers la bonne banque.
 Données du desk fictives (data/em_desk.json) ; marché réel (Yahoo, différé).
 L'analyse des notes est faite par règles (scripts/build_em.py), sans IA externe.
 ═══════════════════════════════════════════════════════════════════════*/
+let CHECKS=null, EMTRACK=null, EMBT=null;
 let EMD=null, EMDAILY=null, EM_ISSUE='', EM_SUB='today', EM_CCY='ZAR', EM_CAT='', EM_Q='', EM_PM='';
 const EM_NOTES_KEY='terminal.em.notes.v1', EM_ACT_KEY='terminal.em.actions.v1';
 const emGet=(k,d)=>{ try{ return JSON.parse(localStorage.getItem(k))||d; }catch(e){ return d; } };
@@ -4321,12 +4325,13 @@ const emFx=c=>((EMD.market&&EMD.market.fx)||[]).find(r=>r.ccy===c);
 async function viewEM(){
 const el=document.getElementById('v-em');
 if(!EMDAILY){ try{ const r=await fetch('daily.json?t='+Date.now(),{cache:'no-store'}); if(r.ok) EMDAILY=await r.json(); }catch(e){} }
+if(!EMTRACK){ const get=async f=>{ try{ const r=await fetch(f+'?t='+Date.now(),{cache:'no-store'}); return r.ok?await r.json():null; }catch(e){ return null; } }; [EMTRACK,EMBT]=await Promise.all([get('track.json'),get('backtest.json')]); if(!CHECKS) CHECKS=await get('checks.json'); EMTRACK=EMTRACK||{}; }
 if(!(await loadEM())){ el.innerHTML='<div class="pnl"><div class="note">The EM Desk data (em.json) is not published yet: it appears after the next robot run.</div></div>'; return; }
 const S2=emState(), hol=EMD.holidays||[], fx=(EMD.market&&EMD.market.fx)||[];
 const top=S2.recurring.find(r=>r.level==='recurring');
 const openA=S2.actions.filter(a=>a.status!=='done').length, stress=fx.filter(r=>r.level!=='normal').length;
 const wk=new Date(Date.now()+7*864e5).toISOString().slice(0,10), hol7=hol.filter(h=>h.date<=wk).length;
-const tabs=[['today','Today',''],['daily','EM Daily & alerts',(EMDAILY&&EMDAILY.ideas||[]).filter(i=>i.score>=60).length||''],['meet','PM meetings',S2.recurring.filter(r=>r.level==='recurring').length||''],['cpty','Counterparties',''],['proc','Procedures',EMD.desk.procedures.length]];
+const tabs=[['today','Today',''],['daily','EM Daily & alerts',(EMDAILY&&EMDAILY.ideas||[]).filter(i=>i.score>=60).length||''],['meet','PM meetings',S2.recurring.filter(r=>r.level==='recurring').length||''],['track','Track record',''],['cpty','Counterparties',''],['proc','Procedures',EMD.desk.procedures.length]];
 let story='';
 if(top){ const m=top.ccy&&emFx(top.ccy);
 story=`<div class="warn" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:9px">
@@ -4348,7 +4353,7 @@ ${story}
 el.querySelectorAll('[data-emsub]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emsub; trackHit('view','millennium/'+EM_SUB); viewEM(); });
 el.querySelectorAll('[data-emgo]').forEach(b=>b.onclick=()=>{ EM_SUB=b.dataset.emgo; if(b.dataset.emccy) EM_CCY=b.dataset.emccy; viewEM(); });
 const box=document.getElementById('emsub');
-({today:emToday,daily:emDaily,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
+({today:emToday,daily:emDaily,track:emTrack,meet:emMeet,cpty:emCpty,proc:emProc})[EM_SUB](box,S2);
 }
 
 /* ---- Today : moniteur EM FX, observations, jours fériés ---- */
@@ -4492,6 +4497,57 @@ box.querySelectorAll('[data-emiss]').forEach(b=>b.onclick=()=>{ EM_ISSUE=b.datas
 const f=document.getElementById('emnl');
 if(f){ f.onload=()=>{ try{ f.style.height=(f.contentDocument.documentElement.scrollHeight+10)+'px'; }catch(e){} };
 f.srcdoc=D.issues[EM_ISSUE].html.replace('<head>','<head><base target="_blank">'); }
+}
+
+/* ---- Track record : idées suivies en direct, backtest, calibrage et contrôle qualité des données ---- */
+function emTrack(box){
+const T=EMTRACK||{}, B=EMBT||{}, C=CHECKS||{}, cal=B.calibration||{}, cur=B.current||{};
+const sR=v=>v==null?'—':(v>0?'+':'')+(+v).toFixed(2)+'R', sP=v=>v==null?'—':v+'%';
+const chip=st=>{ const m={ok:['var(--pos)','OK'],check:['var(--neg)','To check'],history:['#f0b429','Past gap'],'n/a':['var(--txt3)','n/a'],won:['var(--pos)','Won'],lost:['var(--neg)','Lost'],expired:['var(--txt2)','Expired'],open:['var(--hot)','Open']}[st]||['var(--txt3)',st||'—']; return `<span style="color:${m[0]};border:1px solid ${m[0]};border-radius:3px;padding:0 5px;font-size:10px;white-space:nowrap">${m[1]}</span>`; };
+const stat=(l,n,sub,c='')=>`<div class="stat"><span class="l">${l}</span><span class="n ${c}" style="font-size:16px">${n}</span><span class="s">${sub}</span></div>`;
+const ls=T.summary||{}, bs=cur.summary||{};
+const px=v=>v==null?'—':(Math.abs(v)>=1000?(+v).toFixed(0):Math.abs(v)>=100?(+v).toFixed(2):Math.abs(v)>=10?(+v).toFixed(3):(+v).toFixed(4));
+// courbe des R cumulés (backtest)
+const curve=cur.curve||[]; let svg='<div class="note">The backtest runs once a day; the curve appears after its first run.</div>';
+if(curve.length>1){ const W=560,H=150,P=24, ys=curve.map(p=>p.R), lo=Math.min(0,...ys), hi=Math.max(0,...ys), sx=i=>P+i*(W-2*P)/(curve.length-1), sy=v=>H-P-(v-lo)/((hi-lo)||1)*(H-2*P);
+const iSplit=curve.findIndex(p=>B.period&&p.d>=B.period.split);
+svg=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block" role="img" aria-label="Cumulative result of the backtest in R">
+<line x1="${P}" x2="${W-P}" y1="${sy(0)}" y2="${sy(0)}" stroke="var(--line)"/>
+${iSplit>0?`<line x1="${sx(iSplit)}" x2="${sx(iSplit)}" y1="${P/2}" y2="${H-P}" stroke="var(--txt3)" stroke-dasharray="3 3"/><text x="${sx(iSplit)+4}" y="${P}" font-size="9" fill="var(--txt3)">out of sample →</text>`:''}
+<polyline fill="none" stroke="${ys.at(-1)>=0?'var(--pos)':'var(--neg)'}" stroke-width="1.5" points="${curve.map((p,i)=>sx(i)+','+sy(p.R)).join(' ')}"/>
+<text x="${P}" y="${H-6}" font-size="9" fill="var(--txt3)">${esc(curve[0].d)}</text><text x="${W-P}" y="${H-6}" font-size="9" fill="var(--txt3)" text-anchor="end">${esc(curve.at(-1).d)} · ${sR(ys.at(-1))}</text></svg>`; }
+// tableaux de répartition : backtest et direct côte à côte
+const bdTable=(key,label)=>{ const b=(cur.breakdown||{})[key]||{}, l=(T.breakdown||{})[key]||{}, ks=[...new Set([...Object.keys(b),...Object.keys(l)])];
+if(!ks.length) return ''; return `<table class="tbl" style="width:100%;font-size:11px"><tr><th style="text-align:left">${label}</th><th class="r">Backtest n</th><th class="r">Win</th><th class="r">Avg</th><th class="r">Live n</th><th class="r">Win</th><th class="r">Avg</th></tr>${ks.map(k=>{ const x=b[k]||{}, y=l[k]||{}; return `<tr><td>${esc(k)}</td><td class="r">${x.n||0}</td><td class="r">${sP(x.win_rate)}</td><td class="r ${x.avg_R>0?'pos':x.avg_R<0?'neg':''}">${sR(x.avg_R)}</td><td class="r">${y.n||0}</td><td class="r">${sP(y.win_rate)}</td><td class="r ${y.avg_R>0?'pos':y.avg_R<0?'neg':''}">${sR(y.avg_R)}</td></tr>`; }).join('')}</table>`; };
+const pstr=p=>p?`divergence ≥ ${p.div_z}σ · stop ×${p.k} · ${p.h} days`:'—';
+const grid=(cal.grid||[]).slice(0,6).map(g=>`<tr${JSON.stringify(g.params)===JSON.stringify(cal.active)?' style="font-weight:700"':''}><td>${esc(pstr(g.params))}${g.default?' (default)':''}</td><td class="r">${sR(g.in_sample&&g.in_sample.avg_R)}</td><td class="r">${sR(g.out_of_sample&&g.out_of_sample.avg_R)}</td><td class="r">${(g.all&&g.all.n)||0}</td></tr>`).join('');
+const ideas=(T.ideas||[]).slice().reverse().slice(0,40);
+const idRows=ideas.map(t=>{ const nw=t.news&&t.news.items&&t.news.items[0]; const r=t.R!=null?t.R:t.R_now; return `<tr><td>${esc(t.date)}</td><td>${esc(t.pair)}</td><td>${esc(t.title||t.kind)}<div class="mut">${t.side==='sell'?'Long '+esc(t.ccy):'Short '+esc(t.ccy)} · ${esc(t.kind)}</div></td><td class="r">${t.score}</td><td class="r">${px(t.entry)}<div class="mut">${px(t.stop)} / ${px(t.target)}</div></td><td>${chip(t.status)}</td><td class="r ${r>0?'pos':r<0?'neg':''}">${sR(r)}${t.status==='open'?'<div class="mut">now</div>':''}</td><td style="max-width:220px">${t.status==='lost'?(t.news&&t.news.count?`<a href="${safeUrl(nw.link)}" target="_blank" rel="noopener">${esc(nw.title)}</a><div class="mut">${t.news.count} headline(s) with strong words: event risk</div>`:'<span class="mut">No major headline: model error</span>'):''}</td></tr>`; }).join('');
+// qualité des données
+const fx=C.fx_em||{}, qs=C.quotes||{}, sk=C.stocks||{}, nw=C.news||{};
+const qRow=(k,x)=>`<tr><td>${esc(k)}</td><td class="mut">${esc(x.source||'')}</td><td>${esc(x.date||'')}</td><td class="r">${x.yahoo!=null?px(x.yahoo):'—'}</td><td class="r">${x.other!=null?px(x.other):'—'}</td><td class="r">${x.dev!=null?x.dev+(x.mode==='change'?' pt':'%'):'—'}</td><td>${chip(x.status)}</td></tr>`;
+const qHead='<tr><th style="text-align:left">Series</th><th style="text-align:left">2nd source</th><th style="text-align:left">Day</th><th class="r">Yahoo</th><th class="r">2nd</th><th class="r">Gap</th><th></th></tr>';
+box.innerHTML=`<div class="pnl" style="margin-bottom:9px"><h3>TRACK RECORD<span class="rt">every idea scored 45+ is logged and graded on daily highs and lows</span></h3>
+<div class="statrow">${stat('LIVE IDEAS CLOSED',ls.n||0,`${T.open||0} still open`)}${stat('LIVE WIN RATE',sP(ls.win_rate),`avg ${sR(ls.avg_R)} per idea`,ls.avg_R>0?'pos':ls.avg_R<0?'neg':'')}${stat('BACKTEST IDEAS',bs.n||0,B.period?`${esc(B.period.start)} → ${esc(B.period.end)}`:'not run yet')}${stat('BACKTEST WIN RATE',sP(bs.win_rate),`avg ${sR(bs.avg_R)} · total ${bs.total_R!=null?(bs.total_R>0?'+':'')+bs.total_R+'R':'—'}`,bs.avg_R>0?'pos':bs.avg_R<0?'neg':'')}</div>
+<div class="note">${esc(T.rules||'Target hit first = won, stop hit first = lost, both on the same day = lost, neither within the horizon = expired at the close.')} A win at the target is worth +1.5R, a loss −1R: about 40% of wins is the break-even point.</div></div>
+<div class="g g23">
+<div class="pnl"><h3>BACKTEST · CUMULATIVE RESULT<span class="rt">rules replayed day by day, only with data known at the time</span></h3><div style="padding:6px 9px">${svg}</div>
+<div style="padding:0 9px 9px">${bdTable('kind','Signal')}<div style="height:8px"></div>${bdTable('score','Score')}</div>
+<div class="note" style="opacity:.75">${(B.notes||[]).map(esc).join(' ')}</div></div>
+<div class="pnl"><h3>CALIBRATION<span class="rt">walk-forward: choose on the first half, check on the second</span></h3>
+<div style="padding:8px 9px;font-size:12px"><b>Active rules:</b> ${esc(pstr(cal.active||T.params))}<div class="mut" style="margin-top:4px">${esc(cal.reason||'Waiting for the first backtest.')}</div></div>
+${grid?`<table class="tbl" style="width:100%;font-size:11px"><tr><th style="text-align:left">Settings (best 6 on the first half)</th><th class="r">1st half</th><th class="r">2nd half</th><th class="r">n</th></tr>${grid}</table>`:''}
+<div class="note">A new setting is adopted only if it also beats the defaults on data it was not chosen on, with at least 20 ideas. That is the guard against overfitting.</div></div></div>
+<div class="pnl" style="margin-top:9px"><h3>LIVE IDEAS<span class="rt">newest first · lost ideas are checked against the news</span></h3>
+${idRows?`<div style="overflow-x:auto"><table class="tbl" style="width:100%;font-size:11px"><tr><th style="text-align:left">Signal day</th><th style="text-align:left">Pair</th><th style="text-align:left">Idea</th><th class="r">Score</th><th class="r">Entry<div class="mut">stop / target</div></th><th>Status</th><th class="r">Result</th><th style="text-align:left">News check</th></tr>${idRows}</table></div>`:'<div class="note">No idea logged yet: the first ones appear with the next EM Daily run.</div>'}</div>
+<div class="pnl" style="margin-top:9px"><h3>DATA QUALITY · SECOND SOURCE<span class="rt">${C.generated_at?'checked '+esc(C.generated_at.slice(0,16).replace('T',' '))+' UTC':'not run yet'}</span></h3>
+<div class="note">Each price is compared with an independent source on their common days. A gap above the tolerance on the latest day flags the value (“To check”) and keeps it out of the ideas and alerts. Official sources publish once a day: they check closes, not intraday moves.</div>
+<div class="g g23" style="padding:0 9px 9px">
+<div><b style="font-size:11px">EM FX vs official rates (ECB, FRED H.10, Colombian TRM) · tolerance 1.5%</b><div style="overflow-x:auto"><table class="tbl" style="width:100%;font-size:11px">${qHead}${Object.entries(fx).map(([k,x])=>qRow(k,x)).join('')}</table></div></div>
+<div><b style="font-size:11px">Markets vs FRED and Stooq</b><div style="overflow-x:auto"><table class="tbl" style="width:100%;font-size:11px">${qHead}${Object.entries(qs).map(([k,x])=>qRow(k,x)).join('')}</table></div>
+<b style="font-size:11px;display:block;margin-top:8px">Stocks vs Finnhub (biggest movers)</b><div style="overflow-x:auto"><table class="tbl" style="width:100%;font-size:11px"><tr><th style="text-align:left">Stock</th><th class="r">Yahoo</th><th class="r">Finnhub</th><th class="r">Gap</th><th class="r">Prev close gap</th><th></th></tr>${Object.entries(sk).map(([k,x])=>`<tr><td>${esc(k)}</td><td class="r">${x.yahoo!=null?px(x.yahoo):'—'}</td><td class="r">${x.other!=null?px(x.other):'—'}</td><td class="r">${x.dev!=null?x.dev+'%':'—'}</td><td class="r">${x.prev_dev!=null?x.prev_dev+'%':'—'}</td><td>${chip(x.status)}</td></tr>`).join('')}</table></div>
+<b style="font-size:11px;display:block;margin-top:8px">News · last 24 hours</b><div class="mut" style="font-size:11px">${nw.last_24h||0} headlines from ${nw.sources||0} sources · ${nw.confirmed||0} confirmed by at least two sources</div>
+${(nw.top||[]).map(c=>`<div style="font-size:11px;padding:3px 0;border-bottom:1px solid var(--line)">${esc(c.headline)}<div class="mut">${c.sources.map(esc).join(' · ')}</div></div>`).join('')}</div></div></div>`;
 }
 
 function emProc(box,S2){
