@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:06:47.642502Z",
+ "generated_at": "2026-12-25T16:47:34.009712Z",
  "eco": {
   "prints": [
    {
@@ -63,7 +63,7 @@
     "prev": 181000.0,
     "fmt": "n",
     "ts": "2026-12-19",
-    "pub": "2026-12-25",
+    "pub": "2026-12-24",
     "freq": "W",
     "src": "FRED ICSA",
     "url": "https://fred.stlouisfed.org/series/ICSA"
@@ -110,6 +110,16 @@
     "freq": "M",
     "src": "Eurostat prc_hicp_minr",
     "url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table"
+   },
+   {
+    "k": "Unemployment rate (euro area)",
+    "v": 6.6,
+    "prev": 6.6,
+    "fmt": "%",
+    "ts": "2026-10-01",
+    "freq": "M",
+    "src": "BCE LFSI",
+    "url": "https://data.ecb.europa.eu/data/datasets/LFSI"
    }
   ],
   "calendar": [

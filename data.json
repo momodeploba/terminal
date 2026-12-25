@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:05:04.968144Z",
+ "generated_at": "2026-12-25T16:46:26.796738Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -479,8 +479,8 @@
    "prev": 8355.6797,
    "chg": 26.5205,
    "pct": 0.32,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^FCHI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
    "ts": "2026-12-24T16:30:00Z",
    "open": 8372.4297,
    "lo": 8368.0498,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49366.8398,
+   "p": 49359.1992,
    "prev": 49187.4961,
-   "chg": 179.3438,
-   "pct": 0.36,
+   "chg": 171.7031,
+   "pct": 0.35,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T16:05:04.968144Z",
+   "ts": "2026-12-25T16:46:26.796738Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 32222124032,
+   "vol": 31507240960,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49366.84
+    49359.2
    ]
   }
  },
@@ -930,9 +930,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2792,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -973,9 +973,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
+   "pe": 15.2956,
    "fpe": 18.9385,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1126,7 +1126,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1179,9 +1179,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1222,9 +1222,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1252,7 +1252,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1508,10 +1508,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.4182,
-   "fpe": 38.6496,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1543,7 +1543,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1594,9 +1594,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.3257,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1633,10 +1633,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1766,9 +1766,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3195,
+   "fpe": 22.3018,
    "eps": 34.98,
-   "feps": 56.9816,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1809,9 +1809,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1852,10 +1852,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1894,9 +1894,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1938,9 +1938,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1973,7 +1973,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1982,10 +1982,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2109,7 +2109,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11152260096,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2152,13 +2152,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2234,14 +2229,6 @@
    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
   },
   {
-   "h": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
-   "w": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-25T14:00:09Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
-  },
-  {
    "h": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
    "w": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
    "syms": [
@@ -2251,6 +2238,14 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-25T14:00:08Z",
    "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
+   "w": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-25T14:00:06Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
   },
   {
    "h": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -2323,6 +2318,38 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T10:49:52Z",
    "url": "https://fr.investing.com/news/economy-news/la-douane-de-coree-du-sud-victime-dun-piratage-presume-par-ia-3746214"
+  },
+  {
+   "h": "Japan automakers log record China investment deficit as sales drop",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:46:26.796738Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
+  },
+  {
+   "h": "Thai Airways appoints company veteran as first female CEO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:46:26.796738Z",
+   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
+  },
+  {
+   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:46:26.796738Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
+  },
+  {
+   "h": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:46:26.796738Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout"
   },
   {
    "h": "10 ways Asia could come unstuck in 2027",
@@ -2405,46 +2432,12 @@
    "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
   },
   {
-   "h": "Japan's oil stockpiling deals are a building block for Asia energy security",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T08:31:39.035687Z",
-   "url": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security"
-  },
-  {
    "h": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-25T08:07:09Z",
    "url": "https://fr.investing.com/news/forex-news/le-yuan-chinois-saffaiblit-face-aux-craintes-de-guerre-commerciale-liee-aux-puces-3746206"
-  },
-  {
-   "h": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T07:44:44.620870Z",
-   "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
-  },
-  {
-   "h": "Through the Lens: The Year in Asia, July to December",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T07:44:44.620870Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2"
-  },
-  {
-   "h": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T07:44:44.620870Z",
-   "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
   },
   {
    "h": "Le Bitcoin approche les 50.000$ alors que la crypto prolonge son rebond de Noël",
