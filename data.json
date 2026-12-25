@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:24:37.167536Z",
+ "generated_at": "2026-12-25T12:00:45.865997Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -621,7 +621,7 @@
    "prev": 1.275,
    "chg": 0.0041,
    "pct": 0.32,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-25T10:00:00Z",
    "open": 1.279,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 50227.4492,
+   "p": 50313.7812,
    "prev": 49187.4961,
-   "chg": 1039.9531,
-   "pct": 2.11,
+   "chg": 1126.2852,
+   "pct": 2.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T11:24:37.167536Z",
+   "ts": "2026-12-25T12:00:45.865997Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 36240883712,
+   "vol": 36212936704,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    50227.45
+    50313.78
    ]
   }
  },
@@ -1327,7 +1327,7 @@
    "cash": 214822889193472,
    "debt": 17191232602112,
    "fcf": 118200394055680,
-   "w52lo": 111100.0,
+   "w52lo": 112400.0,
    "w52hi": 374500.0,
    "evEbitda": 3.12,
    "earnTs": 1793167200,
@@ -1447,7 +1447,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 588000.0,
+   "w52lo": 590000.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.431,
    "earnTs": 1793080800,
@@ -1659,7 +1659,7 @@
    "debt": 22954999808,
    "fcf": 20983375872,
    "w52lo": 293.89,
-   "w52hi": 447.45,
+   "w52hi": 447.54,
    "evEbitda": 26.03,
    "earnTs": 1793131200,
    "earnStart": 1800997200,
@@ -2205,12 +2205,36 @@
  ],
  "news": [
   {
+   "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-25T11:30:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Fulgent Genetics bondit de 64% après avoir été identifiée sous-évaluée par InvestingPro",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T11:10:44Z",
+   "url": "https://fr.investing.com/news/investment-ideas/fulgent-genetics-bondit-de-64-apres-avoir-ete-identifiee-sousevaluee-par-investingpro-93CH-3746216"
+  },
+  {
    "h": "La Juste Valeur d’InvestingPro a anticipé la chute de 56 % de TOP Financial",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-25T11:03:31Z",
    "url": "https://fr.investing.com/news/investment-ideas/la-juste-valeur-dinvestingpro-a-anticipe-la-chute-de-56--de-top-financial-93CH-3746215"
+  },
+  {
+   "h": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+   "w": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-25T11:00:08Z",
+   "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1"
   },
   {
    "h": "La douane de Corée du Sud victime d’un piratage présumé par IA",
@@ -2271,6 +2295,30 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T06:19:15Z",
    "url": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201"
+  },
+  {
+   "h": "10 ways Asia could come unstuck in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T06:00:45.865997Z",
+   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
+  },
+  {
+   "h": "Editor's Choice: News that shook Asia in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T06:00:45.865997Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
+  },
+  {
+   "h": "More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T06:00:45.865997Z",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse"
   },
   {
    "h": "Les actions de Japan Tobacco progressent après le soutien d’Imperial Brands",
@@ -2411,14 +2459,6 @@
    "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1"
   },
   {
-   "h": "In Turkey, insults are no laughing matter",
-   "w": "Verbal abuse has become a thriving legal industry — and a tool of political suppression",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-25T05:00:09Z",
-   "url": "https://www.ft.com/content/e5a8e822-bb6e-4d04-86f9-109d4770797e?syn-25a6b1a6=1"
-  },
-  {
    "h": "Maldives president pushes to revive South Asian economic bloc",
    "w": "",
    "syms": [],
@@ -2445,14 +2485,6 @@
    "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china"
   },
   {
-   "h": "Les actions chinoises des terres rares s’envolent après les restrictions américaines sur les puces",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-25T04:24:49Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-actions-chinoises-des-terres-rares-senvolent-apres-les-restrictions-americaines-sur-les-puces-3746195"
-  },
-  {
    "h": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
    "w": "",
    "syms": [],
@@ -2475,30 +2507,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T04:00:08.129535Z",
    "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
-  },
-  {
-   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T03:15:01.925915Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
-  },
-  {
-   "h": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T03:15:01.925915Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout"
-  },
-  {
-   "h": "Japan stock buybacks surpass dividends as Toyota leads surge",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T03:15:01.925915Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge"
   },
   {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -2573,14 +2581,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T20:12:23Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
-  },
-  {
-   "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T20:00:00Z",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
   },
   {
    "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
