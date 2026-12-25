@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:15:01.925915Z",
+ "generated_at": "2026-12-25T10:00:08.129535Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -549,7 +549,7 @@
    "prev": 1.0675,
    "chg": 0.0041,
    "pct": 0.39,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-25T08:00:00Z",
    "open": 1.0708,
@@ -585,7 +585,7 @@
    "prev": 161.809,
    "chg": -0.009,
    "pct": -0.01,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-25T08:30:00Z",
    "open": 161.934,
@@ -617,13 +617,13 @@
    ]
   },
   "GBPUSD": {
-   "p": 1.2779,
+   "p": 1.2792,
    "prev": 1.275,
-   "chg": 0.0029,
-   "pct": 0.23,
+   "chg": 0.0041,
+   "pct": 0.32,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-25T08:00:00Z",
+   "ts": "2026-12-25T10:00:00Z",
    "open": 1.279,
    "lo": 1.2772,
    "hi": 1.2798,
@@ -649,7 +649,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.277939
+    1.279165
    ]
   },
   "DXY": {
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49964.1289,
+   "p": 50374.4414,
    "prev": 49187.4961,
-   "chg": 776.6328,
-   "pct": 1.58,
+   "chg": 1186.9453,
+   "pct": 2.41,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T09:15:00Z",
+   "ts": "2026-12-25T10:00:08.129535Z",
    "open": 49192.8125,
    "lo": 49099.4258,
-   "hi": 50121.0859,
-   "vol": 35040923648,
+   "hi": 50383.0234,
+   "vol": 35451011072,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49964.13
+    50374.44
    ]
   }
  },
@@ -2379,6 +2379,30 @@
    "url": "https://fr.investing.com/news/stock-market-news/les-actions-chinoises-des-terres-rares-senvolent-apres-les-restrictions-americaines-sur-les-puces-3746195"
   },
   {
+   "h": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T04:00:08.129535Z",
+   "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
+  },
+  {
+   "h": "Through the Lens: The Year in Asia, July to December",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T04:00:08.129535Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2"
+  },
+  {
+   "h": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T04:00:08.129535Z",
+   "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
+  },
+  {
    "h": "SoftBank suspend ses plans d’introduction en bourse de son centre de données IA",
    "w": "",
    "syms": [],
@@ -2469,38 +2493,12 @@
    "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
   },
   {
-   "h": "Japan's oil stockpiling deals are a building block for Asia energy security",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T02:29:10.093154Z",
-   "url": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security"
-  },
-  {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
    "w": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-25T02:26:05Z",
    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-  },
-  {
-   "h": "Maldives president pushes to revive South Asian economic bloc",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T01:31:14.241976Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
-  },
-  {
-   "h": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T01:31:14.241976Z",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china"
   },
   {
    "h": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -2626,7 +2624,7 @@
   },
   {
    "h": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-   "w": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie, qui auront marqué l’année 2026.",
+   "w": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T18:00:09Z",
