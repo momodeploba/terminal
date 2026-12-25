@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:31:39.035687Z",
+ "generated_at": "2026-12-25T15:21:23.773055Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -258,8 +258,8 @@
    "prev": 60615.3906,
    "chg": -370.3516,
    "pct": -0.61,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^N225)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
    "ts": "2026-12-25T06:30:00Z",
    "open": 60493.3594,
    "lo": 60153.6211,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49640.4805,
+   "p": 49263.9102,
    "prev": 49187.4961,
-   "chg": 452.9844,
-   "pct": 0.92,
+   "chg": 76.4141,
+   "pct": 0.16,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T14:31:39.035687Z",
+   "ts": "2026-12-25T15:21:23.773055Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 35194998784,
+   "vol": 33634394112,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49640.48
+    49263.91
    ]
   }
  },
@@ -2210,12 +2210,47 @@
  ],
  "news": [
   {
+   "h": "La télévision contrainte de se transformer pour éviter de disparaître",
+   "w": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-25T15:00:03Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
+  },
+  {
+   "h": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+   "w": "Donald Trump a annoncé, jeudi, qu’il promulguerait cette loi, dont il redoute pourtant lui-même les conséquences. Le texte limite encore davantage l’accès de la Chine aux puces américaines, mais aussi à certaines technologies-clés venues d’autres pays.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-25T14:43:55Z",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html"
+  },
+  {
+   "h": "Is it fair to ask a family member for a loan right before Christmas?",
+   "w": "“I participate in a 12-step program and enabling is something we don’t do.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-25T14:30:00Z",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+  },
+  {
    "h": "Avec une économie dopée aux exportations, la Chine ne parvient pas stimuler la consommation des ménages",
    "w": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-25T14:00:09Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html"
+  },
+  {
+   "h": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+   "w": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
+   "syms": [
+    "SPX",
+    "XAU"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-25T14:00:08Z",
+   "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1"
   },
   {
    "h": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -2296,6 +2331,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-25T10:05:00Z",
    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
+  },
+  {
+   "h": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T09:21:23.773055Z",
+   "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
+  },
+  {
+   "h": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T09:21:23.773055Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
+  },
+  {
+   "h": "More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T09:21:23.773055Z",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse"
   },
   {
    "h": "La Chine menace de \"contre-mesures résolues\" face aux nouvelles règles américaines sur les puces",
@@ -2408,36 +2467,12 @@
    "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout"
   },
   {
-   "h": "Japan stock buybacks surpass dividends as Toyota leads surge",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:53:33.582580Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge"
-  },
-  {
    "h": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-25T06:19:15Z",
    "url": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201"
-  },
-  {
-   "h": "10 ways Asia could come unstuck in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:00:45.865997Z",
-   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
-  },
-  {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:00:45.865997Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
   },
   {
    "h": "Les actions de Japan Tobacco progressent après le soutien d’Imperial Brands",
@@ -2538,14 +2573,6 @@
    "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1"
   },
   {
-   "h": "Suite spot: how 5-star hotels are bucking luxury downturn",
-   "w": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-25T05:00:09Z",
-   "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1"
-  },
-  {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
    "w": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "syms": [],
@@ -2634,14 +2661,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-24T19:08:00Z",
    "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
-  },
-  {
-   "h": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-   "w": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T18:33:00Z",
-   "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories"
   },
   {
    "h": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
@@ -2758,22 +2777,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T13:00:26Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html"
-  },
-  {
-   "h": "Quatre patrons de club demandent au collège de Ligue 1 de réexaminer l’attribution des droits TV du championnat à BeIN Sports",
-   "w": "Dans une lettre à Olivier Létang, le président de l’instance, les dirigeants de l’OM, du Paris FC, du Stade rennais et du RC Lens plaident pour que le dossier soit à l’ordre du jour de la prochaine réunion, prévue le 6 janvier.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-24T11:55:54Z",
-   "url": "https://www.lemonde.fr/sport/article/2026/12/24/quatre-patrons-de-clubs-demandent-au-college-de-ligue-1-de-reexaminer-l-attribution-des-droits-tv-du-championnat-a-bein-sports_6825078_3242.html"
-  },
-  {
-   "h": "Souveraineté économique de la France : le temps des arbitrages",
-   "w": "La quête de coûts de production toujours plus bas recherchés à l’étranger n’a pas assez intégré le risque d’interruption ou d’instrumentalisation de nos approvisionnements par des puissances étrangères. Il ne faudrait pas négliger les investissements qui permettront d’éviter de nouvelles dépendances.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-24T10:45:07Z",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/24/souverainete-economique-de-la-france-le-temps-des-arbitrages_6825072_3232.html"
   },
   {
    "h": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
