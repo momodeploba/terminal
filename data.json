@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:04:59.424280Z",
+ "generated_at": "2026-12-25T20:41:38.098887Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -42,8 +42,8 @@
    "prev": 28.56,
    "chg": -0.73,
    "pct": -2.56,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (ASTS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 28.52,
    "lo": 27.75,
@@ -405,8 +405,8 @@
    "prev": 10907.4004,
    "chg": 30.5996,
    "pct": 0.28,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^FTSE) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-24T12:30:00Z",
    "open": 10906.7002,
    "lo": 10905.0996,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49439.1016,
+   "p": 49395.7812,
    "prev": 49187.4961,
-   "chg": 251.6055,
-   "pct": 0.51,
+   "chg": 208.2852,
+   "pct": 0.42,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T20:04:59.424280Z",
+   "ts": "2026-12-25T20:41:38.098887Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 27379785728,
+   "vol": 27126927360,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49439.1
+    49395.78
    ]
   }
  },
@@ -2205,12 +2205,36 @@
  ],
  "news": [
   {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-25T20:30:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "w": "“Her employer does not offer any retirement plan.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-25T20:12:00Z",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+  },
+  {
    "h": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "w": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-25T19:15:00Z",
    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Finland says downed object was probably a Russian cruise missile",
+   "w": "Incident this week the latest in an escalating series of incursions by Moscow into Nato airspace",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-25T18:54:11Z",
+   "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
   },
   {
    "h": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2267,6 +2291,30 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-25T14:43:55Z",
    "url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html"
+  },
+  {
+   "h": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T14:41:38.098887Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
+  },
+  {
+   "h": "Visual investigation: How location data is siphoned in Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T14:41:38.098887Z",
+   "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
+  },
+  {
+   "h": "Maldives president pushes to revive South Asian economic bloc",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T14:41:38.098887Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
   },
   {
    "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
@@ -2376,36 +2424,12 @@
    "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
   },
   {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T12:41:32.492054Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
-  },
-  {
-   "h": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T12:41:32.492054Z",
-   "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
-  },
-  {
    "h": "AI is accelerating cyberattacks. The playbook looks familiar",
    "w": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-25T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-  },
-  {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T11:59:07.476960Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
   },
   {
    "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -2574,14 +2598,6 @@
    "url": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1"
   },
   {
-   "h": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "w": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-25T05:00:09Z",
-   "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1"
-  },
-  {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
    "w": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "syms": [],
@@ -2640,14 +2656,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
   },
   {
-   "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "w": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T19:30:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories"
-  },
-  {
    "h": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
    "w": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute quant à un possible veto à cette loi, adoptée lundi par le Congrès.",
    "syms": [],
@@ -2662,14 +2670,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-24T19:16:27Z",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-   "w": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T19:08:00Z",
-   "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories"
   },
   {
    "h": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
