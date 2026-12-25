@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:41:38.098887Z",
+ "generated_at": "2026-12-25T21:19:47.193680Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -42,8 +42,8 @@
    "prev": 28.56,
    "chg": -0.73,
    "pct": -2.56,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 28.52,
    "lo": 27.75,
@@ -479,8 +479,8 @@
    "prev": 8355.6797,
    "chg": 26.5205,
    "pct": 0.32,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^FCHI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
    "ts": "2026-12-24T16:30:00Z",
    "open": 8372.4297,
    "lo": 8368.0498,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49395.7812,
+   "p": 49423.4492,
    "prev": 49187.4961,
-   "chg": 208.2852,
-   "pct": 0.42,
+   "chg": 235.9531,
+   "pct": 0.48,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T20:41:38.098887Z",
+   "ts": "2026-12-25T21:19:47.193680Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 27126927360,
+   "vol": 26584768512,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49395.78
+    49423.45
    ]
   }
  },
@@ -2277,6 +2277,38 @@
    "url": "https://fr.investing.com/news/economy-news/un-projectile-frappe-un-petrolier-au-large-dal-jubail-en-arabie-saoudite-3746225"
   },
   {
+   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T15:19:47.193680Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
+  },
+  {
+   "h": "Japan greenlights draft budget with record spending hikes",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T15:19:47.193680Z",
+   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
+  },
+  {
+   "h": "Editor's Choice: News that shook Asia in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T15:19:47.193680Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
+  },
+  {
+   "h": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T15:19:47.193680Z",
+   "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
+  },
+  {
    "h": "La télévision contrainte de se transformer pour éviter de disparaître",
    "w": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
    "syms": [],
@@ -2331,14 +2363,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T14:04:59.424280Z",
    "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
-  },
-  {
-   "h": "Through the Lens: The Year in Asia, July to December",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T14:04:59.424280Z",
-   "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2"
   },
   {
    "h": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
@@ -2398,30 +2422,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T12:48:16Z",
    "url": "https://fr.investing.com/news/company-news/samolet-restructure-une-dette-de-18615-milliards-de-roubles-avec-des-banques-3746218"
-  },
-  {
-   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T12:41:32.492054Z",
-   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
-  },
-  {
-   "h": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T12:41:32.492054Z",
-   "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
-  },
-  {
-   "h": "10 ways Asia could come unstuck in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T12:41:32.492054Z",
-   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
   },
   {
    "h": "AI is accelerating cyberattacks. The playbook looks familiar",
