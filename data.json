@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:45:49.033233Z",
+ "generated_at": "2026-12-25T01:47:51.051287Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -33,15 +33,14 @@
     141.22,
     141.44,
     134.93,
-    140.81,
-    141.83
+    140.81
    ]
   },
   "ASTS": {
-   "p": 27.83,
+   "p": 27.845,
    "prev": 28.56,
-   "chg": -0.73,
-   "pct": -2.56,
+   "chg": -0.715,
+   "pct": -2.5,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-24T18:00:00Z",
@@ -69,8 +68,7 @@
     28.12,
     32.83,
     30.12,
-    28.56,
-    27.83
+    28.56
    ]
   },
   "SPX": {
@@ -253,15 +251,15 @@
    ]
   },
   "N225": {
-   "p": 60350.2617,
+   "p": 60472.1016,
    "prev": 60196.6289,
-   "chg": 153.6328,
-   "pct": 0.26,
+   "chg": 275.4727,
+   "pct": 0.46,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-25T00:45:00Z",
+   "ts": "2026-12-25T01:45:00Z",
    "open": 60493.3594,
-   "lo": 60340.5508,
+   "lo": 60279.5703,
    "hi": 60722.8516,
    "h": [
     57011.62,
@@ -285,7 +283,7 @@
     61438.76,
     61013.6,
     60196.63,
-    60347.67
+    60472.1
    ]
   },
   "HSI": {
@@ -325,19 +323,18 @@
    ]
   },
   "SHCOMP": {
-   "p": 3582.4087,
+   "p": 3588.6873,
    "prev": 3578.627,
-   "chg": 3.7817,
-   "pct": 0.11,
-   "st": "EOD",
+   "chg": 10.0603,
+   "pct": 0.28,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (000001.SS)",
-   "ts": "2026-12-24T07:00:00Z",
-   "open": 3578.3489,
-   "lo": 3568.0854,
-   "hi": 3586.2715,
-   "vol": 3716819132,
+   "ts": "2026-12-25T01:45:00Z",
+   "open": 3577.8311,
+   "lo": 3577.8311,
+   "hi": 3589.3892,
+   "vol": 2688476100,
    "h": [
-    3548.37,
     3476.47,
     3476.88,
     3606.49,
@@ -358,7 +355,8 @@
     3619.74,
     3624.26,
     3603.06,
-    3578.63
+    3578.63,
+    3588.69
    ]
   },
   "STI": {
@@ -475,8 +473,8 @@
    "prev": 8355.6797,
    "chg": 26.5205,
    "pct": 0.32,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^FCHI)",
    "ts": "2026-12-24T16:30:00Z",
    "open": 8372.4297,
    "lo": 8368.0498,
@@ -540,15 +538,15 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0707,
+   "p": 1.0705,
    "prev": 1.0675,
-   "chg": 0.0032,
-   "pct": 0.3,
+   "chg": 0.0031,
+   "pct": 0.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-25T00:45:49.033233Z",
+   "ts": "2026-12-25T01:47:51.051287Z",
    "open": 1.0708,
-   "lo": 1.0707,
+   "lo": 1.0699,
    "hi": 1.0714,
    "h": [
     1.097008,
@@ -572,20 +570,20 @@
     1.070664,
     1.070297,
     1.067464,
-    1.070664
+    1.070549
    ]
   },
   "USDJPY": {
-   "p": 161.92,
+   "p": 161.869,
    "prev": 161.809,
-   "chg": 0.111,
-   "pct": 0.07,
+   "chg": 0.06,
+   "pct": 0.04,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-25T00:45:49.033233Z",
+   "ts": "2026-12-25T01:47:51.051287Z",
    "open": 161.934,
-   "lo": 161.906,
-   "hi": 161.976,
+   "lo": 161.83,
+   "hi": 161.981,
    "h": [
     159.21,
     159.28,
@@ -608,19 +606,19 @@
     161.69,
     161.61,
     161.81,
-    161.92
+    161.87
    ]
   },
   "GBPUSD": {
-   "p": 1.2784,
+   "p": 1.2783,
    "prev": 1.275,
-   "chg": 0.0034,
+   "chg": 0.0033,
    "pct": 0.26,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-25T00:45:49.033233Z",
+   "ts": "2026-12-25T01:47:51.051287Z",
    "open": 1.279,
-   "lo": 1.2779,
+   "lo": 1.2772,
    "hi": 1.2791,
    "h": [
     1.311303,
@@ -644,7 +642,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.27838
+    1.278298
    ]
   },
   "DXY": {
@@ -687,8 +685,8 @@
    "prev": 3618.6001,
    "chg": 26.2,
    "pct": 0.72,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GC=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 3641.6001,
    "lo": 3621.3999,
@@ -791,17 +789,17 @@
    ]
   },
   "BTC": {
-   "p": 49283.0703,
+   "p": 49461.7891,
    "prev": 46998.7852,
-   "chg": 2284.2852,
-   "pct": 4.86,
+   "chg": 2463.0039,
+   "pct": 5.24,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T00:45:49.033233Z",
+   "ts": "2026-12-25T01:47:51.051287Z",
    "open": 49192.8125,
    "lo": 49099.4258,
-   "hi": 49263.7812,
-   "vol": 33640802304,
+   "hi": 49489.4297,
+   "vol": 34092136448,
    "h": [
     52760.89,
     45358.29,
@@ -824,7 +822,7 @@
     44984.32,
     47983.52,
     46998.79,
-    49283.07
+    49461.79
    ]
   }
  },
@@ -2200,6 +2198,14 @@
  ],
  "news": [
   {
+   "h": "L’inflation IPC de Tokyo atteint un sommet de 18 mois en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T01:16:45Z",
+   "url": "https://fr.investing.com/news/economic-indicators/linflation-ipc-de-tokyo-atteint-un-sommet-de-18-mois-en-decembre-3746184"
+  },
+  {
    "h": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "w": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "syms": [
@@ -2298,6 +2304,40 @@
    "src": "MarketWatch",
    "ts": "2026-12-24T20:00:00Z",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Through the Lens: The Year in Asia, July to December",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T19:47:51.051287Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2"
+  },
+  {
+   "h": "Japan stock buybacks surpass dividends as Toyota leads surge",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T19:47:51.051287Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge"
+  },
+  {
+   "h": "Chinese, Western firms eye East Timor gas field, oil minister says",
+   "w": "",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T19:47:51.051287Z",
+   "url": "https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says"
+  },
+  {
+   "h": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-24T19:47:51.051287Z",
+   "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers"
   },
   {
    "h": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -2464,28 +2504,12 @@
    "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan"
   },
   {
-   "h": "Thai delivery riders demand minimum pay rate as fuel costs soar",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T17:58:20.623532Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-delivery-riders-demand-minimum-pay-rate-as-fuel-costs-soar"
-  },
-  {
    "h": "Ford annule ses conseils de rappel et avertit d’un risque de fuite d’échappement en conduite",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-24T17:39:12Z",
    "url": "https://fr.investing.com/news/stock-market-news/ford-annule-ses-conseils-de-rappel-et-avertit-dun-risque-de-fuite-dechappement-en-conduite-3746158"
-  },
-  {
-   "h": "Orange et Morrison signent les accords définitifs pour leur coentreprise de centres de données en France",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-24T17:39:07Z",
-   "url": "https://fr.investing.com/news/stock-market-news/orange-et-morrison-signent-les-accords-definitifs-pour-leur-coentreprise-de-centres-de-donnees-en-france-3746157"
   },
   {
    "h": "Japan's oil stockpiling deals are a building block for Asia energy security",
@@ -2504,30 +2528,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-24T17:25:31.384963Z",
    "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china"
-  },
-  {
-   "h": "AI anxiety adds edge to South Korean student protests against judge impeachment",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T17:25:31.384963Z",
-   "url": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korean-student-protests-against-judge-impeachment"
-  },
-  {
-   "h": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T16:48:02.498921Z",
-   "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
-  },
-  {
-   "h": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T16:48:02.498921Z",
-   "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china"
   },
   {
    "h": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
