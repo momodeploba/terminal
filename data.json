@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:17:19.841697Z",
+ "generated_at": "2026-12-25T07:31:14.241976Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -78,8 +78,8 @@
    "prev": 7378.4399,
    "chg": 52.4902,
    "pct": 0.71,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^GSPC)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^GSPC) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 7396.3501,
    "lo": 7393.8701,
@@ -254,13 +254,13 @@
    ]
   },
   "N225": {
-   "p": 60257.0312,
+   "p": 60280.1016,
    "prev": 60615.3906,
-   "chg": -358.3594,
-   "pct": -0.59,
+   "chg": -335.2891,
+   "pct": -0.55,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-25T06:15:00Z",
+   "ts": "2026-12-25T06:30:00Z",
    "open": 60493.3594,
    "lo": 60153.6211,
    "hi": 60722.8516,
@@ -286,7 +286,7 @@
     61013.6,
     60196.63,
     60615.39,
-    60257.03
+    60245.04
    ]
   },
   "HSI": {
@@ -327,17 +327,17 @@
    ]
   },
   "SHCOMP": {
-   "p": 3563.8438,
+   "p": 3561.1917,
    "prev": 3583.7241,
-   "chg": -19.8804,
-   "pct": -0.55,
+   "chg": -22.5325,
+   "pct": -0.63,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (000001.SS)",
-   "ts": "2026-12-25T06:15:00Z",
+   "ts": "2026-12-25T07:00:00Z",
    "open": 3577.8311,
    "lo": 3555.5923,
    "hi": 3600.3928,
-   "vol": 887152328,
+   "vol": 4266460232,
    "h": [
     3476.88,
     3606.49,
@@ -360,7 +360,7 @@
     3603.06,
     3578.63,
     3583.72,
-    3563.69
+    3557.74
    ]
   },
   "STI": {
@@ -581,16 +581,16 @@
    ]
   },
   "USDJPY": {
-   "p": 161.931,
+   "p": 161.804,
    "prev": 161.809,
-   "chg": 0.122,
-   "pct": 0.08,
+   "chg": -0.005,
+   "pct": -0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-25T06:17:19.841697Z",
+   "ts": "2026-12-25T07:31:14.241976Z",
    "open": 161.934,
-   "lo": 161.83,
-   "hi": 161.982,
+   "lo": 161.745,
+   "hi": 161.985,
    "h": [
     159.21,
     159.28,
@@ -613,20 +613,20 @@
     161.69,
     161.61,
     161.81,
-    161.93
+    161.8
    ]
   },
   "GBPUSD": {
-   "p": 1.2783,
+   "p": 1.2778,
    "prev": 1.275,
-   "chg": 0.0032,
-   "pct": 0.25,
+   "chg": 0.0028,
+   "pct": 0.22,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-25T06:17:19.841697Z",
+   "ts": "2026-12-25T07:31:14.241976Z",
    "open": 1.279,
    "lo": 1.2772,
-   "hi": 1.2791,
+   "hi": 1.2798,
    "h": [
     1.311303,
     1.310736,
@@ -649,7 +649,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.278266
+    1.277825
    ]
   },
   "DXY": {
@@ -796,19 +796,18 @@
    ]
   },
   "BTC": {
-   "p": 49745.6094,
-   "prev": 46998.7852,
-   "chg": 2746.8242,
-   "pct": 5.84,
+   "p": 49515.1914,
+   "prev": 49187.4961,
+   "chg": 327.6953,
+   "pct": 0.67,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T06:17:19.841697Z",
+   "ts": "2026-12-25T07:31:14.241976Z",
    "open": 49192.8125,
    "lo": 49099.4258,
-   "hi": 49777.7422,
-   "vol": 34621808640,
+   "hi": 49786.8945,
+   "vol": 33820061696,
    "h": [
-    52760.89,
     45358.29,
     43018.34,
     46408.95,
@@ -829,7 +828,8 @@
     44984.32,
     47983.52,
     46998.79,
-    49745.61
+    49187.5,
+    49515.19
    ]
   }
  },
@@ -930,9 +930,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2792,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -973,10 +973,10 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
-   "fpe": 18.9385,
-   "eps": 19.13,
-   "feps": 15.4664,
+   "pe": 15.1531,
+   "fpe": 19.0221,
+   "eps": 19.33,
+   "feps": 15.3984,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
    "shares": 5888000000,
@@ -1017,9 +1017,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2965070413824,
-   "pe": 22.1673,
+   "pe": 22.2032,
    "fpe": 25.0847,
-   "eps": 12.37,
+   "eps": 12.35,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -1100,9 +1100,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1126,7 +1126,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1179,9 +1179,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1222,9 +1222,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1252,7 +1252,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1508,10 +1508,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.4182,
-   "fpe": 38.6496,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1543,7 +1543,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1594,9 +1594,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.3257,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1633,10 +1633,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1765,10 +1765,10 @@
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
    "mcap": 490174283776,
-   "pe": 36.3579,
-   "fpe": 22.3195,
-   "eps": 34.98,
-   "feps": 56.9816,
+   "pe": 36.5986,
+   "fpe": 22.3018,
+   "eps": 34.75,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1809,9 +1809,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1852,10 +1852,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1894,9 +1894,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1938,9 +1938,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1973,7 +1973,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1982,10 +1982,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2109,7 +2109,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11152260096,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2152,13 +2152,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2209,6 +2204,24 @@
   }
  ],
  "news": [
+  {
+   "h": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "w": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-25T07:00:04Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
+  },
+  {
+   "h": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T06:19:15Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201"
+  },
   {
    "h": "Les actions de Japan Tobacco progressent après le soutien d’Imperial Brands",
    "w": "",
@@ -2366,6 +2379,30 @@
    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
   },
   {
+   "h": "Maldives president pushes to revive South Asian economic bloc",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T01:31:14.241976Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
+  },
+  {
+   "h": "Japan's car part imports jump 70% in 5 years as automakers turn to China",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T01:31:14.241976Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-s-car-part-imports-jump-70-in-5-years-as-automakers-turn-to-china"
+  },
+  {
+   "h": "Mizuho Securities to expand access for US-listed stocks in Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T01:31:14.241976Z",
+   "url": "https://asia.nikkei.com/business/finance/mizuho-securities-to-expand-access-for-us-listed-stocks-in-japan"
+  },
+  {
    "h": "L’inflation IPC de Tokyo atteint un sommet de 18 mois en décembre",
    "w": "",
    "syms": [],
@@ -2492,32 +2529,6 @@
    "url": "https://fr.investing.com/news/company-news/western-gold-cloture-sa-premiere-tranche-et-leve-156-m-cad-93CH-3746180"
   },
   {
-   "h": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T21:25:29.888402Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
-  },
-  {
-   "h": "Visual investigation: How location data is siphoned in Japan",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T21:25:29.888402Z",
-   "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
-  },
-  {
-   "h": "Japan's oil stockpiling deals are a building block for Asia energy security",
-   "w": "",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-24T21:25:29.888402Z",
-   "url": "https://asia.nikkei.com/opinion/japan-s-oil-stockpiling-deals-are-a-building-block-for-asia-energy-security"
-  },
-  {
    "h": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
    "w": "“I have no other income beyond Social Security, which I started receiving at 62.”",
    "syms": [],
@@ -2588,16 +2599,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-24T19:16:27Z",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Gold Strike Resources clôture un placement privé de 1,5 M C$",
-   "w": "",
-   "syms": [
-    "XAU"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-24T19:09:02Z",
-   "url": "https://fr.investing.com/news/company-news/gold-strike-resources-cloture-un-placement-prive-de-15-m-c-93CH-3746174"
   },
   {
    "h": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
@@ -2770,14 +2771,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-24T10:28:28Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html"
-  },
-  {
-   "h": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
-   "w": "La France compte quelque 10 000 mâts d’éoliennes regroupés dans 2 500 sites, principalement dans les régions Hauts-de-France et Grand-Est. Quelque 1,4 million d’installations solaires sont raccordées au réseau électrique, surtout en Nouvelle-Aquitaine, en Occitanie et en Auvergne-Rhône-Alpes.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-24T09:00:09Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html"
   },
   {
    "h": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
