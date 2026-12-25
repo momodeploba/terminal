@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:54:12.469493Z",
+ "generated_at": "2026-12-25T22:29:39.544837Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -42,8 +42,8 @@
    "prev": 28.56,
    "chg": -0.73,
    "pct": -2.56,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 28.52,
    "lo": 27.75,
@@ -545,13 +545,13 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0716,
+   "p": 1.0704,
    "prev": 1.0675,
-   "chg": 0.0041,
-   "pct": 0.39,
-   "st": "EOD",
+   "chg": 0.003,
+   "pct": 0.28,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-25T08:00:00Z",
+   "ts": "2026-12-25T22:29:39.544837Z",
    "open": 1.0708,
    "lo": 1.0697,
    "hi": 1.0716,
@@ -577,7 +577,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.071582
+    1.070435
    ]
   },
   "USDJPY": {
@@ -617,13 +617,13 @@
    ]
   },
   "GBPUSD": {
-   "p": 1.2792,
+   "p": 1.2796,
    "prev": 1.275,
-   "chg": 0.0041,
-   "pct": 0.32,
-   "st": "EOD",
+   "chg": 0.0046,
+   "pct": 0.36,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-25T10:00:00Z",
+   "ts": "2026-12-25T22:29:39.544837Z",
    "open": 1.279,
    "lo": 1.2772,
    "hi": 1.2798,
@@ -649,7 +649,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.279165
+    1.27964
    ]
   },
   "DXY": {
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49659.5312,
+   "p": 49859.4102,
    "prev": 49187.4961,
-   "chg": 472.0352,
-   "pct": 0.96,
+   "chg": 671.9141,
+   "pct": 1.37,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T21:54:12.469493Z",
+   "ts": "2026-12-25T22:29:39.544837Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 26748493824,
+   "vol": 26826008576,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49659.53
+    49859.41
    ]
   }
  },
@@ -2285,6 +2285,30 @@
    "url": "https://fr.investing.com/news/economy-news/un-projectile-frappe-un-petrolier-au-large-dal-jubail-en-arabie-saoudite-3746225"
   },
   {
+   "h": "Japan automakers log record China investment deficit as sales drop",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T16:29:39.544837Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
+  },
+  {
+   "h": "Thai Airways appoints company veteran as first female CEO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T16:29:39.544837Z",
+   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
+  },
+  {
+   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T16:29:39.544837Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
+  },
+  {
    "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
    "w": "",
    "syms": [],
@@ -2345,7 +2369,7 @@
    "w": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-25T15:00:03Z",
+   "ts": "2026-12-25T15:00:00Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html"
   },
   {
@@ -2371,30 +2395,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T14:41:38.098887Z",
    "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
-  },
-  {
-   "h": "Maldives president pushes to revive South Asian economic bloc",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T14:41:38.098887Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
-  },
-  {
-   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T14:04:59.424280Z",
-   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
-  },
-  {
-   "h": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T14:04:59.424280Z",
-   "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
   },
   {
    "h": "China warns of global economic chaos over US chip law",
