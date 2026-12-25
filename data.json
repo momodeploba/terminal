@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:46:26.796738Z",
+ "generated_at": "2026-12-25T17:25:01.097681Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -479,8 +479,8 @@
    "prev": 8355.6797,
    "chg": 26.5205,
    "pct": 0.32,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^FCHI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^FCHI)",
    "ts": "2026-12-24T16:30:00Z",
    "open": 8372.4297,
    "lo": 8368.0498,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49359.1992,
+   "p": 49457.0781,
    "prev": 49187.4961,
-   "chg": 171.7031,
-   "pct": 0.35,
+   "chg": 269.582,
+   "pct": 0.55,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T16:46:26.796738Z",
+   "ts": "2026-12-25T17:25:01.097681Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 31507240960,
+   "vol": 30607235072,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49359.2
+    49457.08
    ]
   }
  },
@@ -2205,6 +2205,14 @@
  ],
  "news": [
   {
+   "h": "Un projectile frappe un pétrolier au large d’Al Jubail, en Arabie Saoudite",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T16:34:02Z",
+   "url": "https://fr.investing.com/news/economy-news/un-projectile-frappe-un-petrolier-au-large-dal-jubail-en-arabie-saoudite-3746225"
+  },
+  {
    "h": "La télévision contrainte de se transformer pour éviter de disparaître",
    "w": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur.",
    "syms": [],
@@ -2286,6 +2294,38 @@
    "src": "MarketWatch",
    "ts": "2026-12-25T11:30:00Z",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T11:25:01.097681Z",
+   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
+  },
+  {
+   "h": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T11:25:01.097681Z",
+   "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
+  },
+  {
+   "h": "Through the Lens: The Year in Asia, July to December",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T11:25:01.097681Z",
+   "url": "https://asia.nikkei.com/photos/through-the-lens-the-year-in-asia-july-to-december2"
+  },
+  {
+   "h": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T11:25:01.097681Z",
+   "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
   },
   {
    "h": "Fulgent Genetics bondit de 64% après avoir été identifiée sous-évaluée par InvestingPro",
@@ -2392,44 +2432,12 @@
    "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
   },
   {
-   "h": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T09:21:23.773055Z",
-   "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
-  },
-  {
-   "h": "More workers, fewer good jobs: Prabowo's Indonesian prosperity eclipse",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T09:21:23.773055Z",
-   "url": "https://asia.nikkei.com/spotlight/policy-asia/more-workers-fewer-good-jobs-prabowo-s-indonesian-prosperity-eclipse"
-  },
-  {
    "h": "La Chine menace de \"contre-mesures résolues\" face aux nouvelles règles américaines sur les puces",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-25T08:49:48Z",
    "url": "https://fr.investing.com/news/economy-news/la-chine-menace-de-contremesures-resolues-face-aux-nouvelles-regles-americaines-sur-les-puces-3746208"
-  },
-  {
-   "h": "Visual investigation: How location data is siphoned in Japan",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T08:31:39.035687Z",
-   "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
-  },
-  {
-   "h": "Maldives president pushes to revive South Asian economic bloc",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T08:31:39.035687Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
   },
   {
    "h": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
@@ -2474,14 +2482,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T05:38:58Z",
    "url": "https://fr.investing.com/news/stock-market-news/les-actions-de-japan-tobacco-progressent-apres-le-soutien-dimperial-brands-3746199"
-  },
-  {
-   "h": "Pourquoi l’action Japan Tobacco est-elle en hausse aujourd’hui ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-25T05:33:21Z",
-   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-japan-tobacco-estelle-en-hausse-aujourdhui--93CH-3746196"
   },
   {
    "h": "Wine investors toast gains after three years in the red",
