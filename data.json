@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:04:59.599288Z",
+ "generated_at": "2026-12-25T23:38:03.192096Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -405,8 +405,8 @@
    "prev": 10907.4004,
    "chg": 30.5996,
    "pct": 0.28,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^FTSE) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-24T12:30:00Z",
    "open": 10906.7002,
    "lo": 10905.0996,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49988.4805,
+   "p": 49859.7617,
    "prev": 49187.4961,
-   "chg": 800.9844,
-   "pct": 1.63,
+   "chg": 672.2656,
+   "pct": 1.37,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T23:04:59.599288Z",
+   "ts": "2026-12-25T23:38:03.192096Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 26186508288,
+   "vol": 24986796032,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49988.48
+    49859.76
    ]
   }
  },
@@ -2214,8 +2214,24 @@
    "w": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
    "syms": [],
    "src": "Financial Times — World",
-   "ts": "2026-12-25T22:54:10Z",
+   "ts": "2026-12-25T23:29:11Z",
    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Kataib Hezbollah revendique une frappe sur une base américaine au Koweït",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T23:16:52Z",
+   "url": "https://fr.investing.com/news/economy-news/kataib-hezbollah-revendique-une-frappe-sur-une-base-americaine-au-koweit-3746235"
+  },
+  {
+   "h": "La Russie frappe Kyiv peu après la fin du cessez-le-feu de Noël",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-25T23:09:31Z",
+   "url": "https://fr.investing.com/news/economy-news/la-russie-frappe-kyiv-peu-apres-la-fin-du-cessezlefeu-de-noel-3746233"
   },
   {
    "h": "Un bug chez Coinbase entraîne le vol d’une petite somme de trésorerie",
@@ -2282,6 +2298,38 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html"
   },
   {
+   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T17:38:03.192096Z",
+   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
+  },
+  {
+   "h": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T17:38:03.192096Z",
+   "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
+  },
+  {
+   "h": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T17:38:03.192096Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange"
+  },
+  {
+   "h": "Visual investigation: How location data is siphoned in Japan",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T17:38:03.192096Z",
+   "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan"
+  },
+  {
    "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
    "w": "",
    "syms": [],
@@ -2296,14 +2344,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T17:04:59.599288Z",
    "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise"
-  },
-  {
-   "h": "Maldives president pushes to revive South Asian economic bloc",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T17:04:59.599288Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/maldives-president-pushes-to-revive-south-asian-economic-bloc"
   },
   {
    "h": "Un projectile frappe un pétrolier au large d’Al Jubail, en Arabie Saoudite",
@@ -2360,30 +2400,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T15:54:12.469493Z",
    "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
-  },
-  {
-   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T15:19:47.193680Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
-  },
-  {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T15:19:47.193680Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
-  },
-  {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T15:19:47.193680Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
   },
   {
    "h": "La télévision contrainte de se transformer pour éviter de disparaître",
@@ -2517,16 +2533,6 @@
    "url": "https://fr.investing.com/news/forex-news/le-yuan-chinois-saffaiblit-face-aux-craintes-de-guerre-commerciale-liee-aux-puces-3746206"
   },
   {
-   "h": "Le Bitcoin approche les 50.000$ alors que la crypto prolonge son rebond de Noël",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-25T07:33:18Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-approche-les-50000-alors-que-la-crypto-prolonge-son-rebond-de-noel-3746204"
-  },
-  {
    "h": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
    "w": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
    "syms": [
@@ -2535,14 +2541,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-25T07:00:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
-  },
-  {
-   "h": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-25T06:19:15Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-chine-prevoit-daugmenter-ses-depenses-budgetaires-en-2027-93CH-3746201"
   },
   {
    "h": "Wine investors toast gains after three years in the red",
