@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T15:21:23.773055Z",
+ "generated_at": "2026-12-25T16:05:04.968144Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -254,17 +254,18 @@
    ]
   },
   "N225": {
-   "p": 60245.0391,
+   "p": 60280.1016,
    "prev": 60615.3906,
-   "chg": -370.3516,
-   "pct": -0.61,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
+   "chg": -335.2891,
+   "pct": -0.55,
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-25T06:30:00Z",
    "open": 60493.3594,
    "lo": 60153.6211,
    "hi": 60722.8516,
    "h": [
+    57011.62,
     57499.16,
     58711.11,
     60070.75,
@@ -285,8 +286,7 @@
     61438.76,
     61013.6,
     60196.63,
-    60615.39,
-    60245.04
+    60615.39
    ]
   },
   "HSI": {
@@ -327,10 +327,10 @@
    ]
   },
   "SHCOMP": {
-   "p": 3557.7366,
+   "p": 3561.1917,
    "prev": 3583.7241,
-   "chg": -25.9875,
-   "pct": -0.73,
+   "chg": -22.5325,
+   "pct": -0.63,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-25T07:00:00Z",
@@ -339,6 +339,7 @@
    "hi": 3600.3928,
    "vol": 4266460232,
    "h": [
+    3476.47,
     3476.88,
     3606.49,
     3674.49,
@@ -359,8 +360,7 @@
     3624.26,
     3603.06,
     3578.63,
-    3583.72,
-    3557.74
+    3583.72
    ]
   },
   "STI": {
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49263.9102,
+   "p": 49366.8398,
    "prev": 49187.4961,
-   "chg": 76.4141,
-   "pct": 0.16,
+   "chg": 179.3438,
+   "pct": 0.36,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-25T15:21:23.773055Z",
+   "ts": "2026-12-25T16:05:04.968144Z",
    "open": 49192.8125,
    "lo": 49099.4258,
    "hi": 50582.8398,
-   "vol": 33634394112,
+   "vol": 32222124032,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49263.91
+    49366.84
    ]
   }
  },
@@ -2325,6 +2325,30 @@
    "url": "https://fr.investing.com/news/economy-news/la-douane-de-coree-du-sud-victime-dun-piratage-presume-par-ia-3746214"
   },
   {
+   "h": "10 ways Asia could come unstuck in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:05:04.968144Z",
+   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
+  },
+  {
+   "h": "Editor's Choice: News that shook Asia in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:05:04.968144Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
+  },
+  {
+   "h": "Japan stock buybacks surpass dividends as Toyota leads surge",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T10:05:04.968144Z",
+   "url": "https://asia.nikkei.com/business/markets/equities/japan-stock-buybacks-surpass-dividends-as-toyota-leads-surge"
+  },
+  {
    "h": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
    "w": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
    "syms": [],
@@ -2441,30 +2465,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-25T07:00:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
-  },
-  {
-   "h": "Thai Airways appoints company veteran as first female CEO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:53:33.582580Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
-  },
-  {
-   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:53:33.582580Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
-  },
-  {
-   "h": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T06:53:33.582580Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout"
   },
   {
    "h": "La Chine prévoit d’augmenter ses dépenses budgétaires en 2027",
