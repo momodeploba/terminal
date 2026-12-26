@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:48:22.397499Z",
+ "generated_at": "2026-12-26T09:21:44.680747Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -658,8 +658,8 @@
    "prev": 106.37,
    "chg": -0.306,
    "pct": -0.29,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 106.33,
    "lo": 105.97,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49080.3789,
+   "p": 49093.8711,
    "prev": 49856.1289,
-   "chg": -775.75,
-   "pct": -1.56,
+   "chg": -762.2578,
+   "pct": -1.53,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T08:48:22.397499Z",
+   "ts": "2026-12-26T09:21:44.680747Z",
    "open": 49857.8828,
    "lo": 48758.3438,
    "hi": 50038.7812,
-   "vol": 23688361984,
+   "vol": 22651162624,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49080.38
+    49093.34
    ]
   }
  },
@@ -931,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2792,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2038,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -974,9 +974,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
+   "pe": 15.2956,
    "fpe": 18.9385,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1101,9 +1101,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1127,7 +1127,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1180,9 +1180,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1223,9 +1223,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1253,7 +1253,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1509,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.4182,
-   "fpe": 38.6496,
-   "eps": 2.63,
-   "feps": 3.2267,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1544,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1595,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.3257,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6061,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1634,10 +1634,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1678,9 +1678,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 653328318464,
-   "pe": 16.4774,
+   "pe": 16.1941,
    "fpe": 13.1472,
-   "eps": 9.72,
+   "eps": 9.89,
    "feps": 12.1821,
    "revTTM": 388231987200,
    "netIncome": 40621998080,
@@ -1767,9 +1767,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3195,
+   "fpe": 22.3018,
    "eps": 34.98,
-   "feps": 56.9816,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1810,9 +1810,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1853,10 +1853,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1895,9 +1895,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1939,9 +1939,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1974,7 +1974,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1983,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2110,7 +2110,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 11152260096,
-   "eps": -2.3,
+   "eps": -2.12,
    "feps": -1.5174,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2153,13 +2153,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2210,6 +2205,24 @@
   }
  ],
  "news": [
+  {
+   "h": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
+   "w": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les agents virtuels pour manager sa vie personnelle et professionnelle comme une entreprise du CAC 40.",
+   "syms": [
+    "CAC"
+   ],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-26T09:00:16Z",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html"
+  },
+  {
+   "h": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+   "w": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-26T09:00:14Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html"
+  },
   {
    "h": "Japan Airlines et ANA annulent 117 vols en raison d’une tempête de neige",
    "w": "",
@@ -2379,6 +2392,30 @@
    "url": "https://fr.investing.com/news/economy-news/la-chine-accelere-ses-regles-sur-les-donnees-pour-lia-et-cree-un-marche-national-3746240"
   },
   {
+   "h": "Japan automakers log record China investment deficit as sales drop",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T03:21:44.680747Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
+  },
+  {
+   "h": "Thai Airways appoints company veteran as first female CEO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T03:21:44.680747Z",
+   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
+  },
+  {
+   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T03:21:44.680747Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
+  },
+  {
    "h": "Myanmar property boom at crossroads as construction delays sap confidence",
    "w": "",
    "syms": [],
@@ -2453,36 +2490,12 @@
    "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
   },
   {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T01:17:23.868076Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
-  },
-  {
    "h": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-26T00:26:02Z",
    "url": "https://fr.investing.com/news/economy-news/la-grandebretagne-interdira-les-parrainages-de-jeux-de-hasard-non-agrees-des-aout-2027-3746237"
-  },
-  {
-   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T00:15:11.648107Z",
-   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
-  },
-  {
-   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T00:15:11.648107Z",
-   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
   },
   {
    "h": "Kataib Hezbollah revendique une frappe sur une base américaine au Koweït",
@@ -2713,14 +2726,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
-   "w": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-24T18:00:09Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html"
-  },
-  {
    "h": "Sale of Meta smart glasses banned in Netherlands",
    "w": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "syms": [],
@@ -2745,14 +2750,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-24T15:28:06Z",
    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
-   "w": "Depuis cinq ans, la part de la dette publique aux mains de détenteurs dits « non résidents » ne cesse de grimper. Elle a retrouvé au troisième trimestre son niveau de 2016, et se rapproche de son sommet de 2010, selon les données diffusées mercredi par l’Agence France Trésor.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-24T15:14:50Z",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html"
   },
   {
    "h": "US and China agree to extend trade truce by six months",
