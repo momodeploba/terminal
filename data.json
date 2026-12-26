@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:40:46.261112Z",
+ "generated_at": "2026-12-26T12:18:00.140469Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -332,8 +332,8 @@
    "prev": 3583.7241,
    "chg": -25.9871,
    "pct": -0.73,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (000001.SS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
    "ts": "2026-12-25T07:00:00Z",
    "open": 3577.8311,
    "lo": 3555.592,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49213.3008,
+   "p": 49215.25,
    "prev": 49856.1289,
-   "chg": -642.8281,
+   "chg": -640.8789,
    "pct": -1.29,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T11:40:46.261112Z",
+   "ts": "2026-12-26T12:18:00.140469Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 20449150976,
+   "vol": 20228923392,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49213.3
+    49215.25
    ]
   }
  },
@@ -1246,7 +1246,7 @@
    "debt": 16444999680,
    "fcf": 5210999808,
    "w52lo": 297.38,
-   "w52hi": 489.09,
+   "w52hi": 469.4,
    "evEbitda": 149.305,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
@@ -1448,7 +1448,7 @@
    "debtEq": 5.865,
    "cash": 114464946913280,
    "debt": 18127760916480,
-   "w52lo": 590000.0,
+   "w52lo": 625000.0,
    "w52hi": 2987000.0,
    "evEbitda": 3.431,
    "earnTs": 1793080800,
@@ -2206,6 +2206,14 @@
  ],
  "news": [
   {
+   "h": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+   "w": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-26T12:06:23Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
+  },
+  {
    "h": "Comment la Juste Valeur d’InvestingPro a anticipé le rallye de 62 % de GSL",
    "w": "",
    "syms": [],
@@ -2220,6 +2228,14 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T11:04:07Z",
    "url": "https://fr.investing.com/news/investment-ideas/la-juste-valeur-dinvestingpro-avait-anticipe-la-chute-de-43--de-ciena-93CH-3746255"
+  },
+  {
+   "h": "The evolution of music mogul Lyor Cohen",
+   "w": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-26T11:00:09Z",
+   "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1"
   },
   {
    "h": "Exclusive: The secret lives of MI6’s top female spies",
@@ -2294,6 +2310,30 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T07:33:52Z",
    "url": "https://fr.investing.com/news/forex-news/previsions-usdjpy-de-citi-pour-2027--taux-et-objectifs-de-change-3746246"
+  },
+  {
+   "h": "Japan automakers log record China investment deficit as sales drop",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T06:18:00.140469Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
+  },
+  {
+   "h": "Thai Airways appoints company veteran as first female CEO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T06:18:00.140469Z",
+   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
+  },
+  {
+   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T06:18:00.140469Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
   },
   {
    "h": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
@@ -2450,14 +2490,6 @@
    "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1"
   },
   {
-   "h": "Foreign universities step up India campus openings",
-   "w": "Push comes as institutions in the UK and US experience sharp falls in student recruitment from abroad",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-26T05:00:19Z",
-   "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1"
-  },
-  {
    "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
    "w": "",
    "syms": [],
@@ -2504,30 +2536,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T04:09:58Z",
    "url": "https://fr.investing.com/news/economy-news/la-chine-accelere-ses-regles-sur-les-donnees-pour-lia-et-cree-un-marche-national-3746240"
-  },
-  {
-   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:00:38.250004Z",
-   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
-  },
-  {
-   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:00:38.250004Z",
-   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
-  },
-  {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:00:38.250004Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
   },
   {
    "h": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
@@ -2640,16 +2648,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-25T10:05:00Z",
    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-   "w": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela.",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-25T07:00:04Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html"
   },
   {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
