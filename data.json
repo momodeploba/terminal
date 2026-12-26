@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:59:40.367306Z",
+ "generated_at": "2026-12-26T16:32:21.389109Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -150,8 +150,8 @@
    "prev": 50106.4609,
    "chg": 432.6875,
    "pct": 0.86,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^DJI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^DJI) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 50234.9297,
    "lo": 50223.4688,
@@ -729,8 +729,8 @@
    "prev": 81.29,
    "chg": -0.76,
    "pct": -0.93,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (CL=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 81.18,
    "lo": 80.24,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49342.2812,
+   "p": 49281.4219,
    "prev": 49856.1289,
-   "chg": -513.8477,
-   "pct": -1.03,
+   "chg": -574.707,
+   "pct": -1.15,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T15:59:40.367306Z",
+   "ts": "2026-12-26T16:32:21.389109Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 17286049792,
+   "vol": 17042995200,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49342.28
+    49281.42
    ]
   }
  },
@@ -2211,6 +2211,24 @@
  ],
  "news": [
   {
+   "h": "Des pétroliers russes de GNL se précipitent vers les ports de l’UE avant l’interdiction du 1er janvier",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T16:04:27Z",
+   "url": "https://fr.investing.com/news/commodities-news/des-petroliers-russes-de-gnl-se-precipitent-vers-les-ports-de-lue-avant-linterdiction-du-1er-janvier-3746264"
+  },
+  {
+   "h": "Wall Street est-elle trop optimiste pour 2027 ?",
+   "w": "",
+   "syms": [
+    "SPX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T15:51:21Z",
+   "url": "https://fr.investing.com/news/economy-news/wall-street-estelle-trop-optimiste-pour-2027--3746262"
+  },
+  {
    "h": "Renault alerte les propriétaires d’Alpine A390 sur un risque d’incendie",
    "w": "",
    "syms": [],
@@ -2342,6 +2360,30 @@
    "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1"
   },
   {
+   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T10:32:21.389109Z",
+   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
+  },
+  {
+   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T10:32:21.389109Z",
+   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
+  },
+  {
+   "h": "Japan greenlights draft budget with record spending hikes",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T10:32:21.389109Z",
+   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
+  },
+  {
    "h": "L’armée iranienne signale l’incendie de quatre pétroliers près du détroit",
    "w": "",
    "syms": [],
@@ -2454,32 +2496,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-26T08:58:27.413830Z",
    "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
-  },
-  {
-   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T08:23:50.930722Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
-  },
-  {
-   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T08:23:50.930722Z",
-   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
-  },
-  {
-   "h": "10 ways Asia could come unstuck in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T08:23:50.930722Z",
-   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
   },
   {
    "h": "Japan Airlines et ANA annulent 117 vols en raison d’une tempête de neige",
@@ -2608,22 +2624,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T04:36:53Z",
    "url": "https://fr.investing.com/news/economy-news/la-coree-du-sud-lance-la-conception-dun-sousmarin-nucleaire-3746244"
-  },
-  {
-   "h": "Un navire de guerre américain repéré au large de Cuba",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T04:29:24Z",
-   "url": "https://fr.investing.com/news/economy-news/un-navire-de-guerre-americain-repere-au-large-de-cuba-3746242"
-  },
-  {
-   "h": "La Chine accélère ses règles sur les données pour l’IA et crée un marché national",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T04:09:58Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-accelere-ses-regles-sur-les-donnees-pour-lia-et-cree-un-marche-national-3746240"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
