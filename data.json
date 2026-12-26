@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:09:24.832392Z",
+ "generated_at": "2026-12-26T01:04:05.265753Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -294,8 +294,8 @@
    "prev": 22593.4902,
    "chg": 103.9199,
    "pct": 0.46,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^HSI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^HSI) — last update failed",
    "ts": "2026-12-24T04:15:00Z",
    "open": 22512.2891,
    "lo": 22512.2891,
@@ -796,17 +796,17 @@
    ]
   },
   "BTC": {
-   "p": 49788.3008,
+   "p": 49840.9102,
    "prev": 49187.4961,
-   "chg": 600.8047,
-   "pct": 1.22,
+   "chg": 653.4141,
+   "pct": 1.33,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T00:09:24.832392Z",
+   "ts": "2026-12-26T01:04:05.265753Z",
    "open": 49857.8828,
-   "lo": 49788.8867,
-   "hi": 49857.8828,
-   "vol": 25359052800,
+   "lo": 49705.9414,
+   "hi": 49904.9062,
+   "vol": 25809737728,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +829,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49788.3
+    49840.91
    ]
   }
  },
@@ -2210,6 +2210,14 @@
  ],
  "news": [
   {
+   "h": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T00:26:02Z",
+   "url": "https://fr.investing.com/news/economy-news/la-grandebretagne-interdira-les-parrainages-de-jeux-de-hasard-non-agrees-des-aout-2027-3746237"
+  },
+  {
    "h": "Finland says downed object was probably a Russian cruise missile",
    "w": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
    "syms": [],
@@ -2264,6 +2272,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-25T19:15:00Z",
    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T19:04:05.265753Z",
+   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
+  },
+  {
+   "h": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T19:04:05.265753Z",
+   "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
+  },
+  {
+   "h": "10 ways Asia could come unstuck in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T19:04:05.265753Z",
+   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
   },
   {
    "h": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -2378,30 +2410,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T16:34:02Z",
    "url": "https://fr.investing.com/news/economy-news/un-projectile-frappe-un-petrolier-au-large-dal-jubail-en-arabie-saoudite-3746225"
-  },
-  {
-   "h": "Japan automakers log record China investment deficit as sales drop",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T16:29:39.544837Z",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
-  },
-  {
-   "h": "Thai Airways appoints company veteran as first female CEO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T16:29:39.544837Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
-  },
-  {
-   "h": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T16:29:39.544837Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
   },
   {
    "h": "La télévision contrainte de se transformer pour éviter de disparaître",
@@ -2525,14 +2533,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T08:49:48Z",
    "url": "https://fr.investing.com/news/economy-news/la-chine-menace-de-contremesures-resolues-face-aux-nouvelles-regles-americaines-sur-les-puces-3746208"
-  },
-  {
-   "h": "Le yuan chinois s’affaiblit face aux craintes de guerre commerciale liée aux puces",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-25T08:07:09Z",
-   "url": "https://fr.investing.com/news/forex-news/le-yuan-chinois-saffaiblit-face-aux-craintes-de-guerre-commerciale-liee-aux-puces-3746206"
   },
   {
    "h": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
