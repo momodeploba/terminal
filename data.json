@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:38:41.291557Z",
+ "generated_at": "2026-12-26T11:10:20.350250Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -332,8 +332,8 @@
    "prev": 3583.7241,
    "chg": -25.9871,
    "pct": -0.73,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-25T07:00:00Z",
    "open": 3577.8311,
    "lo": 3555.592,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49019.6289,
+   "p": 49365.2188,
    "prev": 49856.1289,
-   "chg": -836.5,
-   "pct": -1.68,
+   "chg": -490.9102,
+   "pct": -0.98,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T10:38:41.291557Z",
+   "ts": "2026-12-26T11:10:20.350250Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 20840671232,
+   "vol": 20819765248,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49019.63
+    49365.22
    ]
   }
  },
@@ -2206,6 +2206,14 @@
  ],
  "news": [
   {
+   "h": "Exclusive: The secret lives of MI6’s top female spies",
+   "w": "SIS officers reveal why women often make the best spies for our times. First published in 2022",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-26T10:42:27Z",
+   "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1"
+  },
+  {
    "h": "L’Iran signale un troisième pétrolier en feu après une mine à l’est d’Ormuz",
    "w": "",
    "syms": [],
@@ -2278,6 +2286,32 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-26T06:00:01Z",
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+  },
+  {
+   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T05:10:20.350250Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
+  },
+  {
+   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T05:10:20.350250Z",
+   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
+  },
+  {
+   "h": "10 ways Asia could come unstuck in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T05:10:20.350250Z",
+   "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027"
   },
   {
    "h": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
@@ -2384,14 +2418,6 @@
    "url": "https://www.ft.com/content/22395400-29cc-4c04-acf3-08ece6075473?syn-25a6b1a6=1"
   },
   {
-   "h": "Mexico’s drive to build a chip sector on back of AI boom",
-   "w": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-26T05:00:10Z",
-   "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1"
-  },
-  {
    "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
    "w": "",
    "syms": [],
@@ -2486,30 +2512,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-26T03:21:44.680747Z",
    "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states"
-  },
-  {
-   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T02:48:22.397499Z",
-   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
-  },
-  {
-   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T02:48:22.397499Z",
-   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
-  },
-  {
-   "h": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T02:48:22.397499Z",
-   "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
   },
   {
    "h": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
@@ -2624,14 +2626,6 @@
    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
   },
   {
-   "h": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "w": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-25T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-  },
-  {
    "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "syms": [],
@@ -2724,20 +2718,20 @@
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "h": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-24T16:44:04Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
+  },
+  {
    "h": "Sale of Meta smart glasses banned in Netherlands",
    "w": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-24T16:40:54Z",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-   "w": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-24T16:34:28Z",
-   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
   },
   {
    "h": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
@@ -2798,6 +2792,16 @@
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
   },
   {
+   "h": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "w": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-24T06:07:43Z",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
+  },
+  {
    "h": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "w": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "syms": [],
@@ -2814,12 +2818,12 @@
    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
   },
   {
-   "h": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-   "w": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "h": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "w": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-23T21:55:01Z",
-   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+   "ts": "2026-12-23T22:12:49Z",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
   },
   {
    "h": "Pet owners given more information on vet costs as reforms kick in",
