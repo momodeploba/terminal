@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:47:38+00:00",
+ "generated_at": "2026-12-26T03:32:06+00:00",
  "disclaimer": "Personal project, not affiliated with Millennium. Desk data (notes, banks, scores, procedures) is fictional. Market data is real but delayed.",
  "currencies": {
   "BRL": {
@@ -2477,7 +2477,7 @@
   ]
  },
  "market": {
-  "generated_at": "2026-12-26T02:47:38+00:00",
+  "generated_at": "2026-12-26T03:32:06+00:00",
   "source": "Yahoo Finance (delayed)",
   "fx": [
    {
@@ -3150,16 +3150,15 @@
    {
     "ccy": "INR",
     "pair": "USDINR",
-    "last": 92.849,
-    "chg1d": 0.11,
-    "z": 0.23,
-    "chg1m": 0.05,
-    "vol1m": 6.7,
-    "vol_pct": 51,
+    "last": 92.93,
+    "chg1d": 0.09,
+    "z": 0.18,
+    "chg1m": 0.75,
+    "vol1m": 6.3,
+    "vol_pct": 45,
     "level": "normal",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "spark": [
-     96.2248,
      96.3253,
      96.3428,
      96.3704,
@@ -3218,7 +3217,8 @@
      92.303,
      92.3764,
      92.7483,
-     92.849
+     92.849,
+     92.93
     ]
    },
    {
@@ -3298,16 +3298,15 @@
    {
     "ccy": "IDR",
     "pair": "USDIDR",
-    "last": 18449.0,
-    "chg1d": 0.26,
-    "z": 0.33,
-    "chg1m": 1.29,
+    "last": 18425.0,
+    "chg1d": -0.13,
+    "z": -0.17,
+    "chg1m": 1.0,
     "vol1m": 23.6,
     "vol_pct": 88,
     "level": "watch",
-    "date": "2026-12-24",
+    "date": "2026-12-26",
     "spark": [
-     17922.8008,
      17909.0,
      17887.9004,
      17829.0,
@@ -3366,7 +3365,8 @@
      18418.9004,
      18379.0,
      18401.0,
-     18449.0
+     18449.0,
+     18425.0
     ]
    },
    {
@@ -3446,12 +3446,12 @@
    {
     "ccy": "CNH",
     "pair": "USDCNH",
-    "last": 6.6713,
-    "chg1d": -0.51,
-    "z": -3.36,
-    "chg1m": 0.11,
-    "vol1m": 2.4,
-    "vol_pct": 78,
+    "last": 6.6808,
+    "chg1d": -0.36,
+    "z": -2.42,
+    "chg1m": 0.25,
+    "vol1m": 2.0,
+    "vol_pct": 69,
     "level": "high",
     "date": "2026-12-26",
     "spark": [
@@ -3514,14 +3514,14 @@
      6.7052,
      6.7052,
      6.7052,
-     6.6713
+     6.6808
     ],
     "unconfirmed": null
    }
   ],
   "insights": [
-   "CNH strengthened 0.51% vs USD today, a 3.4-sigma move vs its 1-year history.",
    "TRY weakened 0.25% vs USD today, a 2.5-sigma move vs its 1-year history.",
+   "CNH strengthened 0.36% vs USD today, a 2.4-sigma move vs its 1-year history.",
    "1-month volatility in the top 15% of the past year for: COP, CLP, TRY, PLN, ILS, IDR. Expect wider spreads.",
    "Largest 1-month move: COP gained 5.3% vs USD.",
    "7 of 14 EM currencies trade in a normal regime today."
