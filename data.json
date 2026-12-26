@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:31:43.326661Z",
+ "generated_at": "2026-12-26T23:05:56.370744Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -586,8 +586,8 @@
    "prev": 161.809,
    "chg": -0.009,
    "pct": -0.01,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (JPY=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-25T08:30:00Z",
    "open": 161.934,
    "lo": 161.717,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 48994.1094,
+   "p": 49260.2891,
    "prev": 49856.1289,
-   "chg": -862.0195,
-   "pct": -1.73,
+   "chg": -595.8398,
+   "pct": -1.2,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T22:31:43.326661Z",
+   "ts": "2026-12-26T23:05:56.370744Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 15929659392,
+   "vol": 15578731520,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    48994.11
+    49260.29
    ]
   }
  },
@@ -2206,6 +2206,14 @@
  ],
  "news": [
   {
+   "h": "Coinbase victime d’un piratage le jour de Noël via une faille de dépôt",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-26T22:21:26Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/coinbase-victime-dun-piratage-le-jour-de-noel-via-une-faille-de-depot-3746270"
+  },
+  {
    "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "syms": [],
@@ -2334,6 +2342,38 @@
    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories"
   },
   {
+   "h": "Footloose in north Bali: Taking the less-traveled path",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T17:05:56.370744Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
+  },
+  {
+   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T17:05:56.370744Z",
+   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
+  },
+  {
+   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T17:05:56.370744Z",
+   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
+  },
+  {
+   "h": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T17:05:56.370744Z",
+   "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters"
+  },
+  {
    "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
    "w": "",
    "syms": [],
@@ -2424,38 +2464,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-26T15:28:32.564586Z",
    "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
-  },
-  {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T15:28:32.564586Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
-  },
-  {
-   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T15:28:32.564586Z",
-   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
-  },
-  {
-   "h": "Japan automakers log record China investment deficit as sales drop",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T14:58:58.999380Z",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop"
-  },
-  {
-   "h": "Thai Airways appoints company veteran as first female CEO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T14:58:58.999380Z",
-   "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo"
   },
   {
    "h": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
@@ -2578,14 +2586,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T08:14:01Z",
    "url": "https://fr.investing.com/news/stock-market-news/japan-airlines-et-ana-annulent-117-vols-en-raison-dune-tempete-de-neige-3746250"
-  },
-  {
-   "h": "L’Éthiopie rejette les accusations d’attaques des RSF depuis son territoire",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T08:05:38Z",
-   "url": "https://fr.investing.com/news/economy-news/lethiopie-rejette-les-accusations-dattaques-des-rsf-depuis-son-territoire-3746248"
   },
   {
    "h": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
