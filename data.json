@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:58:34.350619Z",
+ "generated_at": "2026-12-26T02:40:51.533244Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -254,18 +254,18 @@
    ]
   },
   "N225": {
-   "p": 60280.1016,
+   "p": 60245.0391,
    "prev": 60615.3906,
-   "chg": -335.2891,
-   "pct": -0.55,
+   "chg": -370.3516,
+   "pct": -0.61,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-25T06:30:00Z",
    "open": 60493.3594,
    "lo": 60153.6211,
    "hi": 60722.8516,
+   "vol": 66700000,
    "h": [
-    57011.62,
     57499.16,
     58711.11,
     60070.75,
@@ -286,7 +286,8 @@
     61438.76,
     61013.6,
     60196.63,
-    60615.39
+    60615.39,
+    60245.04
    ]
   },
   "HSI": {
@@ -327,19 +328,18 @@
    ]
   },
   "SHCOMP": {
-   "p": 3561.1917,
+   "p": 3557.7371,
    "prev": 3583.7241,
-   "chg": -22.5325,
-   "pct": -0.63,
+   "chg": -25.9871,
+   "pct": -0.73,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-25T07:00:00Z",
    "open": 3577.8311,
-   "lo": 3555.5923,
-   "hi": 3600.3928,
-   "vol": 4266460232,
+   "lo": 3555.592,
+   "hi": 3600.3931,
+   "vol": 386300,
    "h": [
-    3476.47,
     3476.88,
     3606.49,
     3674.49,
@@ -360,7 +360,8 @@
     3624.26,
     3603.06,
     3578.63,
-    3583.72
+    3583.72,
+    3557.74
    ]
   },
   "STI": {
@@ -796,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49976.6797,
+   "p": 49915.9688,
    "prev": 49187.4961,
-   "chg": 789.1836,
-   "pct": 1.6,
+   "chg": 728.4727,
+   "pct": 1.48,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T01:58:34.350619Z",
+   "ts": "2026-12-26T02:40:51.533244Z",
    "open": 49857.8828,
    "lo": 49705.9414,
-   "hi": 50038.7812,
-   "vol": 25699362816,
+   "hi": 50043.0586,
+   "vol": 25778847744,
    "h": [
     45358.29,
     43018.34,
@@ -829,7 +830,7 @@
     47983.52,
     46998.79,
     49187.5,
-    49976.68
+    49915.97
    ]
   }
  },
@@ -2210,6 +2211,14 @@
  ],
  "news": [
   {
+   "h": "The wild year in the world’s hottest stock market",
+   "w": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
+   "syms": [],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-26T02:00:09Z",
+   "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
+  },
+  {
    "h": "La Grande-Bretagne interdira les parrainages de jeux de hasard non agréés dès août 2027",
    "w": "",
    "syms": [],
@@ -2248,6 +2257,30 @@
    "src": "Investing.com France",
    "ts": "2026-12-25T21:16:09Z",
    "url": "https://fr.investing.com/news/company-news/un-bug-chez-coinbase-entraine-le-vol-dune-petite-somme-de-tresorerie-3746230"
+  },
+  {
+   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T20:40:51.533244Z",
+   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
+  },
+  {
+   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T20:40:51.533244Z",
+   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
+  },
+  {
+   "h": "India's Christmas shaped by artisans, interfaith shoppers and Chinese goods",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-25T20:40:51.533244Z",
+   "url": "https://asia.nikkei.com/spotlight/society/india-s-christmas-shaped-by-artisans-interfaith-shoppers-and-chinese-goods"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2370,30 +2403,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-25T18:09:24.832392Z",
    "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
-  },
-  {
-   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:09:24.832392Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
-  },
-  {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:09:24.832392Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
-  },
-  {
-   "h": "Editor's Choice: News that shook Asia in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-25T18:09:24.832392Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
   },
   {
    "h": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
@@ -2601,14 +2610,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-25T05:00:18Z",
    "url": "https://www.ft.com/content/0b8d8f56-c8fd-45b0-a097-8dffb136060f?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Spectacular Northern Lights draw tourists during dark Nordic winter",
-   "w": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-25T05:00:18Z",
-   "url": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1"
   },
   {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
