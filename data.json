@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T12:18:00.140469Z",
+ "generated_at": "2026-12-26T13:11:38.724873Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -332,8 +332,8 @@
    "prev": 3583.7241,
    "chg": -25.9871,
    "pct": -0.73,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-25T07:00:00Z",
    "open": 3577.8311,
    "lo": 3555.592,
@@ -797,17 +797,17 @@
    ]
   },
   "BTC": {
-   "p": 49215.25,
+   "p": 49357.8203,
    "prev": 49856.1289,
-   "chg": -640.8789,
-   "pct": -1.29,
+   "chg": -498.3086,
+   "pct": -1.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-26T12:18:00.140469Z",
+   "ts": "2026-12-26T13:11:38.724873Z",
    "open": 49857.8828,
    "lo": 48717.707,
    "hi": 50038.7812,
-   "vol": 20228923392,
+   "vol": 19426224128,
    "h": [
     43018.34,
     46408.95,
@@ -830,7 +830,7 @@
     46998.79,
     49187.5,
     49856.13,
-    49215.25
+    49357.82
    ]
   }
  },
@@ -2206,6 +2206,25 @@
  ],
  "news": [
   {
+   "h": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "w": "Nvidia and Micron are poised to lift S&amp;P 500 profit growth for one more year. Then come the tough questions.",
+   "syms": [
+    "NVDA",
+    "SPX"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T13:01:00Z",
+   "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories"
+  },
+  {
+   "h": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "w": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-26T12:35:00Z",
+   "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories"
+  },
+  {
    "h": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
    "w": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes, et nous tâchons de trouver des solutions pour les personnes concernées », a déclaré le constructeur.",
    "syms": [],
@@ -2246,7 +2265,7 @@
    "url": "https://www.ft.com/content/741772c0-ee76-4d3d-bfcd-4fabc1fb405d?syn-25a6b1a6=1"
   },
   {
-   "h": "L’Iran signale un troisième pétrolier en feu après une mine à l’est d’Ormuz",
+   "h": "L’armée iranienne signale l’incendie de quatre pétroliers près du détroit",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
@@ -2310,6 +2329,30 @@
    "src": "Investing.com France",
    "ts": "2026-12-26T07:33:52Z",
    "url": "https://fr.investing.com/news/forex-news/previsions-usdjpy-de-citi-pour-2027--taux-et-objectifs-de-change-3746246"
+  },
+  {
+   "h": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T07:11:38.724873Z",
+   "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym"
+  },
+  {
+   "h": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T07:11:38.724873Z",
+   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports"
+  },
+  {
+   "h": "Editor's Choice: News that shook Asia in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-26T07:11:38.724873Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026"
   },
   {
    "h": "Japan automakers log record China investment deficit as sales drop",
@@ -2490,30 +2533,6 @@
    "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1"
   },
   {
-   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:38:41.291557Z",
-   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
-  },
-  {
-   "h": "Taiwan's 'family friendly' tech industry holds back working moms",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:38:41.291557Z",
-   "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms"
-  },
-  {
-   "h": "Japan greenlights draft budget with record spending hikes",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T04:38:41.291557Z",
-   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes"
-  },
-  {
    "h": "La Corée du Sud lance la conception d’un sous-marin nucléaire",
    "w": "",
    "syms": [],
@@ -2690,22 +2709,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-24T21:03:00Z",
    "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Is the stock market open on Christmas? Will the post office deliver mail?",
-   "w": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T21:00:00Z",
-   "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
-  },
-  {
-   "h": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "w": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-24T20:30:00Z",
-   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
   },
   {
    "h": "Demand for cash jumps in Canada after cyber-attack warning",
