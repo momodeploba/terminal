@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:01:51.452150Z",
+ "generated_at": "2026-12-27T21:37:00.737661Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -658,8 +658,8 @@
    "prev": 106.37,
    "chg": -0.306,
    "pct": -0.29,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 106.33,
    "lo": 105.97,
@@ -692,8 +692,8 @@
    "prev": 3618.6001,
    "chg": 26.2,
    "pct": 0.72,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 3641.6001,
    "lo": 3621.3999,
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49789.8594,
+   "p": 49570.3711,
    "prev": 49297.6445,
-   "chg": 492.2148,
-   "pct": 1.0,
+   "chg": 272.7266,
+   "pct": 0.55,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T21:01:51.452150Z",
+   "ts": "2026-12-27T21:37:00.737661Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50261.9883,
-   "vol": 14208623616,
+   "vol": 14670465024,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49789.86
+    49570.37
    ]
   }
  },
@@ -2343,6 +2343,30 @@
    "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
   },
   {
+   "h": "US popularity among Japanese falls to record low amid Iran war",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T15:37:00.737661Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war"
+  },
+  {
+   "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T15:37:00.737661Z",
+   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment"
+  },
+  {
+   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T15:37:00.737661Z",
+   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
+  },
+  {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "syms": [],
@@ -2469,14 +2493,6 @@
    "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
   },
   {
-   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:58:08.340488Z",
-   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
-  },
-  {
    "h": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "w": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "syms": [],
@@ -2491,22 +2507,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-27T13:27:13Z",
    "url": "https://fr.investing.com/news/economy-news/les-10-questions-de-goldman-pour-2026--previsions-vs-realite-3746290"
-  },
-  {
-   "h": "Japan must have immigration debate, not close its doors",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:23:38.558407Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors"
-  },
-  {
-   "h": "Footloose in north Bali: Taking the less-traveled path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:23:38.558407Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
   },
   {
    "h": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
