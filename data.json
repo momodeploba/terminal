@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:15:07.871593Z",
+ "generated_at": "2026-12-27T23:46:31.555916Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -114,8 +114,8 @@
    "prev": 27865.0391,
    "chg": 138.4707,
    "pct": 0.5,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 27945.75,
    "lo": 27938.3398,
@@ -518,7 +518,7 @@
    "chg": 68.79,
    "pct": 1.11,
    "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^STOXX50E)",
+   "src": "Yahoo Finance via yfinance (^STOXX50E) — last update failed",
    "ts": "2026-12-23T16:30:00Z",
    "h": [
     5894.46,
@@ -578,7 +578,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.07032
+    1.070435
    ]
   },
   "USDJPY": {
@@ -614,7 +614,7 @@
     161.69,
     161.61,
     161.81,
-    161.93
+    161.91
    ]
   },
   "GBPUSD": {
@@ -626,7 +626,7 @@
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.2796,
-   "lo": 1.2787,
+   "lo": 1.2783,
    "hi": 1.2805,
    "h": [
     1.311303,
@@ -650,20 +650,20 @@
     1.27781,
     1.279771,
     1.275022,
-    1.278854
+    1.279132
    ]
   },
   "DXY": {
-   "p": 106.15,
+   "p": 106.151,
    "prev": 106.06,
-   "chg": 0.09,
-   "pct": 0.08,
+   "chg": 0.091,
+   "pct": 0.09,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-27T23:15:00Z",
+   "ts": "2026-12-27T23:45:00Z",
    "open": 106.151,
    "lo": 106.14,
-   "hi": 106.161,
+   "hi": 106.18,
    "h": [
     104.01,
     104.39,
@@ -689,17 +689,17 @@
    ]
   },
   "XAU": {
-   "p": 3650.8,
+   "p": 3638.3,
    "prev": 3646.7,
-   "chg": 4.1001,
-   "pct": 0.11,
+   "chg": -8.3999,
+   "pct": -0.23,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-27T23:15:00Z",
+   "ts": "2026-12-27T23:45:00Z",
    "open": 3659.7,
-   "lo": 3648.6001,
+   "lo": 3637.2,
    "hi": 3659.8999,
-   "vol": 542,
+   "vol": 1867,
    "h": [
     3639.6,
     3665.8,
@@ -721,21 +721,21 @@
     3607.3,
     3618.6,
     3646.7,
-    3650.8
+    3638.3
    ]
   },
   "CL": {
-   "p": 80.6,
+   "p": 80.44,
    "prev": 80.93,
-   "chg": -0.33,
-   "pct": -0.41,
+   "chg": -0.49,
+   "pct": -0.61,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-27T23:15:00Z",
+   "ts": "2026-12-27T23:45:00Z",
    "open": 80.93,
-   "lo": 80.58,
+   "lo": 80.15,
    "hi": 80.93,
-   "vol": 698,
+   "vol": 1818,
    "h": [
     83.08,
     82.4,
@@ -757,21 +757,21 @@
     84.34,
     81.29,
     80.93,
-    80.6
+    80.44
    ]
   },
   "BRENT": {
-   "p": 87.84,
+   "p": 87.64,
    "prev": 90.8,
-   "chg": -2.96,
-   "pct": -3.26,
+   "chg": -3.16,
+   "pct": -3.48,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-27T23:15:00Z",
+   "ts": "2026-12-27T23:45:00Z",
    "open": 88.4,
-   "lo": 87.84,
+   "lo": 87.33,
    "hi": 88.6,
-   "vol": 130,
+   "vol": 448,
    "h": [
     95.44,
     95.66,
@@ -793,21 +793,21 @@
     93.9,
     90.65,
     90.8,
-    87.84
+    87.64
    ]
   },
   "BTC": {
-   "p": 49113.5391,
+   "p": 49087.8086,
    "prev": 49297.6445,
-   "chg": -184.1055,
-   "pct": -0.37,
+   "chg": -209.8359,
+   "pct": -0.43,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T23:15:07.871593Z",
+   "ts": "2026-12-27T23:46:31.555916Z",
    "open": 49297.4648,
-   "lo": 49126.2188,
+   "lo": 48962.8281,
    "hi": 50261.9883,
-   "vol": 15132408832,
+   "vol": 16083730432,
    "h": [
     46408.95,
     47403.43,
@@ -830,7 +830,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49113.54
+    49087.81
    ]
   }
  },
@@ -2206,6 +2206,14 @@
  ],
  "news": [
   {
+   "h": "Trump says China export controls bill will become law without his signature",
+   "w": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-27T23:35:47Z",
+   "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
+  },
+  {
    "h": "Trump says he will let export-control bill become law without his signature",
    "w": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
    "syms": [],
@@ -2262,14 +2270,6 @@
    "url": "https://fr.investing.com/news/stock-market-news/google-deploie-des-protections-pour-gemini-face-aux-craintes-sur-le-chiffrement-3746301"
   },
   {
-   "h": "Trump says China export controls bill will become law without his signature",
-   "w": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-27T22:18:51Z",
-   "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
-  },
-  {
    "h": "Trump refuse de signer la loi sur les puces chinoises mais la laissera entrer en vigueur",
    "w": "",
    "syms": [],
@@ -2324,6 +2324,32 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-27T18:00:05Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html"
+  },
+  {
+   "h": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:46:31.555916Z",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027"
+  },
+  {
+   "h": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+   "w": "",
+   "syms": [
+    "NVDA"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:46:31.555916Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+  },
+  {
+   "h": "Young Chinese turn back to handwritten notebooks in age of AI",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:46:31.555916Z",
+   "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
   },
   {
    "h": "Planning for united Ireland to be stepped up, says deputy Irish PM",
@@ -2484,30 +2510,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-27T15:37:27Z",
    "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
-  },
-  {
-   "h": "US popularity among Japanese falls to record low amid Iran war",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:37:00.737661Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war"
-  },
-  {
-   "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:37:00.737661Z",
-   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment"
-  },
-  {
-   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:37:00.737661Z",
-   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
   },
   {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -2800,14 +2802,6 @@
    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
   },
   {
-   "h": "Business is booming in the year-round Christmas town",
-   "w": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-24T22:35:24Z",
-   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
-  },
-  {
    "h": "Demand for cash jumps in Canada after cyber-attack warning",
    "w": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "syms": [],
@@ -2856,6 +2850,14 @@
    "src": "BBC — Business",
    "ts": "2026-12-24T13:34:28Z",
    "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "w": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-24T13:15:01Z",
+   "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
   },
   {
    "h": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
