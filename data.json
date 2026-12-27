@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:10:20.583882Z",
+ "generated_at": "2026-12-27T22:43:23.274646Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -444,7 +444,7 @@
    "chg": 365.6895,
    "pct": 1.41,
    "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^GDAXI) — last update failed",
+   "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-23T16:30:00Z",
    "open": 26165.75,
    "lo": 26116.0098,
@@ -555,7 +555,7 @@
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.0696,
    "lo": 1.0692,
-   "hi": 1.0696,
+   "hi": 1.07,
    "h": [
     1.097008,
     1.097213,
@@ -578,7 +578,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.069519
+    1.069633
    ]
   },
   "USDJPY": {
@@ -590,8 +590,8 @@
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-25T08:30:00Z",
    "open": 161.843,
-   "lo": 161.827,
-   "hi": 161.863,
+   "lo": 161.814,
+   "hi": 161.867,
    "h": [
     159.21,
     159.28,
@@ -614,7 +614,7 @@
     161.69,
     161.61,
     161.81,
-    161.84
+    161.86
    ]
   },
   "GBPUSD": {
@@ -627,7 +627,7 @@
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.2796,
    "lo": 1.2793,
-   "hi": 1.2797,
+   "hi": 1.2805,
    "h": [
     1.311303,
     1.310736,
@@ -650,7 +650,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.279296
+    1.280442
    ]
   },
   "DXY": {
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49758.5195,
+   "p": 49435.6719,
    "prev": 49297.6445,
-   "chg": 460.875,
-   "pct": 0.93,
+   "chg": 138.0273,
+   "pct": 0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T22:10:20.583882Z",
+   "ts": "2026-12-27T22:43:23.274646Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50261.9883,
-   "vol": 14522182656,
+   "vol": 15032948736,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49758.52
+    49435.67
    ]
   }
  },
@@ -927,9 +927,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2601,
+   "fpe": 19.2221,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2758,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -970,9 +970,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.2956,
+   "pe": 15.3116,
    "fpe": 18.9385,
-   "eps": 19.15,
+   "eps": 19.13,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1097,9 +1097,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 46.6106,
-   "eps": 0.23,
-   "feps": 3.3286,
+   "fpe": 56.576,
+   "eps": 0.24,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1123,7 +1123,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 674.5652
+   "pe_ns": 646.4583
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1176,9 +1176,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.724,
+   "fpe": 20.7236,
    "eps": 29.31,
-   "feps": 35.5574,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1219,9 +1219,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 182.159,
-   "eps": 0.91,
-   "feps": 2.1603,
+   "fpe": 181.7653,
+   "eps": 0.9,
+   "feps": 2.165,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1249,7 +1249,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 432.4395
+   "pe_ns": 437.2444
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1505,10 +1505,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 45.1848,
-   "fpe": 38.6302,
-   "eps": 2.76,
-   "feps": 3.2283,
+   "pe": 47.5992,
+   "fpe": 38.644,
+   "eps": 2.62,
+   "feps": 3.2271,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1540,7 +1540,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.965
+   "trailDiv": 0.978
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1591,9 +1591,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2533,
+   "fpe": 27.2723,
    "eps": 4.68,
-   "feps": 17.6529,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1630,10 +1630,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 35.9365,
-   "fpe": 26.0871,
-   "eps": 12.45,
-   "feps": 17.1506,
+   "pe": 36.3157,
+   "fpe": 26.1146,
+   "eps": 12.32,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1763,9 +1763,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3018,
+   "fpe": 22.3195,
    "eps": 34.98,
-   "feps": 57.0268,
+   "feps": 56.9816,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1806,9 +1806,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5626,
+   "fpe": 29.5684,
    "eps": 19.11,
-   "feps": 23.1877,
+   "feps": 23.1832,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1849,10 +1849,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.714,
-   "fpe": 18.0244,
-   "eps": 5.77,
-   "feps": 16.2347,
+   "pe": 50.2783,
+   "fpe": 18.0367,
+   "eps": 5.82,
+   "feps": 16.2236,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1891,9 +1891,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.0994,
+   "pe": 15.3987,
    "fpe": 12.9042,
-   "eps": 13.89,
+   "eps": 13.62,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1935,9 +1935,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 47.984,
+   "pe": 46.9978,
    "fpe": 41.9645,
-   "eps": 21.92,
+   "eps": 22.38,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1970,7 +1970,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 4.24
+   "trailDiv": 5.71
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1979,10 +1979,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 139.7047,
-   "fpe": 81.795,
-   "eps": 1.49,
-   "feps": 2.5449,
+   "pe": 136.9474,
+   "fpe": 81.1176,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2149,8 +2149,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.6709,
+   "shares": 572600000,
+   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2202,20 +2207,68 @@
  ],
  "news": [
   {
-   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "h": "Trump says he will let export-control bill become law without his signature",
+   "w": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T21:54:00Z",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+   "src": "CNBC — Markets",
+   "ts": "2026-12-27T22:40:57Z",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
   },
   {
    "h": "US builds up military presence near Cuba as speculation of strike mounts",
    "w": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
    "syms": [],
    "src": "Financial Times — World",
-   "ts": "2026-12-27T20:13:52Z",
+   "ts": "2026-12-27T22:38:57Z",
    "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "w": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-27T22:34:25Z",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "2 big things we're watching in the stock market in the week ahead",
+   "w": "The Federal Reserve's December meeting minutes are the main event.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-27T22:30:10Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+  },
+  {
+   "h": "Google déploie des protections pour Gemini face aux craintes sur le chiffrement",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T22:30:09Z",
+   "url": "https://fr.investing.com/news/stock-market-news/google-deploie-des-protections-pour-gemini-face-aux-craintes-sur-le-chiffrement-3746301"
+  },
+  {
+   "h": "Trump says China export controls bill will become law without his signature",
+   "w": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-27T22:18:51Z",
+   "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Trump refuse de signer la loi sur les puces chinoises mais la laissera entrer en vigueur",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T22:16:04Z",
+   "url": "https://fr.investing.com/news/stock-market-news/trump-refuse-de-signer-le-projet-de-loi-sur-les-puces-chinoises-3746299"
+  },
+  {
+   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T21:54:00Z",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
   },
   {
    "h": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -2304,6 +2357,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-27T16:45:00Z",
    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Japan automakers double lineup of foreign-built cars sold at home",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:43:23.274646Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home"
+  },
+  {
+   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:43:23.274646Z",
+   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
+  },
+  {
+   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:43:23.274646Z",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
   },
   {
    "h": "Piper Sandler anticipe un rebond surprise du marché immobilier en 2027",
@@ -2436,48 +2513,6 @@
    "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
   },
   {
-   "h": "A year since truce, Thai cluster bombs still threaten Cambodia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T14:28:06.774783Z",
-   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia"
-  },
-  {
-   "h": "Japan's SMFG set to acquire India's Yes Bank",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T14:28:06.774783Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
-  },
-  {
-   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T14:28:06.774783Z",
-   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
-  },
-  {
-   "h": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-   "w": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-   "syms": [
-    "SPX"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-27T14:17:41Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
-  },
-  {
-   "h": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-   "w": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-27T14:15:01Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html"
-  },
-  {
    "h": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "w": "“If they can afford a $1,000 dog, they don’t need my help.”",
    "syms": [],
@@ -2602,14 +2637,6 @@
    "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
   },
   {
-   "h": "Israël élimine un commandant militaire du Hezbollah près de Beyrouth",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T05:29:05Z",
-   "url": "https://fr.investing.com/news/stock-market-news/israel-elimine-un-commandant-militaire-du-hezbollah-pres-de-beyrouth-93CH-3746280"
-  },
-  {
    "h": "La rapide montée en puissance de l’industrie du ski chinoise inquiète les acteurs européens du secteur",
    "w": "Canons à neige, télésièges et skis… En dix ans, la Chine est devenue une industrie exportatrice capable de fournir des équipements à des prix défiant toute concurrence.",
    "syms": [],
@@ -2642,24 +2669,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-27T05:00:20Z",
    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
-  },
-  {
-   "h": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-   "w": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-27T05:00:20Z",
-   "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Des comptes de paiement chinois visés par des cyberattaques assistées par IA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T04:20:41Z",
-   "url": "https://fr.investing.com/news/economy-news/des-comptes-de-paiement-chinois-vises-par-des-cyberattaques-assistees-par-ia-3746279"
   },
   {
    "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -2858,14 +2867,6 @@
    "src": "ECB — press releases",
    "ts": "2026-12-24T07:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
-  },
-  {
-   "h": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "w": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-24T03:20:17Z",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
