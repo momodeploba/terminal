@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:21:00.674430Z",
+ "generated_at": "2026-12-27T09:08:59.544358Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -114,8 +114,8 @@
    "prev": 27865.0391,
    "chg": 138.4707,
    "pct": 0.5,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 27945.75,
    "lo": 27938.3398,
@@ -797,8 +797,8 @@
    "prev": 49297.6445,
    "chg": 327.9844,
    "pct": 0.67,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (BTC-USD)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (BTC-USD) — last update failed",
    "ts": "2026-12-27T08:21:00.674430Z",
    "open": 49297.4648,
    "lo": 49126.2188,
@@ -1131,9 +1131,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6318621458432,
-   "pe": 14.043,
-   "fpe": 15.6407,
+   "mcap": 6308945199104,
+   "pe": 14.0215,
+   "fpe": 15.6168,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1141,7 +1141,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.207,
+   "divYield": 5.215,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -2202,6 +2202,14 @@
  ],
  "news": [
   {
+   "h": "UBS dévoile ses 13 valeurs biotechs small et mid-cap favorites pour 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T08:04:11Z",
+   "url": "https://fr.investing.com/news/stock-market-news/ubs-devoile-ses-13-valeurs-biotechs-small-et-midcap-favorites-pour-2027-3746284"
+  },
+  {
    "h": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
    "w": "",
    "syms": [],
@@ -2370,6 +2378,30 @@
    "url": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275"
   },
   {
+   "h": "Young Chinese turn back to handwritten notebooks in age of AI",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T03:08:59.544358Z",
+   "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
+  },
+  {
+   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T03:08:59.544358Z",
+   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
+  },
+  {
+   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T03:08:59.544358Z",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
+  },
+  {
    "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
    "w": "",
    "syms": [],
@@ -2442,38 +2474,12 @@
    "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
   },
   {
-   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T00:39:22.734268Z",
-   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
-  },
-  {
    "h": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
    "ts": "2026-12-27T00:25:33Z",
    "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
-  },
-  {
-   "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T23:56:40.037806Z",
-   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment"
-  },
-  {
-   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T23:56:40.037806Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
   },
   {
    "h": "Coinbase victime d’un piratage le jour de Noël via une faille de dépôt",
@@ -2594,14 +2600,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-26T18:00:00Z",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Des pétroliers russes de GNL se précipitent vers les ports de l’UE avant l’interdiction du 1er janvier",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-26T16:04:27Z",
-   "url": "https://fr.investing.com/news/commodities-news/des-petroliers-russes-de-gnl-se-precipitent-vers-les-ports-de-lue-avant-linterdiction-du-1er-janvier-3746264"
   },
   {
    "h": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
