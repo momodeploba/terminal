@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:43:23.274646Z",
+ "generated_at": "2026-12-27T23:15:07.871593Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -114,8 +114,8 @@
    "prev": 27865.0391,
    "chg": 138.4707,
    "pct": 0.5,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^NDX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 27945.75,
    "lo": 27938.3398,
@@ -555,7 +555,7 @@
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.0696,
    "lo": 1.0692,
-   "hi": 1.07,
+   "hi": 1.0704,
    "h": [
     1.097008,
     1.097213,
@@ -578,7 +578,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.069633
+    1.07032
    ]
   },
   "USDJPY": {
@@ -590,8 +590,8 @@
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-25T08:30:00Z",
    "open": 161.843,
-   "lo": 161.814,
-   "hi": 161.867,
+   "lo": 161.797,
+   "hi": 161.974,
    "h": [
     159.21,
     159.28,
@@ -614,7 +614,7 @@
     161.69,
     161.61,
     161.81,
-    161.86
+    161.93
    ]
   },
   "GBPUSD": {
@@ -626,7 +626,7 @@
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.2796,
-   "lo": 1.2793,
+   "lo": 1.2787,
    "hi": 1.2805,
    "h": [
     1.311303,
@@ -650,20 +650,20 @@
     1.27781,
     1.279771,
     1.275022,
-    1.280442
+    1.278854
    ]
   },
   "DXY": {
-   "p": 106.064,
-   "prev": 106.37,
-   "chg": -0.306,
-   "pct": -0.29,
-   "st": "EOD",
+   "p": 106.15,
+   "prev": 106.06,
+   "chg": 0.09,
+   "pct": 0.08,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-24T18:00:00Z",
-   "open": 106.33,
-   "lo": 105.97,
-   "hi": 106.36,
+   "ts": "2026-12-27T23:15:00Z",
+   "open": 106.151,
+   "lo": 106.14,
+   "hi": 106.161,
    "h": [
     104.01,
     104.39,
@@ -684,21 +684,22 @@
     106.16,
     106.11,
     106.37,
-    106.06
+    106.06,
+    106.15
    ]
   },
   "XAU": {
-   "p": 3644.8,
-   "prev": 3618.6001,
-   "chg": 26.2,
-   "pct": 0.72,
-   "st": "EOD",
+   "p": 3650.8,
+   "prev": 3646.7,
+   "chg": 4.1001,
+   "pct": 0.11,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-24T18:00:00Z",
-   "open": 3641.6001,
-   "lo": 3621.3999,
-   "hi": 3677.6001,
-   "vol": 61849,
+   "ts": "2026-12-27T23:15:00Z",
+   "open": 3659.7,
+   "lo": 3648.6001,
+   "hi": 3659.8999,
+   "vol": 542,
    "h": [
     3639.6,
     3665.8,
@@ -719,21 +720,22 @@
     3635.9,
     3607.3,
     3618.6,
-    3651.5
+    3646.7,
+    3650.8
    ]
   },
   "CL": {
-   "p": 80.53,
-   "prev": 81.29,
-   "chg": -0.76,
-   "pct": -0.93,
-   "st": "EOD",
+   "p": 80.6,
+   "prev": 80.93,
+   "chg": -0.33,
+   "pct": -0.41,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-24T18:00:00Z",
-   "open": 81.18,
-   "lo": 80.24,
-   "hi": 81.43,
-   "vol": 81784,
+   "ts": "2026-12-27T23:15:00Z",
+   "open": 80.93,
+   "lo": 80.58,
+   "hi": 80.93,
+   "vol": 698,
    "h": [
     83.08,
     82.4,
@@ -754,21 +756,22 @@
     81.94,
     84.34,
     81.29,
-    80.63
+    80.93,
+    80.6
    ]
   },
   "BRENT": {
-   "p": 87.73,
-   "prev": 90.65,
-   "chg": -2.92,
-   "pct": -3.22,
-   "st": "EOD",
+   "p": 87.84,
+   "prev": 90.8,
+   "chg": -2.96,
+   "pct": -3.26,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-24T18:00:00Z",
-   "open": 88.24,
-   "lo": 87.41,
-   "hi": 88.51,
-   "vol": 18922,
+   "ts": "2026-12-27T23:15:00Z",
+   "open": 88.4,
+   "lo": 87.84,
+   "hi": 88.6,
+   "vol": 130,
    "h": [
     95.44,
     95.66,
@@ -789,21 +792,22 @@
     90.61,
     93.9,
     90.65,
-    87.94
+    90.8,
+    87.84
    ]
   },
   "BTC": {
-   "p": 49435.6719,
+   "p": 49113.5391,
    "prev": 49297.6445,
-   "chg": 138.0273,
-   "pct": 0.28,
+   "chg": -184.1055,
+   "pct": -0.37,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T22:43:23.274646Z",
+   "ts": "2026-12-27T23:15:07.871593Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50261.9883,
-   "vol": 15032948736,
+   "vol": 15132408832,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +830,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49435.67
+    49113.54
    ]
   }
  },
@@ -927,9 +931,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2221,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2758,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -970,9 +974,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
+   "pe": 15.2956,
    "fpe": 18.9385,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1097,9 +1101,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1123,7 +1127,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1176,9 +1180,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1219,9 +1223,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1249,7 +1253,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1505,10 +1509,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.5992,
-   "fpe": 38.644,
-   "eps": 2.62,
-   "feps": 3.2271,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1540,7 +1544,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1591,9 +1595,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.2533,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6529,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1630,10 +1634,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1763,9 +1767,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3195,
+   "fpe": 22.3018,
    "eps": 34.98,
-   "feps": 56.9816,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1806,9 +1810,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1849,10 +1853,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1891,9 +1895,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1935,9 +1939,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1970,7 +1974,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1979,10 +1983,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2149,13 +2153,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2211,8 +2210,32 @@
    "w": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-27T22:40:57Z",
+   "ts": "2026-12-27T22:58:31Z",
    "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+  },
+  {
+   "h": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "w": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "syms": [],
+   "src": "BBC — Business",
+   "ts": "2026-12-27T22:57:46Z",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "w": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T22:56:00Z",
+   "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+   "w": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-27T22:45:36Z",
+   "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
   },
   {
    "h": "US builds up military presence near Cuba as speculation of strike mounts",
@@ -2221,14 +2244,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-27T22:38:57Z",
    "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "w": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "syms": [],
-   "src": "BBC — Business",
-   "ts": "2026-12-27T22:34:25Z",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "h": "2 big things we're watching in the stock market in the week ahead",
@@ -2325,6 +2340,30 @@
    "src": "Investing.com France",
    "ts": "2026-12-27T17:34:52Z",
    "url": "https://fr.investing.com/news/stock-market-news/bofa-identifie-5-opportunites-de-marche-face-aux-mutations-demographiques-americaines-3746295"
+  },
+  {
+   "h": "A year since truce, Thai cluster bombs still threaten Cambodia",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:15:07.871593Z",
+   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia"
+  },
+  {
+   "h": "Japan's SMFG set to acquire India's Yes Bank",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:15:07.871593Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
+  },
+  {
+   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T17:15:07.871593Z",
+   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
   },
   {
    "h": "Kremlin’s war against Ukraine spills across borders",
@@ -2487,32 +2526,6 @@
    "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
   },
   {
-   "h": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:01:51.452150Z",
-   "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027"
-  },
-  {
-   "h": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:01:51.452150Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
-  },
-  {
-   "h": "Young Chinese turn back to handwritten notebooks in age of AI",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T15:01:51.452150Z",
-   "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
-  },
-  {
    "h": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "w": "“If they can afford a $1,000 dog, they don’t need my help.”",
    "syms": [],
@@ -2545,14 +2558,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-27T13:27:13Z",
    "url": "https://fr.investing.com/news/economy-news/les-10-questions-de-goldman-pour-2026--previsions-vs-realite-3746290"
-  },
-  {
-   "h": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "w": "“Her employer does not offer any retirement plan.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T13:15:00Z",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
   },
   {
    "h": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
@@ -2669,14 +2674,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-27T05:00:20Z",
    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
-  },
-  {
-   "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-26T21:04:40Z",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
   },
   {
    "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
