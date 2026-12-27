@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:37:00.737661Z",
+ "generated_at": "2026-12-27T22:10:20.583882Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -444,7 +444,7 @@
    "chg": 365.6895,
    "pct": 1.41,
    "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^GDAXI)",
+   "src": "Yahoo Finance via yfinance (^GDAXI) — last update failed",
    "ts": "2026-12-23T16:30:00Z",
    "open": 26165.75,
    "lo": 26116.0098,
@@ -554,7 +554,7 @@
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.0696,
-   "lo": 1.0696,
+   "lo": 1.0692,
    "hi": 1.0696,
    "h": [
     1.097008,
@@ -578,7 +578,7 @@
     1.070664,
     1.070297,
     1.067464,
-    1.069633
+    1.069519
    ]
   },
   "USDJPY": {
@@ -589,11 +589,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-25T08:30:00Z",
-   "open": 161.934,
-   "lo": 161.717,
-   "hi": 161.985,
+   "open": 161.843,
+   "lo": 161.827,
+   "hi": 161.863,
    "h": [
-    159.26,
     159.21,
     159.28,
     159.56,
@@ -614,7 +613,8 @@
     161.69,
     161.69,
     161.61,
-    161.81
+    161.81,
+    161.84
    ]
   },
   "GBPUSD": {
@@ -626,8 +626,8 @@
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-25T22:30:00Z",
    "open": 1.2796,
-   "lo": 1.2796,
-   "hi": 1.2796,
+   "lo": 1.2793,
+   "hi": 1.2797,
    "h": [
     1.311303,
     1.310736,
@@ -650,7 +650,7 @@
     1.27781,
     1.279771,
     1.275022,
-    1.27964
+    1.279296
    ]
   },
   "DXY": {
@@ -658,8 +658,8 @@
    "prev": 106.37,
    "chg": -0.306,
    "pct": -0.29,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (DX-Y.NYB) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 106.33,
    "lo": 105.97,
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49570.3711,
+   "p": 49758.5195,
    "prev": 49297.6445,
-   "chg": 272.7266,
-   "pct": 0.55,
+   "chg": 460.875,
+   "pct": 0.93,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T21:37:00.737661Z",
+   "ts": "2026-12-27T22:10:20.583882Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50261.9883,
-   "vol": 14670465024,
+   "vol": 14522182656,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49570.37
+    49758.52
    ]
   }
  },
@@ -927,9 +927,9 @@
    "ccy": "USD",
    "mcap": 3465285206016,
    "pe": 24.3544,
-   "fpe": 19.2221,
+   "fpe": 19.2601,
    "eps": 19.16,
-   "feps": 24.2758,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -970,9 +970,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3601035427840,
-   "pe": 15.3116,
+   "pe": 15.2956,
    "fpe": 18.9385,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1097,9 +1097,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2107102068736,
-   "fpe": 56.576,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 46.6106,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1123,7 +1123,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 646.4583
+   "pe_ns": 674.5652
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1176,9 +1176,9 @@
    "ccy": "USD",
    "mcap": 1883668611072,
    "pe": 25.1412,
-   "fpe": 20.7236,
+   "fpe": 20.724,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1219,9 +1219,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1555489226752,
-   "fpe": 181.7653,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 182.159,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1249,7 +1249,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 437.2444
+   "pe_ns": 432.4395
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1505,10 +1505,10 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 987512373248,
-   "pe": 47.5992,
-   "fpe": 38.644,
-   "eps": 2.62,
-   "feps": 3.2271,
+   "pe": 45.1848,
+   "fpe": 38.6302,
+   "eps": 2.76,
+   "feps": 3.2283,
    "revTTM": 745178988544,
    "netIncome": 20878000128,
    "shares": 7918469898,
@@ -1540,7 +1540,7 @@
    "exDiv": 1796947200,
    "divDate": 1799020800,
    "lastDiv": 0.248,
-   "trailDiv": 0.978
+   "trailDiv": 0.965
   },
   "JPM": {
    "name": "JPMorgan Chase & Co.",
@@ -1591,9 +1591,9 @@
    "ccy": "USD",
    "mcap": 796252045312,
    "pe": 102.7991,
-   "fpe": 27.2723,
+   "fpe": 27.2533,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6529,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1630,10 +1630,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 834106097664,
-   "pe": 36.3157,
-   "fpe": 26.1146,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 35.9365,
+   "fpe": 26.0871,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1763,9 +1763,9 @@
    "ccy": "EUR",
    "mcap": 490174283776,
    "pe": 36.3579,
-   "fpe": 22.3195,
+   "fpe": 22.3018,
    "eps": 34.98,
-   "feps": 56.9816,
+   "feps": 57.0268,
    "revTTM": 39473500160,
    "netIncome": 13474299904,
    "shares": 385417742,
@@ -1806,9 +1806,9 @@
    "ccy": "USD",
    "mcap": 597182513152,
    "pe": 35.8707,
-   "fpe": 29.5684,
+   "fpe": 29.5626,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1849,10 +1849,10 @@
    "industry": "Drug Manufacturers - General",
    "ccy": "USD",
    "mcap": 517239865344,
-   "pe": 50.2783,
-   "fpe": 18.0367,
-   "eps": 5.82,
-   "feps": 16.2236,
+   "pe": 50.714,
+   "fpe": 18.0244,
+   "eps": 5.77,
+   "feps": 16.2347,
    "revTTM": 66013999104,
    "netIncome": 10302999552,
    "shares": 1767616306,
@@ -1891,9 +1891,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 409236406272,
-   "pe": 15.3987,
+   "pe": 15.0994,
    "fpe": 12.9042,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1935,9 +1935,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466765152256,
-   "pe": 46.9978,
+   "pe": 47.984,
    "fpe": 41.9645,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1970,7 +1970,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1979,10 +1979,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 501561032704,
-   "pe": 136.9474,
-   "fpe": 81.1176,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 139.7047,
+   "fpe": 81.795,
+   "eps": 1.49,
+   "feps": 2.5449,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2149,13 +2149,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 121.6709,
-   "shares": 572600000,
-   "divYield": 2.6,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2206,6 +2201,14 @@
   }
  ],
  "news": [
+  {
+   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T21:54:00Z",
+   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
+  },
   {
    "h": "US builds up military presence near Cuba as speculation of strike mounts",
    "w": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
@@ -2327,6 +2330,30 @@
    "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
   },
   {
+   "h": "Japan must have immigration debate, not close its doors",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:10:20.583882Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors"
+  },
+  {
+   "h": "Footloose in north Bali: Taking the less-traveled path",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:10:20.583882Z",
+   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
+  },
+  {
+   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T16:10:20.583882Z",
+   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
+  },
+  {
    "h": "Historic Paris BHV department store closes after 170 years",
    "w": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
    "syms": [],
@@ -2433,14 +2460,6 @@
    "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
   },
   {
-   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T14:28:06.774783Z",
-   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
-  },
-  {
    "h": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
    "w": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
    "syms": [
@@ -2477,22 +2496,6 @@
    "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
   },
   {
-   "h": "Japan automakers double lineup of foreign-built cars sold at home",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:58:08.340488Z",
-   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home"
-  },
-  {
-   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:58:08.340488Z",
-   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
-  },
-  {
    "h": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "w": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "syms": [],
@@ -2515,17 +2518,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-27T13:15:00Z",
    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-   "w": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-   "syms": [
-    "BRENT",
-    "XAU"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T13:15:00Z",
-   "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories"
   },
   {
    "h": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
