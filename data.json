@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:37:17.424775Z",
+ "generated_at": "2026-12-27T08:21:00.674430Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -114,8 +114,8 @@
    "prev": 27865.0391,
    "chg": 138.4707,
    "pct": 0.5,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^NDX)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
    "ts": "2026-12-24T18:00:00Z",
    "open": 27945.75,
    "lo": 27938.3398,
@@ -186,8 +186,8 @@
    "prev": 2688.78,
    "chg": 12.6199,
    "pct": 0.47,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^RUT) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 2694.6499,
    "lo": 2693.3899,
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49533.6719,
+   "p": 49625.6289,
    "prev": 49297.6445,
-   "chg": 236.0273,
-   "pct": 0.48,
+   "chg": 327.9844,
+   "pct": 0.67,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T07:37:17.424775Z",
+   "ts": "2026-12-27T08:21:00.674430Z",
    "open": 49297.4648,
    "lo": 49126.2188,
-   "hi": 49584.4219,
-   "vol": 11776692224,
+   "hi": 49651.2031,
+   "vol": 11830421504,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49533.67
+    49625.63
    ]
   }
  },
@@ -1131,9 +1131,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6313783328768,
-   "pe": 14.0323,
-   "fpe": 15.6287,
+   "mcap": 6318621458432,
+   "pe": 14.043,
+   "fpe": 15.6407,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1141,7 +1141,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.211,
+   "divYield": 5.207,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -2370,6 +2370,30 @@
    "url": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275"
   },
   {
+   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T02:21:00.674430Z",
+   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
+  },
+  {
+   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T02:21:00.674430Z",
+   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
+  },
+  {
+   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T02:21:00.674430Z",
+   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
+  },
+  {
    "h": "Japan automakers double lineup of foreign-built cars sold at home",
    "w": "",
    "syms": [],
@@ -2450,30 +2474,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-26T23:56:40.037806Z",
    "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
-  },
-  {
-   "h": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T23:56:40.037806Z",
-   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction"
-  },
-  {
-   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T23:14:57.804758Z",
-   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
-  },
-  {
-   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-26T23:14:57.804758Z",
-   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
   },
   {
    "h": "Coinbase victime d’un piratage le jour de Noël via une faille de dépôt",
