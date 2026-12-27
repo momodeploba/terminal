@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:58:08.340488Z",
+ "generated_at": "2026-12-27T20:28:06.774783Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -258,8 +258,8 @@
    "prev": 60615.3906,
    "chg": -370.3516,
    "pct": -0.61,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^N225) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-25T06:30:00Z",
    "open": 60493.3594,
    "lo": 60153.6211,
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 50188.6406,
+   "p": 50158.2617,
    "prev": 49297.6445,
-   "chg": 890.9961,
-   "pct": 1.81,
+   "chg": 860.6172,
+   "pct": 1.75,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T19:58:08.340488Z",
+   "ts": "2026-12-27T20:28:06.774783Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50240.7773,
-   "vol": 14130549760,
+   "vol": 13846601728,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    50188.64
+    50162.52
    ]
   }
  },
@@ -2202,6 +2202,14 @@
  ],
  "news": [
   {
+   "h": "US builds up military presence near Cuba as speculation of strike mounts",
+   "w": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-27T20:13:52Z",
+   "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
+  },
+  {
    "h": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "w": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "syms": [],
@@ -2210,20 +2218,20 @@
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
   },
   {
+   "h": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+   "w": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-27T19:00:00Z",
+   "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1"
+  },
+  {
    "h": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
    "w": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-27T18:29:00Z",
    "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
-  },
-  {
-   "h": "US builds up military presence near Cuba as speculation of strike mounts",
-   "w": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-27T18:13:58Z",
-   "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
   },
   {
    "h": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
@@ -2346,6 +2354,38 @@
    "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories"
   },
   {
+   "h": "A year since truce, Thai cluster bombs still threaten Cambodia",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T14:28:06.774783Z",
+   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia"
+  },
+  {
+   "h": "Japan's SMFG set to acquire India's Yes Bank",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T14:28:06.774783Z",
+   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
+  },
+  {
+   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T14:28:06.774783Z",
+   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
+  },
+  {
+   "h": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T14:28:06.774783Z",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
+  },
+  {
    "h": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
    "w": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
    "syms": [
@@ -2438,14 +2478,6 @@
    "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
   },
   {
-   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T13:23:38.558407Z",
-   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
-  },
-  {
    "h": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "w": "“Her employer does not offer any retirement plan.”",
    "syms": [],
@@ -2495,34 +2527,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-27T12:45:28.950345Z",
    "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
-  },
-  {
-   "h": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T12:45:28.950345Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond"
-  },
-  {
-   "h": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-   "w": "",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T12:06:02.139024Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
-  },
-  {
-   "h": "Young Chinese turn back to handwritten notebooks in age of AI",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T12:06:02.139024Z",
-   "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
   },
   {
    "h": "La Juste Valeur d’InvestingPro sur EPC a généré un rendement de 61% en 7 mois",
@@ -2649,14 +2653,6 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-27T05:00:20Z",
    "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
-   "w": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2026-12-27T05:00:20Z",
-   "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13"
   },
   {
    "h": "Des comptes de paiement chinois visés par des cyberattaques assistées par IA",
