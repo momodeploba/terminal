@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:16:12.754229Z",
+ "generated_at": "2026-12-27T05:57:46.836013Z",
  "eco": {
   "prints": [
    {
@@ -164,86 +164,21 @@
   "consensus": {
    "rows": [
     {
-     "ts": "2026-12-22T15:00:00Z",
+     "ts": "2026-12-30T19:00:00Z",
      "ctry": "US",
      "cur": "USD",
-     "ev": "CB Consumer Confidence",
-     "ev_en": "CB Consumer Confidence",
-     "imp": 2,
-     "cons": "101.6",
-     "prev": "103.3",
-     "act": null,
-     "cov": false,
-     "surp": null
-    },
-    {
-     "ts": "2026-12-23T13:30:00Z",
-     "ctry": "US",
-     "cur": "USD",
-     "ev": "Core PCE Price Index m/m",
-     "ev_en": "Core PCE Price Index m/m",
-     "imp": 3,
-     "cons": "0.2%",
-     "prev": "0.3%",
-     "act": "0.2%",
-     "cov": true,
-     "surp": 0.0
-    },
-    {
-     "ts": "2026-12-23T13:30:00Z",
-     "ctry": "US",
-     "cur": "USD",
-     "ev": "Final GDP q/q",
-     "ev_en": "Final GDP q/q",
-     "imp": 3,
-     "cons": "4.3%",
-     "prev": "4.3%",
-     "act": null,
-     "cov": true,
-     "surp": null
-    },
-    {
-     "ts": "2026-12-23T13:30:00Z",
-     "ctry": "US",
-     "cur": "USD",
-     "ev": "Final GDP Price Index q/q",
-     "ev_en": "Final GDP Price Index q/q",
-     "imp": 2,
-     "cons": "1.9%",
-     "prev": "1.9%",
-     "act": null,
-     "cov": false,
-     "surp": null
-    },
-    {
-     "ts": "2026-12-24T03:44:00Z",
-     "ctry": "Japan",
-     "cur": "JPY",
-     "ev": "BOJ Gov Ueda Speaks",
-     "ev_en": "BOJ Gov Ueda Speaks",
+     "ev": "FOMC Meeting Minutes",
+     "ev_en": "FOMC Meeting Minutes",
      "imp": 3,
      "cons": null,
      "prev": null,
      "act": null,
      "cov": false,
      "surp": null
-    },
-    {
-     "ts": "2026-12-24T23:30:00Z",
-     "ctry": "Japan",
-     "cur": "JPY",
-     "ev": "Tokyo Core CPI y/y",
-     "ev_en": "Tokyo Core CPI y/y",
-     "imp": 2,
-     "cons": "3.2%",
-     "prev": "2.9%",
-     "act": null,
-     "cov": false,
-     "surp": null
     }
    ],
    "feeds": {
-    "semaine en cours": "ok (json, 51 événements)",
+    "semaine en cours": "ok (json, 37 événements)",
     "semaine suivante": "indisponible (404 Client Error: Not Found for url: https://nfs.faireconomy)"
    },
    "src": "Consensus and prior: Forex Factory (unofficial compilation, personal use). Actual: Bureau of Labor Statistics (on release), FRED (BEA, Fed), ECB, Bank of England and SNB. Other releases (ISM, S&P Global PMI…) have no free source: marked \"not covered\"."
