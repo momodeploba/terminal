@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:25:56.319972Z",
+ "generated_at": "2026-12-27T17:00:53.781874Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -443,7 +443,7 @@
    "prev": 25939.9297,
    "chg": 365.6895,
    "pct": 1.41,
-   "st": "EOD",
+   "st": "STALE",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
    "ts": "2026-12-23T16:30:00Z",
    "open": 26165.75,
@@ -517,7 +517,7 @@
    "prev": 6173.0298,
    "chg": 68.79,
    "pct": 1.11,
-   "st": "EOD",
+   "st": "STALE",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-23T16:30:00Z",
    "h": [
@@ -692,8 +692,8 @@
    "prev": 3618.6001,
    "chg": 26.2,
    "pct": 0.72,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GC=F) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 3641.6001,
    "lo": 3621.3999,
@@ -793,17 +793,17 @@
    ]
   },
   "BTC": {
-   "p": 49886.5586,
+   "p": 49860.1602,
    "prev": 49297.6445,
-   "chg": 588.9141,
-   "pct": 1.19,
+   "chg": 562.5156,
+   "pct": 1.14,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T16:25:56.319972Z",
+   "ts": "2026-12-27T17:00:53.781874Z",
    "open": 49297.4648,
    "lo": 49126.2188,
    "hi": 50029.5078,
-   "vol": 13681400832,
+   "vol": 13711561728,
    "h": [
     46408.95,
     47403.43,
@@ -826,7 +826,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49886.56
+    49860.16
    ]
   }
  },
@@ -1159,7 +1159,7 @@
    "fcf": 343484628992,
    "w52lo": 23.29,
    "w52hi": 27.96,
-   "evEbitda": 7.453,
+   "evEbitda": 7.399,
    "earnTs": 1793707200,
    "earnStart": 1804845600,
    "earnEnd": 1804845600,
@@ -2207,6 +2207,30 @@
  ],
  "news": [
   {
+   "h": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "w": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T16:45:00Z",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Bank of America sélectionne ses meilleures valeurs de consommation de base américaines pour 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T16:26:26Z",
+   "url": "https://fr.investing.com/news/stock-market-news/bank-of-america-selectionne-ses-meilleures-valeurs-de-consommation-de-base-americaines-pour-2027-3746292"
+  },
+  {
+   "h": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "w": "“My career was in finance, so I am savvier than many about money.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-27T16:25:00Z",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
+  },
+  {
    "h": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
    "w": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
    "syms": [],
@@ -2344,6 +2368,30 @@
    "url": "https://fr.investing.com/news/investment-ideas/investingpro-avait-prevu-la-chute-de-47-de-kard-wall-street-conseillait-dacheter-93CH-3746285"
   },
   {
+   "h": "Japan automakers double lineup of foreign-built cars sold at home",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T11:00:53.781874Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home"
+  },
+  {
+   "h": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T11:00:53.781874Z",
+   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers"
+  },
+  {
+   "h": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T11:00:53.781874Z",
+   "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat"
+  },
+  {
    "h": "Hydropower crunch opens new faultline in US-Canada relations",
    "w": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
    "syms": [],
@@ -2450,30 +2498,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-27T09:17:54.227913Z",
    "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026"
-  },
-  {
-   "h": "Japan's SMFG set to acquire India's Yes Bank",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T08:50:21.898336Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
-  },
-  {
-   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T08:50:21.898336Z",
-   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
-  },
-  {
-   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T08:50:21.898336Z",
-   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
   },
   {
    "h": "UBS dévoile ses 13 valeurs biotechs small et mid-cap favorites pour 2027",
@@ -2618,14 +2642,6 @@
    "url": "https://fr.investing.com/news/stock-market-news/musk-annonce-que-spacex-offrira-deux-actions-aux-nouveaux-comptes-enfants-3746275"
   },
   {
-   "h": "SK Hynix lance la production en masse de ses puces HBM4E nouvelle génération",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T00:25:33Z",
-   "url": "https://fr.investing.com/news/stock-market-news/sk-hynix-lance-la-production-en-masse-de-ses-puces-hbm4e-nouvelle-generation-3746273"
-  },
-  {
    "h": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "w": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "syms": [],
@@ -2642,28 +2658,12 @@
    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
   },
   {
-   "h": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "w": "“I cannot get my head around spending.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T19:15:00Z",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
-  },
-  {
    "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
    "w": "La RATP avait prévenu, mercredi, que le trafic pourrait reprendre au plus tôt le 28 décembre sur cette portion qui compte sept gares actuellement non desservies en train, dans les Hauts-de-Seine et en Essonne.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-26T18:40:51Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/la-reprise-du-trafic-du-rer-b-interrompu-au-sud-de-paris-apres-un-incendie-repoussee-a-une-date-indeterminee_6825521_3234.html"
-  },
-  {
-   "h": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-   "w": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-26T18:38:00Z",
-   "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories"
   },
   {
    "h": "Boxing Day sales footfall down 11% year on year",
