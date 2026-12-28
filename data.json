@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:36:35.462000Z",
+ "generated_at": "2026-12-28T02:28:53.773900Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -42,8 +42,8 @@
    "prev": 28.56,
    "chg": -0.73,
    "pct": -2.56,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (ASTS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-24T18:00:00Z",
    "open": 28.52,
    "lo": 27.75,
@@ -254,15 +254,15 @@
    ]
   },
   "N225": {
-   "p": 60069.5586,
+   "p": 60017.9883,
    "prev": 60245.0391,
-   "chg": -175.4805,
-   "pct": -0.29,
+   "chg": -227.0508,
+   "pct": -0.38,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:15:00Z",
    "open": 60102.0117,
-   "lo": 59963.6289,
+   "lo": 59833.4609,
    "hi": 60344.8281,
    "h": [
     60070.75,
@@ -285,21 +285,20 @@
     60196.63,
     60615.39,
     60245.04,
-    60075.41
+    60017.99
    ]
   },
   "HSI": {
-   "p": 22697.4102,
-   "prev": 22593.4902,
-   "chg": 103.9199,
-   "pct": 0.46,
-   "st": "EOD",
+   "p": 22514.8105,
+   "prev": 22697.4102,
+   "chg": -182.5996,
+   "pct": -0.8,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^HSI)",
-   "ts": "2026-12-24T04:15:00Z",
-   "open": 22512.2891,
-   "lo": 22512.2891,
-   "hi": 22697.4102,
-   "vol": 1288400000,
+   "ts": "2026-12-28T02:15:00Z",
+   "open": 22653.6309,
+   "lo": 22449.6699,
+   "hi": 22684.9297,
    "h": [
     22902.43,
     22800.89,
@@ -319,21 +318,22 @@
     22214.8,
     22230.68,
     22593.49,
-    22697.41
+    22697.41,
+    22514.35
    ]
   },
   "SHCOMP": {
-   "p": 3557.7371,
-   "prev": 3583.7241,
-   "chg": -25.9871,
-   "pct": -0.73,
-   "st": "EOD",
+   "p": 3553.4231,
+   "prev": 3557.7371,
+   "chg": -4.314,
+   "pct": -0.12,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (000001.SS)",
-   "ts": "2026-12-25T07:00:00Z",
-   "open": 3577.8311,
-   "lo": 3555.592,
-   "hi": 3600.3931,
-   "vol": 386300,
+   "ts": "2026-12-28T02:15:00Z",
+   "open": 3548.4678,
+   "lo": 3548.3459,
+   "hi": 3558.5081,
+   "vol": 2633393912,
    "h": [
     3674.49,
     3653.22,
@@ -354,19 +354,20 @@
     3603.06,
     3578.63,
     3583.72,
-    3557.74
+    3557.74,
+    3553.42
    ]
   },
   "STI": {
-   "p": 4813.8999,
+   "p": 4822.29,
    "prev": 4825.7002,
-   "chg": -11.8003,
-   "pct": -0.24,
+   "chg": -3.4102,
+   "pct": -0.07,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STI)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:15:00Z",
    "open": 4821.9399,
-   "lo": 4811.0298,
+   "lo": 4802.8599,
    "hi": 4824.48,
    "h": [
     4988.56,
@@ -388,7 +389,7 @@
     4784.02,
     4806.12,
     4825.7,
-    4814.8
+    4822.21
    ]
   },
   "UKX": {
@@ -536,15 +537,15 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0704,
+   "p": 1.0694,
    "prev": 1.0675,
-   "chg": 0.003,
-   "pct": 0.28,
+   "chg": 0.0019,
+   "pct": 0.18,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-28T01:36:35.462000Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 1.0696,
-   "lo": 1.0692,
+   "lo": 1.0691,
    "hi": 1.0714,
    "h": [
     1.093326,
@@ -566,20 +567,20 @@
     1.070664,
     1.070297,
     1.067464,
-    1.070435
+    1.069404
    ]
   },
   "USDJPY": {
-   "p": 162.057,
+   "p": 162.036,
    "prev": 161.809,
-   "chg": 0.248,
-   "pct": 0.15,
+   "chg": 0.227,
+   "pct": 0.14,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-28T01:36:35.462000Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 161.843,
    "lo": 161.797,
-   "hi": 162.074,
+   "hi": 162.289,
    "h": [
     159.56,
     159.61,
@@ -600,19 +601,19 @@
     161.69,
     161.61,
     161.81,
-    162.06
+    162.04
    ]
   },
   "GBPUSD": {
-   "p": 1.2787,
+   "p": 1.2774,
    "prev": 1.275,
-   "chg": 0.0037,
-   "pct": 0.29,
+   "chg": 0.0024,
+   "pct": 0.19,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-28T01:36:35.462000Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 1.2796,
-   "lo": 1.2783,
+   "lo": 1.277,
    "hi": 1.2805,
    "h": [
     1.30965,
@@ -634,20 +635,20 @@
     1.27781,
     1.279771,
     1.275022,
-    1.278691
+    1.277449
    ]
   },
   "DXY": {
-   "p": 106.154,
-   "prev": 106.154,
+   "p": 106.261,
+   "prev": 106.261,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 106.151,
    "lo": 106.06,
-   "hi": 106.18,
+   "hi": 106.282,
    "h": [
     104.01,
     104.39,
@@ -669,21 +670,21 @@
     106.11,
     106.37,
     106.06,
-    106.15
+    106.26
    ]
   },
   "XAU": {
-   "p": 3639.3999,
-   "prev": 3639.3999,
+   "p": 3621.7,
+   "prev": 3621.7,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 3659.7,
-   "lo": 3629.8999,
+   "lo": 3620.5,
    "hi": 3659.8999,
-   "vol": 9174,
+   "vol": 13245,
    "h": [
     3639.6,
     3665.8,
@@ -705,21 +706,21 @@
     3607.3,
     3618.6,
     3646.7,
-    3639.4
+    3621.7
    ]
   },
   "CL": {
-   "p": 80.12,
-   "prev": 80.12,
+   "p": 80.54,
+   "prev": 80.54,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 80.93,
    "lo": 79.89,
    "hi": 80.93,
-   "vol": 6144,
+   "vol": 10163,
    "h": [
     83.08,
     82.4,
@@ -741,21 +742,21 @@
     84.34,
     81.29,
     80.93,
-    80.12
+    80.54
    ]
   },
   "BRENT": {
-   "p": 87.34,
-   "prev": 87.34,
+   "p": 87.76,
+   "prev": 87.76,
    "chg": 0.0,
    "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-28T01:30:00Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 88.4,
    "lo": 87.14,
    "hi": 88.4,
-   "vol": 1138,
+   "vol": 1706,
    "h": [
     95.44,
     95.66,
@@ -777,21 +778,21 @@
     93.9,
     90.65,
     90.8,
-    87.34
+    87.76
    ]
   },
   "BTC": {
-   "p": 48959.0312,
+   "p": 48680.3203,
    "prev": 49297.6445,
-   "chg": -338.6133,
-   "pct": -0.69,
+   "chg": -617.3242,
+   "pct": -1.25,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-28T01:36:35.462000Z",
+   "ts": "2026-12-28T02:28:53.773900Z",
    "open": 49241.2656,
-   "lo": 48853.0664,
+   "lo": 48596.3242,
    "hi": 49326.0664,
-   "vol": 16215824384,
+   "vol": 17842040832,
    "h": [
     46408.95,
     47403.43,
@@ -814,7 +815,7 @@
     49187.5,
     49856.13,
     49297.64,
-    48959.03
+    48680.32
    ]
   }
  },
@@ -1289,14 +1290,14 @@
    "sector": "Technology",
    "industry": "Consumer Electronics",
    "ccy": "KRW",
-   "mcap": 1181914870317056,
-   "fpe": 2.4127,
+   "mcap": 1172146906726400,
+   "fpe": 2.3928,
    "revTTM": 594463470649344,
    "netIncome": 189253556371456,
    "shares": 5709556199,
    "beta": 1.617,
    "div": 18404.0,
-   "divYield": 10.14,
+   "divYield": 10.224,
    "target": 422388.88,
    "targetHi": 690000.0,
    "targetLo": 213000.0,
@@ -1410,14 +1411,14 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "ccy": "KRW",
-   "mcap": 815180363595776,
-   "fpe": 2.1705,
+   "mcap": 806013091446784,
+   "fpe": 2.1461,
    "revTTM": 269337164251136,
    "netIncome": 188904590278656,
    "shares": 705173324,
    "beta": 2.485,
    "div": 22625.0,
-   "divYield": 1.957,
+   "divYield": 1.979,
    "target": 2719844.8,
    "targetHi": 4300000.0,
    "targetLo": 1350000.0,
@@ -2199,8 +2200,32 @@
    "w": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-28T01:22:23Z",
+   "ts": "2026-12-28T02:01:54Z",
    "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
+  },
+  {
+   "h": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "w": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-28T01:54:58Z",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+  },
+  {
+   "h": "L’or recule sous la pression des anticipations de hausse des taux et du dollar",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T01:38:58Z",
+   "url": "https://fr.investing.com/news/commodities-news/lor-recule-sous-la-pression-des-anticipations-de-hausse-des-taux-et-du-dollar-3746315"
+  },
+  {
+   "h": "HSBC cracks down on property loans in Hong Kong",
+   "w": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-28T01:31:51Z",
+   "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1"
   },
   {
    "h": "Maybank Singapour : un incident cybernétique entraîne des virements non autorisés",
@@ -2275,14 +2300,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-28T00:01:00Z",
    "url": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "w": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-27T23:54:57Z",
-   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
   },
   {
    "h": "Les futures américains reculent après la loi sur les puces IA en Chine",
@@ -2373,12 +2390,36 @@
    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
   },
   {
-   "h": "Japan education minister Seki resigns over political fundraising scandal",
+   "h": "Human reason must prevail to keep AI under control",
    "w": "",
    "syms": [],
    "src": "Nikkei Asia",
-   "ts": "2026-12-27T19:36:35.462000Z",
-   "url": "https://asia.nikkei.com/politics/japan-education-minister-seki-resigns-over-political-fundraising-scandal"
+   "ts": "2026-12-27T20:28:53.773900Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/human-reason-must-prevail-to-keep-ai-under-control"
+  },
+  {
+   "h": "Japan education minister resigns, second to quit Takaichi cabinet",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T20:28:53.773900Z",
+   "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet"
+  },
+  {
+   "h": "Japan automakers double lineup of foreign-built cars sold at home",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T20:28:53.773900Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home"
+  },
+  {
+   "h": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T20:28:53.773900Z",
+   "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
   },
   {
    "h": "Trump says he will let China chip curb bill become law without signing it",
@@ -2503,30 +2544,6 @@
    "url": "https://fr.investing.com/news/stock-market-news/bofa-identifie-5-opportunites-de-marche-face-aux-mutations-demographiques-americaines-3746295"
   },
   {
-   "h": "A year since truce, Thai cluster bombs still threaten Cambodia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T17:15:07.871593Z",
-   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia"
-  },
-  {
-   "h": "Japan's SMFG set to acquire India's Yes Bank",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T17:15:07.871593Z",
-   "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank"
-  },
-  {
-   "h": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T17:15:07.871593Z",
-   "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown"
-  },
-  {
    "h": "Kremlin’s war against Ukraine spills across borders",
    "w": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
    "syms": [],
@@ -2565,14 +2582,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-27T16:35:15Z",
    "url": "https://fr.investing.com/news/stock-market-news/piper-sandler-anticipe-un-rebond-surprise-du-marche-immobilier-en-2027-3746294"
-  },
-  {
-   "h": "Bank of America sélectionne ses meilleures valeurs de consommation de base américaines pour 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T16:26:26Z",
-   "url": "https://fr.investing.com/news/stock-market-news/bank-of-america-selectionne-ses-meilleures-valeurs-de-consommation-de-base-americaines-pour-2027-3746292"
   },
   {
    "h": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
@@ -2677,14 +2686,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-27T05:00:21Z",
    "url": "https://www.ft.com/content/7de0540f-86bc-4c0f-adbe-8d46a61273ab?syn-25a6b1a6=1"
-  },
-  {
-   "h": "As Trump’s watchdogs step back, ambitious AGs step up",
-   "w": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-27T05:00:21Z",
-   "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1"
   },
   {
    "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
