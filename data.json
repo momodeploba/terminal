@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:46:31.555916Z",
+ "generated_at": "2026-12-28T00:18:55.494075Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -254,20 +254,17 @@
    ]
   },
   "N225": {
-   "p": 60245.0391,
-   "prev": 60615.3906,
-   "chg": -370.3516,
-   "pct": -0.61,
-   "st": "EOD",
+   "p": 60025.9414,
+   "prev": 60245.0391,
+   "chg": -219.0977,
+   "pct": -0.36,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-25T06:30:00Z",
-   "open": 60493.3594,
-   "lo": 60153.6211,
-   "hi": 60722.8516,
-   "vol": 66700000,
+   "ts": "2026-12-28T00:15:00Z",
+   "open": 60102.0117,
+   "lo": 59963.6289,
+   "hi": 60107.8281,
    "h": [
-    57499.16,
-    58711.11,
     60070.75,
     60355.85,
     60632.73,
@@ -287,7 +284,8 @@
     61013.6,
     60196.63,
     60615.39,
-    60245.04
+    60245.04,
+    60019.82
    ]
   },
   "HSI": {
@@ -518,7 +516,7 @@
    "chg": 68.79,
    "pct": 1.11,
    "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^STOXX50E) — last update failed",
+   "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-23T16:30:00Z",
    "h": [
     5894.46,
@@ -546,19 +544,17 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0704,
+   "p": 1.0712,
    "prev": 1.0675,
-   "chg": 0.003,
-   "pct": 0.28,
-   "st": "EOD",
+   "chg": 0.0038,
+   "pct": 0.35,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-25T22:30:00Z",
+   "ts": "2026-12-28T00:18:55.494075Z",
    "open": 1.0696,
    "lo": 1.0692,
-   "hi": 1.0704,
+   "hi": 1.0714,
    "h": [
-    1.097008,
-    1.097213,
     1.093326,
     1.088293,
     1.085847,
@@ -578,23 +574,21 @@
     1.070664,
     1.070297,
     1.067464,
-    1.070435
+    1.071237
    ]
   },
   "USDJPY": {
-   "p": 161.8,
+   "p": 161.932,
    "prev": 161.809,
-   "chg": -0.009,
-   "pct": -0.01,
-   "st": "EOD",
+   "chg": 0.123,
+   "pct": 0.08,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-25T08:30:00Z",
+   "ts": "2026-12-28T00:18:55.494075Z",
    "open": 161.843,
    "lo": 161.797,
-   "hi": 161.974,
+   "hi": 161.99,
    "h": [
-    159.21,
-    159.28,
     159.56,
     159.61,
     160.71,
@@ -614,23 +608,21 @@
     161.69,
     161.61,
     161.81,
-    161.91
+    161.93
    ]
   },
   "GBPUSD": {
-   "p": 1.2796,
+   "p": 1.2794,
    "prev": 1.275,
-   "chg": 0.0046,
-   "pct": 0.36,
-   "st": "EOD",
+   "chg": 0.0044,
+   "pct": 0.35,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-25T22:30:00Z",
+   "ts": "2026-12-28T00:18:55.494075Z",
    "open": 1.2796,
    "lo": 1.2783,
    "hi": 1.2805,
    "h": [
-    1.311303,
-    1.310736,
     1.30965,
     1.304121,
     1.301524,
@@ -650,19 +642,19 @@
     1.27781,
     1.279771,
     1.275022,
-    1.279132
+    1.279443
    ]
   },
   "DXY": {
-   "p": 106.151,
-   "prev": 106.06,
-   "chg": 0.091,
-   "pct": 0.09,
+   "p": 106.141,
+   "prev": 106.14,
+   "chg": 0.001,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-27T23:45:00Z",
+   "ts": "2026-12-28T00:15:00Z",
    "open": 106.151,
-   "lo": 106.14,
+   "lo": 106.128,
    "hi": 106.18,
    "h": [
     104.01,
@@ -685,21 +677,21 @@
     106.11,
     106.37,
     106.06,
-    106.15
+    106.14
    ]
   },
   "XAU": {
-   "p": 3638.3,
-   "prev": 3646.7,
-   "chg": -8.3999,
-   "pct": -0.23,
+   "p": 3633.6001,
+   "prev": 3633.6001,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-27T23:45:00Z",
+   "ts": "2026-12-28T00:15:00Z",
    "open": 3659.7,
-   "lo": 3637.2,
+   "lo": 3629.8999,
    "hi": 3659.8999,
-   "vol": 1867,
+   "vol": 3617,
    "h": [
     3639.6,
     3665.8,
@@ -721,21 +713,21 @@
     3607.3,
     3618.6,
     3646.7,
-    3638.3
+    3633.6
    ]
   },
   "CL": {
-   "p": 80.44,
-   "prev": 80.93,
-   "chg": -0.49,
-   "pct": -0.61,
+   "p": 80.2,
+   "prev": 80.2,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-27T23:45:00Z",
+   "ts": "2026-12-28T00:15:00Z",
    "open": 80.93,
    "lo": 80.15,
    "hi": 80.93,
-   "vol": 1818,
+   "vol": 2664,
    "h": [
     83.08,
     82.4,
@@ -757,21 +749,21 @@
     84.34,
     81.29,
     80.93,
-    80.44
+    80.2
    ]
   },
   "BRENT": {
-   "p": 87.64,
-   "prev": 90.8,
-   "chg": -3.16,
-   "pct": -3.48,
+   "p": 87.36,
+   "prev": 87.36,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-27T23:45:00Z",
+   "ts": "2026-12-28T00:15:00Z",
    "open": 88.4,
    "lo": 87.33,
    "hi": 88.6,
-   "vol": 448,
+   "vol": 677,
    "h": [
     95.44,
     95.66,
@@ -793,21 +785,21 @@
     93.9,
     90.65,
     90.8,
-    87.64
+    87.36
    ]
   },
   "BTC": {
-   "p": 49087.8086,
+   "p": 49142.2383,
    "prev": 49297.6445,
-   "chg": -209.8359,
-   "pct": -0.43,
+   "chg": -155.4062,
+   "pct": -0.32,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-27T23:46:31.555916Z",
-   "open": 49297.4648,
-   "lo": 48962.8281,
-   "hi": 50261.9883,
-   "vol": 16083730432,
+   "ts": "2026-12-28T00:18:55.494075Z",
+   "open": 49241.2656,
+   "lo": 49112.0078,
+   "hi": 49241.2656,
+   "vol": 16150743040,
    "h": [
     46408.95,
     47403.43,
@@ -830,7 +822,7 @@
     49187.5,
     49856.13,
     49297.64,
-    49087.81
+    49142.24
    ]
   }
  },
@@ -2206,6 +2198,38 @@
  ],
  "news": [
   {
+   "h": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+   "w": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-28T00:15:00Z",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Voters will not wait another decade for change, union chief warns Burnham",
+   "w": "TUC chief Paul Nowak says UK prime minister needs to be ‘more ambitious’ and deliver greater support on energy bills",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-28T00:01:00Z",
+   "url": "https://www.ft.com/content/903483be-6f58-4e44-8b86-5d1e6dbbd2c8?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "w": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-27T23:54:57Z",
+   "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html"
+  },
+  {
+   "h": "Les futures américains reculent après la loi sur les puces IA en Chine",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-27T23:42:02Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-futures-americains-reculent-apres-la-loi-sur-les-puces-ia-en-chine-3746304"
+  },
+  {
    "h": "Trump says China export controls bill will become law without his signature",
    "w": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
    "syms": [],
@@ -2308,6 +2332,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-27T18:29:00Z",
    "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
+  },
+  {
+   "h": "US popularity among Japanese falls to record low amid Iran war",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T18:18:55.494075Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war"
+  },
+  {
+   "h": "NATO sounds out Japan on joint procurement pact for defense equipment",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T18:18:55.494075Z",
+   "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment"
+  },
+  {
+   "h": "Myanmar property boom at crossroads as construction delays sap confidence",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-27T18:18:55.494075Z",
+   "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence"
   },
   {
    "h": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
@@ -2472,30 +2520,6 @@
    "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories"
   },
   {
-   "h": "Japan must have immigration debate, not close its doors",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T16:10:20.583882Z",
-   "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors"
-  },
-  {
-   "h": "Footloose in north Bali: Taking the less-traveled path",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T16:10:20.583882Z",
-   "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path"
-  },
-  {
-   "h": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-27T16:10:20.583882Z",
-   "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level"
-  },
-  {
    "h": "Historic Paris BHV department store closes after 170 years",
    "w": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
    "syms": [],
@@ -2534,16 +2558,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-27T14:15:00Z",
    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-   "w": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-   "syms": [
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T14:00:00Z",
-   "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
   },
   {
    "h": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
@@ -2628,14 +2642,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "L’association chinoise des valeurs mobilières appelle à soutenir les marchés",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-27T06:41:51Z",
-   "url": "https://fr.investing.com/news/stock-market-news/lassociation-chinoise-des-valeurs-mobilieres-appelle-a-soutenir-les-marches-3746282"
-  },
-  {
    "h": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
    "w": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
    "syms": [],
@@ -2661,21 +2667,11 @@
   },
   {
    "h": "As Trump’s watchdogs step back, ambitious AGs step up",
-   "w": "The president promised to gut business regulation but instead he has decentralised it and empowered a group often referred to as “aspiring governors”",
+   "w": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-27T05:00:21Z",
    "url": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Wall Street’s value stocks beat growth by widest margin in decades",
-   "w": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-   "syms": [
-    "SPX"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-27T05:00:20Z",
-   "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1"
   },
   {
    "h": "La reprise du trafic du RER B, interrompu au sud de Paris après un incendie, repoussée à une date indéterminée",
@@ -2776,22 +2772,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "w": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-25T02:26:05Z",
-   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
-  },
-  {
-   "h": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-   "w": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-25T01:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
-  },
-  {
    "h": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
    "w": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
    "syms": [
@@ -2866,6 +2846,14 @@
    "src": "ECB — press releases",
    "ts": "2026-12-24T07:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  },
+  {
+   "h": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "w": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-24T06:41:17Z",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
   },
   {
    "h": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
