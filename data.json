@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:14:39.120056Z",
+ "generated_at": "2026-12-28T13:25:09.944498Z",
  "quotes": {
   "NVDA": {
    "p": 141.83,
@@ -218,16 +218,16 @@
    ]
   },
   "VIX": {
-   "p": 17.2,
+   "p": 17.17,
    "prev": 14.82,
-   "chg": 2.38,
-   "pct": 16.06,
+   "chg": 2.35,
+   "pct": 15.86,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-28T12:00:00Z",
+   "ts": "2026-12-28T13:15:00Z",
    "open": 17.14,
    "lo": 16.97,
-   "hi": 17.23,
+   "hi": 17.29,
    "h": [
     21.96,
     19.26,
@@ -248,7 +248,7 @@
     17.35,
     15.68,
     14.82,
-    17.2
+    17.17
    ]
   },
   "N225": {
@@ -395,7 +395,7 @@
    "prev": 10907.4004,
    "chg": 30.5996,
    "pct": 0.28,
-   "st": "EOD",
+   "st": "STALE",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-24T12:30:00Z",
    "open": 10906.7002,
@@ -428,13 +428,13 @@
    ]
   },
   "DAX": {
-   "p": 26324.6895,
+   "p": 26366.5098,
    "prev": 26305.6191,
-   "chg": 19.0703,
-   "pct": 0.07,
+   "chg": 60.8906,
+   "pct": 0.23,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
-   "ts": "2026-12-28T12:00:00Z",
+   "ts": "2026-12-28T13:15:00Z",
    "open": 26343.3203,
    "lo": 26308.4609,
    "hi": 26420.0605,
@@ -457,17 +457,17 @@
     25786.97,
     25939.93,
     26305.62,
-    26324.29
+    26366.51
    ]
   },
   "CAC": {
-   "p": 8391.6602,
+   "p": 8395.8604,
    "prev": 8382.2002,
-   "chg": 9.46,
-   "pct": 0.11,
+   "chg": 13.6602,
+   "pct": 0.16,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FCHI)",
-   "ts": "2026-12-28T12:00:00Z",
+   "ts": "2026-12-28T13:15:00Z",
    "open": 8372.96,
    "lo": 8372.96,
    "hi": 8402.2402,
@@ -491,17 +491,17 @@
     8267.09,
     8355.68,
     8382.2,
-    8391.66
+    8395.86
    ]
   },
   "SX5E": {
-   "p": 6253.4199,
+   "p": 6257.8901,
    "prev": 6241.5,
-   "chg": 11.9199,
-   "pct": 0.19,
+   "chg": 16.3901,
+   "pct": 0.26,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-28T12:00:00Z",
+   "ts": "2026-12-28T13:15:00Z",
    "open": 6242.54,
    "lo": 6242.54,
    "hi": 6266.0498,
@@ -524,19 +524,19 @@
     6160.26,
     6173.03,
     6241.5,
-    6253.42
+    6257.89
    ]
   },
   "EURUSD": {
-   "p": 1.0675,
+   "p": 1.0681,
    "prev": 1.0675,
-   "chg": 0.0,
-   "pct": 0.0,
+   "chg": 0.0007,
+   "pct": 0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 1.0696,
-   "lo": 1.0675,
+   "lo": 1.0672,
    "hi": 1.0714,
    "h": [
     1.093326,
@@ -558,17 +558,17 @@
     1.070664,
     1.070297,
     1.067464,
-    1.067464
+    1.068148
    ]
   },
   "USDJPY": {
-   "p": 162.776,
+   "p": 162.65,
    "prev": 161.809,
-   "chg": 0.967,
-   "pct": 0.6,
+   "chg": 0.841,
+   "pct": 0.52,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 161.843,
    "lo": 161.797,
    "hi": 162.912,
@@ -592,17 +592,17 @@
     161.69,
     161.61,
     161.81,
-    162.78
+    162.65
    ]
   },
   "GBPUSD": {
-   "p": 1.2761,
+   "p": 1.2786,
    "prev": 1.275,
-   "chg": 0.0011,
-   "pct": 0.09,
+   "chg": 0.0035,
+   "pct": 0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 1.2796,
    "lo": 1.2752,
    "hi": 1.2805,
@@ -626,20 +626,20 @@
     1.27781,
     1.279771,
     1.275022,
-    1.276129
+    1.27856
    ]
   },
   "DXY": {
-   "p": 106.404,
+   "p": 106.344,
    "prev": 106.06,
-   "chg": 0.344,
-   "pct": 0.32,
+   "chg": 0.284,
+   "pct": 0.27,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 106.151,
    "lo": 106.06,
-   "hi": 106.46,
+   "hi": 106.469,
    "h": [
     104.39,
     104.72,
@@ -660,21 +660,21 @@
     106.11,
     106.37,
     106.06,
-    106.4
+    106.35
    ]
   },
   "XAU": {
-   "p": 3612.2,
+   "p": 3604.5,
    "prev": 3646.7,
-   "chg": -34.5,
-   "pct": -0.95,
+   "chg": -42.2,
+   "pct": -1.16,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 3659.7,
    "lo": 3597.6001,
    "hi": 3659.8999,
-   "vol": 41489,
+   "vol": 45547,
    "h": [
     3665.8,
     3627.7,
@@ -695,21 +695,21 @@
     3607.3,
     3618.6,
     3646.7,
-    3612.2
+    3604.3
    ]
   },
   "CL": {
-   "p": 81.05,
+   "p": 81.06,
    "prev": 80.93,
-   "chg": 0.12,
-   "pct": 0.15,
+   "chg": 0.13,
+   "pct": 0.16,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 80.93,
    "lo": 79.89,
    "hi": 82.18,
-   "vol": 45308,
+   "vol": 50461,
    "h": [
     82.4,
     86.41,
@@ -730,21 +730,21 @@
     84.34,
     81.29,
     80.93,
-    81.05
+    81.06
    ]
   },
   "BRENT": {
-   "p": 88.54,
+   "p": 88.5,
    "prev": 90.8,
-   "chg": -2.26,
-   "pct": -2.49,
+   "chg": -2.3,
+   "pct": -2.53,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:15:00Z",
    "open": 88.4,
    "lo": 87.14,
    "hi": 89.4,
-   "vol": 10527,
+   "vol": 12141,
    "h": [
     95.66,
     94.79,
@@ -765,21 +765,21 @@
     93.9,
     90.65,
     90.8,
-    88.54
+    88.5
    ]
   },
   "BTC": {
-   "p": 48161.3398,
+   "p": 48578.4688,
    "prev": 49236.9883,
-   "chg": -1075.6484,
-   "pct": -2.18,
+   "chg": -658.5195,
+   "pct": -1.34,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-28T12:14:39.120056Z",
+   "ts": "2026-12-28T13:25:09.944498Z",
    "open": 49241.2656,
    "lo": 47721.8945,
    "hi": 49326.0664,
-   "vol": 20649435136,
+   "vol": 20493656064,
    "h": [
     47403.43,
     47297.52,
@@ -802,7 +802,7 @@
     49856.13,
     49297.64,
     49236.99,
-    48161.34
+    48578.47
    ]
   }
  },
@@ -1107,9 +1107,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6313783328768,
-   "pe": 14.0323,
-   "fpe": 15.6287,
+   "mcap": 6328297717760,
+   "pe": 14.0645,
+   "fpe": 15.6647,
    "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1117,7 +1117,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.211,
+   "divYield": 5.199,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -1737,9 +1737,9 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
-   "mcap": 483930505216,
-   "pe": 35.8948,
-   "fpe": 22.0177,
+   "mcap": 484624269312,
+   "pe": 35.9463,
+   "fpe": 22.0493,
    "eps": 34.98,
    "feps": 57.0268,
    "revTTM": 39473500160,
@@ -1747,7 +1747,7 @@
    "shares": 385417742,
    "beta": 1.367,
    "div": 7.52,
-   "divYield": 0.599,
+   "divYield": 0.598,
    "target": 1989.3334,
    "targetHi": 2500.0,
    "targetLo": 1288.0,
@@ -2178,12 +2178,170 @@
  ],
  "news": [
   {
+   "h": "Smithfield Foods prolonge sa facilité de crédit et révise ses conditions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:21:04Z",
+   "url": "https://fr.investing.com/news/sec-filings/smithfield-foods-prolonge-sa-facilite-de-credit-et-revise-ses-conditions-93CH-3746564"
+  },
+  {
+   "h": "Jefferies dévoile ses meilleures valeurs biotechs américaines pour 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:17:15Z",
+   "url": "https://fr.investing.com/news/stock-market-news/jefferies-devoile-ses-meilleures-valeurs-biotechs-americaines-pour-2027-3746563"
+  },
+  {
+   "h": "Gregg Williams de Vivani Medical achète des actions pour 21.879$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:16:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/gregg-williams-de-vivani-medical-achete-des-actions-pour-21879-93CH-3746561"
+  },
+  {
+   "h": "Strategy Inc annonce ses ventes ATM, ses avoirs en bitcoin et ses rachats d’actions",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:16:49Z",
+   "url": "https://fr.investing.com/news/sec-filings/strategy-inc-annonce-ses-ventes-atm-ses-avoirs-en-bitcoin-et-ses-rachats-dactions-93CH-3746560"
+  },
+  {
+   "h": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "w": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-28T13:15:25Z",
+   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+  },
+  {
+   "h": "Here's when it may make sense to reduce your 401(k) contributions",
+   "w": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-28T13:15:01Z",
+   "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
+  },
+  {
+   "h": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-28T13:15:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Fairmount Biotech Opportunities finalise son introduction en bourse de 75 millions $ sur le NASDAQ",
+   "w": "",
+   "syms": [
+    "NDX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:12:58Z",
+   "url": "https://fr.investing.com/news/sec-filings/fairmount-biotech-opportunities-finalise-son-introduction-en-bourse-de-75-millions--sur-le-nasdaq-93CH-3746558"
+  },
+  {
+   "h": "La Corée du Sud élève son alerte voyage pour Cuba au niveau 3",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:09:11Z",
+   "url": "https://fr.investing.com/news/stock-market-news/la-coree-du-sud-eleve-son-alerte-voyage-pour-cuba-au-niveau-3-93CH-3746556"
+  },
+  {
+   "h": "MIRA Pharma fait appel à un CRO pour l’essai Ketamir-2 en 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:06:38Z",
+   "url": "https://fr.investing.com/news/company-news/mira-pharma-fait-appel-a-un-cro-pour-lessai-ketamir2-en-2027-93CH-3746553"
+  },
+  {
+   "h": "VoIP-Pal lance son service d’appels Wi-Fi RoamFini en phase précommerciale",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:06:32Z",
+   "url": "https://fr.investing.com/news/company-news/voippal-lance-son-service-dappels-wifi-roamfini-en-phase-precommerciale-93CH-3746552"
+  },
+  {
+   "h": "AZIO AI signe une LOI pour acquérir 5% de TexOil Holdings",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:06:29Z",
+   "url": "https://fr.investing.com/news/company-news/azio-ai-signe-une-loi-pour-acquerir-5-de-texoil-holdings-93CH-3746551"
+  },
+  {
+   "h": "La FDA approuve le stent CGuard d’InspireMD pour les artères carotides",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T13:06:26Z",
+   "url": "https://fr.investing.com/news/company-news/la-fda-approuve-le-stent-cguard-dinspiremd-pour-les-arteres-carotides-93CH-3746550"
+  },
+  {
+   "h": "U.S. closes Cuba airspace to commercial flights after attack",
+   "w": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-28T13:00:02Z",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+  },
+  {
    "h": "Trump says U.S. launched a ‘precision strike’ against Cuba",
    "w": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
    "syms": [],
    "src": "CNBC — Markets",
-   "ts": "2026-12-28T12:01:42Z",
+   "ts": "2026-12-28T12:48:41Z",
    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+  },
+  {
+   "h": "Trump’s Cuban fireworks are a gamble",
+   "w": "Will the leadership in Havana retaliate or dig in?",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-28T12:39:45Z",
+   "url": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1"
+  },
+  {
+   "h": "En Bade-Wurtemberg, les robots chinois à l’assaut de la construction mécanique allemande",
+   "w": "Le chinois Estun s’est installé dans les locaux laissés vacants par Bosch, à Schwäbisch Gmünd. C’est le reflet d’un renversement : en 2026, pour la première fois, l’Allemagne devrait importer plus de machines industrielles de Chine qu’elle n’en a exportées.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2026-12-28T12:38:29Z",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/en-bade-wurtemberg-les-robots-chinois-a-l-assaut-de-la-construction-mecanique-allemande_6826056_3234.html"
+  },
+  {
+   "h": "Trump says US has launched ‘precision strike’ on Cuba",
+   "w": "Havana denounces ‘limited but completely unjustified attack’",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-28T12:28:57Z",
+   "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1"
+  },
+  {
+   "h": "U.S. strikes Cuba. Why tech stocks were already falling.",
+   "w": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+   "syms": [
+    "SPX"
+   ],
+   "src": "MarketWatch",
+   "ts": "2026-12-28T12:16:00Z",
+   "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+  },
+  {
+   "h": "What the UK’s gin distillers can learn from Scotch",
+   "w": "Reinvention is a time-honoured trick for alcoholic drinks makers",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-28T12:00:01Z",
+   "url": "https://www.ft.com/content/36cc2f04-02ce-429a-a26c-c89f18b24462?syn-25a6b1a6=1"
   },
   {
    "h": "Google just pulled off a surprising AI comeback. Here’s how.",
@@ -2200,94 +2358,6 @@
    "src": "Financial Times — World",
    "ts": "2026-12-28T11:58:30Z",
    "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
-  },
-  {
-   "h": "La note de Pinnacle West réitérée par KeyBanc malgré l’incertitude tarifaire",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:56:01Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-note-de-pinnacle-west-reiteree-par-keybanc-malgre-lincertitude-tarifaire-93CH-3746468"
-  },
-  {
-   "h": "La note de Moderna réitérée par Piper Sandler après le succès de l’essai mRNA-3927",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:55:57Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-note-de-moderna-reiteree-par-piper-sandler-apres-le-succes-de-lessai-mrna3927-93CH-3746467"
-  },
-  {
-   "h": "Les meilleures valeurs tech de Jordan Klein (Mizuho) pour 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:54:04Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-meilleures-valeurs-tech-de-jordan-klein-mizuho-pour-2027-3746470"
-  },
-  {
-   "h": "Frappes américaines sur Cuba : enjeux, scénarios et impacts pour les marchés",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:52:03Z",
-   "url": "https://fr.investing.com/news/economy-news/frappes-americaines-sur-cuba--enjeux-scenarios-et-impacts-pour-les-marches-3746463"
-  },
-  {
-   "h": "Motorola Solutions bondit de 51% en 2026 et dépasse son plus haut sur 52 semaines",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:49:25Z",
-   "url": "https://fr.investing.com/news/stock-market-news/motorola-solutions-bondit-de-51-en-2026-et-depasse-son-plus-haut-sur-52-semaines-93CH-3746461"
-  },
-  {
-   "h": "La note d’achat de Larimar Therapeutics réaffirmée par H.C. Wainwright avant la décision de la FDA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:48:03Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-note-dachat-de-larimar-therapeutics-reaffirmee-par-hc-wainwright-avant-la-decision-de-la-fda-93CH-3746460"
-  },
-  {
-   "h": "H.C. Wainwright soutient MapLight Therapeutics avant le lancement de la Phase 3",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:47:52Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/hc-wainwright-soutient-maplight-therapeutics-avant-le-lancement-de-la-phase-3-93CH-3746459"
-  },
-  {
-   "h": "Trump says US has launched ‘precision strike’ on Cuba",
-   "w": "Havana denounces ‘limited but completely unjustified attack’",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-28T11:47:48Z",
-   "url": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1"
-  },
-  {
-   "h": "La notation d’Entrada Therapeutics réitérée Neutre par H.C. Wainwright",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:47:40Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-notation-dentrada-therapeutics-reiteree-neutre-par-hc-wainwright-93CH-3746458"
-  },
-  {
-   "h": "Les actionnaires de FF EAI Robotics Ecosystem approuvent toutes les propositions",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:43:44Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-ff-eai-robotics-ecosystem-approuvent-toutes-les-propositions-93CH-3746455"
-  },
-  {
-   "h": "H.C. Wainwright réitère son avis d’achat sur Brainsway après l’approbation FDA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T11:41:47Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/hc-wainwright-reitere-son-avis-dachat-sur-brainsway-apres-lapprobation-fda-93CH-3746452"
   },
   {
    "h": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
@@ -2368,6 +2438,30 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-28T08:00:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/28/le-fmi-solde-son-programme-de-prets-a-l-egypte-et-salue-des-progres-satisfaisants-mais-inegaux_6826040_3234.html"
+  },
+  {
+   "h": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T07:25:09.944498Z",
+   "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country"
+  },
+  {
+   "h": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T07:25:09.944498Z",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027"
+  },
+  {
+   "h": "US popularity among Japanese falls to record low amid Iran war",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T07:25:09.944498Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war"
   },
   {
    "h": "Megaspeed, la société soupçonnée d’avoir détourné des puces Nvidia vers la Chine, inculpée d’infractions financières à Singapour",
@@ -2504,14 +2598,6 @@
    "url": "https://www.ft.com/content/6e5e7d26-c1b2-47d4-8581-e9c754bb886f?syn-25a6b1a6=1"
   },
   {
-   "h": "Politicians need to promise less and deliver more",
-   "w": "The era of offering hope is over — mainstream leaders seeking to stop the far right must adopt the Nike slogan and just do it",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-28T05:00:21Z",
-   "url": "https://www.ft.com/content/87752d42-9b3b-45e0-9697-83ae373f8baf?syn-25a6b1a6=1"
-  },
-  {
    "h": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
    "w": "Promulgué le 23 décembre, le Farm Bill promeut l’exportation de plusieurs produits américains, en grande partie des fromages, sous des noms protégés en Europe, tels que le brie, le camembert ou le parmesan.",
    "syms": [],
@@ -2526,14 +2612,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-28T05:00:16Z",
    "url": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html"
-  },
-  {
-   "h": "Year in a word: The house",
-   "w": "Scott Bessent is daring you to bet against him",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-28T05:00:12Z",
-   "url": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1"
   },
   {
    "h": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
@@ -2594,34 +2672,6 @@
    "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html"
   },
   {
-   "h": "US strikes Cuba, Trump says, targeting military facilities",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T03:49:44.643808Z",
-   "url": "https://asia.nikkei.com/spotlight/trump-administration/us-strikes-cuba-trump-says-targeting-military-facilities"
-  },
-  {
-   "h": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
-   "w": "",
-   "syms": [
-    "N225"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T03:49:44.643808Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel"
-  },
-  {
-   "h": "Taiwan gray-zone crisis could trigger cascading economic shocks: Nikkei panel",
-   "w": "",
-   "syms": [
-    "N225"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T03:49:44.643808Z",
-   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-gray-zone-crisis-could-trigger-cascading-economic-shocks-nikkei-panel"
-  },
-  {
    "h": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "w": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "syms": [
@@ -2630,22 +2680,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-28T03:37:58Z",
    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "w": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-28T02:29:02Z",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
-  },
-  {
-   "h": "Japan’s megabanks are betting billions on India’s credit boom",
-   "w": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-28T02:01:54Z",
-   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html"
   },
   {
    "h": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
@@ -2696,36 +2730,12 @@
    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories"
   },
   {
-   "h": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "w": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T21:54:00Z",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories"
-  },
-  {
    "h": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "w": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2026-12-27T19:16:26Z",
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "w": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-27T18:29:00Z",
-   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-   "w": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-27T18:09:48Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html"
   },
   {
    "h": "Historic Paris BHV department store closes after 170 years",
@@ -2792,14 +2802,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-   "h": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "w": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-25T12:00:01Z",
-   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
-  },
-  {
    "h": "Copper faces a $332 billion mining investment gap even as prices slide",
    "w": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
    "syms": [],
@@ -2840,6 +2842,14 @@
    "src": "ECB — press releases",
    "ts": "2026-12-24T07:00:00Z",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  },
+  {
+   "h": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "w": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-21T21:00:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
   },
   {
    "h": "How private credit toughed out its annus horribilis",
@@ -2902,6 +2912,30 @@
    "src": "ECB — press releases",
    "ts": "2026-12-18T09:00:00Z",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "h": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "w": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-17T20:30:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  },
+  {
+   "h": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "w": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-17T16:00:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+   "h": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "w": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "syms": [],
+   "src": "Federal Reserve — press releases",
+   "ts": "2026-12-17T16:00:00Z",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
   },
   {
    "h": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
@@ -2974,38 +3008,6 @@
    "src": "ECB — press releases",
    "ts": "2026-12-14T15:00:00Z",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
-  },
-  {
-   "h": "European banks lack continental scale. Can they bulk up?",
-   "w": "Consolidation is happening, but only country by country",
-   "syms": [],
-   "src": "The Economist — Finance",
-   "ts": "2026-12-13T11:27:47Z",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up"
-  },
-  {
-   "h": "War or no war, Abu Dhabi wants to be the capital of capital",
-   "w": "Its annual financial shindig was a show of ambition",
-   "syms": [],
-   "src": "The Economist — Finance",
-   "ts": "2026-12-10T10:10:45Z",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital"
-  },
-  {
-   "h": "A research-fraud scandal rattles economics",
-   "w": "It suggests economists are too often blinded by their love of natural experiments",
-   "syms": [],
-   "src": "The Economist — Finance",
-   "ts": "2026-12-10T10:10:30Z",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics"
-  },
-  {
-   "h": "Frank Elderson: Interview with Milano Finanza",
-   "w": "",
-   "syms": [],
-   "src": "ECB — press releases",
-   "ts": "2026-12-10T07:00:00Z",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
   }
  ],
  "summary": {
