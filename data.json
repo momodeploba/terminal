@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T23:25:44.380694Z",
+ "generated_at": "2026-12-29T00:00:49.116536Z",
  "quotes": {
   "NVDA": {
    "p": 141.85,
@@ -252,9 +252,10 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-28T06:30:00Z",
-   "open": 60102.0117,
-   "lo": 59787.4492,
-   "hi": 60344.8281,
+   "open": 60493.3594,
+   "lo": 60153.6211,
+   "hi": 60722.8516,
+   "vol": 66700000,
    "h": [
     60070.75,
     60355.85,
@@ -512,13 +513,13 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0671,
-   "prev": 1.0675,
-   "chg": -0.0003,
-   "pct": -0.03,
+   "p": 1.0676,
+   "prev": 1.0698,
+   "chg": -0.0023,
+   "pct": -0.21,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:49.116536Z",
    "open": 1.0675,
    "lo": 1.0669,
    "hi": 1.0676,
@@ -542,19 +543,20 @@
     1.070664,
     1.070297,
     1.067464,
-    1.067122
+    1.069839,
+    1.067578
    ]
   },
   "USDJPY": {
-   "p": 162.63,
-   "prev": 161.809,
-   "chg": 0.821,
-   "pct": 0.51,
+   "p": 162.605,
+   "prev": 161.907,
+   "chg": 0.698,
+   "pct": 0.43,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:49.116536Z",
    "open": 162.657,
-   "lo": 162.613,
+   "lo": 162.545,
    "hi": 162.732,
    "h": [
     159.56,
@@ -576,20 +578,21 @@
     161.69,
     161.61,
     161.81,
-    162.63
+    161.91,
+    162.6
    ]
   },
   "GBPUSD": {
-   "p": 1.2773,
-   "prev": 1.275,
-   "chg": 0.0022,
-   "pct": 0.18,
+   "p": 1.2778,
+   "prev": 1.2786,
+   "chg": -0.0008,
+   "pct": -0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:49.116536Z",
    "open": 1.2775,
    "lo": 1.2767,
-   "hi": 1.2775,
+   "hi": 1.2778,
    "h": [
     1.30965,
     1.304121,
@@ -610,7 +613,8 @@
     1.27781,
     1.279771,
     1.275022,
-    1.27727
+    1.278593,
+    1.277808
    ]
   },
   "DXY": {
@@ -648,17 +652,17 @@
    ]
   },
   "XAU": {
-   "p": 3608.5,
-   "prev": 3646.7,
-   "chg": -38.2,
-   "pct": -1.05,
+   "p": 3616.6001,
+   "prev": 3616.8999,
+   "chg": -0.2998,
+   "pct": -0.01,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:00Z",
    "open": 3609.2,
    "lo": 3605.5,
-   "hi": 3609.3,
-   "vol": 469,
+   "hi": 3622.1001,
+   "vol": 2241,
    "h": [
     3665.8,
     3627.7,
@@ -679,21 +683,21 @@
     3607.3,
     3618.6,
     3646.7,
-    3608.5
+    3616.9
    ]
   },
   "CL": {
-   "p": 80.13,
-   "prev": 80.93,
-   "chg": -0.8,
-   "pct": -0.99,
+   "p": 80.14,
+   "prev": 80.14,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:00Z",
    "open": 80.12,
    "lo": 80.03,
    "hi": 80.17,
-   "vol": 236,
+   "vol": 443,
    "h": [
     82.4,
     86.41,
@@ -714,21 +718,21 @@
     84.34,
     81.29,
     80.93,
-    80.13
+    80.14
    ]
   },
   "BRENT": {
-   "p": 88.08,
-   "prev": 90.8,
-   "chg": -2.72,
-   "pct": -3.0,
+   "p": 88.07,
+   "prev": 88.07,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-28T23:15:00Z",
+   "ts": "2026-12-29T00:00:00Z",
    "open": 87.97,
    "lo": 87.97,
    "hi": 88.08,
-   "vol": 26,
+   "vol": 73,
    "h": [
     95.66,
     94.79,
@@ -749,21 +753,21 @@
     93.9,
     90.65,
     90.8,
-    88.08
+    88.07
    ]
   },
   "BTC": {
-   "p": 48798.8398,
+   "p": 49004.3281,
    "prev": 49236.9883,
-   "chg": -438.1484,
-   "pct": -0.89,
+   "chg": -232.6602,
+   "pct": -0.47,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-28T23:25:44.380694Z",
+   "ts": "2026-12-29T00:00:49.116536Z",
    "open": 49241.2656,
    "lo": 47721.8945,
    "hi": 49326.0664,
-   "vol": 21065033728,
+   "vol": 20502802432,
    "h": [
     47403.43,
     47297.52,
@@ -786,7 +790,7 @@
     49856.13,
     49297.64,
     49236.99,
-    48804.38
+    49004.33
    ]
   }
  },
@@ -1077,7 +1081,7 @@
    "debt": 39217999872,
    "w52lo": 104.83,
    "w52hi": 225.64,
-   "evEbitda": 175.227,
+   "evEbitda": 174.44,
    "earnTs": 1792526400,
    "earnStart": 1802206800,
    "earnEnd": 1802206800,
@@ -1245,7 +1249,7 @@
    "fcf": 33230999552,
    "w52lo": 278.0,
    "w52hi": 495.0,
-   "evEbitda": 30.284,
+   "evEbitda": 30.714,
    "earnTs": 1804107600,
    "earnStart": 1804107600,
    "earnEnd": 1804107600,
@@ -1661,7 +1665,7 @@
    "fcf": 28318750720,
    "w52lo": 118.27,
    "w52hi": 188.5,
-   "evEbitda": 8.75,
+   "evEbitda": 8.815,
    "earnTs": 1793363400,
    "earnStart": 1801229400,
    "earnEnd": 1801229400,
@@ -1834,7 +1838,7 @@
    "fcf": 17693124608,
    "w52lo": 190.75,
    "w52hi": 302.98,
-   "evEbitda": 18.456,
+   "evEbitda": 18.488,
    "earnTs": 1793363400,
    "earnStart": 1801661400,
    "earnEnd": 1801661400,
@@ -2049,7 +2053,7 @@
    "fcf": 4349000192,
    "w52lo": 67.27,
    "w52hi": 100.56,
-   "evEbitda": 24.806,
+   "evEbitda": 25.001,
    "earnTs": 1793104200,
    "earnStart": 1802179800,
    "earnEnd": 1802179800,
@@ -2162,6 +2166,70 @@
  ],
  "news": [
   {
+   "h": "Le directeur technique de Samsara vend plus de 12 millions $ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:32:37Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-technique-de-samsara-vend-plus-de-12-millions--dactions-93CH-3746922"
+  },
+  {
+   "h": "Coliseum Capital acquiert pour 25,24M$ d’actions Universal Technical Institute",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:32:33Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/coliseum-capital-acquiert-pour-2524m-dactions-universal-technical-institute-93CH-3746921"
+  },
+  {
+   "h": "Un directeur de Chiron Real Estate achète pour 113.962$ d’actions",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:32:07Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-chiron-real-estate-achete-pour-113962-dactions-93CH-3746920"
+  },
+  {
+   "h": "Un vice-président d’Arthur J. Gallagher cède des actions pour 3,5 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:32:01Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-vicepresident-darthur-j-gallagher-cede-des-actions-pour-35-millions--93CH-3746919"
+  },
+  {
+   "h": "Le SVP ingénierie de Snowflake cède des actions pour 1,6 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:31:57Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-svp-ingenierie-de-snowflake-cede-des-actions-pour-16-m-93CH-3746918"
+  },
+  {
+   "h": "La directrice comptable de Snowflake cède des actions pour 1,37 M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:31:47Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-directrice-comptable-de-snowflake-cede-des-actions-pour-137-m-93CH-3746917"
+  },
+  {
+   "h": "Le directeur des ventes de Snowflake cède des actions pour 4,92M$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-28T23:31:46Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-ventes-de-snowflake-cede-des-actions-pour-492m-93CH-3746916"
+  },
+  {
+   "h": "Cuba’s president leads anti-US rallies in Havana",
+   "w": "Donald Trump’s air strikes on the island nation’s drone and missile programme prompted swift international condemnation",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2026-12-28T23:27:26Z",
+   "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
+  },
+  {
    "h": "Un administrateur de Nano Nuclear Energy cède des actions pour 11.829$",
    "w": "",
    "syms": [],
@@ -2184,64 +2252,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-28T23:17:18Z",
    "url": "https://fr.investing.com/news/insider-trading-news/prem-watsa-acquiert-pour-233-millions--dactions-under-armour-93CH-3746913"
-  },
-  {
-   "h": "Un actionnaire de Vital Farms vend des actions pour 25.704$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:17:15Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-de-vital-farms-vend-des-actions-pour-25704-93CH-3746912"
-  },
-  {
-   "h": "Funicular Funds acquiert 463.230$ d’actions Abeona Therapeutics",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:17:00Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/funicular-funds-acquiert-463230-dactions-abeona-therapeutics-93CH-3746911"
-  },
-  {
-   "h": "Un directeur de Cipher Digital cède des actions pour 149.075$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:16:42Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-directeur-de-cipher-digital-cede-des-actions-pour-149075-93CH-3746910"
-  },
-  {
-   "h": "Cogent Communications nomme deux administrateurs indépendants à son conseil",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:15:35Z",
-   "url": "https://fr.investing.com/news/sec-filings/cogent-communications-nomme-deux-administrateurs-independants-a-son-conseil-93CH-3746909"
-  },
-  {
-   "h": "Sanara MedTech finalise sa fusion avec MiMedx et se retire du Nasdaq",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:11:18Z",
-   "url": "https://fr.investing.com/news/sec-filings/sanara-medtech-finalise-sa-fusion-avec-mimedx-et-se-retire-du-nasdaq-93CH-3746908"
-  },
-  {
-   "h": "Optimum Communications fait face à une plainte concernant le rachat de ses parts privilégiées",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:07:34Z",
-   "url": "https://fr.investing.com/news/sec-filings/optimum-communications-fait-face-a-une-plainte-concernant-le-rachat-de-ses-parts-privilegiees-93CH-3746907"
-  },
-  {
-   "h": "Southland Holdings cède les produits de litiges à Zurich dans un accord amiable",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-28T23:03:13Z",
-   "url": "https://fr.investing.com/news/sec-filings/southland-holdings-cede-les-produits-de-litiges-a-zurich-dans-un-accord-amiable-93CH-3746906"
   },
   {
    "h": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -2398,6 +2408,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-28T18:13:00Z",
    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+  },
+  {
+   "h": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T18:00:49.116536Z",
+   "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-rare-earth-exports-to-japan-drop-45-nearly-1-year-after-new-curbs"
+  },
+  {
+   "h": "Eisai debuts at-home injectable Alzheimer's drug in China",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T18:00:49.116536Z",
+   "url": "https://asia.nikkei.com/business/pharmaceuticals/eisai-debuts-at-home-injectable-alzheimer-s-drug-in-china"
+  },
+  {
+   "h": "Trump shifts focus to Cuba in bid to rebound from Iran setbacks",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-28T18:00:49.116536Z",
+   "url": "https://asia.nikkei.com/spotlight/trump-administration/trump-shifts-focus-to-cuba-in-bid-to-rebound-from-iran-setbacks"
   },
   {
    "h": "Strikes on Cuba draw outrage from US lawmakers",
@@ -2572,44 +2606,12 @@
    "url": "https://www.lemonde.fr/idees/article/2026/12/28/il-importe-en-tant-qu-investisseur-de-se-questionner-sur-le-role-la-finalite-et-l-impact-de-notre-investissement-au-sein-de-la-societe_6826066_3232.html"
   },
   {
-   "h": "Over 300 Japan companies to report operating profit under new rules",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T15:23:37.194598Z",
-   "url": "https://asia.nikkei.com/business/companies/over-300-japan-companies-to-report-operating-profit-under-new-rules"
-  },
-  {
-   "h": "Can Vietnam's motorbike nation go electric?",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T15:23:37.194598Z",
-   "url": "https://asia.nikkei.com/spotlight/asean-money/can-vietnam-s-motorbike-nation-go-electric"
-  },
-  {
-   "h": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T15:23:37.194598Z",
-   "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker"
-  },
-  {
    "h": "Here's when it may make sense to reduce your 401(k) contributions",
    "w": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-28T15:15:10Z",
    "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
-  },
-  {
-   "h": "Democrats move to block further strikes as international condemnation grows",
-   "w": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-28T15:07:20Z",
-   "url": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1"
   },
   {
    "h": "US attacks Havana naval base in escalation of pressure campaign",
