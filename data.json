@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T05:42:39.494130Z",
+ "generated_at": "2026-12-29T06:56:44.581243Z",
  "quotes": {
   "NVDA": {
    "p": 141.85,
@@ -107,17 +107,17 @@
    ]
   },
   "NDX": {
-   "p": 27924.6348,
+   "p": 27924.6309,
    "prev": 28003.5098,
-   "chg": -78.875,
+   "chg": -78.8789,
    "pct": -0.28,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^NDX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-28T21:00:00Z",
-   "open": 27814.0273,
-   "lo": 27651.709,
-   "hi": 27949.2773,
-   "vol": 991070314,
+   "open": 27814.0293,
+   "lo": 27651.7109,
+   "hi": 27949.2793,
+   "vol": 7950300000,
    "h": [
     27065.43,
     27523.77,
@@ -219,6 +219,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-28T21:15:00Z",
+   "open": 17.14,
+   "lo": 15.42,
+   "hi": 17.29,
    "h": [
     21.96,
     19.26,
@@ -243,16 +246,16 @@
    ]
   },
   "N225": {
-   "p": 60545.75,
+   "p": 60707.7188,
    "prev": 59947.2695,
-   "chg": 598.4805,
-   "pct": 1.0,
+   "chg": 760.4492,
+   "pct": 1.27,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^N225)",
-   "ts": "2026-12-29T05:30:00Z",
+   "ts": "2026-12-29T06:30:00Z",
    "open": 60295.2109,
    "lo": 60290.5703,
-   "hi": 60613.3281,
+   "hi": 60755.8086,
    "h": [
     60070.75,
     60355.85,
@@ -275,17 +278,17 @@
     60615.39,
     60245.04,
     59947.27,
-    60546.66
+    60755.81
    ]
   },
   "HSI": {
-   "p": 22580.5605,
+   "p": 22585.5391,
    "prev": 22383.5508,
-   "chg": 197.0098,
-   "pct": 0.88,
+   "chg": 201.9883,
+   "pct": 0.9,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^HSI)",
-   "ts": "2026-12-29T05:30:00Z",
+   "ts": "2026-12-29T06:45:00Z",
    "open": 22552.1602,
    "lo": 22524.0898,
    "hi": 22645.8203,
@@ -310,21 +313,21 @@
     22593.49,
     22697.41,
     22383.55,
-    22580.56
+    22586.06
    ]
   },
   "SHCOMP": {
-   "p": 3560.501,
+   "p": 3562.5002,
    "prev": 3553.6699,
-   "chg": 6.8311,
-   "pct": 0.19,
+   "chg": 8.8303,
+   "pct": 0.25,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (000001.SS)",
-   "ts": "2026-12-29T05:30:00Z",
+   "ts": "2026-12-29T06:45:00Z",
    "open": 3554.2583,
    "lo": 3547.2566,
    "hi": 3568.8462,
-   "vol": 2867654424,
+   "vol": 2277407232,
    "h": [
     3674.49,
     3653.22,
@@ -347,20 +350,20 @@
     3583.72,
     3557.74,
     3553.67,
-    3560.47
+    3562.5
    ]
   },
   "STI": {
-   "p": 4873.8398,
+   "p": 4877.5898,
    "prev": 4827.8101,
-   "chg": 46.0298,
-   "pct": 0.95,
+   "chg": 49.7798,
+   "pct": 1.03,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STI)",
-   "ts": "2026-12-29T05:30:00Z",
+   "ts": "2026-12-29T06:45:00Z",
    "open": 4837.5801,
    "lo": 4829.5601,
-   "hi": 4877.9102,
+   "hi": 4881.5898,
    "h": [
     4988.56,
     4998.69,
@@ -382,7 +385,7 @@
     4806.12,
     4825.7,
     4827.81,
-    4873.9
+    4877.66
    ]
   },
   "UKX": {
@@ -532,7 +535,7 @@
    "pct": -0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 1.0675,
    "lo": 1.0668,
    "hi": 1.0681,
@@ -561,13 +564,13 @@
    ]
   },
   "USDJPY": {
-   "p": 162.809,
+   "p": 162.721,
    "prev": 161.907,
-   "chg": 0.902,
-   "pct": 0.56,
+   "chg": 0.814,
+   "pct": 0.5,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 162.657,
    "lo": 162.545,
    "hi": 162.857,
@@ -592,17 +595,17 @@
     161.61,
     161.81,
     161.91,
-    162.81
+    162.72
    ]
   },
   "GBPUSD": {
-   "p": 1.2779,
+   "p": 1.2775,
    "prev": 1.2786,
-   "chg": -0.0007,
-   "pct": -0.06,
+   "chg": -0.0011,
+   "pct": -0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 1.2775,
    "lo": 1.2767,
    "hi": 1.2789,
@@ -627,17 +630,17 @@
     1.279771,
     1.275022,
     1.278593,
-    1.277874
+    1.277531
    ]
   },
   "DXY": {
-   "p": 106.448,
+   "p": 106.451,
    "prev": 106.4,
-   "chg": 0.048,
+   "chg": 0.051,
    "pct": 0.05,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 106.359,
    "lo": 106.336,
    "hi": 106.479,
@@ -666,17 +669,17 @@
    ]
   },
   "XAU": {
-   "p": 3617.3999,
+   "p": 3631.6001,
    "prev": 3603.1001,
-   "chg": 14.2998,
-   "pct": 0.4,
+   "chg": 28.5,
+   "pct": 0.79,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 3609.2,
    "lo": 3605.5,
-   "hi": 3629.7,
-   "vol": 15323,
+   "hi": 3632.6001,
+   "vol": 18917,
    "h": [
     3665.8,
     3627.7,
@@ -698,21 +701,21 @@
     3618.6,
     3646.7,
     3603.1,
-    3617.4
+    3631.6
    ]
   },
   "CL": {
-   "p": 80.86,
+   "p": 80.55,
    "prev": 79.89,
-   "chg": 0.97,
-   "pct": 1.21,
+   "chg": 0.66,
+   "pct": 0.83,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 80.12,
    "lo": 79.91,
    "hi": 81.03,
-   "vol": 10916,
+   "vol": 12953,
    "h": [
     82.4,
     86.41,
@@ -734,21 +737,21 @@
     81.29,
     80.93,
     79.89,
-    80.87
+    80.55
    ]
   },
   "BRENT": {
-   "p": 88.98,
+   "p": 88.55,
    "prev": 90.15,
-   "chg": -1.17,
-   "pct": -1.3,
+   "chg": -1.6,
+   "pct": -1.77,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BZ=F)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 87.97,
    "lo": 87.94,
    "hi": 89.13,
-   "vol": 1658,
+   "vol": 1956,
    "h": [
     95.66,
     94.79,
@@ -770,21 +773,21 @@
     90.65,
     90.8,
     90.15,
-    88.98
+    88.55
    ]
   },
   "BTC": {
-   "p": 49170.1406,
+   "p": 48872.3711,
    "prev": 49236.9883,
-   "chg": -66.8477,
-   "pct": -0.14,
+   "chg": -364.6172,
+   "pct": -0.74,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-29T05:42:39.494130Z",
+   "ts": "2026-12-29T06:56:44.581243Z",
    "open": 48965.5117,
    "lo": 48678.3008,
-   "hi": 49185.3594,
-   "vol": 20457682944,
+   "hi": 49195.6367,
+   "vol": 20402919424,
    "h": [
     47403.43,
     47297.52,
@@ -807,7 +810,7 @@
     49856.13,
     49297.64,
     49236.99,
-    49170.14
+    48872.37
    ]
   }
  },
@@ -1282,14 +1285,14 @@
    "sector": "Technology",
    "industry": "Consumer Electronics",
    "ccy": "KRW",
-   "mcap": 1177356433620992,
-   "fpe": 2.4034,
+   "mcap": 1179309972652032,
+   "fpe": 2.4074,
    "revTTM": 594463470649344,
    "netIncome": 189253556371456,
    "shares": 5709556199,
    "beta": 1.617,
    "div": 18404.0,
-   "divYield": 10.179,
+   "divYield": 10.162,
    "target": 422388.88,
    "targetHi": 690000.0,
    "targetLo": 213000.0,
@@ -1366,9 +1369,9 @@
    "industry": "Insurance - Diversified",
    "ccy": "USD",
    "mcap": 1251745464320,
-   "pe": 16.4901,
+   "pe": 16.5271,
    "fpe": 25.8228,
-   "eps": 35.73,
+   "eps": 35.65,
    "feps": 22.8166,
    "revTTM": 395362009088,
    "netIncome": 77084000256,
@@ -1403,14 +1406,14 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "ccy": "KRW",
-   "mcap": 819411376144384,
-   "fpe": 2.1818,
+   "mcap": 815885543538688,
+   "fpe": 2.1724,
    "revTTM": 269337164251136,
    "netIncome": 188904590278656,
    "shares": 705173324,
    "beta": 2.485,
    "div": 22625.0,
-   "divYield": 1.947,
+   "divYield": 1.955,
    "target": 2719844.8,
    "targetHi": 4300000.0,
    "targetLo": 1350000.0,
@@ -1655,9 +1658,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 658386518016,
-   "pe": 16.6049,
+   "pe": 16.7254,
    "fpe": 13.249,
-   "eps": 9.72,
+   "eps": 9.65,
    "feps": 12.1821,
    "revTTM": 388231987200,
    "netIncome": 40621998080,
@@ -2183,6 +2186,76 @@
  ],
  "news": [
   {
+   "h": "Pourquoi l’action Dominion Holdings bondit-elle aujourd’hui ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:40:14Z",
+   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-dominion-holdings-bonditelle-aujourdhui--93CH-3747017"
+  },
+  {
+   "h": "Pourquoi l’action Shaanxi Micot Pharmaceutical Technology s’envole-t-elle ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:39:52Z",
+   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-shaanxi-micot-pharmaceutical-technology-senvoletelle--93CH-3747016"
+  },
+  {
+   "h": "Nordex remporte deux commandes éoliennes en Espagne pour 165 MW",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:37:34Z",
+   "url": "https://fr.investing.com/news/stock-market-news/nordex-remporte-deux-commandes-eoliennes-en-espagne-pour-165-mw-93CH-3747015"
+  },
+  {
+   "h": "Pourquoi l’action SPML Infra est-elle en hausse aujourd’hui ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:37:21Z",
+   "url": "https://fr.investing.com/news/stock-market-news/pourquoi-laction-spml-infra-estelle-en-hausse-aujourdhui--93CH-3747014"
+  },
+  {
+   "h": "L’indice PMI manufacturier de la Russie remonte à 51,9 en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:33:39Z",
+   "url": "https://fr.investing.com/news/economic-indicators/lindice-pmi-manufacturier-de-la-russie-remonte-a-519-en-decembre-93CH-3747009"
+  },
+  {
+   "h": "Les retards du réseau électrique freinent le passage aux bus et camions électriques",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T06:23:40Z",
+   "url": "https://fr.investing.com/news/economy-news/les-retards-du-reseau-electrique-freinent-le-passage-aux-bus-et-camions-electriques-93CH-3747008"
+  },
+  {
+   "h": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "w": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "syms": [
+    "NVDA",
+    "BRENT",
+    "XAU"
+   ],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-29T06:20:47Z",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
+  },
+  {
+   "h": "Le Bitcoin dépasse 49.000$ alors que les marchés asiatiques rebondissent",
+   "w": "",
+   "syms": [
+    "BTC"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-29T05:53:50Z",
+   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-depasse-49000-alors-que-les-marches-asiatiques-rebondissent-3746996"
+  },
+  {
    "h": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
    "w": "Also in today’s newsletter: European IPOs and Shell’s court cases",
    "syms": [],
@@ -2211,7 +2284,7 @@
    "w": "Attaqué par la Chine dans ses bastions industriels, l’ex-champion européen des exportations revoit ses certitudes sur le libre-échange, l’endettement public et le rôle de l’Etat. Quatre ruptures majeures ont marqué, en 2026, la transformation de son modèle économique.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-29T05:00:36Z",
+   "ts": "2026-12-29T05:00:27Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html"
   },
   {
@@ -2351,44 +2424,12 @@
    "url": "https://fr.investing.com/news/stock-market-news/les-actions-de-cxmt-progressent-apres-leur-retrait-de-la-liste-noire-militaire-americaine-3746988"
   },
   {
-   "h": "Les prix des logements à Hong-Kong baissent pour le deuxième mois consécutif",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T04:30:10Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-prix-des-logements-a-hongkong-baissent-pour-le-deuxieme-mois-consecutif-93CH-3746987"
-  },
-  {
    "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-29T04:25:00Z",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Wang Yi s’oppose aux frappes américaines sur Cuba, invoquant le droit international",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T04:21:00Z",
-   "url": "https://fr.investing.com/news/stock-market-news/wang-yi-soppose-aux-frappes-americaines-sur-cuba-invoquant-le-droit-international-93CH-3746986"
-  },
-  {
-   "h": "Le régulateur britannique met en garde contre le partage de mots de passe bancaires avec les agents IA",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T04:18:27Z",
-   "url": "https://fr.investing.com/news/stock-market-news/le-regulateur-britannique-met-en-garde-contre-le-partage-de-mots-de-passe-bancaires-avec-les-agents-ia-93CH-3746985"
-  },
-  {
-   "h": "L’Australie s’oppose aux frappes américaines sur Cuba et appelle au dialogue",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T04:17:36Z",
-   "url": "https://fr.investing.com/news/stock-market-news/laustralie-soppose-aux-frappes-americaines-sur-cuba-et-appelle-au-dialogue-93CH-3746984"
   },
   {
    "h": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -2400,30 +2441,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-29T03:44:43Z",
    "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
-  },
-  {
-   "h": "Les marchés asiatiques rebondissent malgré les frappes américaines sur Cuba et les restrictions sur les puces",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T03:33:39Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-marches-asiatiques-rebondissent-malgre-les-frappes-americaines-sur-cuba-et-les-restrictions-sur-les-puces-3746981"
-  },
-  {
-   "h": "L’appli IA chinoise Tipsy double sa valorisation à plus d’1 milliard $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T03:24:30Z",
-   "url": "https://fr.investing.com/news/stock-market-news/lappli-ia-chinoise-tipsy-double-sa-valorisation-a-plus-d1-milliard--3746978"
-  },
-  {
-   "h": "Le directeur des risques de Paysafe, Richard Swales, cède des actions pour 47.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-29T03:16:39Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-des-risques-de-paysafe-richard-swales-cede-des-actions-pour-47000-93CH-3746976"
   },
   {
    "h": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -2448,6 +2465,30 @@
    "src": "MarketWatch",
    "ts": "2026-12-29T01:15:00Z",
    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-29T00:56:44.581243Z",
+   "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents"
+  },
+  {
+   "h": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-29T00:56:44.581243Z",
+   "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker"
+  },
+  {
+   "h": "Australia must quickly resolve its gas paradox",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-29T00:56:44.581243Z",
+   "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox"
   },
   {
    "h": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
@@ -2557,7 +2598,7 @@
   },
   {
    "h": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
-   "w": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA (défense contre avion). Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
+   "w": "Les principales autorités aéronautiques mondiales ont interdit aux avions de ligne de survoler l’espace aérien cubain lundi matin, en raison des risques de tirs de missiles et de DCA. Ce qui perturbe les routes aériennes dans les Caraïbes et aggrave la crise de l’aviation civile cubaine.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-28T20:28:17Z",
@@ -2596,30 +2637,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-28T19:50:45.530444Z",
    "url": "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction"
-  },
-  {
-   "h": "Thailand raises barriers to cheap imports in e-commerce shake-up",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T19:50:45.530444Z",
-   "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up"
-  },
-  {
-   "h": "Over 300 Japan companies to report operating profit under new rules",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T19:50:45.530444Z",
-   "url": "https://asia.nikkei.com/business/companies/over-300-japan-companies-to-report-operating-profit-under-new-rules"
-  },
-  {
-   "h": "Can Vietnam's motorbike nation go electric?",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-28T19:50:45.530444Z",
-   "url": "https://asia.nikkei.com/spotlight/asean-money/can-vietnam-s-motorbike-nation-go-electric"
   },
   {
    "h": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
@@ -2662,16 +2679,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-28T18:13:00Z",
    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
-  },
-  {
-   "h": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "w": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-28T17:31:11Z",
-   "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
   },
   {
    "h": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
