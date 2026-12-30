@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:30:28.567744Z",
+ "generated_at": "2026-12-30T08:30:17.319018Z",
  "quotes": {
   "NVDA": {
    "p": 140.11,
@@ -218,16 +218,16 @@
    ]
   },
   "VIX": {
-   "p": 15.55,
-   "prev": 15.43,
-   "chg": 0.12,
-   "pct": 0.78,
-   "st": "EOD",
+   "p": 15.78,
+   "prev": 15.55,
+   "chg": 0.23,
+   "pct": 1.48,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-29T21:15:00Z",
-   "open": 15.55,
-   "lo": 15.41,
-   "hi": 16.06,
+   "ts": "2026-12-30T08:30:00Z",
+   "open": 15.78,
+   "lo": 15.78,
+   "hi": 15.78,
    "h": [
     21.96,
     19.26,
@@ -249,15 +249,16 @@
     15.68,
     14.82,
     15.43,
-    15.55
+    15.55,
+    15.78
    ]
   },
   "N225": {
-   "p": 61009.9805,
+   "p": 61060.4609,
    "prev": 60755.8086,
-   "chg": 254.1719,
-   "pct": 0.42,
-   "st": "DELAYED_15M",
+   "chg": 304.6523,
+   "pct": 0.5,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^N225)",
    "ts": "2026-12-30T06:30:00Z",
    "open": 60564.5195,
@@ -289,13 +290,13 @@
    ]
   },
   "HSI": {
-   "p": 22736.4707,
+   "p": 22715.9395,
    "prev": 22496.0898,
-   "chg": 240.3809,
-   "pct": 1.07,
+   "chg": 219.8496,
+   "pct": 0.98,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^HSI)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:15:00Z",
    "open": 22425.2402,
    "lo": 22421.6797,
    "hi": 22797.3398,
@@ -321,15 +322,15 @@
     22697.41,
     22383.55,
     22496.09,
-    22736.47
+    22723.81
    ]
   },
   "SHCOMP": {
-   "p": 3583.9485,
+   "p": 3583.5686,
    "prev": 3562.502,
-   "chg": 21.4465,
-   "pct": 0.6,
-   "st": "DELAYED_15M",
+   "chg": 21.0667,
+   "pct": 0.59,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-30T07:00:00Z",
    "open": 3553.1035,
@@ -362,13 +363,13 @@
    ]
   },
   "STI": {
-   "p": 4877.4102,
+   "p": 4871.79,
    "prev": 4889.5298,
-   "chg": -12.1196,
-   "pct": -0.25,
+   "chg": -17.7397,
+   "pct": -0.36,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STI)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 4883.7998,
    "lo": 4863.5801,
    "hi": 4893.9502,
@@ -394,21 +395,20 @@
     4825.7,
     4827.81,
     4889.53,
-    4877.45
+    4871.98
    ]
   },
   "UKX": {
-   "p": 10945.5,
-   "prev": 10938.0,
-   "chg": 7.5,
-   "pct": 0.07,
-   "st": "EOD",
+   "p": 10983.6396,
+   "prev": 10945.5,
+   "chg": 38.1396,
+   "pct": 0.35,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FTSE)",
-   "ts": "2026-12-29T16:30:00Z",
-   "open": 10938.5,
-   "lo": 10923.0,
-   "hi": 10975.5996,
-   "vol": 518796400,
+   "ts": "2026-12-30T08:30:00Z",
+   "open": 10946.75,
+   "lo": 10946.75,
+   "hi": 10986.9697,
    "h": [
     10695.2,
     10785.4,
@@ -429,21 +429,21 @@
     10802.3,
     10907.4,
     10938.0,
-    10945.5
+    10945.5,
+    10983.62
    ]
   },
   "DAX": {
-   "p": 26493.6406,
-   "prev": 26454.5801,
-   "chg": 39.0605,
-   "pct": 0.15,
-   "st": "EOD",
+   "p": 26598.4902,
+   "prev": 26493.6406,
+   "chg": 104.8496,
+   "pct": 0.4,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^GDAXI)",
-   "ts": "2026-12-29T16:30:00Z",
-   "open": 26485.7793,
-   "lo": 26434.6992,
-   "hi": 26545.6191,
-   "vol": 29489800,
+   "ts": "2026-12-30T08:30:00Z",
+   "open": 26541.1895,
+   "lo": 26540.4902,
+   "hi": 26604.3301,
    "h": [
     25373.68,
     25558.8,
@@ -464,21 +464,21 @@
     25939.93,
     26305.62,
     26454.58,
-    26493.64
+    26493.64,
+    26598.49
    ]
   },
   "CAC": {
-   "p": 8396.0898,
-   "prev": 8401.1602,
-   "chg": -5.0703,
-   "pct": -0.06,
-   "st": "EOD",
+   "p": 8415.2695,
+   "prev": 8396.0898,
+   "chg": 19.1797,
+   "pct": 0.23,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FCHI)",
-   "ts": "2026-12-29T16:30:00Z",
-   "open": 8402.9102,
-   "lo": 8385.5703,
-   "hi": 8416.3301,
-   "vol": 34897300,
+   "ts": "2026-12-30T08:30:00Z",
+   "open": 8406.4102,
+   "lo": 8406.4102,
+   "hi": 8420.75,
    "h": [
     8150.11,
     8217.69,
@@ -500,21 +500,21 @@
     8355.68,
     8382.2,
     8401.16,
-    8396.09
+    8396.09,
+    8415.27
    ]
   },
   "SX5E": {
-   "p": 6296.8799,
-   "prev": 6290.6401,
-   "chg": 6.2397,
-   "pct": 0.1,
-   "st": "EOD",
+   "p": 6314.9199,
+   "prev": 6296.8799,
+   "chg": 18.04,
+   "pct": 0.29,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-29T16:30:00Z",
-   "open": 6302.6899,
-   "lo": 6288.5098,
-   "hi": 6314.5498,
-   "vol": 11982600,
+   "ts": "2026-12-30T08:30:00Z",
+   "open": 6300.0098,
+   "lo": 6300.0098,
+   "hi": 6315.0298,
    "h": [
     6092.09,
     6137.36,
@@ -535,19 +535,20 @@
     6173.03,
     6241.5,
     6290.64,
-    6296.88
+    6296.88,
+    6314.92
    ]
   },
   "EURUSD": {
-   "p": 1.0628,
+   "p": 1.0611,
    "prev": 1.0676,
-   "chg": -0.0048,
-   "pct": -0.45,
+   "chg": -0.0065,
+   "pct": -0.6,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 1.0629,
-   "lo": 1.0624,
+   "lo": 1.0611,
    "hi": 1.0636,
    "h": [
     1.093326,
@@ -571,17 +572,17 @@
     1.067464,
     1.069839,
     1.067578,
-    1.062812
+    1.061121
    ]
   },
   "USDJPY": {
-   "p": 162.449,
+   "p": 162.483,
    "prev": 162.583,
-   "chg": -0.134,
-   "pct": -0.08,
+   "chg": -0.1,
+   "pct": -0.06,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-30T07:30:28.567744Z",
+   "ts": "2026-12-30T08:30:17.319018Z",
    "open": 162.7,
    "lo": 162.037,
    "hi": 162.795,
@@ -607,19 +608,19 @@
     161.81,
     161.91,
     162.58,
-    162.45
+    162.48
    ]
   },
   "GBPUSD": {
-   "p": 1.2724,
+   "p": 1.2711,
    "prev": 1.2778,
-   "chg": -0.0054,
-   "pct": -0.42,
+   "chg": -0.0067,
+   "pct": -0.52,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 1.2734,
-   "lo": 1.2721,
+   "lo": 1.271,
    "hi": 1.2736,
    "h": [
     1.30965,
@@ -643,20 +644,20 @@
     1.275022,
     1.278593,
     1.277792,
-    1.27241
+    1.271084
    ]
   },
   "DXY": {
-   "p": 106.794,
+   "p": 106.891,
    "prev": 106.81,
-   "chg": -0.016,
-   "pct": -0.01,
+   "chg": 0.081,
+   "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 106.771,
    "lo": 106.697,
-   "hi": 106.84,
+   "hi": 106.901,
    "h": [
     104.39,
     104.72,
@@ -679,21 +680,21 @@
     106.06,
     106.4,
     106.81,
-    106.79
+    106.89
    ]
   },
   "XAU": {
-   "p": 3574.0,
+   "p": 3569.0,
    "prev": 3564.2,
-   "chg": 9.8,
-   "pct": 0.27,
+   "chg": 4.8,
+   "pct": 0.13,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GC=F)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 3558.7,
    "lo": 3541.3,
    "hi": 3582.8999,
-   "vol": 22442,
+   "vol": 26136,
    "h": [
     3665.8,
     3627.7,
@@ -716,21 +717,21 @@
     3646.7,
     3603.1,
     3564.2,
-    3574.0
+    3569.0
    ]
   },
   "CL": {
-   "p": 77.95,
+   "p": 77.93,
    "prev": 78.93,
-   "chg": -0.98,
-   "pct": -1.24,
+   "chg": -1.0,
+   "pct": -1.27,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (CL=F)",
-   "ts": "2026-12-30T07:30:00Z",
+   "ts": "2026-12-30T08:30:00Z",
    "open": 78.77,
    "lo": 77.85,
    "hi": 78.85,
-   "vol": 16661,
+   "vol": 20257,
    "h": [
     82.4,
     86.41,
@@ -753,7 +754,7 @@
     80.93,
     79.89,
     78.93,
-    77.96
+    77.93
    ]
   },
   "BRENT": {
@@ -761,8 +762,8 @@
    "prev": 89.37,
    "chg": -3.35,
    "pct": -3.75,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (BZ=F)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (BZ=F) — last update failed",
    "ts": "2026-12-30T07:30:00Z",
    "open": 87.04,
    "lo": 85.91,
@@ -794,19 +795,18 @@
    ]
   },
   "BTC": {
-   "p": 48731.3906,
-   "prev": 48965.0312,
-   "chg": -233.6406,
-   "pct": -0.48,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (BTC-USD) — last update failed",
-   "ts": "2026-12-30T06:16:21.978936Z",
+   "p": 48650.6016,
+   "prev": 48033.0781,
+   "chg": 617.5234,
+   "pct": 1.29,
+   "st": "DELAYED_15M",
+   "src": "Yahoo Finance via yfinance (BTC-USD)",
+   "ts": "2026-12-30T08:30:17.319018Z",
    "open": 48033.7227,
    "lo": 47681.3867,
    "hi": 48785.543,
-   "vol": 19819239424,
+   "vol": 19485339648,
    "h": [
-    47297.52,
     50420.13,
     46876.63,
     46930.45,
@@ -827,7 +827,8 @@
     49297.64,
     49236.99,
     48965.03,
-    48731.39
+    48033.08,
+    48650.6
    ]
   }
  },
@@ -928,9 +929,9 @@
    "ccy": "USD",
    "mcap": 3429713575936,
    "pe": 24.1044,
-   "fpe": 19.0624,
+   "fpe": 19.0247,
    "eps": 19.16,
-   "feps": 24.2278,
+   "feps": 24.2758,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -971,9 +972,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3510551445504,
-   "pe": 14.9112,
+   "pe": 14.9268,
    "fpe": 18.4626,
-   "eps": 19.15,
+   "eps": 19.13,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1015,9 +1016,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2962691457024,
-   "pe": 22.1496,
+   "pe": 22.1317,
    "fpe": 25.0646,
-   "eps": 12.37,
+   "eps": 12.38,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -1098,9 +1099,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2098274369536,
-   "fpe": 46.4153,
-   "eps": 0.23,
-   "feps": 3.3286,
+   "fpe": 56.3389,
+   "eps": 0.24,
+   "feps": 2.7423,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1124,7 +1125,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 671.7391
+   "pe_ns": 643.75
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1132,9 +1133,9 @@
    "sector": "Energy",
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
-   "mcap": 6337973977088,
-   "pe": 14.1622,
-   "fpe": 15.6886,
+   "mcap": 6376679014400,
+   "pe": 14.2486,
+   "fpe": 15.7844,
    "eps": 1.85,
    "feps": 1.67,
    "revTTM": 1932166955008,
@@ -1142,7 +1143,7 @@
    "shares": 241907400000,
    "beta": -0.028,
    "div": 1.36,
-   "divYield": 5.191,
+   "divYield": 5.159,
    "target": 30.1235,
    "targetHi": 34.0,
    "targetLo": 27.0,
@@ -1177,9 +1178,9 @@
    "ccy": "USD",
    "mcap": 1845785001984,
    "pe": 24.6356,
-   "fpe": 20.3072,
+   "fpe": 20.3068,
    "eps": 29.31,
-   "feps": 35.5574,
+   "feps": 35.558,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1220,9 +1221,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1518807678976,
-   "fpe": 177.8634,
-   "eps": 0.91,
-   "feps": 2.1603,
+   "fpe": 177.4789,
+   "eps": 0.9,
+   "feps": 2.165,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1250,7 +1251,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 422.2417
+   "pe_ns": 426.9333
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1592,9 +1593,9 @@
    "ccy": "USD",
    "mcap": 789383544832,
    "pe": 101.9124,
-   "fpe": 27.0183,
+   "fpe": 27.037,
    "eps": 4.68,
-   "feps": 17.6529,
+   "feps": 17.6406,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1631,10 +1632,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 833136689152,
-   "pe": 35.8948,
-   "fpe": 26.0567,
-   "eps": 12.45,
-   "feps": 17.1506,
+   "pe": 36.2735,
+   "fpe": 26.0842,
+   "eps": 12.32,
+   "feps": 17.1326,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1762,9 +1763,9 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "ccy": "EUR",
-   "mcap": 499963854848,
-   "pe": 37.084,
-   "fpe": 22.7472,
+   "mcap": 502045114368,
+   "pe": 37.2384,
+   "fpe": 22.8419,
    "eps": 34.98,
    "feps": 57.0268,
    "revTTM": 39473500160,
@@ -1772,7 +1773,7 @@
    "shares": 385417742,
    "beta": 1.367,
    "div": 7.52,
-   "divYield": 0.58,
+   "divYield": 0.577,
    "target": 1989.3334,
    "targetHi": 2500.0,
    "targetLo": 1288.0,
@@ -1807,9 +1808,9 @@
    "ccy": "USD",
    "mcap": 595170099200,
    "pe": 35.7499,
-   "fpe": 29.463,
+   "fpe": 29.4688,
    "eps": 19.11,
-   "feps": 23.1877,
+   "feps": 23.1832,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1892,9 +1893,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 419773218816,
-   "pe": 15.4881,
+   "pe": 15.7952,
    "fpe": 13.2364,
-   "eps": 13.89,
+   "eps": 13.62,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1936,9 +1937,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 468992851968,
-   "pe": 48.213,
+   "pe": 47.2221,
    "fpe": 42.1648,
-   "eps": 21.92,
+   "eps": 22.38,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1971,7 +1972,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 4.24
+   "trailDiv": 5.71
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1980,10 +1981,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 502452518912,
-   "pe": 146.8521,
-   "fpe": 81.2223,
-   "eps": 1.42,
-   "feps": 2.5674,
+   "pe": 137.1908,
+   "fpe": 81.2618,
+   "eps": 1.52,
+   "feps": 2.5661,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2150,8 +2151,13 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
+   "pe": 121.4796,
+   "shares": 572600000,
+   "divYield": 2.604,
    "w52lo": 93.84,
    "w52hi": 101.46,
+   "trailDiv": 2.48,
+   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2203,6 +2209,86 @@
  ],
  "news": [
   {
+   "h": "Les actions Reckitt progressent après un accord de 425 millions $ aux États-Unis",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T08:06:52Z",
+   "url": "https://fr.investing.com/news/stock-market-news/les-actions-reckitt-progressent-apres-un-accord-de-425-millions--aux-etatsunis-3747665"
+  },
+  {
+   "h": "Xerox : l’action triple puis chute de 14 %, squeeze ou vrai redressement ?",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T08:06:39Z",
+   "url": "https://fr.investing.com/news/stock-market-news/xerox--laction-triple-puis-chute-de-14--squeeze-ou-vrai-redressement--3747664"
+  },
+  {
+   "h": "Stellantis cède sa participation de 49% dans StarPlus Energy à Samsung SDI",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T08:00:14Z",
+   "url": "https://fr.investing.com/news/stock-market-news/stellantis-cede-sa-participation-de-49-dans-starplus-energy-a-samsung-sdi-3747663"
+  },
+  {
+   "h": "Samsung SDI acquiert la participation de Stellantis dans StarPlus Energy",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T07:57:20Z",
+   "url": "https://fr.investing.com/news/company-news/samsung-sdi-acquiert-la-participation-de-stellantis-dans-starplus-energy-93CH-3747660"
+  },
+  {
+   "h": "Le PDG de Gucci s’excuse pour des propos divulgués sur le GG Marmont",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T07:50:42Z",
+   "url": "https://fr.investing.com/news/stock-market-news/le-pdg-de-gucci-sexcuse-pour-des-remarques-divulguees-sur-le-gg-marmont-3747657"
+  },
+  {
+   "h": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "w": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-30T07:50:23Z",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+  },
+  {
+   "h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "w": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-30T07:49:43Z",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html"
+  },
+  {
+   "h": "Tesla : Baird maintient sa note Neutre avec un objectif sur 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T07:42:24Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/tesla--baird-maintient-sa-note-neutre-avec-un-objectif-sur-2027-93CH-3747656"
+  },
+  {
+   "h": "RS Group signale un incident cybersécurité affectant ses opérations EMEA et Asie-Pacifique",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T07:35:41Z",
+   "url": "https://fr.investing.com/news/stock-market-news/rs-group-signale-un-incident-de-cybersecurite-affectant-ses-operations-3747650"
+  },
+  {
+   "h": "Hochschild repousse sa décision d’investissement à Monte do Carmo à 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-30T07:23:12Z",
+   "url": "https://fr.investing.com/news/stock-market-news/hochschild-repousse-sa-decision-dinvestissement-a-monte-do-carmo-a-2027-3747648"
+  },
+  {
    "h": "Les grands raffineurs publics indiens abandonnent la facilité de change de la RBI",
    "w": "",
    "syms": [],
@@ -2227,56 +2313,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-30T06:44:35Z",
    "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
-  },
-  {
-   "h": "La note d’achat d’UBS sur Signet Jewelers confirmée grâce aux gains concurrentiels",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T06:44:17Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-note-dachat-dubs-sur-signet-jewelers-confirmee-grace-aux-gains-concurrentiels-93CH-3747634"
-  },
-  {
-   "h": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "w": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-30T06:44:16Z",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
-  },
-  {
-   "h": "Le bitcoin recule alors que les rendements du Trésor dépassent 5% et que les sorties des ETF reprennent",
-   "w": "",
-   "syms": [
-    "BTC"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T06:43:39Z",
-   "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-recule-alors-que-les-rendements-du-tresor-depassent-5-et-que-les-sorties-des-etf-reprennent-3747638"
-  },
-  {
-   "h": "La notation de Moderna réitérée par UBS lors de l’analyse intérimaire de l’essai RCC",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T06:37:56Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/la-notation-de-moderna-reiteree-par-ubs-lors-de-lanalyse-interimaire-de-lessai-rcc-93CH-3747627"
-  },
-  {
-   "h": "Jefferies réduit son objectif de cours sur Stora Enso face aux défis du secteur",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T06:32:06Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/jefferies-reduit-son-objectif-de-cours-sur-stora-enso-face-aux-defis-du-secteur-93CH-3747624"
-  },
-  {
-   "h": "L’indice PMI des services en Russie chute à 47,6 en décembre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T06:25:45Z",
-   "url": "https://fr.investing.com/news/economic-indicators/lindice-pmi-des-services-en-russie-chute-a-476-en-decembre-93CH-3747621"
   },
   {
    "h": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -2329,28 +2365,12 @@
    "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1"
   },
   {
-   "h": "La Chine accuse les restrictions américaines sur les puces de menacer Taïwan",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T05:28:03Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-accuse-les-restrictions-americaines-sur-les-puces-de-menacer-taiwan-3747611"
-  },
-  {
    "h": "Five simple ways to reset your finances in 2027",
    "w": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
    "syms": [],
    "src": "Financial Times — Companies",
    "ts": "2026-12-30T05:07:42Z",
    "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1"
-  },
-  {
-   "h": "La Corée du Sud bloque le rachat de 11 mld$ de l’opérateur d’Upbit par Naver",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T05:07:25Z",
-   "url": "https://fr.investing.com/news/stock-market-news/la-coree-du-sud-bloque-le-rachat-de-11-mld-de-loperateur-dupbit-par-naver-3747609"
   },
   {
    "h": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
@@ -2461,14 +2481,6 @@
    "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html"
   },
   {
-   "h": "Moderna s’envole de 713% en 2026 : l’action est-elle devenue trop chère ?",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-30T04:46:18Z",
-   "url": "https://fr.investing.com/news/stock-market-news/moderna-senvole-de-713-en-2026--laction-estelle-devenue-trop-chere--3747607"
-  },
-  {
    "h": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
    "w": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
    "syms": [],
@@ -2483,6 +2495,38 @@
    "src": "BBC — Business",
    "ts": "2026-12-30T03:43:45Z",
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "Xi's global summitry and domestic grip: Top stories on China, Taiwan of 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-30T02:30:17.319018Z",
+   "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/xi-s-global-summitry-and-domestic-grip-top-stories-on-china-taiwan-of-2026"
+  },
+  {
+   "h": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-30T02:30:17.319018Z",
+   "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know"
+  },
+  {
+   "h": "ICJ's genocide ruling pushes Myanmar away from return to ASEAN",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-30T02:30:17.319018Z",
+   "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean"
+  },
+  {
+   "h": "India extends free e-visas to all visitors from ASEAN countries",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-30T02:30:17.319018Z",
+   "url": "https://asia.nikkei.com/business/travel-leisure/india-extends-free-e-visas-to-all-visitors-from-asean-countries"
   },
   {
    "h": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
@@ -2533,14 +2577,6 @@
    "src": "Nikkei Asia",
    "ts": "2026-12-30T01:30:28.567744Z",
    "url": "https://asia.nikkei.com/business/telecommunication/japan-set-to-shelve-plans-for-tougher-smartphone-location-data-protection"
-  },
-  {
-   "h": "Japan's AI ambitions run up against an old outsourcing habit",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-30T01:30:28.567744Z",
-   "url": "https://asia.nikkei.com/opinion/japan-s-ai-ambitions-run-up-against-an-old-outsourcing-habit"
   },
   {
    "h": "The end of the world? Why some experts are worried - and others aren't",
@@ -2623,30 +2659,6 @@
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
   },
   {
-   "h": "Investors turn selective on Japan tech supply chain in volatile AI trading",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-29T23:24:51.198688Z",
-   "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading"
-  },
-  {
-   "h": "Private credit manager Benefit Street sees no AI bubble contagion risk",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-29T23:24:51.198688Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/private-credit-manager-benefit-street-sees-no-ai-bubble-contagion-risk"
-  },
-  {
-   "h": "2026 saw short AI dramas capture China's attention, BTS make a comeback",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-29T23:24:51.198688Z",
-   "url": "https://asia.nikkei.com/business/media-entertainment/2026-saw-short-ai-dramas-capture-china-s-attention-bts-make-a-comeback"
-  },
-  {
    "h": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
    "w": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
    "syms": [],
@@ -2693,14 +2705,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-29T18:43:00Z",
    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories"
-  },
-  {
-   "h": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "w": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-29T18:28:32Z",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
   },
   {
    "h": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
