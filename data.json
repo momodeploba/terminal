@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:28:19.692827Z",
+ "generated_at": "2026-12-31T14:22:11.115510Z",
  "quotes": {
   "NVDA": {
    "p": 136.67,
@@ -224,13 +224,13 @@
    ]
   },
   "VIX": {
-   "p": 18.01,
+   "p": 17.61,
    "prev": 16.82,
-   "chg": 1.19,
-   "pct": 7.07,
+   "chg": 0.79,
+   "pct": 4.7,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^VIX)",
-   "ts": "2026-12-31T13:15:00Z",
+   "ts": "2026-12-31T14:15:00Z",
    "open": 17.62,
    "lo": 17.54,
    "hi": 18.09,
@@ -256,7 +256,7 @@
     15.43,
     15.55,
     16.82,
-    18.01
+    17.61
    ]
   },
   "N225": {
@@ -410,7 +410,7 @@
    "prev": 10948.5996,
    "chg": 5.5508,
    "pct": 0.05,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-31T12:30:00Z",
    "open": 10949.9102,
@@ -446,8 +446,8 @@
    "prev": 26493.6406,
    "chg": 91.4199,
    "pct": 0.35,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^GDAXI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^GDAXI) — last update failed",
    "ts": "2026-12-30T16:30:00Z",
    "open": 26541.1895,
    "lo": 26536.9492,
@@ -484,7 +484,7 @@
    "pct": -0.32,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (^FCHI)",
-   "ts": "2026-12-31T13:15:00Z",
+   "ts": "2026-12-31T14:15:00Z",
    "open": 8368.4697,
    "lo": 8340.8203,
    "hi": 8377.9199,
@@ -550,13 +550,13 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0582,
+   "p": 1.0578,
    "prev": 1.0629,
-   "chg": -0.0047,
-   "pct": -0.44,
+   "chg": -0.0052,
+   "pct": -0.49,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-31T13:28:19.692827Z",
+   "ts": "2026-12-31T14:22:11.115510Z",
    "open": 1.0602,
    "lo": 1.0562,
    "hi": 1.0612,
@@ -582,20 +582,20 @@
     1.069839,
     1.067578,
     1.062925,
-    1.058201
+    1.057753
    ]
   },
   "USDJPY": {
-   "p": 162.626,
+   "p": 162.736,
    "prev": 162.736,
-   "chg": -0.11,
-   "pct": -0.07,
+   "chg": 0.0,
+   "pct": 0.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2026-12-31T13:28:19.692827Z",
+   "ts": "2026-12-31T14:22:11.115510Z",
    "open": 162.38,
    "lo": 162.211,
-   "hi": 162.643,
+   "hi": 162.746,
    "h": [
     159.61,
     160.71,
@@ -618,17 +618,17 @@
     161.91,
     162.58,
     162.74,
-    162.63
+    162.74
    ]
   },
   "GBPUSD": {
-   "p": 1.27,
+   "p": 1.2696,
    "prev": 1.2732,
-   "chg": -0.0032,
-   "pct": -0.25,
+   "chg": -0.0036,
+   "pct": -0.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2026-12-31T13:28:19.692827Z",
+   "ts": "2026-12-31T14:22:11.115510Z",
    "open": 1.2704,
    "lo": 1.2663,
    "hi": 1.2727,
@@ -654,19 +654,19 @@
     1.278593,
     1.277792,
     1.273237,
-    1.270035
+    1.269632
    ]
   },
   "DXY": {
-   "p": 107.136,
+   "p": 107.083,
    "prev": 107.0,
-   "chg": 0.136,
-   "pct": 0.13,
+   "chg": 0.083,
+   "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-31T13:28:19.692827Z",
+   "ts": "2026-12-31T14:15:00Z",
    "open": 106.951,
-   "lo": 106.889,
+   "lo": 106.71,
    "hi": 107.323,
    "h": [
     104.72,
@@ -690,14 +690,14 @@
     106.4,
     106.81,
     107.0,
-    107.14
+    107.08
    ]
   },
   "XAU": {
-   "p": 3564.0,
+   "p": 3583.6001,
    "prev": 3533.6001,
-   "chg": 30.3999,
-   "pct": 0.86,
+   "chg": 50.0,
+   "pct": 1.41,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (GC=F)",
    "ts": "2026-12-31T00:00:00Z",
@@ -723,14 +723,14 @@
     3603.1,
     3564.2,
     3533.6,
-    3564.0
+    3583.6
    ]
   },
   "CL": {
-   "p": 80.71,
+   "p": 80.39,
    "prev": 76.36,
-   "chg": 4.35,
-   "pct": 5.7,
+   "chg": 4.03,
+   "pct": 5.28,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (CL=F)",
    "ts": "2026-12-31T00:00:00Z",
@@ -756,14 +756,14 @@
     79.89,
     78.93,
     76.36,
-    80.71
+    80.39
    ]
   },
   "BRENT": {
-   "p": 89.03,
+   "p": 88.99,
    "prev": 87.03,
-   "chg": 2.0,
-   "pct": 2.3,
+   "chg": 1.96,
+   "pct": 2.25,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (BZ=F)",
    "ts": "2026-12-31T00:00:00Z",
@@ -789,21 +789,21 @@
     90.15,
     89.37,
     87.03,
-    89.03
+    88.99
    ]
   },
   "BTC": {
-   "p": 50829.5781,
+   "p": 50785.5195,
    "prev": 49938.2031,
-   "chg": 891.375,
-   "pct": 1.78,
+   "chg": 847.3164,
+   "pct": 1.7,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-31T13:28:19.692827Z",
+   "ts": "2026-12-31T14:22:11.115510Z",
    "open": 49941.1602,
    "lo": 49927.2617,
    "hi": 51566.5703,
-   "vol": 28476514304,
+   "vol": 28136136704,
    "h": [
     46876.63,
     46930.45,
@@ -826,7 +826,7 @@
     48965.03,
     48033.08,
     49938.2,
-    50829.58
+    50785.52
    ]
   }
  },
@@ -2199,6 +2199,110 @@
  ],
  "news": [
   {
+   "h": "Learn how to moneymaxx in the new year",
+   "w": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T14:16:00Z",
+   "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "w": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T14:14:00Z",
+   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
+   "w": "The path starts with saving so much that it “hurts,” says one financial guru who retired at 34.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T14:12:00Z",
+   "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories"
+  },
+  {
+   "h": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+   "w": "Go West? Maybe. Go to a military town? Think about it.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T14:10:00Z",
+   "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories"
+  },
+  {
+   "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "w": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T13:55:00Z",
+   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Autonomix Medical obtient un brevet USPTO pour sa technologie de conducteurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:49:09Z",
+   "url": "https://fr.investing.com/news/company-news/autonomix-medical-obtient-un-brevet-uspto-pour-sa-technologie-de-conducteurs-93CH-3748542"
+  },
+  {
+   "h": "Le directeur marketing de McDonald’s cède des actions pour 514.460$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:46:54Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-marketing-de-mcdonalds-cede-des-actions-pour-514460-93CH-3748541"
+  },
+  {
+   "h": "La Poste du Japon cède pour 1,26 million $ d’actions Aflac",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:46:50Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/la-poste-du-japon-cede-pour-126-million--dactions-aflac-93CH-3748540"
+  },
+  {
+   "h": "Cerence annonce la démission d’une dirigeante et de nouveaux accords de rétention",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:44:21Z",
+   "url": "https://fr.investing.com/news/sec-filings/cerence-annonce-la-demission-dune-dirigeante-et-de-nouveaux-accords-de-retention-93CH-3748539"
+  },
+  {
+   "h": "Jefferies sur les droits de douane du cuivre : « En résumé : achetez FCX »",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:38:51Z",
+   "url": "https://fr.investing.com/news/stock-market-news/jefferies-sur-les-droits-de-douane-du-cuivre---en-resume--achetez-fcx--93CH-3748538"
+  },
+  {
+   "h": "Nauticus Robotics convertit 2,5 millions $ de dette en actions privilégiées",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T13:32:54Z",
+   "url": "https://fr.investing.com/news/sec-filings/nauticus-robotics-convertit-25-millions--de-dette-en-actions-privilegiees-93CH-3748536"
+  },
+  {
+   "h": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "w": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T13:30:00Z",
+   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Nike: Just buy it — for less, says Mike Khouw",
+   "w": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T13:28:05Z",
+   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html"
+  },
+  {
    "h": "Evercore ISI réitère sa note Surperformance sur Xcel Energy",
    "w": "",
    "syms": [],
@@ -2231,7 +2335,7 @@
    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
   },
   {
-   "h": "Tempête Eric : des trains à l’arrêt et « d’importantes perturbations », prévient le ministre des transports, Philippe Tabarot",
+   "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France où des RER et Transiliens ne circuleront pas",
    "w": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
    "syms": [],
    "src": "Le Monde — Économie",
@@ -2263,30 +2367,6 @@
    "url": "https://fr.investing.com/news/company-news/nuvectis-presente-ses-plans-pour-2027-et-termine-2026-avec-134m-de-tresorerie-93CH-3748524"
   },
   {
-   "h": "BLAQclouds lance la phase 2 d’ApolloID avec paiements en un clic",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T13:05:44Z",
-   "url": "https://fr.investing.com/news/company-news/blaqclouds-lance-la-phase-2-dapolloid-avec-paiements-en-un-clic-93CH-3748523"
-  },
-  {
-   "h": "Silexion achève la première cohorte de dosage dans un essai sur le cancer du pancréas",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T13:05:33Z",
-   "url": "https://fr.investing.com/news/company-news/silexion-acheve-la-premiere-cohorte-de-dosage-dans-un-essai-sur-le-cancer-du-pancreas-93CH-3748522"
-  },
-  {
-   "h": "RenX acquiert trois empileuses radiales en Floride pour 375.000$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T13:05:25Z",
-   "url": "https://fr.investing.com/news/company-news/renx-acquiert-trois-empileuses-radiales-en-floride-pour-375000-93CH-3748521"
-  },
-  {
    "h": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "w": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
    "syms": [
@@ -2298,20 +2378,20 @@
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
+   "h": "What horses, rubber and engineers taught China about supply chains",
+   "w": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-31T13:00:07Z",
+   "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1"
+  },
+  {
    "h": "My top 10 investing ‘duhs’ of 2026",
    "w": "Always obvious in retrospect, these universal notes to self are still good to remember",
    "syms": [],
    "src": "Financial Times — World",
    "ts": "2026-12-31T13:00:07Z",
    "url": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c"
-  },
-  {
-   "h": "What horses, rubber and engineers taught China about supply chains",
-   "w": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-31T13:00:07Z",
-   "url": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1"
   },
   {
    "h": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
@@ -2330,30 +2410,6 @@
    "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
   },
   {
-   "h": "StoneX réitère son avis d’achat sur Mama’s Creations, son choix phare du Secteur alimentaire pour 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T12:58:13Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/stonex-reitere-son-avis-dachat-sur-mamas-creations-son-choix-phare-du-secteur-alimentaire-pour-2027-93CH-3748516"
-  },
-  {
-   "h": "Les contrats à terme canadiens stables en cette Saint-Sylvestre, couronnant un gain annuel de 11,4%",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T12:58:12Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-contrats-a-terme-canadiens-stables-en-fin-dannee-apres-un-gain-annuel-de-114-3748517"
-  },
-  {
-   "h": "L’action The Andersons désignée meilleur choix agro de StoneX pour 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T12:58:01Z",
-   "url": "https://fr.investing.com/news/analyst-ratings/laction-the-andersons-designee-meilleur-choix-agro-de-stonex-pour-2027-93CH-3748515"
-  },
-  {
    "h": "The unlikely driver of value stocks’ dramatic outperformance this year",
    "w": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
    "syms": [],
@@ -2370,26 +2426,6 @@
    "url": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories"
   },
   {
-   "h": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-   "w": "Two questions to take into the new year: How did stocks get cheaper without falling? And what do you make of a 10-year Treasury yielding 5% at the end of year?",
-   "syms": [
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T12:31:00Z",
-   "url": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories"
-  },
-  {
-   "h": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-   "w": "Even after a brutal second half of 2026, Micron’s stock has still more than doubled this year as AI-driven demand for memory has outstripped supply. But can that supply shortage last?",
-   "syms": [
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T12:30:00Z",
-   "url": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories"
-  },
-  {
    "h": "Bombshell court ruling takes down one of crypto’s hottest trades",
    "w": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
    "syms": [
@@ -2400,18 +2436,10 @@
    "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
   },
   {
-   "h": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "w": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T12:15:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories"
-  },
-  {
    "h": "Energy bills forecast to drop by just 1% in spring after big rise in January",
    "w": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
    "syms": [],
-   "src": "Financial Times — World",
+   "src": "Financial Times — Global economy",
    "ts": "2026-12-31T12:09:40Z",
    "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1"
   },
@@ -2434,38 +2462,20 @@
    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
   },
   {
+   "h": "Happy families make better businesses",
+   "w": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2026-12-31T12:00:08Z",
+   "url": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1"
+  },
+  {
    "h": "You may qualify for more student loan assistance at work in 2027. Here's how",
    "w": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
    "syms": [],
    "src": "CNBC — Markets",
    "ts": "2026-12-31T12:00:01Z",
    "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html"
-  },
-  {
-   "h": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-   "w": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-   "syms": [
-    "SPX"
-   ],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T12:00:00Z",
-   "url": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-   "w": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods industry doesn’t care so much about its wealthiest customers.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T11:49:00Z",
-   "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "w": "Stocks of Palo Alto and CrowdStrike have seen triple-digit percentage gains in 2026, and Okta shares have nearly tripled, as cyber threats accelerate much faster than expected",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T11:40:00Z",
-   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories"
   },
   {
    "h": "Administration fiscale : le site des impôts fermé jusqu’au 4 janvier à titre préventif face à la recrudescence de cyberattaques",
@@ -2550,6 +2560,30 @@
    "src": "BBC — Business",
    "ts": "2026-12-31T09:21:59Z",
    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "AI's massive funding needs test Japan's penchant for bank deposits",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T08:22:11.115510Z",
+   "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits"
+  },
+  {
+   "h": "Japan 'very well positioned' in AI data center optical tech: AWS exec",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T08:22:11.115510Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-very-well-positioned-in-ai-data-center-optical-tech-aws-exec"
+  },
+  {
+   "h": "North Korea IT workers trick employers with AI-crafted profiles, code",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T08:22:11.115510Z",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/north-korea-it-workers-trick-employers-with-ai-crafted-profiles-code"
   },
   {
    "h": "Bet365 boss gets £276m payout but profits fall",
@@ -2672,14 +2706,6 @@
    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/fujifilm-to-deploy-real-time-ai-diagnostics-in-medical-imaging"
   },
   {
-   "h": "BYD offers free AI driver assistance upgrade that replaces lidar",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T05:37:36.058348Z",
-   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar"
-  },
-  {
    "h": "Year in a word: hawkish",
    "w": "2026 has seen a sharply higher interest rate outlook in the US and beyond",
    "syms": [],
@@ -2704,14 +2730,6 @@
    "url": "https://www.ft.com/content/bdc7ea55-daa6-40e7-9bc5-787de51f641d?syn-25a6b1a6=1"
   },
   {
-   "h": "Cuba isolated as traditional Latin allies shift to the right",
-   "w": "Supporters in the region have given the island little more than warm words and rhetoric",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2026-12-31T05:00:36Z",
-   "url": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1"
-  },
-  {
    "h": "Quand la maison de ventes aux enchères adjuge une fausse Rolex",
    "w": "L’acheteur obtient l’annulation de l’achat : le vendeur doit rendre le prix, et l’intermédiaire sa commission.",
    "syms": [],
@@ -2724,24 +2742,8 @@
    "w": "Le climat, le prix de l’énergie et la faible distance de la capitale font de cette ville de Mongolie-Intérieure un lieu idéal pour la construction de data centers.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2026-12-31T05:00:09Z",
+   "ts": "2026-12-31T05:00:07Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html"
-  },
-  {
-   "h": "Japan job experience game app developer seeks growth in Southeast Asia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T04:51:39.167898Z",
-   "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia"
-  },
-  {
-   "h": "SMFG's acquisition of India's Yes Bank adds 'final piece' of Asia strategy",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T04:51:39.167898Z",
-   "url": "https://asia.nikkei.com/business/business-deals/smfg-s-acquisition-of-india-s-yes-bank-adds-final-piece-of-asia-strategy"
   },
   {
    "h": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
@@ -2808,14 +2810,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-30T18:24:15Z",
    "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
-  },
-  {
-   "h": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-   "w": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-30T18:14:38Z",
-   "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html"
   },
   {
    "h": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
