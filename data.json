@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:55:40.671335Z",
+ "generated_at": "2026-12-31T23:26:35.733768Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -373,8 +373,8 @@
    "prev": 4858.02,
    "chg": -17.0801,
    "pct": -0.35,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (^STI)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (^STI) — last update failed",
    "ts": "2026-12-31T04:00:00Z",
    "open": 4840.8999,
    "lo": 4827.4702,
@@ -488,6 +488,7 @@
    "lo": 8340.8203,
    "hi": 8377.9199,
    "h": [
+    8150.11,
     8217.69,
     8359.09,
     8365.59,
@@ -508,18 +509,17 @@
     8382.2,
     8401.16,
     8396.09,
-    8405.01,
-    8377.92
+    8405.01
    ]
   },
   "SX5E": {
-   "p": 6300.8101,
-   "prev": 6311.3198,
-   "chg": -10.5098,
-   "pct": -0.17,
+   "p": 6308.3301,
+   "prev": 6296.8799,
+   "chg": 11.4502,
+   "pct": 0.18,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
-   "ts": "2026-12-31T16:45:00Z",
+   "ts": "2026-12-30T16:30:00Z",
    "h": [
     6092.09,
     6137.36,
@@ -622,9 +622,9 @@
    "prev": 1.2732,
    "chg": -0.0055,
    "pct": -0.43,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
-   "ts": "2026-12-31T22:18:39.113254Z",
+   "st": "DELAYED_15M",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "ts": "2026-12-31T22:30:00Z",
    "open": 1.2704,
    "lo": 1.2663,
    "hi": 1.2727,
@@ -654,13 +654,13 @@
    ]
   },
   "DXY": {
-   "p": 107.449,
+   "p": 107.447,
    "prev": 107.0,
-   "chg": 0.449,
+   "chg": 0.447,
    "pct": 0.42,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-31T22:45:00Z",
+   "ts": "2026-12-31T23:15:00Z",
    "open": 106.951,
    "lo": 106.71,
    "hi": 107.506,
@@ -789,17 +789,17 @@
    ]
   },
   "BTC": {
-   "p": 49563.2383,
+   "p": 49192.4297,
    "prev": 49938.2031,
-   "chg": -374.9648,
-   "pct": -0.75,
+   "chg": -745.7734,
+   "pct": -1.49,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-31T22:55:40.671335Z",
+   "ts": "2026-12-31T23:26:35.733768Z",
    "open": 49941.1602,
    "lo": 49022.457,
    "hi": 51566.5703,
-   "vol": 29499377664,
+   "vol": 29163317248,
    "h": [
     46876.63,
     46930.45,
@@ -822,7 +822,7 @@
     48965.03,
     48033.08,
     49938.2,
-    49561.77
+    49192.43
    ]
   }
  },
@@ -2195,12 +2195,120 @@
  ],
  "news": [
   {
+   "h": "Trump hikes Canada auto tariffs to 35%",
+   "w": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T23:22:08Z",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+  },
+  {
+   "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T23:15:00Z",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Trump impose des droits de douane de 35% sur les voitures canadiennes",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:08:24Z",
+   "url": "https://fr.investing.com/news/economy-news/trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-3748818"
+  },
+  {
+   "h": "Clean Energy Technologies annonce des changements au conseil d’administration",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:07:16Z",
+   "url": "https://fr.investing.com/news/sec-filings/clean-energy-technologies-annonce-des-changements-au-conseil-dadministration-93CH-3748817"
+  },
+  {
+   "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "w": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T23:07:00Z",
+   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
+  },
+  {
    "h": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
    "w": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
    "syms": [],
    "src": "Financial Times — Global economy",
-   "ts": "2026-12-31T22:51:55Z",
+   "ts": "2026-12-31T23:05:22Z",
    "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "w": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Financial Times — Markets",
+   "ts": "2026-12-31T23:03:47Z",
+   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les actionnaires de Quantum X Labs approuvent les administrateurs et la rémunération des dirigeants",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:03:13Z",
+   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-quantum-x-labs-approuvent-les-administrateurs-et-la-remuneration-des-dirigeants-93CH-3748816"
+  },
+  {
+   "h": "Un grand actionnaire de Kinetik Holdings cède des actions pour 24 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:02:20Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-grand-actionnaire-de-kinetik-holdings-cede-des-actions-pour-24-millions--93CH-3748815"
+  },
+  {
+   "h": "Saba Capital achète 15.060$ dans Gabelli Healthcare & WellnessRx Trust",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:01:18Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-achete-15060-dans-gabelli-healthcare--wellnessrx-trust-93CH-3748814"
+  },
+  {
+   "h": "Patriot National Bancorp publie une lettre du PDG sur les progrès de 2026",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:58:14Z",
+   "url": "https://fr.investing.com/news/sec-filings/patriot-national-bancorp-publie-une-lettre-du-pdg-sur-les-progres-de-2026-93CH-3748812"
+  },
+  {
+   "h": "Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:57:37Z",
+   "url": "https://fr.investing.com/news/forex-news/le-dollar-canadien-cloture-2026-en-baisse-denviron-5-sur-lannee-3748813"
+  },
+  {
+   "h": "Silexion Therapeutics confirme sa conformité aux exigences du NASDAQ",
+   "w": "",
+   "syms": [
+    "NDX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:54:52Z",
+   "url": "https://fr.investing.com/news/sec-filings/silexion-therapeutics-confirme-sa-conformite-aux-exigences-du-nasdaq-93CH-3748810"
+  },
+  {
+   "h": "ASP Isotopes met à jour son accord de fusion avec Endra Life Sciences et prolonge la date limite",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:51:33Z",
+   "url": "https://fr.investing.com/news/sec-filings/asp-isotopes-met-a-jour-son-accord-de-fusion-avec-endra-life-sciences-et-prolonge-la-date-limite-93CH-3748809"
   },
   {
    "h": "Sports Entertainment Gaming Global reçoit un avis de radiation du NASDAQ et effectue un regroupement d’actions",
@@ -2211,98 +2319,6 @@
    "src": "Investing.com France",
    "ts": "2026-12-31T22:47:27Z",
    "url": "https://fr.investing.com/news/sec-filings/sports-entertainment-gaming-global-recoit-un-avis-de-radiation-du-nasdaq-et-effectue-un-regroupement-dactions-93CH-3748808"
-  },
-  {
-   "h": "Le directeur financier d’Ooma vend des actions pour 309.853$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:47:11Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dooma-vend-des-actions-pour-309853-93CH-3748807"
-  },
-  {
-   "h": "Un actionnaire majeur achète 22.650$ d’actions CV Sciences",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:47:03Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-achete-22650-dactions-cv-sciences-93CH-3748806"
-  },
-  {
-   "h": "Une directrice d’Alphabet cède des actions pour 22.733$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:46:36Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-dalphabet-cede-des-actions-pour-22733-93CH-3748805"
-  },
-  {
-   "h": "Bank of America acquiert 12$ dans le fonds de revenus municipaux PIMCO II",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:46:12Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/bank-of-america-acquiert-12-dans-le-fonds-de-revenus-municipaux-pimco-ii-93CH-3748804"
-  },
-  {
-   "h": "Zoned Properties finalise sa fusion avec Rellaire et nomme de nouveaux dirigeants",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:43:17Z",
-   "url": "https://fr.investing.com/news/sec-filings/zoned-properties-finalise-sa-fusion-avec-rellaire-et-nomme-de-nouveaux-dirigeants-93CH-3748803"
-  },
-  {
-   "h": "Trump hikes Canada auto tariffs to 35%",
-   "w": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T22:42:42Z",
-   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-  },
-  {
-   "h": "zSpace lance une mise en chômage technique non rémunérée pour tous ses employés",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:38:01Z",
-   "url": "https://fr.investing.com/news/sec-filings/zspace-lance-une-mise-en-chomage-technique-non-remuneree-pour-tous-ses-employes-93CH-3748802"
-  },
-  {
-   "h": "Sama Resources nomme un nouveau directeur financier et octroie des options",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:37:13Z",
-   "url": "https://fr.investing.com/news/company-news/sama-resources-nomme-un-nouveau-directeur-financier-et-octroie-des-options-93CH-3748801"
-  },
-  {
-   "h": "Big Gold clôture la première tranche de son placement privé pour 157.000$",
-   "w": "",
-   "syms": [
-    "XAU"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:37:05Z",
-   "url": "https://fr.investing.com/news/company-news/big-gold-cloture-la-premiere-tranche-de-son-placement-prive-pour-157000-93CH-3748800"
-  },
-  {
-   "h": "Worksport finalise un échange d’options pour ses dirigeants à un prix d’exercice réduit",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:33:54Z",
-   "url": "https://fr.investing.com/news/sec-filings/worksport-finalise-un-echange-doptions-pour-ses-dirigeants-a-un-prix-dexercice-reduit-93CH-3748799"
-  },
-  {
-   "h": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-   "w": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-   "syms": [
-    "BRENT"
-   ],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-31T21:31:54Z",
-   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
   },
   {
    "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -2358,14 +2374,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T20:07:56Z",
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-  },
-  {
-   "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T20:00:00Z",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
   },
   {
    "h": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
@@ -2440,14 +2448,6 @@
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
   },
   {
-   "h": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "w": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T17:57:00Z",
-   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
-  },
-  {
    "h": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
    "w": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
    "syms": [
@@ -2474,6 +2474,30 @@
    "src": "Financial Times — Companies",
    "ts": "2026-12-31T17:32:38Z",
    "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Japan's top banks rethink customer data retention as AI threats grow",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:26:35.733768Z",
+   "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
+  },
+  {
+   "h": "Pakistan-China economic links falter as strategic ties flourish in 2026",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:26:35.733768Z",
+   "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026"
+  },
+  {
+   "h": "AI's massive funding needs test Japan's penchant for bank deposits",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:26:35.733768Z",
+   "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits"
   },
   {
    "h": "Polémique chez Kering après la diffusion d’une vidéo où Luca de Meo traite ses clients de « vaches à lait » et de « fous »",
@@ -2598,14 +2622,6 @@
    "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia"
   },
   {
-   "h": "Indonesia imposes new mining levies and export controls: 5 things to know",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:40:11.107741Z",
-   "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know"
-  },
-  {
    "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
    "w": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
    "syms": [],
@@ -2620,22 +2636,6 @@
    "src": "BBC — Business",
    "ts": "2026-12-31T15:16:36Z",
    "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "h": "Sara Duterte ouster revives Philippines' 'revenge politics'",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:03:16.204183Z",
-   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics"
-  },
-  {
-   "h": "Xi charts 'grand blueprint' in 2027 as China cancels New Year's Eve events",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:03:16.204183Z",
-   "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
   },
   {
    "h": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
