@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T22:18:39.113254Z",
+ "generated_at": "2026-12-31T22:55:40.671335Z",
  "quotes": {
   "NVDA": {
-   "p": 134.84,
+   "p": 134.85,
    "prev": 136.67,
-   "chg": -1.83,
-   "pct": -1.34,
-   "st": "DELAYED_15M",
+   "chg": -1.82,
+   "pct": -1.33,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (NVDA)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 135.455,
@@ -39,11 +39,11 @@
    ]
   },
   "ASTS": {
-   "p": 24.81,
+   "p": 24.83,
    "prev": 25.19,
-   "chg": -0.38,
-   "pct": -1.51,
-   "st": "DELAYED_15M",
+   "chg": -0.36,
+   "pct": -1.43,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (ASTS)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 25.03,
@@ -76,11 +76,11 @@
    ]
   },
   "SPX": {
-   "p": 7266.9302,
+   "p": 7265.6099,
    "prev": 7331.4399,
-   "chg": -64.5098,
-   "pct": -0.88,
-   "st": "DELAYED_15M",
+   "chg": -65.8301,
+   "pct": -0.9,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^GSPC)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 7314.3701,
@@ -113,17 +113,17 @@
    ]
   },
   "NDX": {
-   "p": 27270.0664,
+   "p": 27264.3613,
    "prev": 27555.1797,
-   "chg": -285.1133,
-   "pct": -1.03,
-   "st": "DELAYED_15M",
+   "chg": -290.8184,
+   "pct": -1.06,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^NDX)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 27521.291,
    "lo": 27027.9375,
    "hi": 27536.7168,
-   "vol": 1051354000,
+   "vol": 1052304000,
    "h": [
     27523.77,
     27367.56,
@@ -150,11 +150,11 @@
    ]
   },
   "DJI": {
-   "p": 49529.6211,
+   "p": 49520.7812,
    "prev": 49962.5117,
-   "chg": -432.8906,
-   "pct": -0.87,
-   "st": "DELAYED_15M",
+   "chg": -441.7305,
+   "pct": -0.88,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^DJI)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 49843.8711,
@@ -187,11 +187,11 @@
    ]
   },
   "RUT": {
-   "p": 2621.4326,
+   "p": 2621.4421,
    "prev": 2645.1799,
-   "chg": -23.7473,
+   "chg": -23.7378,
    "pct": -0.9,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^RUT)",
    "ts": "2026-12-31T21:00:00Z",
    "open": 2638.0334,
@@ -223,11 +223,11 @@
    ]
   },
   "VIX": {
-   "p": 17.68,
+   "p": 17.69,
    "prev": 16.82,
-   "chg": 0.86,
-   "pct": 5.11,
-   "st": "DELAYED_15M",
+   "chg": 0.87,
+   "pct": 5.17,
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-31T21:15:00Z",
    "open": 17.62,
@@ -520,9 +520,6 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^STOXX50E)",
    "ts": "2026-12-31T16:45:00Z",
-   "open": 6300.8701,
-   "lo": 6284.5898,
-   "hi": 6300.8701,
    "h": [
     6092.09,
     6137.36,
@@ -555,7 +552,7 @@
    "pct": -0.84,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2026-12-31T22:18:39.113254Z",
+   "ts": "2026-12-31T22:30:00Z",
    "open": 1.0602,
    "lo": 1.0537,
    "hi": 1.0612,
@@ -625,8 +622,8 @@
    "prev": 1.2732,
    "chg": -0.0055,
    "pct": -0.43,
-   "st": "DELAYED_15M",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
    "ts": "2026-12-31T22:18:39.113254Z",
    "open": 1.2704,
    "lo": 1.2663,
@@ -657,13 +654,13 @@
    ]
   },
   "DXY": {
-   "p": 107.461,
+   "p": 107.449,
    "prev": 107.0,
-   "chg": 0.461,
-   "pct": 0.43,
+   "chg": 0.449,
+   "pct": 0.42,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
-   "ts": "2026-12-31T22:15:00Z",
+   "ts": "2026-12-31T22:45:00Z",
    "open": 106.951,
    "lo": 106.71,
    "hi": 107.506,
@@ -689,7 +686,7 @@
     106.4,
     106.81,
     107.0,
-    107.46
+    107.45
    ]
   },
   "XAU": {
@@ -792,17 +789,17 @@
    ]
   },
   "BTC": {
-   "p": 49538.6992,
+   "p": 49563.2383,
    "prev": 49938.2031,
-   "chg": -399.5039,
-   "pct": -0.8,
+   "chg": -374.9648,
+   "pct": -0.75,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-31T22:18:39.113254Z",
+   "ts": "2026-12-31T22:55:40.671335Z",
    "open": 49941.1602,
    "lo": 49022.457,
    "hi": 51566.5703,
-   "vol": 29891354624,
+   "vol": 29499377664,
    "h": [
     46876.63,
     46930.45,
@@ -825,7 +822,7 @@
     48965.03,
     48033.08,
     49938.2,
-    49538.7
+    49561.77
    ]
   }
  },
@@ -2198,86 +2195,104 @@
  ],
  "news": [
   {
-   "h": "Petrox Resources clôture la première tranche de son placement privé à 0,08 $",
-   "w": "",
+   "h": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+   "w": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
    "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:09:23Z",
-   "url": "https://fr.investing.com/news/company-news/petrox-resources-cloture-la-premiere-tranche-de-son-placement-prive-a-008--93CH-3748783"
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-31T22:51:55Z",
+   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
   },
   {
-   "h": "Acura Pharmaceuticals prolonge des accords clés et reçoit des fonds supplémentaires",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:07:31Z",
-   "url": "https://fr.investing.com/news/sec-filings/acura-pharmaceuticals-prolonge-des-accords-cles-et-recoit-des-fonds-supplementaires-93CH-3748782"
-  },
-  {
-   "h": "MindWalk reçoit un avis de déficience de prix minimum du NASDAQ",
+   "h": "Sports Entertainment Gaming Global reçoit un avis de radiation du NASDAQ et effectue un regroupement d’actions",
    "w": "",
    "syms": [
     "NDX"
    ],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:05:20Z",
-   "url": "https://fr.investing.com/news/company-news/mindwalk-recoit-un-avis-de-deficience-de-prix-minimum-du-nasdaq-93CH-3748781"
+   "ts": "2026-12-31T22:47:27Z",
+   "url": "https://fr.investing.com/news/sec-filings/sports-entertainment-gaming-global-recoit-un-avis-de-radiation-du-nasdaq-et-effectue-un-regroupement-dactions-93CH-3748808"
   },
   {
-   "h": "Le directeur de GFL Environmental, Ven Poole, démissionne pour raisons de santé",
+   "h": "Le directeur financier d’Ooma vend des actions pour 309.853$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:05:00Z",
-   "url": "https://fr.investing.com/news/company-news/le-directeur-de-gfl-environmental-ven-poole-demissionne-pour-raisons-de-sante-93CH-3748780"
+   "ts": "2026-12-31T22:47:11Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-dooma-vend-des-actions-pour-309853-93CH-3748807"
   },
   {
-   "h": "A2Z prolonge son programme de rachat d’actions jusqu’en juin 2027",
+   "h": "Un actionnaire majeur achète 22.650$ d’actions CV Sciences",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:04:55Z",
-   "url": "https://fr.investing.com/news/company-news/a2z-prolonge-son-programme-de-rachat-dactions-jusquen-juin-2027-93CH-3748779"
+   "ts": "2026-12-31T22:47:03Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-achete-22650-dactions-cv-sciences-93CH-3748806"
   },
   {
-   "h": "Bark, Inc. nomme Andrew Barton comme directeur financier par intérim",
+   "h": "Une directrice d’Alphabet cède des actions pour 22.733$",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:03:20Z",
-   "url": "https://fr.investing.com/news/sec-filings/bark-inc-nomme-andrew-barton-comme-directeur-financier-par-interim-93CH-3748778"
+   "ts": "2026-12-31T22:46:36Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/une-directrice-dalphabet-cede-des-actions-pour-22733-93CH-3748805"
   },
   {
-   "h": "Le directeur financier d’Analog Devices cède des actions pour 535.215$",
+   "h": "Bank of America acquiert 12$ dans le fonds de revenus municipaux PIMCO II",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:02:32Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-financier-danalog-devices-cede-des-actions-pour-535215-93CH-3748777"
+   "ts": "2026-12-31T22:46:12Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/bank-of-america-acquiert-12-dans-le-fonds-de-revenus-municipaux-pimco-ii-93CH-3748804"
   },
   {
-   "h": "Un actionnaire majeur de LENZ Therapeutics achète pour 576.163$ d’actions",
+   "h": "Zoned Properties finalise sa fusion avec Rellaire et nomme de nouveaux dirigeants",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:02:18Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-actionnaire-majeur-de-lenz-therapeutics-achete-pour-576163-dactions-93CH-3748776"
+   "ts": "2026-12-31T22:43:17Z",
+   "url": "https://fr.investing.com/news/sec-filings/zoned-properties-finalise-sa-fusion-avec-rellaire-et-nomme-de-nouveaux-dirigeants-93CH-3748803"
   },
   {
-   "h": "Le directeur comptable de MasTec vend des actions pour 188.756$",
+   "h": "Trump hikes Canada auto tariffs to 35%",
+   "w": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T22:42:42Z",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+  },
+  {
+   "h": "zSpace lance une mise en chômage technique non rémunérée pour tous ses employés",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T22:02:17Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-directeur-comptable-de-mastec-vend-des-actions-pour-188756-93CH-3748775"
+   "ts": "2026-12-31T22:38:01Z",
+   "url": "https://fr.investing.com/news/sec-filings/zspace-lance-une-mise-en-chomage-technique-non-remuneree-pour-tous-ses-employes-93CH-3748802"
   },
   {
-   "h": "HeartCore Enterprises met fin à ses accords avec Koei Group et Koei Japon",
+   "h": "Sama Resources nomme un nouveau directeur financier et octroie des options",
    "w": "",
    "syms": [],
    "src": "Investing.com France",
-   "ts": "2026-12-31T21:58:52Z",
-   "url": "https://fr.investing.com/news/sec-filings/heartcore-enterprises-met-fin-a-ses-accords-avec-koei-group-et-koei-japon-93CH-3748774"
+   "ts": "2026-12-31T22:37:13Z",
+   "url": "https://fr.investing.com/news/company-news/sama-resources-nomme-un-nouveau-directeur-financier-et-octroie-des-options-93CH-3748801"
+  },
+  {
+   "h": "Big Gold clôture la première tranche de son placement privé pour 157.000$",
+   "w": "",
+   "syms": [
+    "XAU"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:37:05Z",
+   "url": "https://fr.investing.com/news/company-news/big-gold-cloture-la-premiere-tranche-de-son-placement-prive-pour-157000-93CH-3748800"
+  },
+  {
+   "h": "Worksport finalise un échange d’options pour ses dirigeants à un prix d’exercice réduit",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T22:33:54Z",
+   "url": "https://fr.investing.com/news/sec-filings/worksport-finalise-un-echange-doptions-pour-ses-dirigeants-a-un-prix-dexercice-reduit-93CH-3748799"
   },
   {
    "h": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -2288,14 +2303,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-31T21:31:54Z",
    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-   "w": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T21:18:51Z",
-   "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html"
   },
   {
    "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -2417,14 +2424,6 @@
    "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
   },
   {
-   "h": "Canada faces looming Trump tariff deadline",
-   "w": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-31T18:05:18Z",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
-  },
-  {
    "h": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
    "w": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
    "syms": [],
@@ -2493,12 +2492,44 @@
    "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
   },
   {
+   "h": "Energy investing outlook for 2027: Four themes to watch",
+   "w": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T17:02:05Z",
+   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
+  },
+  {
    "h": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
    "w": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T17:00:10Z",
    "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html"
+  },
+  {
+   "h": "Global plastic waste treaty could exclude manufacturing curbs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T16:55:40.671335Z",
+   "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs"
+  },
+  {
+   "h": "At 60, a divided ASEAN is still Southeast Asia's best bet",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T16:55:40.671335Z",
+   "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
+  },
+  {
+   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T16:55:40.671335Z",
+   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
   },
   {
    "h": "New Medicaid work requirements are about to go into effect. Many states are not ready",
@@ -2607,22 +2638,6 @@
    "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
   },
   {
-   "h": "Pakistan-China economic links falter as strategic ties flourish in 2026",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:03:16.204183Z",
-   "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026"
-  },
-  {
-   "h": "AI's massive funding needs test Japan's penchant for bank deposits",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:03:16.204183Z",
-   "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits"
-  },
-  {
    "h": "Donald Trump interdit les transferts d’argent vers la Somalie à partir des Etats-Unis",
    "w": "Le président américain accuse cet argent de financer le terrorisme, alors que de nombreuses familles en dépendent dans un pays où l’aide humanitaire s’est effondrée depuis 2024. Pour contourner la mesure, les transferts pourraient désormais s’effectuer en liquide et par des réseaux informels.",
    "syms": [],
@@ -2647,22 +2662,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T14:37:45Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
-  },
-  {
-   "h": "Japan's top banks rethink customer data retention as AI threats grow",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T14:23:02.094083Z",
-   "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
-  },
-  {
-   "h": "Nike: Just buy it — for less, says Mike Khouw",
-   "w": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T13:28:05Z",
-   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html"
   },
   {
    "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
