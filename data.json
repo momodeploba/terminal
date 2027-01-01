@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:36:58.848165Z",
+ "generated_at": "2027-01-01T06:29:28.661592Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -231,6 +231,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-31T21:15:00Z",
+   "open": 17.62,
+   "lo": 17.36,
+   "hi": 19.47,
    "h": [
     19.26,
     18.38,
@@ -552,7 +555,7 @@
    "prev": 1.0597,
    "chg": -0.0045,
    "pct": -0.43,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2027-01-01T04:30:00Z",
    "open": 1.0552,
@@ -590,7 +593,7 @@
    "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T05:36:58.848165Z",
+   "ts": "2027-01-01T06:29:28.661592Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
@@ -624,7 +627,7 @@
    "prev": 1.2701,
    "chg": -0.0034,
    "pct": -0.27,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2027-01-01T04:45:00Z",
    "open": 1.2667,
@@ -803,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 49087.7812,
+   "p": 49263.3906,
    "prev": 49938.2031,
-   "chg": -850.4219,
-   "pct": -1.7,
+   "chg": -674.8125,
+   "pct": -1.35,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T05:36:58.848165Z",
+   "ts": "2027-01-01T06:29:28.661592Z",
    "open": 49322.4375,
    "lo": 49060.9336,
    "hi": 49405.0664,
-   "vol": 23578097664,
+   "vol": 23113619456,
    "h": [
     46876.63,
     46930.45,
@@ -836,7 +839,7 @@
     48965.03,
     48033.08,
     49938.2,
-    49087.78
+    49263.39
    ]
   }
  },
@@ -2214,6 +2217,22 @@
  ],
  "news": [
   {
+   "h": "Ce qui change le 1er janvier pour le budget des ménages",
+   "w": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T06:16:45Z",
+   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
+  },
+  {
+   "h": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+   "w": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T06:00:06Z",
+   "url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html"
+  },
+  {
    "h": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
    "w": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
    "syms": [],
@@ -2256,6 +2275,30 @@
    "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1"
   },
   {
+   "h": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+   "w": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Farage is down but he is not yet out",
+   "w": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
+   "w": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T05:00:19Z",
+   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1"
+  },
+  {
    "h": "UN tax chief pushes for global deal on digital services",
    "w": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
    "syms": [],
@@ -2286,30 +2329,6 @@
    "src": "Financial Times — Companies",
    "ts": "2027-01-01T05:00:09Z",
    "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Can AI defence hotshot Helsing keep up its impressive altitude?",
-   "w": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1"
-  },
-  {
-   "h": "British households on track to use just 6% less gas in 10 years in net zero blow",
-   "w": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Pay for top cyber security chiefs surges 50% as AI threats mount",
-   "w": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1"
   },
   {
    "h": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
@@ -2426,6 +2445,30 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T01:09:31Z",
    "url": "https://fr.investing.com/news/company-news/les-negociations-de-coentreprise-de-seabridge-gold-pour-ksm-echouent-le-pret-est-prolonge-93CH-3748844"
+  },
+  {
+   "h": "Editor's Choice: My predictions for Asia in 2027",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T00:29:28.661592Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
+  },
+  {
+   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T00:29:28.661592Z",
+   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+  },
+  {
+   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T00:29:28.661592Z",
+   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
   },
   {
    "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -2556,30 +2599,6 @@
    "src": "MarketWatch",
    "ts": "2026-12-31T20:59:00Z",
    "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Asian chain restaurants in Germany see room for growth",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T20:44:14.829926Z",
-   "url": "https://asia.nikkei.com/business/business-trends/asian-chain-restaurants-in-germany-see-room-for-growth"
-  },
-  {
-   "h": "Global plastic waste treaty could exclude manufacturing curbs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T20:44:14.829926Z",
-   "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs"
-  },
-  {
-   "h": "At 60, a divided ASEAN is still Southeast Asia's best bet",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T20:44:14.829926Z",
-   "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
   },
   {
    "h": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
@@ -2773,22 +2792,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T13:09:10Z",
    "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html"
-  },
-  {
-   "h": "La France à l’heure du déclassement : l’objectif « irréaliste » de la réindustrialisation",
-   "w": "« La peur du déclassement français » (7/10). La désindustrialisation en France, qui s’était arrêtée pendant une décennie, a repris depuis trois ans. En Europe, elle touche maintenant jusqu’à l’Allemagne. Et les objectifs de réindustrialisation de la Commission européenne semblent hors de portée.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T13:00:05Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/la-france-a-l-heure-du-declassement-l-objectif-irrealiste-de-la-reindustrialisation_6826979_3234.html"
-  },
-  {
-   "h": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
-   "w": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T13:00:02Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html"
   },
   {
    "h": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
