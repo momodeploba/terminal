@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:26:35.733768Z",
+ "generated_at": "2026-12-31T23:58:29.771862Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -336,8 +336,8 @@
    "prev": 3583.5691,
    "chg": 27.4707,
    "pct": 0.77,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (000001.SS)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
    "ts": "2026-12-31T07:00:00Z",
    "open": 3578.366,
    "lo": 3577.3203,
@@ -373,8 +373,8 @@
    "prev": 4858.02,
    "chg": -17.0801,
    "pct": -0.35,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^STI) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^STI)",
    "ts": "2026-12-31T04:00:00Z",
    "open": 4840.8999,
    "lo": 4827.4702,
@@ -586,7 +586,7 @@
    "prev": 162.736,
    "chg": 0.014,
    "pct": 0.01,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-31T22:15:00Z",
    "open": 162.38,
@@ -789,17 +789,17 @@
    ]
   },
   "BTC": {
-   "p": 49192.4297,
+   "p": 49310.0117,
    "prev": 49938.2031,
-   "chg": -745.7734,
-   "pct": -1.49,
+   "chg": -628.1914,
+   "pct": -1.26,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-31T23:26:35.733768Z",
+   "ts": "2026-12-31T23:58:29.771862Z",
    "open": 49941.1602,
    "lo": 49022.457,
    "hi": 51566.5703,
-   "vol": 29163317248,
+   "vol": 28822460416,
    "h": [
     46876.63,
     46930.45,
@@ -822,7 +822,7 @@
     48965.03,
     48033.08,
     49938.2,
-    49192.43
+    49310.01
    ]
   }
  },
@@ -949,7 +949,7 @@
    "fcf": 2994125056,
    "w52lo": 349.2,
    "w52hi": 559.15,
-   "evEbitda": 17.024,
+   "evEbitda": 16.848,
    "earnTs": 1793217600,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1112,7 +1112,7 @@
    "debt": 39217999872,
    "w52lo": 104.83,
    "w52hi": 225.64,
-   "evEbitda": 170.425,
+   "evEbitda": 171.975,
    "earnTs": 1792526400,
    "earnStart": 1802206800,
    "earnEnd": 1802206800,
@@ -1279,7 +1279,7 @@
    "fcf": 33230999552,
    "w52lo": 278.0,
    "w52hi": 495.0,
-   "evEbitda": 29.933,
+   "evEbitda": 29.421,
    "earnTs": 1804107600,
    "earnStart": 1804107600,
    "earnEnd": 1804107600,
@@ -1456,20 +1456,20 @@
    "ccy": "USD",
    "mcap": 768879427584,
    "pe": 6.1341,
-   "fpe": 3.276,
+   "fpe": 3.2689,
    "eps": 110.86,
-   "feps": 207.5764,
+   "feps": 208.0312,
    "revTTM": 183157997568,
    "netIncome": 126939996160,
    "shares": 1130655076,
    "beta": 2.46,
    "div": 0.6,
    "divYield": 0.088,
-   "target": 1287.3696,
-   "targetHi": 3000.0,
+   "target": 1249.3112,
+   "targetHi": 2000.0,
    "targetLo": 361.0,
    "rating": "Strong buy",
-   "analysts": 46,
+   "analysts": 45,
    "revGrowth": 366.3,
    "epsGrowth": 795.4,
    "grossMargin": 84.639,
@@ -1526,7 +1526,7 @@
    "fcf": 4599124992,
    "w52lo": 102.15,
    "w52hi": 135.16,
-   "evEbitda": 22.94,
+   "evEbitda": 22.925,
    "earnTs": 1802957400,
    "earnStart": 1802957400,
    "earnEnd": 1802957400,
@@ -1592,11 +1592,11 @@
    "netIncome": 7725000192,
    "shares": 1655065573,
    "beta": 2.573,
-   "target": 643.3347,
+   "target": 644.2375,
    "targetHi": 1250.0,
    "targetLo": 500.0,
    "rating": "Strong buy",
-   "analysts": 49,
+   "analysts": 48,
    "revGrowth": 44.7,
    "epsGrowth": 93.8,
    "grossMargin": 56.0,
@@ -1695,7 +1695,7 @@
    "fcf": 28318750720,
    "w52lo": 118.27,
    "w52hi": 188.5,
-   "evEbitda": 8.836,
+   "evEbitda": 8.936,
    "earnTs": 1793363400,
    "earnStart": 1801229400,
    "earnEnd": 1801229400,
@@ -1826,7 +1826,7 @@
    "fcf": 16629250048,
    "w52lo": 464.52,
    "w52hi": 686.0,
-   "evEbitda": 26.177,
+   "evEbitda": 25.688,
    "earnTs": 1793277000,
    "earnStart": 1801143000,
    "earnEnd": 1801143000,
@@ -1868,7 +1868,7 @@
    "fcf": 17693124608,
    "w52lo": 190.75,
    "w52hi": 302.98,
-   "evEbitda": 18.421,
+   "evEbitda": 18.353,
    "earnTs": 1793363400,
    "earnStart": 1801661400,
    "earnEnd": 1801661400,
@@ -1912,7 +1912,7 @@
    "fcf": 26048374784,
    "w52lo": 151.25,
    "w52hi": 236.48,
-   "evEbitda": 7.613,
+   "evEbitda": 7.705,
    "earnTs": 1793363400,
    "earnStart": 1801229400,
    "earnEnd": 1801229400,
@@ -1998,7 +1998,7 @@
    "fcf": 2652487680,
    "w52lo": 106.37,
    "w52hi": 216.19,
-   "evEbitda": 149.856,
+   "evEbitda": 148.147,
    "earnTs": 1793653200,
    "earnStart": 1801515600,
    "earnEnd": 1801515600,
@@ -2082,7 +2082,7 @@
    "fcf": 4349000192,
    "w52lo": 67.27,
    "w52hi": 100.56,
-   "evEbitda": 24.816,
+   "evEbitda": 24.602,
    "earnTs": 1793104200,
    "earnStart": 1802179800,
    "earnEnd": 1802179800,
@@ -2105,11 +2105,11 @@
    "netIncome": -628267008,
    "shares": 311349798,
    "beta": 2.942,
-   "target": 53.3231,
+   "target": 52.1571,
    "targetHi": 108.0,
    "targetLo": 25.0,
    "rating": "Buy",
-   "analysts": 13,
+   "analysts": 14,
    "revGrowth": 187.1,
    "grossMargin": 37.05,
    "opMargin": -393.346,
@@ -2195,6 +2195,112 @@
  ],
  "news": [
   {
+   "h": "Endra Life Sciences modifie son accord de fusion et prolonge la date limite de clôture",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:48:11Z",
+   "url": "https://fr.investing.com/news/sec-filings/endra-life-sciences-modifie-son-accord-de-fusion-et-prolonge-la-date-limite-de-cloture-93CH-3748835"
+  },
+  {
+   "h": "Le PDG de Beta Technologies vend des actions pour 669.831$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:47:31Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-de-beta-technologies-vend-des-actions-pour-669831-93CH-3748834"
+  },
+  {
+   "h": "Saba Capital achète 16.668$ de BNY Mellon Strategic Municipals",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:46:25Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-achete-16668-de-bny-mellon-strategic-municipals-93CH-3748833"
+  },
+  {
+   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T23:45:00Z",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Les actionnaires de New Providence Acquisition Corp. III approuvent l’auditeur et réélisent des administrateurs",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:42:19Z",
+   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-new-providence-acquisition-corp-iii-approuvent-lauditeur-et-reelisent-des-administrateurs-93CH-3748831"
+  },
+  {
+   "h": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+   "w": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2026-12-31T23:41:46Z",
+   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les actionnaires d’iSpecimen approuvent plusieurs résolutions clés",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:38:14Z",
+   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-dispecimen-approuvent-plusieurs-resolutions-cles-93CH-3748830"
+  },
+  {
+   "h": "Nakamoto Inc. nomme Amanda Fabiano directrice des opérations",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:33:48Z",
+   "url": "https://fr.investing.com/news/sec-filings/nakamoto-inc-nomme-amanda-fabiano-directrice-des-operations-93CH-3748829"
+  },
+  {
+   "h": "Le PDG d’Adaptive Biotechnologies cède des actions pour 4,06 millions $",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:31:59Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dadaptive-biotechnologies-cede-des-actions-pour-406-millions--93CH-3748828"
+  },
+  {
+   "h": "Un dirigeant de Photronics cède des actions pour 198.200$",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:31:30Z",
+   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-photronics-cede-des-actions-pour-198200-93CH-3748827"
+  },
+  {
+   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2026-12-31T23:31:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "SmartStop Self Storage FPI (REIT) annonce le dividende de janvier 2027",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:29:37Z",
+   "url": "https://fr.investing.com/news/sec-filings/smartstop-self-storage-fpi-reit-annonce-le-dividende-de-janvier-2027-93CH-3748826"
+  },
+  {
+   "h": "Decoy Therapeutics reçoit un avis de radiation du NASDAQ pour prix minimum",
+   "w": "",
+   "syms": [
+    "NDX"
+   ],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:25:47Z",
+   "url": "https://fr.investing.com/news/sec-filings/decoy-therapeutics-recoit-un-avis-de-radiation-du-nasdaq-pour-prix-minimum-93CH-3748825"
+  },
+  {
    "h": "Trump hikes Canada auto tariffs to 35%",
    "w": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "syms": [],
@@ -2211,36 +2317,12 @@
    "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
   },
   {
-   "h": "Trump impose des droits de douane de 35% sur les voitures canadiennes",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:08:24Z",
-   "url": "https://fr.investing.com/news/economy-news/trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-3748818"
-  },
-  {
-   "h": "Clean Energy Technologies annonce des changements au conseil d’administration",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:07:16Z",
-   "url": "https://fr.investing.com/news/sec-filings/clean-energy-technologies-annonce-des-changements-au-conseil-dadministration-93CH-3748817"
-  },
-  {
    "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
    "w": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-31T23:07:00Z",
    "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-   "w": "President’s decision to increase import taxes on autos and parts will heap fresh pressure on supply chains",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2026-12-31T23:05:22Z",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
   },
   {
    "h": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -2251,74 +2333,6 @@
    "src": "Financial Times — Markets",
    "ts": "2026-12-31T23:03:47Z",
    "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Les actionnaires de Quantum X Labs approuvent les administrateurs et la rémunération des dirigeants",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:03:13Z",
-   "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-de-quantum-x-labs-approuvent-les-administrateurs-et-la-remuneration-des-dirigeants-93CH-3748816"
-  },
-  {
-   "h": "Un grand actionnaire de Kinetik Holdings cède des actions pour 24 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:02:20Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-grand-actionnaire-de-kinetik-holdings-cede-des-actions-pour-24-millions--93CH-3748815"
-  },
-  {
-   "h": "Saba Capital achète 15.060$ dans Gabelli Healthcare & WellnessRx Trust",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:01:18Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/saba-capital-achete-15060-dans-gabelli-healthcare--wellnessrx-trust-93CH-3748814"
-  },
-  {
-   "h": "Patriot National Bancorp publie une lettre du PDG sur les progrès de 2026",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:58:14Z",
-   "url": "https://fr.investing.com/news/sec-filings/patriot-national-bancorp-publie-une-lettre-du-pdg-sur-les-progres-de-2026-93CH-3748812"
-  },
-  {
-   "h": "Le dollar canadien clôture 2026 en baisse d’environ 5% sur l’année",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:57:37Z",
-   "url": "https://fr.investing.com/news/forex-news/le-dollar-canadien-cloture-2026-en-baisse-denviron-5-sur-lannee-3748813"
-  },
-  {
-   "h": "Silexion Therapeutics confirme sa conformité aux exigences du NASDAQ",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:54:52Z",
-   "url": "https://fr.investing.com/news/sec-filings/silexion-therapeutics-confirme-sa-conformite-aux-exigences-du-nasdaq-93CH-3748810"
-  },
-  {
-   "h": "ASP Isotopes met à jour son accord de fusion avec Endra Life Sciences et prolonge la date limite",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:51:33Z",
-   "url": "https://fr.investing.com/news/sec-filings/asp-isotopes-met-a-jour-son-accord-de-fusion-avec-endra-life-sciences-et-prolonge-la-date-limite-93CH-3748809"
-  },
-  {
-   "h": "Sports Entertainment Gaming Global reçoit un avis de radiation du NASDAQ et effectue un regroupement d’actions",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T22:47:27Z",
-   "url": "https://fr.investing.com/news/sec-filings/sports-entertainment-gaming-global-recoit-un-avis-de-radiation-du-nasdaq-et-effectue-un-regroupement-dactions-93CH-3748808"
   },
   {
    "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -2416,14 +2430,6 @@
    "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
   },
   {
-   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T18:15:00Z",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-  },
-  {
    "h": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
    "w": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
    "syms": [],
@@ -2440,12 +2446,28 @@
    "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories"
   },
   {
-   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "h": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+   "w": "",
    "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T18:00:00Z",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:58:29.771862Z",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics"
+  },
+  {
+   "h": "Xi charts 'grand blueprint' in 2027 as China cancels New Year's Eve events",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:58:29.771862Z",
+   "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
+  },
+  {
+   "h": "Indonesia imposes new mining levies and export controls: 5 things to know",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T17:58:29.771862Z",
+   "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know"
   },
   {
    "h": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -2594,32 +2616,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T15:53:04Z",
    "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
-  },
-  {
-   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:40:11.107741Z",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
-  },
-  {
-   "h": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:40:11.107741Z",
-   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco"
-  },
-  {
-   "h": "Japan job experience game app developer seeks growth in Southeast Asia",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T15:40:11.107741Z",
-   "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia"
   },
   {
    "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
