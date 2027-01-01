@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:29:13.483393Z",
+ "generated_at": "2027-01-01T14:22:03.246177Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -593,7 +593,7 @@
    "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T13:29:13.483393Z",
+   "ts": "2027-01-01T14:22:03.246177Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
@@ -627,8 +627,8 @@
    "prev": 1.2701,
    "chg": -0.0034,
    "pct": -0.27,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2027-01-01T04:45:00Z",
    "open": 1.2667,
    "lo": 1.2667,
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 49445.0117,
+   "p": 49307.5586,
    "prev": 49323.1875,
-   "chg": 121.8242,
-   "pct": 0.25,
+   "chg": -15.6289,
+   "pct": -0.03,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T13:29:13.483393Z",
+   "ts": "2027-01-01T14:22:03.246177Z",
    "open": 49322.4375,
    "lo": 49060.9336,
    "hi": 49581.5977,
-   "vol": 19311994880,
+   "vol": 19022874624,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    49445.01
+    49307.56
    ]
   }
  },
@@ -2217,6 +2217,22 @@
  ],
  "news": [
   {
+   "h": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+   "w": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé qu’elles n’appliqueraient pas la mesure avant juillet.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T14:00:06Z",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html"
+  },
+  {
+   "h": "Stifel réitère son avis d’achat sur Glaukos après un panel médical sur Epioxa",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T13:42:21Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/stifel-reitere-son-avis-dachat-sur-glaukos-apres-un-panel-medical-sur-epioxa-93CH-3748895"
+  },
+  {
    "h": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
    "w": "“I don’t like the idea of him being retired while I’m still working.”",
    "syms": [],
@@ -2371,6 +2387,32 @@
    "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-sous-les-50000-alors-que-2027-annonce-de-nouvelles-hausses-de-taux-3748861"
   },
   {
+   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T08:22:03.246177Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
+  },
+  {
+   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T08:22:03.246177Z",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
+  },
+  {
+   "h": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T08:22:03.246177Z",
+   "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs"
+  },
+  {
    "h": "La Chine menace de représailles suite à l’interdiction américaine des véhicules chinois",
    "w": "",
    "syms": [],
@@ -2491,30 +2533,6 @@
    "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
   },
   {
-   "h": "Editor's Choice: My predictions for Asia in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T05:03:28.346706Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
-  },
-  {
-   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T05:03:28.346706Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
-  },
-  {
-   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T05:03:28.346706Z",
-   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
-  },
-  {
    "h": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
    "w": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
    "syms": [],
@@ -2595,14 +2613,6 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T04:46:12Z",
    "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-li-auto-chutent-de-6-en-decembre-93CH-3748855"
-  },
-  {
-   "h": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T04:11:34Z",
-   "url": "https://fr.investing.com/news/stock-market-news/anthropic-admet-que-claude-a-envoye-des-donnees-dutilisateurs-a-un-tiers-3748854"
   },
   {
    "h": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -2692,6 +2702,14 @@
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
+   "h": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T19:29:07Z",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html"
+  },
+  {
    "h": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
    "w": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
    "syms": [],
@@ -2764,22 +2782,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T17:02:05Z",
    "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
-  },
-  {
-   "h": "Les Africains qui ont marqué l’année 2026 : Fatima Ezzahra El-Mansouri, Aliko Dangote, Cheba Warda, Moussa Kaka…",
-   "w": "Soignants en première ligne contre Ebola, militants, journalistes emprisonnés, Prix Nobel, sportifs ou encore artistes… En 2026, ils se sont distingués, par leurs succès ou leurs excès, et ont fait la une de l’actualité africaine.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T17:00:10Z",
-   "url": "https://www.lemonde.fr/international/article/2026/12/31/les-africains-qui-ont-marque-l-annee-2026-fatima-ezzahra-el-mansouri-aliko-dangote-cheba-warda-moussa-kaka_6827006_3210.html"
-  },
-  {
-   "h": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "w": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T16:20:58Z",
-   "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
   },
   {
    "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
