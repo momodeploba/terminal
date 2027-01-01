@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:43:09.373786Z",
+ "generated_at": "2027-01-01T22:28:57.262798Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -551,15 +551,15 @@
    ]
   },
   "EURUSD": {
-   "p": 1.0552,
+   "p": 1.0544,
    "prev": 1.0597,
-   "chg": -0.0045,
-   "pct": -0.43,
-   "st": "EOD",
+   "chg": -0.0053,
+   "pct": -0.5,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2027-01-01T04:30:00Z",
+   "ts": "2027-01-01T22:28:57.262798Z",
    "open": 1.0552,
-   "lo": 1.0552,
+   "lo": 1.0544,
    "hi": 1.0552,
    "h": [
     1.085847,
@@ -583,7 +583,7 @@
     1.067578,
     1.062925,
     1.059715,
-    1.055186
+    1.054407
    ]
   },
   "USDJPY": {
@@ -593,7 +593,7 @@
    "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T16:43:09.373786Z",
+   "ts": "2027-01-01T22:00:00Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
@@ -623,16 +623,16 @@
    ]
   },
   "GBPUSD": {
-   "p": 1.2667,
+   "p": 1.2677,
    "prev": 1.2701,
-   "chg": -0.0034,
-   "pct": -0.27,
-   "st": "EOD",
+   "chg": -0.0024,
+   "pct": -0.19,
+   "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2027-01-01T04:45:00Z",
+   "ts": "2027-01-01T22:28:57.262798Z",
    "open": 1.2667,
    "lo": 1.2667,
-   "hi": 1.2667,
+   "hi": 1.2677,
    "h": [
     1.301524,
     1.301727,
@@ -655,7 +655,7 @@
     1.277792,
     1.273237,
     1.270083,
-    1.266689
+    1.2677
    ]
   },
   "DXY": {
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 49028.3516,
+   "p": 47843.2109,
    "prev": 49323.1875,
-   "chg": -294.8359,
-   "pct": -0.6,
+   "chg": -1479.9766,
+   "pct": -3.0,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T16:43:09.373786Z",
+   "ts": "2027-01-01T22:28:57.262798Z",
    "open": 49322.4375,
-   "lo": 48735.4883,
+   "lo": 47546.8359,
    "hi": 49581.5977,
-   "vol": 15964143616,
+   "vol": 15857883136,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    49027.72
+    47841.03
    ]
   }
  },
@@ -1271,9 +1271,9 @@
    "ccy": "USD",
    "mcap": 1850681327616,
    "pe": 41.5521,
-   "fpe": 12.5566,
+   "fpe": 12.5664,
    "eps": 9.31,
-   "feps": 30.8086,
+   "feps": 30.7844,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4783976303,
@@ -2073,10 +2073,10 @@
    "industry": "Beverages - Non-Alcoholic",
    "ccy": "USD",
    "mcap": 401109352448,
-   "pe": 27.3431,
-   "fpe": 26.3864,
-   "eps": 3.41,
-   "feps": 3.5336,
+   "pe": 27.5044,
+   "fpe": 26.4455,
+   "eps": 3.39,
+   "feps": 3.5257,
    "revTTM": 51053998080,
    "netIncome": 14629000192,
    "shares": 4301902335,
@@ -2218,6 +2218,158 @@
  ],
  "news": [
   {
+   "h": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+   "w": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T21:57:45Z",
+   "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Les meilleures valeurs américaines multi-industrie et construction de Citi",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T21:54:27Z",
+   "url": "https://fr.investing.com/news/analyst-ratings/les-meilleures-valeurs-americaines-multiindustrie-et-construction-de-citi-3748928"
+  },
+  {
+   "h": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "w": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-01T21:01:48Z",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+  },
+  {
+   "h": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "w": "“After we married, we both started saving for retirement.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T20:30:00Z",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+  },
+  {
+   "h": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+   "w": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T18:47:19Z",
+   "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Un camion explose dans l’East Village à Manhattan : 8 blessés",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T18:09:42Z",
+   "url": "https://fr.investing.com/news/world-news/un-camion-explose-dans-least-village-de-manhattan-blessant-7-personnes-3748921"
+  },
+  {
+   "h": "TechCreate Group nomme Susan Lim au poste de contrôleur financier",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T18:05:14Z",
+   "url": "https://fr.investing.com/news/company-news/techcreate-group-nomme-susan-lim-au-poste-de-controleur-financier-93CH-3748918"
+  },
+  {
+   "h": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "w": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T18:04:00Z",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+   "w": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T18:03:57Z",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html"
+  },
+  {
+   "h": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "w": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T18:00:00Z",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Cisco est la meilleure action du Dow en 2026, Nike la pire",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T17:54:10Z",
+   "url": "https://fr.investing.com/news/stock-market-news/cisco-est-la-meilleure-action-du-dow-en-2026-nike-la-pire-3748916"
+  },
+  {
+   "h": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "w": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T17:45:00Z",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "h": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "w": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-01T17:22:10Z",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+  },
+  {
+   "h": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "w": "“This is a luxury problem, I know.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T17:22:00Z",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "w": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T17:15:00Z",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T17:00:00Z",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "h": "China's BYD relies on foreign markets to notch 6th straight year of growth",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T16:28:57.262798Z",
+   "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-byd-relies-on-foreign-markets-to-notch-6th-straight-year-of-growth"
+  },
+  {
+   "h": "Japan opens door to robotaxis, but can they save aging communities?",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T16:28:57.262798Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities"
+  },
+  {
+   "h": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T16:28:57.262798Z",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics"
+  },
+  {
    "h": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
    "w": "“We’re both married, and over the decades we’ve raised children.”",
    "syms": [],
@@ -2235,7 +2387,7 @@
   },
   {
    "h": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
-   "w": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1er janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, la majorité d’entre eux n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations.",
+   "w": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2027-01-01T15:58:04Z",
@@ -2258,44 +2410,12 @@
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
   },
   {
-   "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T15:35:00Z",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
-  },
-  {
-   "h": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-   "w": "“He has given them until March 2027 to move out.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T15:32:00Z",
-   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories"
-  },
-  {
    "h": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
    "w": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2027-01-01T15:00:08Z",
    "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
-  },
-  {
-   "h": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "w": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T14:51:00Z",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories"
-  },
-  {
-   "h": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "w": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T14:48:00Z",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
   },
   {
    "h": "Trump, Cuba and a recipe for global conflict",
@@ -2330,28 +2450,12 @@
    "url": "https://fr.investing.com/news/analyst-ratings/stifel-reitere-son-avis-dachat-sur-glaukos-apres-un-panel-medical-sur-epioxa-93CH-3748895"
   },
   {
-   "h": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "w": "“I don’t like the idea of him being retired while I’m still working.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T13:15:00Z",
-   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
-  },
-  {
    "h": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
    "w": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
    "syms": [],
    "src": "Le Monde — Économie",
    "ts": "2027-01-01T12:30:28Z",
    "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html"
-  },
-  {
-   "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T12:15:00Z",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
   },
   {
    "h": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
@@ -2416,14 +2520,6 @@
    "src": "Financial Times — Companies",
    "ts": "2027-01-01T11:00:09Z",
    "url": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1"
-  },
-  {
-   "h": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "w": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2027-01-01T11:00:01Z",
-   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
   },
   {
    "h": "Energy bills rise for millions as price cap jumps by 26%",
@@ -2522,14 +2618,6 @@
    "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
   },
   {
-   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T09:14:45.353243Z",
-   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
-  },
-  {
    "h": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
    "w": "",
    "syms": [],
@@ -2546,32 +2634,6 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T08:52:26Z",
    "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-sous-les-50000-alors-que-2027-annonce-de-nouvelles-hausses-de-taux-3748861"
-  },
-  {
-   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T08:22:03.246177Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
-  },
-  {
-   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T08:22:03.246177Z",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
-  },
-  {
-   "h": "La Chine menace de représailles suite à l’interdiction américaine des véhicules chinois",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T08:18:42Z",
-   "url": "https://fr.investing.com/news/economy-news/la-chine-menace-de-represailles-suite-a-linterdiction-americaine-des-vehicules-chinois-3748859"
   },
   {
    "h": "Chinese court declares Evergrande onshore unit bankrupt",
@@ -2598,14 +2660,6 @@
    "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html"
   },
   {
-   "h": "Ce qui change le 1er janvier pour le budget des ménages",
-   "w": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2027-01-01T06:16:43Z",
-   "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html"
-  },
-  {
    "h": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
    "w": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens.",
    "syms": [],
@@ -2628,38 +2682,6 @@
    "src": "Financial Times — Global economy",
    "ts": "2027-01-01T05:00:19Z",
    "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Kering chief’s comments could breach code of ethics, experts say",
-   "w": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:19Z",
-   "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
-   "w": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:19Z",
-   "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1"
-  },
-  {
-   "h": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T04:46:48Z",
-   "url": "https://fr.investing.com/news/stock-market-news/nio-annonce-une-baisse-de-26--de-ses-livraisons-de-vehicules-electriques-en-decembre-93CH-3748857"
-  },
-  {
-   "h": "Les livraisons de XPENG bondissent de 61% en décembre",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2027-01-01T04:46:13Z",
-   "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-xpeng-bondissent-de-61-en-decembre-93CH-3748856"
   },
   {
    "h": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -2702,22 +2724,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T23:22:08Z",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-  },
-  {
-   "h": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-   "w": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T21:18:13Z",
-   "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html"
-  },
-  {
-   "h": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "w": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T20:59:00Z",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories"
   },
   {
    "h": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
@@ -3025,16 +3031,6 @@
    "src": "Federal Reserve — press releases",
    "ts": "2026-12-17T16:00:00Z",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
-  },
-  {
-   "h": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "w": "",
-   "syms": [
-    "EURUSD"
-   ],
-   "src": "ECB — press releases",
-   "ts": "2026-12-17T14:00:00Z",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
   }
  ],
  "summary": {
