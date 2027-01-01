@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:27:31.036909Z",
+ "generated_at": "2027-01-01T13:29:13.483393Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -593,7 +593,7 @@
    "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T12:27:31.036909Z",
+   "ts": "2027-01-01T13:29:13.483393Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
@@ -627,8 +627,8 @@
    "prev": 1.2701,
    "chg": -0.0034,
    "pct": -0.27,
-   "st": "EOD",
-   "src": "Yahoo Finance via yfinance (GBPUSD=X)",
+   "st": "STALE",
+   "src": "Yahoo Finance via yfinance (GBPUSD=X) — last update failed",
    "ts": "2027-01-01T04:45:00Z",
    "open": 1.2667,
    "lo": 1.2667,
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 49374.8906,
+   "p": 49445.0117,
    "prev": 49323.1875,
-   "chg": 51.7031,
-   "pct": 0.1,
+   "chg": 121.8242,
+   "pct": 0.25,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T12:27:31.036909Z",
+   "ts": "2027-01-01T13:29:13.483393Z",
    "open": 49322.4375,
    "lo": 49060.9336,
    "hi": 49581.5977,
-   "vol": 19639597056,
+   "vol": 19311994880,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    49374.89
+    49445.01
    ]
   }
  },
@@ -2217,6 +2217,22 @@
  ],
  "news": [
   {
+   "h": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+   "w": "“I don’t like the idea of him being retired while I’m still working.”",
+   "syms": [],
+   "src": "MarketWatch",
+   "ts": "2027-01-01T13:15:00Z",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
+  },
+  {
+   "h": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+   "w": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T12:30:28Z",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html"
+  },
+  {
    "h": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "w": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
    "syms": [],
@@ -2234,10 +2250,10 @@
   },
   {
    "h": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-   "w": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027 face aux quotas d’importations sur leurs voitures hybrides.",
+   "w": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2027-01-01T11:45:03Z",
+   "ts": "2027-01-01T11:45:00Z",
    "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html"
   },
   {
@@ -2247,6 +2263,14 @@
    "src": "MarketWatch",
    "ts": "2027-01-01T11:30:00Z",
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+  },
+  {
+   "h": "AI giants must rapidly report safety breaches under US states’ new laws",
+   "w": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2027-01-01T11:17:08Z",
+   "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1"
   },
   {
    "h": "Tecnoglass a bondi de 62 % grâce au signal de Juste Valeur d’InvestingPro",
@@ -2271,6 +2295,38 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T11:00:16Z",
    "url": "https://fr.investing.com/news/stock-market-news/soldes-du-nouvel-an--les-actions-ia-de-janvier-disponibles-a-55-3748891"
+  },
+  {
+   "h": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "w": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+   "syms": [],
+   "src": "Financial Times — Global economy",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1"
+  },
+  {
+   "h": "Fiji to turn cemeteries into solar farms",
+   "w": "City graveyards offer promising sites for power generation for industry, says minister",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1"
+  },
+  {
+   "h": "The promise of AI in 2027",
+   "w": "Frontier models are transforming science, if we can manage the risks",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2027-01-01T11:00:09Z",
+   "url": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1"
+  },
+  {
+   "h": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "w": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-01T11:00:01Z",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
   },
   {
    "h": "Energy bills rise for millions as price cap jumps by 26%",
@@ -2337,6 +2393,30 @@
    "src": "CNBC — Markets",
    "ts": "2027-01-01T08:05:30Z",
    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
+  },
+  {
+   "h": "Japan opens door to robotaxis, but can they save aging communities?",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T07:29:13.483393Z",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities"
+  },
+  {
+   "h": "Sara Duterte ouster revives Philippines' 'revenge politics'",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T07:29:13.483393Z",
+   "url": "https://asia.nikkei.com/spotlight/policy-asia/sara-duterte-ouster-revives-philippines-revenge-politics"
+  },
+  {
+   "h": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T07:29:13.483393Z",
+   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco"
   },
   {
    "h": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
@@ -2493,38 +2573,6 @@
    "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
   },
   {
-   "h": "Farage is down but he is not yet out",
-   "w": "The prospect of him becoming prime minister may have receded, but he can still dance on the British political stage",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2027-01-01T05:00:19Z",
-   "url": "https://www.ft.com/content/6cb19c28-254b-48a2-b46b-c063d8bae547?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Burnham must raise taxes in 2027 to achieve policy goals, warn economists",
-   "w": "Improved UK outlook will not be enough to spare the prime minister tough choices, FT poll finds",
-   "syms": [],
-   "src": "Financial Times — World",
-   "ts": "2027-01-01T05:00:19Z",
-   "url": "https://www.ft.com/content/60998354-3d75-49d8-a71e-baab61a1eea9?syn-25a6b1a6=1"
-  },
-  {
-   "h": "UN tax chief pushes for global deal on digital services",
-   "w": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1"
-  },
-  {
-   "h": "The world in business for 2027",
-   "w": "Where power, profits and pressure points are likely to emerge across key sectors",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1"
-  },
-  {
    "h": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
    "w": "",
    "syms": [],
@@ -2547,32 +2595,6 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T04:46:12Z",
    "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-li-auto-chutent-de-6-en-decembre-93CH-3748855"
-  },
-  {
-   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T04:18:35.833090Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
-  },
-  {
-   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-   "w": "",
-   "syms": [
-    "USDJPY"
-   ],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T04:18:35.833090Z",
-   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
-  },
-  {
-   "h": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T04:18:35.833090Z",
-   "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs"
   },
   {
    "h": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
@@ -2670,14 +2692,6 @@
    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
   },
   {
-   "h": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "w": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2026-12-31T19:29:07Z",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html"
-  },
-  {
    "h": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
    "w": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
    "syms": [],
@@ -2716,14 +2730,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T18:01:20Z",
    "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html"
-  },
-  {
-   "h": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "w": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2026-12-31T18:01:00Z",
-   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories"
   },
   {
    "h": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -2774,14 +2780,6 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T16:20:58Z",
    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
-  },
-  {
-   "h": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
-   "w": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
-   "syms": [],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T15:53:04Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/happyvore-specialiste-des-aliments-a-base-de-proteines-vegetales-passe-sous-le-controle-du-volailler-ldc_6827001_3234.html"
   },
   {
    "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
