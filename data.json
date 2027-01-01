@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:58:29.771862Z",
+ "generated_at": "2027-01-01T00:48:52.121265Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -336,8 +336,8 @@
    "prev": 3583.5691,
    "chg": 27.4707,
    "pct": 0.77,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (000001.SS) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (000001.SS)",
    "ts": "2026-12-31T07:00:00Z",
    "open": 3578.366,
    "lo": 3577.3203,
@@ -405,10 +405,10 @@
    ]
   },
   "UKX": {
-   "p": 10960.29,
+   "p": 10954.1504,
    "prev": 10948.5996,
-   "chg": 11.6904,
-   "pct": 0.11,
+   "chg": 5.5508,
+   "pct": 0.05,
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (^FTSE)",
    "ts": "2026-12-31T12:30:00Z",
@@ -436,8 +436,7 @@
     10907.4,
     10938.0,
     10945.5,
-    10948.6,
-    10960.29
+    10948.6
    ]
   },
   "DAX": {
@@ -550,12 +549,12 @@
    "prev": 1.0629,
    "chg": -0.009,
    "pct": -0.84,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
    "ts": "2026-12-31T22:30:00Z",
-   "open": 1.0602,
-   "lo": 1.0537,
-   "hi": 1.0612,
+   "open": 1.0597,
+   "lo": 1.0551,
+   "hi": 1.0608,
    "h": [
     1.088293,
     1.085847,
@@ -578,7 +577,7 @@
     1.069839,
     1.067578,
     1.062925,
-    1.053963
+    1.059715
    ]
   },
   "USDJPY": {
@@ -589,9 +588,9 @@
    "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2026-12-31T22:15:00Z",
-   "open": 162.38,
-   "lo": 162.211,
-   "hi": 162.989,
+   "open": 162.413,
+   "lo": 162.22,
+   "hi": 162.883,
    "h": [
     159.61,
     160.71,
@@ -614,7 +613,7 @@
     161.91,
     162.58,
     162.74,
-    162.75
+    162.43
    ]
   },
   "GBPUSD": {
@@ -622,12 +621,12 @@
    "prev": 1.2732,
    "chg": -0.0055,
    "pct": -0.43,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
    "ts": "2026-12-31T22:30:00Z",
-   "open": 1.2704,
+   "open": 1.2701,
    "lo": 1.2663,
-   "hi": 1.2727,
+   "hi": 1.2731,
    "h": [
     1.304121,
     1.301524,
@@ -650,7 +649,7 @@
     1.278593,
     1.277792,
     1.273237,
-    1.267716
+    1.270083
    ]
   },
   "DXY": {
@@ -658,7 +657,7 @@
    "prev": 107.0,
    "chg": 0.447,
    "pct": 0.42,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (DX-Y.NYB)",
    "ts": "2026-12-31T23:15:00Z",
    "open": 106.951,
@@ -789,17 +788,17 @@
    ]
   },
   "BTC": {
-   "p": 49310.0117,
+   "p": 49150.2812,
    "prev": 49938.2031,
-   "chg": -628.1914,
-   "pct": -1.26,
+   "chg": -787.9219,
+   "pct": -1.58,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2026-12-31T23:58:29.771862Z",
-   "open": 49941.1602,
-   "lo": 49022.457,
-   "hi": 51566.5703,
-   "vol": 28822460416,
+   "ts": "2027-01-01T00:48:52.121265Z",
+   "open": 49322.4375,
+   "lo": 49155.2617,
+   "hi": 49405.0664,
+   "vol": 26702741504,
    "h": [
     46876.63,
     46930.45,
@@ -822,7 +821,7 @@
     48965.03,
     48033.08,
     49938.2,
-    49310.01
+    49150.28
    ]
   }
  },
@@ -861,7 +860,7 @@
    "fcf": 105658376192,
    "w52lo": 243.42,
    "w52hi": 360.83,
-   "evEbitda": 29.031,
+   "evEbitda": 28.806,
    "earnTs": 1793653200,
    "earnStart": 1801170000,
    "earnEnd": 1801170000,
@@ -905,7 +904,7 @@
    "fcf": 77337624576,
    "w52lo": 118.25,
    "w52hi": 243.37,
-   "evEbitda": 13.326,
+   "evEbitda": 13.147,
    "earnTs": 1794949200,
    "earnStart": 1803502800,
    "earnEnd": 1803502800,
@@ -993,7 +992,7 @@
    "fcf": -1162499968,
    "w52lo": 259.0,
    "w52hi": 408.61,
-   "evEbitda": 18.17,
+   "evEbitda": 18.117,
    "earnTs": 1793217600,
    "earnStart": 1801688400,
    "earnEnd": 1801688400,
@@ -1035,7 +1034,7 @@
    "fcf": -34731749376,
    "w52lo": 196.0,
    "w52hi": 287.2,
-   "evEbitda": 17.037,
+   "evEbitda": 16.93,
    "earnTs": 1793304000,
    "earnStart": 1801774800,
    "earnEnd": 1801774800,
@@ -1050,9 +1049,9 @@
    "ccy": "USD",
    "mcap": 1758681104384,
    "pe": 21.976,
-   "fpe": 14.4758,
+   "fpe": 14.4931,
    "eps": 15.43,
-   "feps": 23.4245,
+   "feps": 23.3966,
    "revTTM": 4944817553408,
    "netIncome": 2527571476480,
    "shares": 5186472994,
@@ -1075,7 +1074,7 @@
    "fcf": 1042594725888,
    "w52lo": 311.7,
    "w52hi": 487.47,
-   "evEbitda": 3.128,
+   "evEbitda": 3.102,
    "earnTs": 1799933400,
    "earnStart": 1799933400,
    "earnEnd": 1799933400,
@@ -1196,7 +1195,7 @@
    "fcf": 16848499712,
    "w52lo": 520.26,
    "w52hi": 779.82,
-   "evEbitda": 15.793,
+   "evEbitda": 15.748,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1237,7 +1236,7 @@
    "fcf": 5210999808,
    "w52lo": 297.38,
    "w52hi": 458.34,
-   "evEbitda": 146.994,
+   "evEbitda": 147.94,
    "earnTs": 1792612800,
    "earnStart": 1801083600,
    "earnEnd": 1801083600,
@@ -1362,7 +1361,7 @@
    "fcf": 9343699968,
    "w52lo": 850.51,
    "w52hi": 1475.25,
-   "evEbitda": 26.62,
+   "evEbitda": 26.38,
    "earnTs": 1793277000,
    "earnStart": 1801661400,
    "earnEnd": 1801661400,
@@ -1482,7 +1481,7 @@
    "fcf": 47328374784,
    "w52lo": 294.86,
    "w52hi": 1255.0,
-   "evEbitda": 4.615,
+   "evEbitda": 4.483,
    "earnTs": 1797541200,
    "earnStart": 1805918400,
    "earnEnd": 1805918400,
@@ -1553,7 +1552,7 @@
    "beta": 1.026,
    "div": 6.6,
    "divYield": 2.162,
-   "target": 369.9583,
+   "target": 369.2083,
    "targetHi": 425.0,
    "targetLo": 312.0,
    "rating": "Buy",
@@ -1609,7 +1608,7 @@
    "fcf": 7357125120,
    "w52lo": 188.22,
    "w52hi": 658.52,
-   "evEbitda": 69.037,
+   "evEbitda": 68.054,
    "earnTs": 1793739600,
    "earnStart": 1801602000,
    "earnEnd": 1801602000,
@@ -1651,7 +1650,7 @@
    "fcf": 20983375872,
    "w52lo": 293.89,
    "w52hi": 448.63,
-   "evEbitda": 25.783,
+   "evEbitda": 25.273,
    "earnTs": 1793131200,
    "earnStart": 1800997200,
    "earnEnd": 1800997200,
@@ -1739,7 +1738,7 @@
    "fcf": 18501875712,
    "w52lo": 200.91,
    "w52hi": 290.25,
-   "evEbitda": 18.791,
+   "evEbitda": 18.733,
    "earnTs": 1800970200,
    "earnStart": 1800970200,
    "earnEnd": 1800970200,
@@ -1956,7 +1955,7 @@
    "fcf": 19721000960,
    "w52lo": 852.5,
    "w52hi": 1123.67,
-   "evEbitda": 31.419,
+   "evEbitda": 31.343,
    "earnTs": 1804194000,
    "earnStart": 1804194000,
    "earnEnd": 1804194000,
@@ -2038,7 +2037,7 @@
    "fcf": 10410250240,
    "w52lo": 72.8,
    "w52hi": 140.02,
-   "evEbitda": 26.92,
+   "evEbitda": 26.335,
    "earnTs": 1802293200,
    "earnStart": 1802293200,
    "earnEnd": 1802293200,
@@ -2121,7 +2120,7 @@
    "fcf": -1892670592,
    "w52lo": 21.742,
    "w52hi": 133.86,
-   "evEbitda": -19.321,
+   "evEbitda": -19.097,
    "earnTs": 1794258000,
    "earnStart": 1803934800,
    "earnEnd": 1803934800,
@@ -2195,6 +2194,54 @@
  ],
  "news": [
   {
+   "h": "L’excédent commercial de la Corée du Sud atteint un record en décembre",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T00:09:49Z",
+   "url": "https://fr.investing.com/news/economic-indicators/lexcedent-commercial-de-la-coree-du-sud-atteint-un-record-en-decembre-3748841"
+  },
+  {
+   "h": "Law firm fired lawyer accused of targeting US diplomats for China",
+   "w": "WilmerHale says it is co-operating with an official investigation",
+   "syms": [],
+   "src": "Financial Times — Companies",
+   "ts": "2027-01-01T00:09:43Z",
+   "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1"
+  },
+  {
+   "h": "MedX Health propose un placement privé de billets convertibles de 6,35 M$ CA",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T00:05:39Z",
+   "url": "https://fr.investing.com/news/company-news/medx-health-propose-un-placement-prive-de-billets-convertibles-de-635-m-ca-93CH-3748839"
+  },
+  {
+   "h": "Aon annonce des changements de direction et des mises à jour de rémunération",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2027-01-01T00:00:03Z",
+   "url": "https://fr.investing.com/news/sec-filings/aon-annonce-des-changements-de-direction-et-des-mises-a-jour-de-remuneration-93CH-3748838"
+  },
+  {
+   "h": "Intel nomme Vishnu Venkatesh directeur comptable à partir de février",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:56:17Z",
+   "url": "https://fr.investing.com/news/sec-filings/intel-nomme-vishnu-venkatesh-directeur-comptable-a-partir-de-fevrier-93CH-3748837"
+  },
+  {
+   "h": "Atlantic American prolonge le délai de remise des états financiers",
+   "w": "",
+   "syms": [],
+   "src": "Investing.com France",
+   "ts": "2026-12-31T23:52:09Z",
+   "url": "https://fr.investing.com/news/sec-filings/atlantic-american-prolonge-le-delai-de-remise-des-etats-financiers-93CH-3748836"
+  },
+  {
    "h": "Endra Life Sciences modifie son accord de fusion et prolonge la date limite de clôture",
    "w": "",
    "syms": [],
@@ -2251,54 +2298,12 @@
    "url": "https://fr.investing.com/news/sec-filings/les-actionnaires-dispecimen-approuvent-plusieurs-resolutions-cles-93CH-3748830"
   },
   {
-   "h": "Nakamoto Inc. nomme Amanda Fabiano directrice des opérations",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:33:48Z",
-   "url": "https://fr.investing.com/news/sec-filings/nakamoto-inc-nomme-amanda-fabiano-directrice-des-operations-93CH-3748829"
-  },
-  {
-   "h": "Le PDG d’Adaptive Biotechnologies cède des actions pour 4,06 millions $",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:31:59Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/le-pdg-dadaptive-biotechnologies-cede-des-actions-pour-406-millions--93CH-3748828"
-  },
-  {
-   "h": "Un dirigeant de Photronics cède des actions pour 198.200$",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:31:30Z",
-   "url": "https://fr.investing.com/news/insider-trading-news/un-dirigeant-de-photronics-cede-des-actions-pour-198200-93CH-3748827"
-  },
-  {
    "h": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "w": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
    "syms": [],
    "src": "MarketWatch",
    "ts": "2026-12-31T23:31:00Z",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
-  },
-  {
-   "h": "SmartStop Self Storage FPI (REIT) annonce le dividende de janvier 2027",
-   "w": "",
-   "syms": [],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:29:37Z",
-   "url": "https://fr.investing.com/news/sec-filings/smartstop-self-storage-fpi-reit-annonce-le-dividende-de-janvier-2027-93CH-3748826"
-  },
-  {
-   "h": "Decoy Therapeutics reçoit un avis de radiation du NASDAQ pour prix minimum",
-   "w": "",
-   "syms": [
-    "NDX"
-   ],
-   "src": "Investing.com France",
-   "ts": "2026-12-31T23:25:47Z",
-   "url": "https://fr.investing.com/news/sec-filings/decoy-therapeutics-recoit-un-avis-de-radiation-du-nasdaq-pour-prix-minimum-93CH-3748825"
   },
   {
    "h": "Trump hikes Canada auto tariffs to 35%",
@@ -2412,6 +2417,32 @@
    "src": "MarketWatch",
    "ts": "2026-12-31T19:21:00Z",
    "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T18:48:52.121265Z",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
+  },
+  {
+   "h": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T18:48:52.121265Z",
+   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco"
+  },
+  {
+   "h": "Japan job experience game app developer seeks growth in Southeast Asia",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2026-12-31T18:48:52.121265Z",
+   "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia"
   },
   {
    "h": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -2586,30 +2617,6 @@
    "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
   },
   {
-   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T16:18:39.113254Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
-  },
-  {
-   "h": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T16:18:39.113254Z",
-   "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs"
-  },
-  {
-   "h": "Kora Systems bets on AI-native OS for programmers, content creators",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2026-12-31T16:18:39.113254Z",
-   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators"
-  },
-  {
    "h": "HappyVore, spécialiste des aliments à base de protéines végétales, passe sous le contrôle du volailler LDC",
    "w": "Le leader français de la volaille a annoncé que la présidence d’HappyVore serait conservée par Guillaume Dubois, cofondateur de l’entreprise de produits végétariens, sans préciser le montant de l’opération.",
    "syms": [],
@@ -2766,14 +2773,6 @@
    "src": "Financial Times — Global economy",
    "ts": "2026-12-31T11:00:07Z",
    "url": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Q&A: What happens next if you’re in line for car finance compensation?",
-   "w": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
-   "syms": [],
-   "src": "Financial Times — Markets",
-   "ts": "2026-12-31T10:59:42Z",
-   "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b"
   },
   {
    "h": "Household energy bills forecast to fall in spring - but by just 1%",
