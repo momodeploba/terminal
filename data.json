@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:28:14.312609Z",
+ "generated_at": "2027-01-01T10:18:35.833090Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -228,8 +228,8 @@
    "prev": 16.82,
    "chg": 0.87,
    "pct": 5.17,
-   "st": "STALE",
-   "src": "Yahoo Finance via yfinance (^VIX) — last update failed",
+   "st": "EOD",
+   "src": "Yahoo Finance via yfinance (^VIX)",
    "ts": "2026-12-31T21:15:00Z",
    "open": 17.62,
    "lo": 17.36,
@@ -593,7 +593,7 @@
    "pct": 0.08,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (JPY=X)",
-   "ts": "2027-01-01T09:28:14.312609Z",
+   "ts": "2027-01-01T10:18:35.833090Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 49443.0195,
+   "p": 49493.8906,
    "prev": 49323.1875,
-   "chg": 119.832,
-   "pct": 0.24,
+   "chg": 170.7031,
+   "pct": 0.35,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T09:28:14.312609Z",
+   "ts": "2027-01-01T10:18:35.833090Z",
    "open": 49322.4375,
    "lo": 49060.9336,
-   "hi": 49487.0742,
-   "vol": 20977115136,
+   "hi": 49531.6289,
+   "vol": 20585285632,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    49443.02
+    49493.89
    ]
   }
  },
@@ -1144,9 +1144,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "SAR",
    "mcap": 6396032057344,
-   "pe": 14.2919,
+   "pe": 14.2151,
    "fpe": 15.8323,
-   "eps": 1.85,
+   "eps": 1.86,
    "feps": 1.67,
    "revTTM": 1932166955008,
    "netIncome": 448494010368,
@@ -2212,12 +2212,28 @@
  ],
  "news": [
   {
-   "h": "Warning people will struggle to pay as energy bills rise",
-   "w": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+   "w": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+   "syms": [],
+   "src": "Le Monde — Économie",
+   "ts": "2027-01-01T10:03:42Z",
+   "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html"
+  },
+  {
+   "h": "Energy bills rise for millions as price cap jumps by 26%",
+   "w": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
    "syms": [],
    "src": "BBC — Business",
    "ts": "2027-01-01T09:24:42Z",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "h": "China calls on AI developers to ‘control extreme risks’",
+   "w": "Beijing publishes draft of its first comprehensive law governing the technology",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T09:18:00Z",
+   "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1"
   },
   {
    "h": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
@@ -2294,7 +2310,7 @@
    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
   },
   {
-   "h": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "h": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
    "w": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
    "syms": [],
    "src": "Financial Times — Global economy",
@@ -2376,14 +2392,6 @@
    "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1"
   },
   {
-   "h": "What’s next in fashion in 2027?",
-   "w": "From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T05:00:09Z",
-   "url": "https://www.ft.com/content/74521407-4af8-4424-a1e5-5a9f74e3291c?syn-25a6b1a6=1"
-  },
-  {
    "h": "NIO annonce une baisse de 26 % de ses livraisons de véhicules électriques en décembre",
    "w": "",
    "syms": [],
@@ -2406,6 +2414,32 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T04:46:12Z",
    "url": "https://fr.investing.com/news/stock-market-news/les-livraisons-de-li-auto-chutent-de-6-en-decembre-93CH-3748855"
+  },
+  {
+   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T04:18:35.833090Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
+  },
+  {
+   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T04:18:35.833090Z",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
+  },
+  {
+   "h": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T04:18:35.833090Z",
+   "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs"
   },
   {
    "h": "Anthropic admet que Claude a envoyé des données d’utilisateurs à un tiers",
@@ -2514,11 +2548,11 @@
    "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events"
   },
   {
-   "h": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "h": "Washington augmente les droits de douane sur les véhicules provenant du Canada ; Ottawa dénonce des mesures « injustifiées »",
    "w": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2027-01-01T01:56:56Z",
+   "ts": "2027-01-01T01:56:54Z",
    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
   },
   {
@@ -2544,30 +2578,6 @@
    "src": "Nikkei Asia",
    "ts": "2027-01-01T01:45:34.147376Z",
    "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet"
-  },
-  {
-   "h": "Editor's Choice: My predictions for Asia in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T00:29:28.661592Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
-  },
-  {
-   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T00:29:28.661592Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
-  },
-  {
-   "h": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T00:29:28.661592Z",
-   "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers"
   },
   {
    "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -2783,16 +2793,6 @@
    "src": "Le Monde — Économie",
    "ts": "2026-12-31T15:00:00Z",
    "url": "https://www.lemonde.fr/afrique/article/2026/12/31/donald-trump-interdit-les-transferts-d-argent-vers-la-somalie-a-partir-des-etats-unis_6826995_3212.html"
-  },
-  {
-   "h": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
-   "w": "Le projet de loi avait été adopté par le Congrès américain le 17 décembre, après le scandale impliquant le géant des semi-conducteurs Nvidia. Il fait suite à une réglementation de l’ex-président Joe Biden.",
-   "syms": [
-    "NVDA"
-   ],
-   "src": "Le Monde — Économie",
-   "ts": "2026-12-31T14:37:45Z",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
   },
   {
    "h": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
