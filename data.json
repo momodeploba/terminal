@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:28:57.262798Z",
+ "generated_at": "2027-01-02T02:51:19.285336Z",
  "quotes": {
   "NVDA": {
    "p": 134.85,
@@ -555,13 +555,14 @@
    "prev": 1.0597,
    "chg": -0.0053,
    "pct": -0.5,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (EURUSD=X)",
-   "ts": "2027-01-01T22:28:57.262798Z",
+   "ts": "2027-01-01T22:30:00Z",
    "open": 1.0552,
    "lo": 1.0544,
    "hi": 1.0552,
    "h": [
+    1.088293,
     1.085847,
     1.08441,
     1.081315,
@@ -582,8 +583,7 @@
     1.069839,
     1.067578,
     1.062925,
-    1.059715,
-    1.054407
+    1.059715
    ]
   },
   "USDJPY": {
@@ -591,13 +591,14 @@
    "prev": 162.427,
    "chg": 0.123,
    "pct": 0.08,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (JPY=X)",
    "ts": "2027-01-01T22:00:00Z",
    "open": 162.864,
    "lo": 162.55,
    "hi": 162.864,
    "h": [
+    159.61,
     160.71,
     160.58,
     160.93,
@@ -618,8 +619,7 @@
     161.91,
     162.58,
     162.74,
-    162.43,
-    162.55
+    162.43
    ]
   },
   "GBPUSD": {
@@ -627,13 +627,14 @@
    "prev": 1.2701,
    "chg": -0.0024,
    "pct": -0.19,
-   "st": "DELAYED_15M",
+   "st": "EOD",
    "src": "Yahoo Finance via yfinance (GBPUSD=X)",
-   "ts": "2027-01-01T22:28:57.262798Z",
+   "ts": "2027-01-01T22:30:00Z",
    "open": 1.2667,
    "lo": 1.2667,
    "hi": 1.2677,
    "h": [
+    1.304121,
     1.301524,
     1.301727,
     1.29658,
@@ -654,8 +655,7 @@
     1.278593,
     1.277792,
     1.273237,
-    1.270083,
-    1.2677
+    1.270083
    ]
   },
   "DXY": {
@@ -806,17 +806,17 @@
    ]
   },
   "BTC": {
-   "p": 47843.2109,
+   "p": 47211.5508,
    "prev": 49323.1875,
-   "chg": -1479.9766,
-   "pct": -3.0,
+   "chg": -2111.6367,
+   "pct": -4.28,
    "st": "DELAYED_15M",
    "src": "Yahoo Finance via yfinance (BTC-USD)",
-   "ts": "2027-01-01T22:28:57.262798Z",
-   "open": 49322.4375,
-   "lo": 47546.8359,
-   "hi": 49581.5977,
-   "vol": 15857883136,
+   "ts": "2027-01-02T02:51:19.285336Z",
+   "open": 47337.4414,
+   "lo": 46574.4062,
+   "hi": 47337.4414,
+   "vol": 17883049984,
    "h": [
     46930.45,
     47602.06,
@@ -839,7 +839,7 @@
     48033.08,
     49938.2,
     49323.19,
-    47841.03
+    47211.55
    ]
   }
  },
@@ -940,9 +940,9 @@
    "ccy": "USD",
    "mcap": 3396072898560,
    "pe": 23.868,
-   "fpe": 18.8381,
+   "fpe": 18.8754,
    "eps": 19.16,
-   "feps": 24.2758,
+   "feps": 24.2278,
    "revTTM": 346444988416,
    "netIncome": 142630993920,
    "shares": 7426194552,
@@ -983,9 +983,9 @@
    "industry": "Internet Content & Information",
    "ccy": "USD",
    "mcap": 3457687486464,
-   "pe": 14.702,
+   "pe": 14.6867,
    "fpe": 18.1846,
-   "eps": 19.13,
+   "eps": 19.15,
    "feps": 15.4664,
    "revTTM": 471097999360,
    "netIncome": 235310006272,
@@ -1027,9 +1027,9 @@
    "industry": "Internet Retail",
    "ccy": "USD",
    "mcap": 2919763279872,
-   "pe": 21.811,
+   "pe": 21.8286,
    "fpe": 24.7014,
-   "eps": 12.38,
+   "eps": 12.37,
    "feps": 10.9314,
    "revTTM": 797455024128,
    "netIncome": 134779002880,
@@ -1110,9 +1110,9 @@
    "industry": "Aerospace & Defense",
    "ccy": "USD",
    "mcap": 2068939276288,
-   "fpe": 55.5513,
-   "eps": 0.24,
-   "feps": 2.7423,
+   "fpe": 45.7664,
+   "eps": 0.23,
+   "feps": 3.3286,
    "revTTM": 32042999808,
    "netIncome": -3431000064,
    "shares": 8246541218,
@@ -1136,7 +1136,7 @@
    "earnEnd": 1802206800,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 634.75
+   "pe_ns": 662.3478
   },
   "2222.SR": {
    "name": "Saudi Arabian Oil Company",
@@ -1188,9 +1188,9 @@
    "ccy": "USD",
    "mcap": 1797369888768,
    "pe": 23.9894,
-   "fpe": 19.7742,
+   "fpe": 19.7745,
    "eps": 29.31,
-   "feps": 35.558,
+   "feps": 35.5574,
    "revTTM": 241605001216,
    "netIncome": 75249000448,
    "shares": 2214472367,
@@ -1231,9 +1231,9 @@
    "industry": "Auto Manufacturers",
    "ccy": "USD",
    "mcap": 1541536088064,
-   "fpe": 180.1348,
-   "eps": 0.9,
-   "feps": 2.165,
+   "fpe": 180.525,
+   "eps": 0.91,
+   "feps": 2.1603,
    "revTTM": 103569997824,
    "netIncome": 3220000000,
    "shares": 3952757946,
@@ -1261,7 +1261,7 @@
    "earnEnd": 1801083600,
    "earnEst": true,
    "trailDiv": 0.0,
-   "pe_ns": 433.3222
+   "pe_ns": 428.5604
   },
   "AVGO": {
    "name": "Broadcom Inc.",
@@ -1271,9 +1271,9 @@
    "ccy": "USD",
    "mcap": 1850681327616,
    "pe": 41.5521,
-   "fpe": 12.5664,
+   "fpe": 12.5566,
    "eps": 9.31,
-   "feps": 30.7844,
+   "feps": 30.8086,
    "revTTM": 106530996224,
    "netIncome": 45466001408,
    "shares": 4783976303,
@@ -1603,9 +1603,9 @@
    "ccy": "USD",
    "mcap": 771872915456,
    "pe": 99.6517,
-   "fpe": 26.4372,
+   "fpe": 26.3952,
    "eps": 4.68,
-   "feps": 17.6406,
+   "feps": 17.6688,
    "revTTM": 45435998208,
    "netIncome": 7725000192,
    "shares": 1655065573,
@@ -1642,10 +1642,10 @@
    "industry": "Credit Services",
    "ccy": "USD",
    "mcap": 809553231872,
-   "pe": 35.2468,
-   "fpe": 25.3459,
-   "eps": 12.32,
-   "feps": 17.1326,
+   "pe": 34.8787,
+   "fpe": 25.3192,
+   "eps": 12.45,
+   "feps": 17.1506,
    "revTTM": 45902999552,
    "netIncome": 23311998976,
    "shares": 1722972355,
@@ -1818,9 +1818,9 @@
    "ccy": "USD",
    "mcap": 578112454656,
    "pe": 34.7253,
-   "fpe": 28.6242,
+   "fpe": 28.6186,
    "eps": 19.11,
-   "feps": 23.1832,
+   "feps": 23.1877,
    "revTTM": 36288000000,
    "netIncome": 16958000128,
    "shares": 864657109,
@@ -1903,9 +1903,9 @@
    "industry": "Oil & Gas Integrated",
    "ccy": "USD",
    "mcap": 421217107968,
-   "pe": 15.8495,
+   "pe": 15.5414,
    "fpe": 13.2819,
-   "eps": 13.62,
+   "eps": 13.89,
    "feps": 16.2529,
    "revTTM": 227179003904,
    "netIncome": 26976000000,
@@ -1947,9 +1947,9 @@
    "industry": "Discount Stores",
    "ccy": "USD",
    "mcap": 466569887744,
-   "pe": 46.9781,
+   "pe": 47.964,
    "fpe": 41.9469,
-   "eps": 22.38,
+   "eps": 21.92,
    "feps": 25.0643,
    "revTTM": 311614013440,
    "netIncome": 9738999808,
@@ -1982,7 +1982,7 @@
    "exDiv": 1795478400,
    "divDate": 1796342400,
    "lastDiv": 30.0,
-   "trailDiv": 5.71
+   "trailDiv": 4.24
   },
   "PLTR": {
    "name": "Palantir Technologies Inc.",
@@ -1991,10 +1991,10 @@
    "industry": "Software - Infrastructure",
    "ccy": "USD",
    "mcap": 507295596544,
-   "pe": 138.5131,
-   "fpe": 82.0451,
-   "eps": 1.52,
-   "feps": 2.5661,
+   "pe": 145.2,
+   "fpe": 82.0051,
+   "eps": 1.45,
+   "feps": 2.5674,
    "revTTM": 7288260096,
    "netIncome": 3669104896,
    "shares": 2306705341,
@@ -2073,10 +2073,10 @@
    "industry": "Beverages - Non-Alcoholic",
    "ccy": "USD",
    "mcap": 401109352448,
-   "pe": 27.5044,
-   "fpe": 26.4455,
-   "eps": 3.39,
-   "feps": 3.5257,
+   "pe": 27.3431,
+   "fpe": 26.3864,
+   "eps": 3.41,
+   "feps": 3.5336,
    "revTTM": 51053998080,
    "netIncome": 14629000192,
    "shares": 4301902335,
@@ -2117,7 +2117,7 @@
    "industry": "Communication Equipment",
    "ccy": "USD",
    "mcap": 9950075904,
-   "eps": -2.12,
+   "eps": -2.15,
    "feps": -1.5059,
    "revTTM": 142880000,
    "netIncome": -628267008,
@@ -2160,13 +2160,8 @@
   "AGG": {
    "name": "iShares Core U.S. Aggregate Bond ETF",
    "ccy": "USD",
-   "pe": 120.4592,
-   "shares": 572600000,
-   "divYield": 2.626,
    "w52lo": 93.84,
    "w52hi": 101.46,
-   "trailDiv": 2.48,
-   "div": 2.48,
    "sector": "Funds and trusts"
   },
   "GLD": {
@@ -2218,6 +2213,44 @@
  ],
  "news": [
   {
+   "h": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "w": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "syms": [
+    "BRENT",
+    "CL",
+    "BTC"
+   ],
+   "src": "MarketWatch",
+   "ts": "2027-01-02T02:26:00Z",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+  },
+  {
+   "h": "Trump says the U.S. has launched airstrikes against Iran",
+   "w": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2027-01-02T01:47:44Z",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+  },
+  {
+   "h": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "w": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+   "syms": [],
+   "src": "Financial Times — World",
+   "ts": "2027-01-01T23:14:46Z",
+   "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
+  },
+  {
+   "h": "Explosions rock Tehran and other Iranian cities",
+   "w": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+   "syms": [
+    "BRENT"
+   ],
+   "src": "Financial Times — Global economy",
+   "ts": "2027-01-01T23:02:04Z",
+   "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1"
+  },
+  {
    "h": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
    "w": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
    "syms": [],
@@ -2234,12 +2267,38 @@
    "url": "https://fr.investing.com/news/analyst-ratings/les-meilleures-valeurs-americaines-multiindustrie-et-construction-de-citi-3748928"
   },
   {
-   "h": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-   "w": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "h": "'Conservatism no longer exists in Japan,' political scientist Katayama says",
+   "w": "",
    "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2027-01-01T21:01:48Z",
-   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T20:51:19.285336Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/conservatism-no-longer-exists-in-japan-political-scientist-katayama-says"
+  },
+  {
+   "h": "Indian educator known for his 'Super 30' program takes math crusade online",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T20:51:19.285336Z",
+   "url": "https://asia.nikkei.com/business/education/indian-educator-known-for-his-super-30-program-takes-math-crusade-online"
+  },
+  {
+   "h": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "w": "",
+   "syms": [],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T20:51:19.285336Z",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/cvc-capital-expects-japan-s-private-equity-market-to-grow-up-to-10-a-year"
+  },
+  {
+   "h": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+   "w": "",
+   "syms": [
+    "USDJPY"
+   ],
+   "src": "Nikkei Asia",
+   "ts": "2027-01-01T20:51:19.285336Z",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency"
   },
   {
    "h": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -2402,19 +2461,11 @@
    "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1"
   },
   {
-   "h": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "w": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "syms": [],
-   "src": "MarketWatch",
-   "ts": "2027-01-01T15:45:00Z",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
-  },
-  {
    "h": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
    "w": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat.",
    "syms": [],
    "src": "Le Monde — Économie",
-   "ts": "2027-01-01T15:00:08Z",
+   "ts": "2027-01-01T15:00:07Z",
    "url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html"
   },
   {
@@ -2546,14 +2597,6 @@
    "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
   },
   {
-   "h": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T10:43:09.373786Z",
-   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco"
-  },
-  {
    "h": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
    "w": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
    "syms": [],
@@ -2594,30 +2637,6 @@
    "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1"
   },
   {
-   "h": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T09:14:45.353243Z",
-   "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers"
-  },
-  {
-   "h": "Editor's Choice: My predictions for Asia in 2027",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T09:14:45.353243Z",
-   "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-my-predictions-for-asia-in-2027"
-  },
-  {
-   "h": "Takaichi's reelection bid tested by inflation, local elections, scandals",
-   "w": "",
-   "syms": [],
-   "src": "Nikkei Asia",
-   "ts": "2027-01-01T09:14:45.353243Z",
-   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
-  },
-  {
    "h": "TotalEnergies va investir 165,82 millions$ supplémentaires dans sa coentreprise avec Adani Green",
    "w": "",
    "syms": [],
@@ -2626,7 +2645,7 @@
    "url": "https://fr.investing.com/news/stock-market-news/totalenergies-va-investir-16582-millions-supplementaires-dans-sa-coentreprise-avec-adani-green-93CH-3748864"
   },
   {
-   "h": "Le Bitcoin reste sous les 50.000$ alors que 2027 annonce de nouvelles hausses de taux",
+   "h": "Bitcoin débute 2027 en baisse, les hausses de taux pèsent encore",
    "w": "",
    "syms": [
     "BTC"
@@ -2634,22 +2653,6 @@
    "src": "Investing.com France",
    "ts": "2027-01-01T08:52:26Z",
    "url": "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-reste-sous-les-50000-alors-que-2027-annonce-de-nouvelles-hausses-de-taux-3748861"
-  },
-  {
-   "h": "Chinese court declares Evergrande onshore unit bankrupt",
-   "w": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
-   "syms": [],
-   "src": "Financial Times — Companies",
-   "ts": "2027-01-01T08:16:17Z",
-   "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
-  },
-  {
-   "h": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "w": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-   "syms": [],
-   "src": "CNBC — Markets",
-   "ts": "2027-01-01T08:05:30Z",
-   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html"
   },
   {
    "h": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
@@ -2674,14 +2677,6 @@
    "src": "CNBC — Markets",
    "ts": "2027-01-01T05:01:01Z",
    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
-  },
-  {
-   "h": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-   "w": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
-   "syms": [],
-   "src": "Financial Times — Global economy",
-   "ts": "2027-01-01T05:00:19Z",
-   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1"
   },
   {
    "h": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -2777,6 +2772,14 @@
    "src": "CNBC — Markets",
    "ts": "2026-12-31T17:02:05Z",
    "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
+  },
+  {
+   "h": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+   "w": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+   "syms": [],
+   "src": "CNBC — Markets",
+   "ts": "2026-12-31T16:20:58Z",
+   "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
   },
   {
    "h": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
